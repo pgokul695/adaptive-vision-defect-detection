@@ -68,6 +68,7 @@ mvtec_ad_2/
 *.zip
 data/raw/
 data/processed/
+model/data/_preview/
 
 # OS & IDE junk
 .DS_Store

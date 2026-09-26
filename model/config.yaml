@@ -7,8 +7,15 @@ dataset:
   # Root paths are dynamically overridden by MVTEC_AD_ROOT and MVTEC_AD2_ROOT env vars
   mvtec_ad_root: null
   mvtec_ad2_root: null
-  image_size: [256, 256]
+  image_size: 256
   num_workers: 4
+  synthetic_anomaly_prob: 0.5
+  patch_ratio_range: [0.03, 0.2]
+  real_anomaly_split:
+    finetune: 0.4
+    subclassifier: 0.4
+    benchmark: 0.2
+    seed: 42
 
 model:
   backbones:
