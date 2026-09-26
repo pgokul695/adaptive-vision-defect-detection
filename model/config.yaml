@@ -70,6 +70,17 @@ finetune:
   patience: 5
   checkpoint_path: "model/checkpoints/stage2_finetuned.pt"
 
+subclassifier:
+  crop_threshold: 0.5
+  crop_padding_ratio: 0.2
+  fallback_crop_ratio: 0.6
+  freeze_fusion: true
+  epochs: 30
+  lr: 0.001
+  batch_size: 8
+  crops_cache_dir: "model/data/subclassifier_crops"
+  checkpoint_path: "model/checkpoints/subclassifier_head.pt"
+
 evaluation:
   metrics: ["image_auroc", "pixel_auroc", "pro", "f1_max"]
   threshold: 0.5

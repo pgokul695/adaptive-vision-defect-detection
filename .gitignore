@@ -72,6 +72,10 @@ mvtec_ad_2/
 data/raw/
 data/processed/
 model/data/_preview/
+model/data/subclassifier_crops/
+model/data/subclassifier_previews/
+subclassifier_crops/
+subclassifier_previews/
 
 # OS & IDE junk
 .DS_Store
