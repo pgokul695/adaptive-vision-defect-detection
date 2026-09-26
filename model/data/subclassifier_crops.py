@@ -102,15 +102,17 @@ def compute_crop_from_prediction(
 def build_subclassifier_crops(
     category: str,
     config: dict,
+    subset: str = "subclassifier",
     checkpoint_path: Optional[str] = None,
     force_rebuild: bool = False,
     preview_count: int = 8,
 ) -> Dict[str, Any]:
-    """Extract and cache localized defect crops for the subclassifier split.
+    """Extract and cache localized defect crops for the subclassifier or finetune split.
 
     Args:
         category: Product category (e.g. 'bottle').
         config: System configuration dictionary.
+        subset: Dataset subset to crop ('subclassifier' or 'finetune').
         checkpoint_path: Path to Stage 2 finetuned checkpoint.
         force_rebuild: If True, regenerates cache even if manifest exists.
         preview_count: Number of preview PNGs to generate.
@@ -119,17 +121,26 @@ def build_subclassifier_crops(
         Dictionary containing manifest records, class mappings, and statistics.
     """
     sub_cfg = config.get("subclassifier", {})
-    crops_dir = ROOT_DIR / sub_cfg.get("crops_cache_dir", "model/data/subclassifier_crops") / category
-    previews_dir = ROOT_DIR / "model/data/subclassifier_previews" / category
+    base_crops_dir = ROOT_DIR / sub_cfg.get("crops_cache_dir", "model/data/subclassifier_crops") / category
+    crops_dir = base_crops_dir / subset
+    previews_dir = ROOT_DIR / "model/data/subclassifier_previews" / category / subset
 
     crops_dir.mkdir(parents=True, exist_ok=True)
     previews_dir.mkdir(parents=True, exist_ok=True)
 
     manifest_path = crops_dir / "manifest.json"
 
+    # Backward compatibility check for subclassifier split
+    if subset == "subclassifier" and not manifest_path.is_file():
+        legacy_manifest = base_crops_dir / "manifest.json"
+        if legacy_manifest.is_file() and not force_rebuild:
+            print(f"Loading cached subclassifier crops from legacy path: {base_crops_dir}")
+            with open(legacy_manifest, "r", encoding="utf-8") as f:
+                return json.load(f)
+
     # Reuse cached crops if available
     if manifest_path.is_file() and not force_rebuild:
-        print(f"Loading cached subclassifier crops from: {crops_dir}")
+        print(f"Loading cached {subset} crops from: {crops_dir}")
         with open(manifest_path, "r", encoding="utf-8") as f:
             return json.load(f)
 
@@ -149,9 +160,9 @@ def build_subclassifier_crops(
     stage2_model.load_state_dict(state_dict)
     stage2_model.eval()
 
-    # Load real subclassifier split
-    sub_dataset = get_real_anomaly_split(category, subset="subclassifier", config=config)
-    print(f"Subclassifier dataset size: {len(sub_dataset)} real anomaly images.")
+    # Load real anomaly split
+    sub_dataset = get_real_anomaly_split(category, subset=subset, config=config)
+    print(f"Dataset split '{subset}' size: {len(sub_dataset)} real anomaly images.")
 
     # Determine unique defect types dynamically
     distinct_types = sorted(list({s["defect_type"] for s in sub_dataset}))
