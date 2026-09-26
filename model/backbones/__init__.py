@@ -1,2 +1,6 @@
 """Backbone feature extractors."""
-# TODO: Export CNN and Swin Transformer backbone classes.
+
+from model.backbones.cnn_backbone import CNNBackbone
+from model.backbones.vit_backbone import ViTBackbone
+
+__all__ = ["CNNBackbone", "ViTBackbone"]
