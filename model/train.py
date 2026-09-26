@@ -27,6 +27,7 @@ sys.path.insert(0, str(ROOT_DIR))
 
 from model.data.datasets import (
     AnomalySubsetDataset,
+    get_pretraining_pools,
     get_real_anomaly_split,
     load_category_dataset,
     resolve_dataset_roots,
@@ -277,24 +278,13 @@ def main():
     # -------------------------------------------------------------------------
     # 1. Split Nominal Training Set into Train Pool and Held-out Val Pool
     # -------------------------------------------------------------------------
-    full_train_ds = load_category_dataset(category, split="train", config=config)
-    num_good = len(full_train_ds)
-
-    indices = list(range(num_good))
-    rng = random.Random(seed)
-    rng.shuffle(indices)
-
-    num_val = max(1, int(round(num_good * val_holdout_ratio)))
-    val_indices = sorted(indices[:num_val])
-    train_indices = sorted(indices[num_val:])
+    train_pool, val_pool = get_pretraining_pools(category, config=config)
+    num_good = len(train_pool) + len(val_pool)
 
     print(f"Data Splitting (seed={seed}, holdout={val_holdout_ratio*100:.0f}%):")
     print(f"  • Total nominal samples : {num_good}")
-    print(f"  • Train pool            : {len(train_indices)} images")
-    print(f"  • Held-out Val pool     : {len(val_indices)} images (strictly unseen in training)")
-
-    train_pool = AnomalySubsetDataset(full_train_ds, train_indices, subset_name="train_pool")
-    val_pool = AnomalySubsetDataset(full_train_ds, val_indices, subset_name="val_pool")
+    print(f"  • Train pool            : {len(train_pool)} images")
+    print(f"  • Held-out Val pool     : {len(val_pool)} images (strictly unseen in training)")
 
     # Wrap each pool in Synthetic Anomaly generator
     train_synth_ds = SyntheticAnomalyTrainDataset(

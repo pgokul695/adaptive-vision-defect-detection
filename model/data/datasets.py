@@ -543,3 +543,54 @@ def get_real_anomaly_split(
     ]
 
     return AnomalySubsetDataset(test_ds, matched_indices, subset_name=subset)
+
+
+def get_pretraining_pools(
+    category: str,
+    config: Optional[Any] = None,
+) -> Tuple[AnomalySubsetDataset, AnomalySubsetDataset]:
+    """Deterministically partition the nominal train dataset into train and held-out validation pools.
+
+    Args:
+        category: Product category (e.g. 'bottle').
+        config: Configuration dictionary or object containing training.seed and training.val_holdout_ratio.
+
+    Returns:
+        Tuple of (train_pool, val_pool) as AnomalySubsetDataset instances.
+    """
+    seed = int(_get_config_val(config, "training.seed", 42))
+    val_holdout_ratio = float(_get_config_val(config, "training.val_holdout_ratio", 0.1))
+
+    full_train_ds = load_category_dataset(category, split="train", config=config)
+    num_good = len(full_train_ds)
+
+    indices = list(range(num_good))
+    rng = random.Random(seed)
+    rng.shuffle(indices)
+
+    num_val = max(1, int(round(num_good * val_holdout_ratio)))
+    val_indices = sorted(indices[:num_val])
+    train_indices = sorted(indices[num_val:])
+
+    train_pool = AnomalySubsetDataset(full_train_ds, train_indices, subset_name="train_pool")
+    val_pool = AnomalySubsetDataset(full_train_ds, val_indices, subset_name="val_pool")
+
+    return train_pool, val_pool
+
+
+def get_pretraining_val_pool(
+    category: str,
+    config: Optional[Any] = None,
+) -> AnomalySubsetDataset:
+    """Return the held-out nominal images reserved for pretraining validation (strictly unseen by gradient updates).
+
+    Args:
+        category: Product category (e.g. 'bottle').
+        config: Configuration dictionary or object.
+
+    Returns:
+        AnomalySubsetDataset of held-out nominal pretraining validation images.
+    """
+    _, val_pool = get_pretraining_pools(category, config=config)
+    return val_pool
+
