@@ -1,0 +1,48 @@
+# Model & Pipeline Configuration
+
+product:
+  category: "bottle"  # Default single-product category; overridable via env PRODUCT_CATEGORY
+
+dataset:
+  # Root paths are dynamically overridden by MVTEC_AD_ROOT and MVTEC_AD2_ROOT env vars
+  mvtec_ad_root: null
+  mvtec_ad2_root: null
+  image_size: [256, 256]
+  num_workers: 4
+
+model:
+  backbones:
+    cnn:
+      name: "resnet50"  # Alternative: efficientnet_b4
+      pretrained: true
+      out_indices: [1, 2, 3, 4]
+    vit:
+      name: "swin_base_patch4_window7_224"
+      pretrained: true
+      out_indices: [0, 1, 2, 3]
+  fusion:
+    gate_hidden_dim: 128
+    fpn_out_channels: 256
+  heads:
+    localization:
+      in_channels: 256
+      out_channels: 1
+    subclassifier:
+      num_classes: 5  # For bottle: broken_large, broken_small, contamination, crack, scratch
+
+training:
+  batch_size: 16
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-2
+  epochs: 100
+  checkpoint_dir: "checkpoints"
+  synthetic_defect:
+    mode: "perlin_cutpaste"
+    anomaly_prob: 0.5
+
+evaluation:
+  metrics: ["image_auroc", "pixel_auroc", "pro", "f1_max"]
+  threshold: 0.5
+
+reasoning:
+  model_name: "gemini-2.5-flash"  # Alternative: gemini-2.5-flash-lite
