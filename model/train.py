@@ -33,6 +33,7 @@ from model.data.datasets import (
 )
 from model.data.synthetic_anomaly import SyntheticAnomalyTrainDataset
 from model.losses import SegmentationLoss
+from model.metrics import image_level_auroc, pixel_level_aupro, pixel_level_auroc
 from model.pipeline import Stage2Model
 
 
@@ -67,86 +68,6 @@ def collate_fn(batch: List[Dict[str, Any]]) -> Dict[str, Any]:
         "category": categories,
         "image_path": image_paths,
     }
-
-
-def compute_pro_score(
-    predictions: np.ndarray,
-    ground_truth: np.ndarray,
-    max_step: int = 100,
-    expect_fpr: float = 0.3,
-) -> float:
-    """Compute Per-Region Overlap (PRO) score up to expect_fpr (standard MVTec AD metric).
-
-    Args:
-        predictions: Anomaly score maps of shape [N, H, W] in [0, 1]
-        ground_truth: Binary masks of shape [N, H, W] in {0, 1}
-        max_step: Number of thresholds
-        expect_fpr: Integration bound for False Positive Rate (default 0.3)
-
-    Returns:
-        float: PRO area under the curve normalized by expect_fpr
-    """
-    if ground_truth.sum() == 0:
-        return 1.0
-
-    # Find connected components for each anomalous sample
-    region_labels = []
-    num_regions_total = 0
-    for i in range(len(ground_truth)):
-        labeled, num_features = scipy_label(ground_truth[i])
-        region_labels.append((labeled, num_features))
-        num_regions_total += num_features
-
-    if num_regions_total == 0:
-        return 1.0
-
-    min_th = float(predictions.min())
-    max_th = float(predictions.max())
-    thresholds = np.linspace(min_th, max_th, max_step)
-
-    pros = []
-    fprs = []
-
-    num_neg_pixels = (ground_truth == 0).sum()
-
-    for th in thresholds:
-        binary_pred = (predictions >= th)
-
-        # 1. FPR calculation on negative pixels
-        fp_pixels = (binary_pred & (ground_truth == 0)).sum()
-        fpr = fp_pixels / (num_neg_pixels + 1e-8)
-        fprs.append(fpr)
-
-        # 2. Region overlap on connected anomaly components
-        region_overlap_sum = 0.0
-        for i in range(len(ground_truth)):
-            labeled, num_features = region_labels[i]
-            for r_idx in range(1, num_features + 1):
-                region_mask = (labeled == r_idx)
-                region_area = region_mask.sum()
-                overlap = (binary_pred[i] & region_mask).sum()
-                region_overlap_sum += overlap / (region_area + 1e-8)
-
-        pros.append(region_overlap_sum / (num_regions_total + 1e-8))
-
-    pros = np.array(pros)
-    fprs = np.array(fprs)
-
-    # Sort by FPR
-    order = np.argsort(fprs)
-    fprs = fprs[order]
-    pros = pros[order]
-
-    # Keep only FPR <= expect_fpr
-    valid_idx = fprs <= expect_fpr
-    if valid_idx.sum() < 2:
-        return 0.5
-
-    fprs_valid = np.concatenate([[0.0], fprs[valid_idx], [expect_fpr]])
-    pros_valid = np.concatenate([[0.0], pros[valid_idx], [pros[valid_idx][-1]]])
-
-    pro_auc = np.trapz(pros_valid, fprs_valid) / expect_fpr
-    return float(np.clip(pro_auc, 0.0, 1.0))
 
 
 def evaluate_diagnostic_split(
@@ -194,27 +115,9 @@ def evaluate_diagnostic_split(
             pixel_preds.append(anom_map)
             pixel_gts.append(mask.astype(np.uint8))
 
-    image_labels_arr = np.array(image_labels)
-    image_scores_arr = np.array(image_scores)
-
-    # Image-level AUROC
-    try:
-        img_auroc = float(roc_auc_score(image_labels_arr, image_scores_arr))
-    except Exception:
-        img_auroc = 0.5
-
-    # Pixel-level AUROC
-    all_preds_flat = np.concatenate([p.flatten() for p in pixel_preds])
-    all_gts_flat = np.concatenate([g.flatten() for g in pixel_gts])
-    try:
-        pixel_auroc = float(roc_auc_score(all_gts_flat, all_preds_flat))
-    except Exception:
-        pixel_auroc = 0.5
-
-    # Pixel AUPRO
-    pixel_preds_arr = np.stack(pixel_preds)
-    pixel_gts_arr = np.stack(pixel_gts)
-    aupro = compute_pro_score(pixel_preds_arr, pixel_gts_arr)
+    img_auroc = image_level_auroc(image_scores, image_labels)
+    pixel_auroc = pixel_level_auroc(pixel_preds, pixel_gts)
+    aupro = pixel_level_aupro(pixel_preds, pixel_gts)
 
     return img_auroc, pixel_auroc, aupro
 

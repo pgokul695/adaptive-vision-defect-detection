@@ -62,6 +62,14 @@ training:
   log_dir: "model/logs"
   diagnostic_eval_every: 5
 
+finetune:
+  epochs: 20
+  lr: 3.0e-5
+  weight_decay: 1.0e-4
+  val_holdout: 5
+  patience: 5
+  checkpoint_path: "model/checkpoints/stage2_finetuned.pt"
+
 evaluation:
   metrics: ["image_auroc", "pixel_auroc", "pro", "f1_max"]
   threshold: 0.5
