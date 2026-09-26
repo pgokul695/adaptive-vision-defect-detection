@@ -54,6 +54,8 @@ dist/
 *.onnx
 *.safetensors
 checkpoints/
+model/checkpoints/
+model/logs/
 runs/
 wandb/
 mlruns/

@@ -398,7 +398,8 @@ class AnomalySubsetDataset(Dataset):
         self.base_dataset = base_dataset
         self.indices = list(indices)
         self.subset_name = str(subset_name)
-        self.category = base_dataset.category
+        self.category = getattr(base_dataset, "category", "")
+        self.normalize = getattr(base_dataset, "normalize", True)
 
     def __len__(self) -> int:
         return len(self.indices)

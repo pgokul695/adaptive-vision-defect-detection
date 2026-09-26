@@ -1,2 +1,5 @@
 """Prediction heads for anomaly localization and defect subclassification."""
-# TODO: Export LocalizationHead and SubclassifierHead.
+
+from model.heads.localization_head import LocalizationHead
+
+__all__ = ["LocalizationHead"]

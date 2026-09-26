@@ -40,15 +40,27 @@ model:
     subclassifier:
       num_classes: 5  # For bottle: broken_large, broken_small, contamination, crack, scratch
 
+head:
+  topk_score_ratio: 0.01
+
+loss:
+  focal_alpha: 0.25
+  focal_gamma: 2.0
+  focal_weight: 1.0
+  dice_weight: 1.0
+
 training:
-  batch_size: 16
-  learning_rate: 1.0e-4
-  weight_decay: 1.0e-2
-  epochs: 100
-  checkpoint_dir: "checkpoints"
-  synthetic_defect:
-    mode: "perlin_cutpaste"
-    anomaly_prob: 0.5
+  epochs: 30
+  batch_size: 8
+  val_holdout_ratio: 0.1
+  seed: 42
+  freeze_backbone_epochs: 5
+  backbone_lr: 1.0e-5
+  head_lr: 1.0e-4
+  weight_decay: 1.0e-4
+  checkpoint_dir: "model/checkpoints"
+  log_dir: "model/logs"
+  diagnostic_eval_every: 5
 
 evaluation:
   metrics: ["image_auroc", "pixel_auroc", "pro", "f1_max"]

@@ -257,7 +257,8 @@ class SyntheticAnomalyTrainDataset(Dataset):
         # Check if anomaly should be injected
         if random.random() < self.prob:
             # Denormalize to natural [0, 1] color space for realistic defect generation
-            if self.base_dataset.normalize:
+            should_normalize = getattr(self.base_dataset, "normalize", True)
+            if should_normalize:
                 raw_image = denormalize_imagenet(image)
             else:
                 raw_image = image
@@ -272,7 +273,7 @@ class SyntheticAnomalyTrainDataset(Dataset):
                 aug_image, mask = draem_anomaly(raw_image)
 
             # Re-apply ImageNet normalization if base dataset had normalization enabled
-            if self.base_dataset.normalize:
+            if should_normalize:
                 aug_image = TF.normalize(aug_image, mean=IMAGENET_MEAN, std=IMAGENET_STD)
 
             return {
