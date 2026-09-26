@@ -57,6 +57,7 @@ checkpoints/
 model/checkpoints/
 model/logs/
 model/evaluate_previews/
+model/explainability/previews/
 runs/
 wandb/
 mlruns/
