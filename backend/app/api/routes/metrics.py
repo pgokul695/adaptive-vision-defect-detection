@@ -1,3 +1,5 @@
-"""Quality control and model metrics endpoint route."""
+"""Quality control and model metrics endpoint route (stub)."""
 
-# TODO: Implement GET /metrics endpoint to return line-level defect rates, throughput, category breakdown, and model evaluation metrics (AUROC/PRO).
+from fastapi import APIRouter
+
+router = APIRouter(prefix="/metrics", tags=["metrics"])

@@ -1,3 +1,7 @@
-"""Inspection endpoint route."""
+"""Inspection endpoint route (stub for Prompt 4)."""
 
-# TODO: Implement POST /inspect endpoint to accept an image upload, run pipeline inference service, and return predictions, heatmaps, explainability maps, and reasoning.
+from fastapi import APIRouter
+
+router = APIRouter(prefix="/inspect", tags=["inspect"])
+
+# Implementation will be wired in Prompt 4: ML pipeline inference into /inspect

@@ -3,6 +3,9 @@
 .env.local
 .env.*.local
 !.env.example
+.creds
+backend/.seed_credentials.txt
+backend/.creds
 
 # Python
 __pycache__/

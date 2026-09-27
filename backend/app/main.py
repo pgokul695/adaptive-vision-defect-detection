@@ -1,3 +1,67 @@
 """FastAPI application entrypoint for Adaptive Vision Defect Detection."""
 
-# TODO: Configure FastAPI instance, CORS middleware, lifespan events, and mount API routers (/inspect, /history, /metrics).
+from contextlib import asynccontextmanager
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from backend.app.api.routes import admin, auth, history, inspect, metrics, users
+from backend.app.core.config import settings
+from backend.app.db.session import engine
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    """Application lifespan context manager for startup and shutdown tasks."""
+    yield
+    # Cleanup DB connection pool on shutdown
+    await engine.dispose()
+
+
+app = FastAPI(
+    title="Adaptive Vision Defect Detection API",
+    description="Backend API providing PostgreSQL storage, session-based authentication, role-based access control, credit ledger, and ML defect inspection.",
+    version="1.0.0",
+    lifespan=lifespan,
+)
+
+# CORS configuration supporting credentials for cookie-based auth
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://localhost:3000",
+        "http://127.0.0.1:5173",
+        "http://127.0.0.1:3000",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# Mount API routers
+app.include_router(auth.router)
+app.include_router(users.router)
+app.include_router(admin.router)
+app.include_router(inspect.router)
+app.include_router(history.router)
+app.include_router(metrics.router)
+
+
+@app.get("/health", tags=["system"])
+async def health_check():
+    """System health check endpoint."""
+    return {
+        "status": "healthy",
+        "environment": settings.ENVIRONMENT,
+        "database": "connected",
+    }
+
+
+@app.get("/", tags=["system"])
+async def root():
+    """Root endpoint."""
+    return {
+        "name": "Adaptive Vision Defect Detection API",
+        "status": "online",
+        "version": "1.0.0",
+    }

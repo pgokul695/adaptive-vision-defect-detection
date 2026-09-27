@@ -1,3 +1,198 @@
-"""SQLAlchemy models for inspection logging and historical audit trail."""
+"""SQLAlchemy ORM models for authentication, sessions, credit ledger, and inspection logging."""
 
-# TODO: Define InspectionLog model schema (id, timestamp, product_category, is_anomaly, anomaly_score, defect_type, bounding_box, heatmap_path, explainability_paths, reasoning_text).
+import enum
+import uuid
+from datetime import datetime
+from typing import List, Optional
+
+from sqlalchemy import (
+    Boolean,
+    DateTime,
+    Enum,
+    ForeignKey,
+    Integer,
+    String,
+    Text,
+    Uuid,
+    func,
+)
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
+
+
+class Base(DeclarativeBase):
+    """Base declarative class for all SQLAlchemy models."""
+    pass
+
+
+class UserRole(str, enum.Enum):
+    """User access control roles."""
+    ADMIN = "admin"
+    USER = "user"
+
+
+class TokenPurpose(str, enum.Enum):
+    """Purpose enumeration for verification tokens."""
+    EMAIL_VERIFY = "email_verify"
+    PASSWORD_RESET = "password_reset"
+
+
+class CreditTransactionType(str, enum.Enum):
+    """Credit ledger transaction types."""
+    PURCHASE = "purchase"
+    CONSUMPTION = "consumption"
+    ADMIN_ADJUSTMENT = "admin_adjustment"
+    REFUND = "refund"
+
+
+class User(Base):
+    """User account entity with role-based access control."""
+    __tablename__ = "users"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, primary_key=True, default=uuid.uuid4
+    )
+    email: Mapped[str] = mapped_column(
+        String(255), unique=True, index=True, nullable=False
+    )
+    hashed_password: Mapped[str] = mapped_column(
+        String(255), nullable=False
+    )
+    role: Mapped[UserRole] = mapped_column(
+        Enum(
+            UserRole,
+            name="user_role",
+            native_enum=True,
+            values_callable=lambda obj: [e.value for e in obj],
+        ),
+        default=UserRole.USER,
+        nullable=False,
+    )
+    email_verified: Mapped[bool] = mapped_column(
+        Boolean, default=False, nullable=False
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
+
+    # Relationships
+    sessions: Mapped[List["Session"]] = relationship(
+        "Session", back_populates="user", cascade="all, delete-orphan"
+    )
+    verification_tokens: Mapped[List["VerificationToken"]] = relationship(
+        "VerificationToken", back_populates="user", cascade="all, delete-orphan"
+    )
+    credit_transactions: Mapped[List["CreditTransaction"]] = relationship(
+        "CreditTransaction", back_populates="user", cascade="all, delete-orphan"
+    )
+
+    def __repr__(self) -> str:
+        return f"<User id={self.id} email={self.email} role={self.role}>"
+
+
+class Session(Base):
+    """Active user session mapped to a hashed opaque session token."""
+    __tablename__ = "sessions"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, primary_key=True, default=uuid.uuid4
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False
+    )
+    token_hash: Mapped[str] = mapped_column(
+        String(64), unique=True, index=True, nullable=False
+    )
+    csrf_token: Mapped[str] = mapped_column(
+        String(128), nullable=False
+    )
+    expires_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
+
+    # Relationships
+    user: Mapped["User"] = relationship("User", back_populates="sessions")
+
+    def __repr__(self) -> str:
+        return f"<Session id={self.id} user_id={self.user_id} expires_at={self.expires_at}>"
+
+
+class VerificationToken(Base):
+    """Hashed one-time verification and password reset tokens."""
+    __tablename__ = "verification_tokens"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, primary_key=True, default=uuid.uuid4
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False
+    )
+    token_hash: Mapped[str] = mapped_column(
+        String(64), unique=True, index=True, nullable=False
+    )
+    purpose: Mapped[TokenPurpose] = mapped_column(
+        Enum(
+            TokenPurpose,
+            name="token_purpose",
+            native_enum=True,
+            values_callable=lambda obj: [e.value for e in obj],
+        ),
+        nullable=False,
+    )
+    expires_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False
+    )
+    used_at: Mapped[Optional[datetime]] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
+
+    # Relationships
+    user: Mapped["User"] = relationship("User", back_populates="verification_tokens")
+
+    def __repr__(self) -> str:
+        return f"<VerificationToken id={self.id} purpose={self.purpose} used_at={self.used_at}>"
+
+
+class CreditTransaction(Base):
+    """Ledger table for tracking credit purchases, consumption, adjustments, and refunds."""
+    __tablename__ = "credit_transactions"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, primary_key=True, default=uuid.uuid4
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False
+    )
+    amount: Mapped[int] = mapped_column(
+        Integer, nullable=False
+    )  # Signed integer: positive = credit added, negative = credit consumed
+    type: Mapped[CreditTransactionType] = mapped_column(
+        Enum(
+            CreditTransactionType,
+            name="credit_transaction_type",
+            native_enum=True,
+            values_callable=lambda obj: [e.value for e in obj],
+        ),
+        nullable=False,
+    )
+    reference: Mapped[Optional[str]] = mapped_column(
+        Text, nullable=True
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
+
+    # Relationships
+    user: Mapped["User"] = relationship("User", back_populates="credit_transactions")
+
+    def __repr__(self) -> str:
+        return f"<CreditTransaction id={self.id} user_id={self.user_id} amount={self.amount} type={self.type}>"
+
+
+# Note: InspectionLog model schema will be introduced in Prompt 4 when wiring
+# the ML inference pipeline into /inspect.

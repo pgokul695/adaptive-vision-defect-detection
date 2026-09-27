@@ -1,3 +1,5 @@
-"""Inspection history endpoint route."""
+"""Inspection history endpoint route (stub)."""
 
-# TODO: Implement GET /history endpoint to query historical inspection runs, logs, anomaly ratings, and pagination from SQLite/SQLAlchemy.
+from fastapi import APIRouter
+
+router = APIRouter(prefix="/history", tags=["history"])
