@@ -86,7 +86,11 @@ evaluation:
   threshold: 0.5
 
 reasoning:
-  model_name: "gemini-2.5-flash"  # Alternative: gemini-2.5-flash-lite
+  provider: "gemini"
+  model: "gemini-3.5-flash-lite"
+  fallback_model: "gemini-3.6-flash"
+  max_retries: 1
+  mock: false
 
 explainability:
   gradcam_stages: [1, 2, 3, 4]
