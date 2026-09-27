@@ -37,6 +37,10 @@ class Settings(BaseSettings):
     MVTEC_AD2_ROOT: Optional[str] = None
     GEMINI_API_KEY: Optional[str] = None
 
+    # Credit & Usage Metering
+    PREDICT_CREDIT_COST: int = 1
+    REASONING_CREDIT_COST: int = 1
+
     # Reserved for future prompts (Resend & Stripe)
     RESEND_API_KEY: Optional[str] = None
     STRIPE_SECRET_KEY: Optional[str] = None

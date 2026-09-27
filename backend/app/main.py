@@ -4,7 +4,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend.app.api.routes import admin, auth, history, inspect, metrics, users
+from backend.app.api.routes import admin, api_keys, auth, history, inspect, metrics, predict, users
 from backend.app.core.config import settings
 from backend.app.db.session import engine
 
@@ -42,6 +42,8 @@ app.add_middleware(
 app.include_router(auth.router)
 app.include_router(users.router)
 app.include_router(admin.router)
+app.include_router(api_keys.router)
+app.include_router(predict.router)
 app.include_router(inspect.router)
 app.include_router(history.router)
 app.include_router(metrics.router)

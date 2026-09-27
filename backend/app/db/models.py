@@ -9,6 +9,7 @@ from sqlalchemy import (
     Boolean,
     DateTime,
     Enum,
+    Float,
     ForeignKey,
     Integer,
     String,
@@ -83,6 +84,12 @@ class User(Base):
     )
     credit_transactions: Mapped[List["CreditTransaction"]] = relationship(
         "CreditTransaction", back_populates="user", cascade="all, delete-orphan"
+    )
+    api_keys: Mapped[List["APIKey"]] = relationship(
+        "APIKey", back_populates="user", cascade="all, delete-orphan"
+    )
+    usage_logs: Mapped[List["UsageLog"]] = relationship(
+        "UsageLog", back_populates="user", cascade="all, delete-orphan"
     )
 
     def __repr__(self) -> str:
@@ -194,5 +201,84 @@ class CreditTransaction(Base):
         return f"<CreditTransaction id={self.id} user_id={self.user_id} amount={self.amount} type={self.type}>"
 
 
+class APIKey(Base):
+    """API key entity for programmatic / third-party access."""
+    __tablename__ = "api_keys"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, primary_key=True, default=uuid.uuid4
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False
+    )
+    key_hash: Mapped[str] = mapped_column(
+        String(64), unique=True, index=True, nullable=False
+    )
+    key_prefix: Mapped[str] = mapped_column(
+        String(24), index=True, nullable=False
+    )
+    label: Mapped[str] = mapped_column(
+        String(255), nullable=False
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), nullable=False
+    )
+    last_used_at: Mapped[Optional[datetime]] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
+    revoked_at: Mapped[Optional[datetime]] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
+
+    # Relationships
+    user: Mapped["User"] = relationship("User", back_populates="api_keys")
+    usage_logs: Mapped[List["UsageLog"]] = relationship("UsageLog", back_populates="api_key")
+
+    @property
+    def is_active(self) -> bool:
+        return self.revoked_at is None
+
+    def __repr__(self) -> str:
+        return f"<APIKey id={self.id} prefix={self.key_prefix} label={self.label} active={self.is_active}>"
+
+
+class UsageLog(Base):
+    """Usage log tracking requests, endpoints, latency, and credits consumed."""
+    __tablename__ = "usage_logs"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, primary_key=True, default=uuid.uuid4
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False
+    )
+    api_key_id: Mapped[Optional[uuid.UUID]] = mapped_column(
+        Uuid, ForeignKey("api_keys.id", ondelete="SET NULL"), index=True, nullable=True
+    )
+    endpoint: Mapped[str] = mapped_column(
+        String(255), index=True, nullable=False
+    )
+    credits_consumed: Mapped[int] = mapped_column(
+        Integer, default=0, nullable=False
+    )
+    status: Mapped[str] = mapped_column(
+        String(50), default="success", nullable=False
+    )  # "success" or "error"
+    latency_ms: Mapped[float] = mapped_column(
+        Float, default=0.0, nullable=False
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), index=True, nullable=False
+    )
+
+    # Relationships
+    user: Mapped["User"] = relationship("User", back_populates="usage_logs")
+    api_key: Mapped[Optional["APIKey"]] = relationship("APIKey", back_populates="usage_logs")
+
+    def __repr__(self) -> str:
+        return f"<UsageLog id={self.id} user_id={self.user_id} endpoint={self.endpoint} credits={self.credits_consumed} status={self.status}>"
+
+
 # Note: InspectionLog model schema will be introduced in Prompt 4 when wiring
 # the ML inference pipeline into /inspect.
+

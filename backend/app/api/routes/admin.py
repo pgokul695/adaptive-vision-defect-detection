@@ -108,3 +108,139 @@ async def adjust_user_credits(
         "new_balance": int(new_balance),
         "reference": transaction.reference,
     }
+
+
+from datetime import datetime, timedelta, timezone
+from pydantic import ConfigDict
+from backend.app.db.models import UsageLog
+
+
+class AdminEndpointBreakdown(BaseModel):
+    endpoint: str
+    requests: int
+    credits_consumed: int
+
+
+class AdminUsageSummary(BaseModel):
+    total_requests_all_time: int
+    total_credits_consumed_all_time: int
+    total_requests_last_30_days: int
+    total_credits_consumed_last_30_days: int
+    breakdown_by_endpoint: List[AdminEndpointBreakdown]
+
+
+class AdminUsageLogItem(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: uuid.UUID
+    user_id: uuid.UUID
+    endpoint: str
+    credits_consumed: int
+    status: str
+    latency_ms: float
+    created_at: str
+    api_key_id: Optional[uuid.UUID]
+
+
+class AdminUsageResponse(BaseModel):
+    summary: AdminUsageSummary
+    total_logs: int
+    page: int
+    page_size: int
+    logs: List[AdminUsageLogItem]
+
+
+@router.get("/usage", response_model=AdminUsageResponse)
+async def get_all_usage(
+    page: int = 1,
+    page_size: int = 50,
+    user_id: Optional[uuid.UUID] = None,
+    db: AsyncSession = Depends(get_db),
+):
+    """Admin-only endpoint to view system-wide usage logs and aggregate consumption metrics."""
+    page = max(1, page)
+    page_size = max(1, min(100, page_size))
+    now = datetime.now(timezone.utc)
+    thirty_days_ago = now - timedelta(days=30)
+
+    # Base filter
+    filters_all = []
+    filters_30d = [UsageLog.created_at >= thirty_days_ago]
+    if user_id:
+        filters_all.append(UsageLog.user_id == user_id)
+        filters_30d.append(UsageLog.user_id == user_id)
+
+    # All-time aggregates
+    stmt_all = select(
+        func.count(UsageLog.id),
+        func.coalesce(func.sum(UsageLog.credits_consumed), 0),
+    )
+    if filters_all:
+        stmt_all = stmt_all.where(*filters_all)
+    all_res = (await db.execute(stmt_all)).one()
+    total_requests_all = all_res[0]
+    total_credits_all = int(all_res[1])
+
+    # 30-day aggregates
+    stmt_30d = select(
+        func.count(UsageLog.id),
+        func.coalesce(func.sum(UsageLog.credits_consumed), 0),
+    ).where(*filters_30d)
+    res_30d = (await db.execute(stmt_30d)).one()
+    total_requests_30d = res_30d[0]
+    total_credits_30d = int(res_30d[1])
+
+    # Endpoint breakdown
+    stmt_breakdown = select(
+        UsageLog.endpoint,
+        func.count(UsageLog.id),
+        func.coalesce(func.sum(UsageLog.credits_consumed), 0),
+    )
+    if filters_all:
+        stmt_breakdown = stmt_breakdown.where(*filters_all)
+    stmt_breakdown = stmt_breakdown.group_by(UsageLog.endpoint)
+    breakdown_res = (await db.execute(stmt_breakdown)).all()
+
+    breakdown_list = [
+        AdminEndpointBreakdown(
+            endpoint=row[0],
+            requests=row[1],
+            credits_consumed=int(row[2]),
+        )
+        for row in breakdown_res
+    ]
+
+    # Paginated logs
+    offset = (page - 1) * page_size
+    stmt_logs = select(UsageLog)
+    if filters_all:
+        stmt_logs = stmt_logs.where(*filters_all)
+    stmt_logs = stmt_logs.order_by(UsageLog.created_at.desc()).offset(offset).limit(page_size)
+    logs_res = (await db.execute(stmt_logs)).scalars().all()
+
+    return AdminUsageResponse(
+        summary=AdminUsageSummary(
+            total_requests_all_time=total_requests_all,
+            total_credits_consumed_all_time=total_credits_all,
+            total_requests_last_30_days=total_requests_30d,
+            total_credits_consumed_last_30_days=total_credits_30d,
+            breakdown_by_endpoint=breakdown_list,
+        ),
+        total_logs=total_requests_all,
+        page=page,
+        page_size=page_size,
+        logs=[
+            AdminUsageLogItem(
+                id=log.id,
+                user_id=log.user_id,
+                endpoint=log.endpoint,
+                credits_consumed=log.credits_consumed,
+                status=log.status,
+                latency_ms=log.latency_ms,
+                created_at=log.created_at.isoformat(),
+                api_key_id=log.api_key_id,
+            )
+            for log in logs_res
+        ],
+    )
+
