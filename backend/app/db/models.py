@@ -11,11 +11,13 @@ from sqlalchemy import (
     Enum,
     Float,
     ForeignKey,
+    Index,
     Integer,
     String,
     Text,
     Uuid,
     func,
+    text,
 )
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
@@ -196,6 +198,15 @@ class CreditTransaction(Base):
 
     # Relationships
     user: Mapped["User"] = relationship("User", back_populates="credit_transactions")
+
+    __table_args__ = (
+        Index(
+            "uq_credit_transactions_purchase_reference",
+            "reference",
+            unique=True,
+            postgresql_where=text("type = 'purchase' AND reference IS NOT NULL"),
+        ),
+    )
 
     def __repr__(self) -> str:
         return f"<CreditTransaction id={self.id} user_id={self.user_id} amount={self.amount} type={self.type}>"
