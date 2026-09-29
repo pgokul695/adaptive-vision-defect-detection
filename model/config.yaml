@@ -1,36 +1,41 @@
-# Model & Pipeline Configuration
-
 product:
-  category: "bottle"  # Default single-product category; overridable via env PRODUCT_CATEGORY
-
+  category: bottle
 dataset:
-  # Root paths are dynamically overridden by MVTEC_AD_ROOT and MVTEC_AD2_ROOT env vars
   mvtec_ad_root: null
   mvtec_ad2_root: null
   image_size: 224
   num_workers: 4
   synthetic_anomaly_prob: 0.5
-  patch_ratio_range: [0.03, 0.2]
+  patch_ratio_range:
+  - 0.03
+  - 0.2
   real_anomaly_split:
     finetune: 0.4
     subclassifier: 0.4
     benchmark: 0.2
     seed: 42
-
 model:
   backbones:
     cnn:
-      name: "resnet50"  # Alternative: efficientnet_b4
+      name: resnet50
       pretrained: true
-      out_indices: [1, 2, 3, 4]
+      out_indices:
+      - 1
+      - 2
+      - 3
+      - 4
     vit:
-      name: "swin_tiny_patch4_window7_224"
+      name: swin_tiny_patch4_window7_224
       pretrained: true
-      out_indices: [0, 1, 2, 3]
+      out_indices:
+      - 0
+      - 1
+      - 2
+      - 3
   fusion:
     fusion_dim: 256
-    cnn_backbone: "resnet50"
-    vit_backbone: "swin_tiny_patch4_window7_224"
+    cnn_backbone: resnet50
+    vit_backbone: swin_tiny_patch4_window7_224
     gate_hidden_dim: 128
     fpn_out_channels: 256
   heads:
@@ -38,38 +43,33 @@ model:
       in_channels: 256
       out_channels: 1
     subclassifier:
-      num_classes: 5  # For bottle: broken_large, broken_small, contamination, crack, scratch
-
+      num_classes: 5
 head:
   topk_score_ratio: 0.01
-
 loss:
   focal_alpha: 0.25
   focal_gamma: 2.0
   focal_weight: 1.0
   dice_weight: 1.0
-
 training:
   epochs: 30
   batch_size: 8
   val_holdout_ratio: 0.1
   seed: 42
   freeze_backbone_epochs: 5
-  backbone_lr: 1.0e-5
-  head_lr: 1.0e-4
-  weight_decay: 1.0e-4
-  checkpoint_dir: "model/checkpoints"
-  log_dir: "model/logs"
+  backbone_lr: 1.0e-05
+  head_lr: 0.0001
+  weight_decay: 0.0001
+  checkpoint_dir: model/checkpoints
+  log_dir: model/logs
   diagnostic_eval_every: 5
-
 finetune:
   epochs: 20
-  lr: 3.0e-5
-  weight_decay: 1.0e-4
+  lr: 3.0e-05
+  weight_decay: 0.0001
   val_holdout: 5
   patience: 5
-  checkpoint_path: "model/checkpoints/stage2_finetuned.pt"
-
+  checkpoint_path: model/checkpoints/stage2_finetuned.pt
 subclassifier:
   crop_threshold: 0.5
   crop_padding_ratio: 0.2
@@ -78,21 +78,35 @@ subclassifier:
   epochs: 30
   lr: 0.001
   batch_size: 8
-  crops_cache_dir: "model/data/subclassifier_crops"
-  checkpoint_path: "model/checkpoints/subclassifier_head.pt"
-
+  crops_cache_dir: model/data/subclassifier_crops
+  checkpoint_path: model/checkpoints/subclassifier_head.pt
 evaluation:
-  metrics: ["image_auroc", "pixel_auroc", "pro", "f1_max"]
+  metrics:
+  - image_auroc
+  - pixel_auroc
+  - pro
+  - f1_max
   threshold: 0.5
-
 reasoning:
-  provider: "gemini"
-  model: "gemini-3.5-flash-lite"
-  fallback_model: "gemini-3.6-flash"
+  provider: gemini
+  model: gemini-3.5-flash-lite
+  fallback_model: gemini-3.6-flash
   max_retries: 1
   mock: false
-
 explainability:
-  gradcam_stages: [1, 2, 3, 4]
+  gradcam_stages:
+  - 1
+  - 2
+  - 3
+  - 4
   preview_samples: 8
-  preview_dir: "model/explainability/previews"
+  preview_dir: model/explainability/previews
+inference:
+  decision_threshold: 0.617
+  calibration:
+    auroc: 1.0
+    tpr: 1.0
+    fpr: 0.0
+    youden_j: 1.0
+    max_normal_score: 0.3349
+    min_anomaly_score: 0.899

@@ -80,6 +80,26 @@ def main():
             for step in result.reasoning.steps:
                 print(f"  - {step}")
 
+        # 2. Real Normal Bottle Test
+        normal_image_path = BASE_DIR / "mvtec_anomaly_detection" / "bottle" / "test" / "good" / "000.png"
+        print("\n--- Running Defect Prediction on Normal (Good) Bottle ---")
+        norm_result = client.predict(
+            image_path=normal_image_path,
+            include_reasoning=True,
+        )
+        print(f"Prediction ID:          {norm_result.prediction_id}")
+        print(f"Classification:         {norm_result.classification.upper()}")
+        print(f"Confidence:             {norm_result.confidence:.3f}")
+        print(f"Defect Type:            {norm_result.defect_type}")
+        print(f"Severity:               {norm_result.severity}")
+        print(f"Anomaly Score:          {norm_result.anomaly_score:.3f}")
+        print(f"Credits Consumed:       {norm_result.credits_consumed}")
+        print(f"Credits Remaining:      {norm_result.credits_remaining}")
+        print(f"Latency:                {norm_result.latency_ms:.1f}ms")
+        if norm_result.reasoning:
+            print(f"Reasoning Source:       {norm_result.reasoning.source}")
+            print(f"Reasoning Text:         {norm_result.reasoning.text[:120]}...")
+
         # 2. Test Invalid API key handling
         print("\n--- Testing AuthenticationError on Invalid API Key ---")
         try:

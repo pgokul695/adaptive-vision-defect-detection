@@ -4,14 +4,19 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from starlette.concurrency import run_in_threadpool
+
 from backend.app.api.routes import admin, api_keys, auth, billing, history, inspect, metrics, predict, users
 from backend.app.core.config import settings
 from backend.app.db.session import engine
+from backend.app.services.inference_service import models
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Application lifespan context manager for startup and shutdown tasks."""
+    # Pre-load ML models and weights into shared memory once at startup
+    await run_in_threadpool(models.load)
     yield
     # Cleanup DB connection pool on shutdown
     await engine.dispose()

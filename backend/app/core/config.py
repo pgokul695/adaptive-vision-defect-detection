@@ -36,6 +36,8 @@ class Settings(BaseSettings):
     MVTEC_AD_ROOT: Optional[str] = None
     MVTEC_AD2_ROOT: Optional[str] = None
     GEMINI_API_KEY: Optional[str] = None
+    DECISION_THRESHOLD: float = 0.617
+    GEMINI_TIMEOUT_SECONDS: float = 12.0
 
     # Credit & Usage Metering
     PREDICT_CREDIT_COST: int = 1
