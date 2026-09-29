@@ -17,12 +17,16 @@ from backend.app.services.auth import (
     create_session,
     create_user,
     create_verification_token,
+    email_resend_rate_limiter,
     get_user_by_email,
     get_user_by_id,
+    invalidate_unused_verification_tokens,
     login_rate_limiter,
     revoke_all_user_sessions,
     revoke_session,
 )
+from backend.app.services.email import send_email
+from backend.app.templates.email import render_password_reset_email, render_verification_email
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 
@@ -45,6 +49,14 @@ class PasswordResetRequest(BaseModel):
 class PasswordResetConfirm(BaseModel):
     token: str
     new_password: str = Field(min_length=8, description="New password must be at least 8 characters")
+
+
+class ResendVerificationRequest(BaseModel):
+    email: EmailStr
+
+
+class VerifyEmailRequest(BaseModel):
+    token: str
 
 
 class UserResponse(BaseModel):
@@ -92,18 +104,32 @@ async def signup(
         expires_in_seconds=86400,  # 24 hours
     )
 
-    # Email simulation logging (Prompt 2 will wire real Resend email sending)
+    # Build verification URL
+    verification_link = f"{settings.FRONTEND_BASE_URL.rstrip('/')}/verify?token={raw_token}"
+    subject, html_body, text_body = render_verification_email(user.email, verification_link)
+
+    # Dispatch email via Resend (non-blocking for registration success)
+    email_sent = send_email(
+        to=user.email,
+        subject=subject,
+        html=html_body,
+        text=text_body,
+    )
+
+    # Console logging for dev inspection
     print("\n" + "=" * 70)
-    print(">>> [EMAIL SIMULATION - Resend integration in Prompt 2] <<<")
-    print(f"WOULD HAVE EMAILED VERIFICATION TOKEN TO: {user.email}")
+    print(">>> [EMAIL DISPATCH - Resend] <<<")
+    print(f"To: {user.email}")
+    print(f"Status: {'SENT' if email_sent else 'FAILED'}")
+    print(f"Verification link: {verification_link}")
     print(f"Token: {raw_token}")
-    print(f"Verification link preview: https://app.adaptivevision.local/verify-email?token={raw_token}")
     print("=" * 70 + "\n")
 
     return {
-        "message": "User registered successfully. Verification token logged to console.",
+        "message": "User registered successfully. Please check your email to verify your account.",
         "user_id": str(user.id),
         "email": user.email,
+        "email_sent": email_sent,
     }
 
 
@@ -204,8 +230,9 @@ async def request_password_reset(
     data: PasswordResetRequest,
     db: AsyncSession = Depends(get_db),
 ):
-    """Generate a password reset token and log to console (email simulation)."""
+    """Generate a password reset token, dispatch reset email via Resend, and log to console."""
     user = await get_user_by_email(db, data.email)
+    email_sent = False
     if user:
         raw_token = await create_verification_token(
             db=db,
@@ -213,17 +240,133 @@ async def request_password_reset(
             purpose=TokenPurpose.PASSWORD_RESET,
             expires_in_seconds=3600,  # 1 hour
         )
+        reset_link = f"{settings.FRONTEND_BASE_URL.rstrip('/')}/reset-password?token={raw_token}"
+        subject, html_body, text_body = render_password_reset_email(user.email, reset_link)
+
+        email_sent = send_email(
+            to=user.email,
+            subject=subject,
+            html=html_body,
+            text=text_body,
+        )
+
         print("\n" + "=" * 70)
-        print(">>> [EMAIL SIMULATION - Resend integration in Prompt 2] <<<")
-        print(f"WOULD HAVE EMAILED PASSWORD RESET TOKEN TO: {user.email}")
-        print(f"Reset Token: {raw_token}")
-        print(f"Password reset link preview: https://app.adaptivevision.local/reset-password?token={raw_token}")
+        print(">>> [PASSWORD RESET DISPATCH - Resend] <<<")
+        print(f"To: {user.email}")
+        print(f"Status: {'SENT' if email_sent else 'FAILED'}")
+        print(f"Reset Link: {reset_link}")
+        print(f"Token: {raw_token}")
         print("=" * 70 + "\n")
 
     # Consistent return message to prevent account enumeration
     return {
-        "message": "If that email is registered, a password reset token has been generated."
+        "message": "If that email is registered, a password reset link has been sent to it.",
+        "email_sent": email_sent,
     }
+
+
+@router.post("/resend-verification")
+async def resend_verification(
+    data: ResendVerificationRequest,
+    db: AsyncSession = Depends(get_db),
+):
+    """Resend an email verification link for an unverified account.
+
+    Rate limited per email address to prevent inbox spam.
+    """
+    normalized_email = data.email.strip().lower()
+
+    # Rate limit check (e.g. max 3 attempts per hour)
+    is_limited, retry_after = email_resend_rate_limiter.is_rate_limited(normalized_email)
+    if is_limited:
+        raise HTTPException(
+            status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+            detail=f"Too many verification requests for this email address. Please try again in {retry_after} seconds.",
+        )
+
+    user = await get_user_by_email(db, normalized_email)
+    if not user:
+        return {
+            "message": "If that email is registered and unverified, a verification email has been sent.",
+            "email_sent": False,
+        }
+
+    if user.email_verified:
+        return {
+            "message": "This account is already verified. You may log in directly.",
+            "email_sent": False,
+        }
+
+    # Invalidate any previously issued unused verification tokens
+    await invalidate_unused_verification_tokens(
+        db=db,
+        user_id=user.id,
+        purpose=TokenPurpose.EMAIL_VERIFY,
+    )
+
+    # Issue fresh verification token
+    raw_token = await create_verification_token(
+        db=db,
+        user_id=user.id,
+        purpose=TokenPurpose.EMAIL_VERIFY,
+        expires_in_seconds=86400,  # 24 hours
+    )
+
+    verification_link = f"{settings.FRONTEND_BASE_URL.rstrip('/')}/verify?token={raw_token}"
+    subject, html_body, text_body = render_verification_email(user.email, verification_link)
+
+    email_sent = send_email(
+        to=user.email,
+        subject=subject,
+        html=html_body,
+        text=text_body,
+    )
+
+    # Record rate limit attempt
+    email_resend_rate_limiter.record_attempt(normalized_email)
+
+    print("\n" + "=" * 70)
+    print(">>> [RESEND VERIFICATION DISPATCH - Resend] <<<")
+    print(f"To: {user.email}")
+    print(f"Status: {'SENT' if email_sent else 'FAILED'}")
+    print(f"Verification link: {verification_link}")
+    print(f"Token: {raw_token}")
+    print("=" * 70 + "\n")
+
+    return {
+        "message": "A new verification email has been sent.",
+        "email_sent": email_sent,
+    }
+
+
+@router.post("/verify-email")
+async def verify_email(
+    data: VerifyEmailRequest,
+    db: AsyncSession = Depends(get_db),
+):
+    """Verify account email address using a one-time token."""
+    user_id = await consume_verification_token(
+        db=db,
+        raw_token=data.token,
+        purpose=TokenPurpose.EMAIL_VERIFY,
+    )
+    if not user_id:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Invalid, expired, or already used verification token",
+        )
+
+    user = await get_user_by_id(db, user_id)
+    if not user:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="User not found",
+        )
+
+    user.email_verified = True
+    await db.commit()
+
+    return {"message": "Email address successfully verified. You may now log in."}
 
 
 @router.post("/reset-password")
@@ -259,3 +402,4 @@ async def reset_password(
     return {
         "message": "Password has been successfully reset. Please log in with your new password."
     }
+

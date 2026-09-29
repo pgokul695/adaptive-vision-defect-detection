@@ -6,7 +6,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from typing import Optional, Tuple
 
-from sqlalchemy import delete, select
+from sqlalchemy import delete, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -60,6 +60,43 @@ class LoginRateLimiter:
 login_rate_limiter = LoginRateLimiter(
     max_attempts=settings.LOGIN_RATE_LIMIT_MAX_ATTEMPTS,
     window_seconds=settings.LOGIN_RATE_LIMIT_WINDOW_SECONDS,
+)
+
+
+class EmailResendRateLimiter:
+    """In-memory rate limiter for verification email resends to prevent inbox flooding."""
+
+    def __init__(self, max_attempts: int = 3, window_seconds: int = 3600) -> None:
+        self.max_attempts = max_attempts
+        self.window_seconds = window_seconds
+        self._attempts: dict[str, list[float]] = defaultdict(list)
+
+    def _clean(self, key: str, now: float) -> None:
+        cutoff = now - self.window_seconds
+        self._attempts[key] = [t for t in self._attempts[key] if t > cutoff]
+        if not self._attempts[key]:
+            del self._attempts[key]
+
+    def is_rate_limited(self, key: str) -> Tuple[bool, int]:
+        """Check if resend limit is exceeded. Returns (is_limited, retry_after_seconds)."""
+        now = time.time()
+        self._clean(key, now)
+        timestamps = self._attempts.get(key, [])
+        if len(timestamps) >= self.max_attempts:
+            oldest = timestamps[0]
+            retry_after = max(1, int(self.window_seconds - (now - oldest)))
+            return True, retry_after
+        return False, 0
+
+    def record_attempt(self, key: str) -> None:
+        """Record an email resend attempt."""
+        now = time.time()
+        self._attempts[key].append(now)
+
+
+email_resend_rate_limiter = EmailResendRateLimiter(
+    max_attempts=settings.EMAIL_RESEND_RATE_LIMIT_MAX_ATTEMPTS,
+    window_seconds=settings.EMAIL_RESEND_RATE_LIMIT_WINDOW_SECONDS,
 )
 
 
@@ -232,3 +269,27 @@ async def consume_verification_token(
     token_obj.used_at = now
     await db.commit()
     return token_obj.user_id
+
+
+async def invalidate_unused_verification_tokens(
+    db: AsyncSession,
+    user_id: uuid.UUID,
+    purpose: TokenPurpose,
+) -> int:
+    """Invalidate any existing active, unused verification tokens for a given user."""
+    from backend.app.db.models import VerificationToken
+
+    now = datetime.now(timezone.utc)
+    stmt = (
+        update(VerificationToken)
+        .where(
+            VerificationToken.user_id == user_id,
+            VerificationToken.purpose == purpose,
+            VerificationToken.used_at.is_(None),
+        )
+        .values(used_at=now)
+    )
+    result = await db.execute(stmt)
+    await db.commit()
+    return result.rowcount
+

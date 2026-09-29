@@ -41,8 +41,15 @@ class Settings(BaseSettings):
     PREDICT_CREDIT_COST: int = 1
     REASONING_CREDIT_COST: int = 1
 
-    # Reserved for future prompts (Resend & Stripe)
+    # Email Service (Resend)
     RESEND_API_KEY: Optional[str] = None
+    RESEND_FROM_ADDRESS: str = "Adaptive Vision Defect Detection <noreply@gokulp.online>"
+    RESEND_SANDBOX_FROM_ADDRESS: str = "onboarding@resend.dev"
+    FRONTEND_BASE_URL: str = "http://localhost:5173"
+    EMAIL_RESEND_RATE_LIMIT_MAX_ATTEMPTS: int = 3
+    EMAIL_RESEND_RATE_LIMIT_WINDOW_SECONDS: int = 3600  # 1 hour
+
+    # Payments & Billing (Stripe)
     STRIPE_SECRET_KEY: Optional[str] = None
     STRIPE_WEBHOOK_SECRET: Optional[str] = None
 
