@@ -2,28 +2,32 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Crosshair, Menu, X, ArrowUpRight } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { Crosshair, Menu, X, ArrowUpRight, LogOut, User as UserIcon, Shield } from "lucide-react";
 import { motion, AnimatePresence, useReducedMotion } from "motion/react";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
+import { useAuth } from "@/context/auth-context";
 
 interface NavItem {
   label: string;
   href: string;
   badge?: string;
+  authOnly?: boolean;
 }
 
 const navItems: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Pricing", href: "/pricing" },
   { label: "Inspect", href: "/inspect", badge: "CORE" },
-  { label: "History", href: "/history" },
+  { label: "History", href: "/history", authOnly: true },
   { label: "Dashboard", href: "/admin" },
 ];
 
 export function Navbar() {
   const pathname = usePathname();
+  const router = useRouter();
+  const { user, isAuthenticated, isLoading, logout } = useAuth();
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
   const shouldReduceMotion = useReducedMotion();
 
@@ -43,6 +47,11 @@ export function Navbar() {
       document.body.style.overflow = "unset";
     };
   }, [mobileMenuOpen]);
+
+  const handleLogout = async () => {
+    await logout();
+    router.push("/");
+  };
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/80 bg-background/90 backdrop-blur-md transition-colors">
@@ -68,6 +77,7 @@ export function Navbar() {
         {/* Desktop Navigation Links (Visible on lg: 1024px+) */}
         <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
           {navItems.map((item) => {
+            if (item.authOnly && !isAuthenticated) return null;
             const isActive = pathname === item.href;
             return (
               <Link
@@ -106,19 +116,47 @@ export function Navbar() {
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <ThemeToggle />
 
-          <div className="hidden sm:flex items-center gap-2">
-            <Link href="/login">
-              <Button variant="ghost" size="sm" className="font-mono text-xs uppercase tracking-wider">
-                Sign In
-              </Button>
-            </Link>
-            <Link href="/inspect">
-              <Button size="sm" className="font-mono text-xs uppercase tracking-wider gap-1 bg-accent text-accent-foreground hover:bg-accent/90">
-                Launch
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </Button>
-            </Link>
-          </div>
+          {!isLoading && (
+            <div className="hidden sm:flex items-center gap-2">
+              {isAuthenticated && user ? (
+                <>
+                  <Link href="/account/api-keys">
+                    <div className="flex items-center gap-1.5 rounded border border-border bg-secondary/60 px-2.5 py-1 text-xs font-mono text-foreground hover:border-accent/40 transition-colors">
+                      <UserIcon className="h-3.5 w-3.5 text-accent" />
+                      <span className="max-w-[120px] truncate">{user.email}</span>
+                      <span className="rounded bg-accent/15 px-1 py-0.2 text-[9px] text-accent font-bold uppercase">
+                        {user.role}
+                      </span>
+                    </div>
+                  </Link>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={handleLogout}
+                    className="font-mono text-xs uppercase tracking-wider text-muted-foreground hover:text-destructive gap-1"
+                    title="Sign Out"
+                  >
+                    <LogOut className="h-3.5 w-3.5" />
+                    <span className="hidden xl:inline">Logout</span>
+                  </Button>
+                </>
+              ) : (
+                <>
+                  <Link href="/login">
+                    <Button variant="ghost" size="sm" className="font-mono text-xs uppercase tracking-wider">
+                      Sign In
+                    </Button>
+                  </Link>
+                  <Link href="/signup">
+                    <Button size="sm" className="font-mono text-xs uppercase tracking-wider gap-1 bg-accent text-accent-foreground hover:bg-accent/90">
+                      Sign Up
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </Button>
+                  </Link>
+                </>
+              )}
+            </div>
+          )}
 
           {/* Mobile & Tablet hamburger button (visible below lg) */}
           <Button
@@ -144,8 +182,22 @@ export function Navbar() {
             className="border-b border-border bg-background/95 backdrop-blur-xl lg:hidden overflow-hidden"
           >
             <div className="px-4 pt-3 pb-6 space-y-4 max-w-7xl mx-auto">
+              {/* If authenticated, show user info header */}
+              {isAuthenticated && user && (
+                <div className="rounded border border-border bg-secondary/40 p-3 flex items-center justify-between font-mono text-xs">
+                  <div className="flex items-center gap-2 text-foreground">
+                    <UserIcon className="h-4 w-4 text-accent" />
+                    <span className="font-semibold truncate max-w-[180px]">{user.email}</span>
+                  </div>
+                  <span className="rounded bg-accent/20 px-1.5 py-0.5 text-[9px] text-accent font-bold uppercase">
+                    {user.role}
+                  </span>
+                </div>
+              )}
+
               <div className="flex flex-col space-y-1">
                 {navItems.map((item) => {
+                  if (item.authOnly && !isAuthenticated) return null;
                   const isActive = pathname === item.href;
                   return (
                     <Link
@@ -168,7 +220,7 @@ export function Navbar() {
                 })}
               </div>
 
-              {/* Account Sublinks in Mobile */}
+              {/* Account Sublinks */}
               <div className="border-t border-border pt-3">
                 <div className="px-3 pb-2 text-[10px] font-mono uppercase tracking-wider text-muted-foreground">
                   Account & Settings
@@ -203,16 +255,29 @@ export function Navbar() {
 
               {/* Auth actions in Mobile */}
               <div className="pt-2 flex flex-col gap-2">
-                <Link href="/login" className="w-full">
-                  <Button variant="outline" className="w-full font-mono text-xs uppercase tracking-wider">
-                    Sign In
+                {isAuthenticated ? (
+                  <Button
+                    onClick={handleLogout}
+                    variant="outline"
+                    className="w-full font-mono text-xs uppercase tracking-wider text-destructive hover:bg-destructive/10"
+                  >
+                    <LogOut className="h-3.5 w-3.5 mr-1.5" />
+                    Sign Out
                   </Button>
-                </Link>
-                <Link href="/inspect" className="w-full">
-                  <Button className="w-full font-mono text-xs uppercase tracking-wider bg-accent text-accent-foreground hover:bg-accent/90">
-                    Launch Inspector
-                  </Button>
-                </Link>
+                ) : (
+                  <>
+                    <Link href="/login" className="w-full">
+                      <Button variant="outline" className="w-full font-mono text-xs uppercase tracking-wider">
+                        Sign In
+                      </Button>
+                    </Link>
+                    <Link href="/signup" className="w-full">
+                      <Button className="w-full font-mono text-xs uppercase tracking-wider bg-accent text-accent-foreground hover:bg-accent/90">
+                        Register Account
+                      </Button>
+                    </Link>
+                  </>
+                )}
               </div>
             </div>
           </motion.div>

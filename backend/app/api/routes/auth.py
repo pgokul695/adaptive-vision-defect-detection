@@ -67,6 +67,7 @@ class UserResponse(BaseModel):
     role: str
     email_verified: bool
     created_at: str
+    csrf_token: Optional[str] = None
 
 
 class LoginResponse(BaseModel):
@@ -166,13 +167,23 @@ async def login(
     # Create session
     raw_token, session = await create_session(db, user.id)
 
-    # Set httpOnly, Secure, SameSite=Lax cookie
+    # Set httpOnly, Secure, SameSite=Lax cookie for session token
     is_prod = settings.ENVIRONMENT.lower() == "production"
     response.set_cookie(
         key=settings.SESSION_COOKIE_NAME,
         value=raw_token,
         max_age=settings.SESSION_MAX_AGE_SECONDS,
         httponly=True,
+        secure=is_prod,
+        samesite="lax",
+        path="/",
+    )
+    # Set readable non-httpOnly cookie for CSRF token
+    response.set_cookie(
+        key="csrf_token",
+        value=session.csrf_token,
+        max_age=settings.SESSION_MAX_AGE_SECONDS,
+        httponly=False,
         secure=is_prod,
         samesite="lax",
         path="/",
@@ -208,20 +219,40 @@ async def logout(
         secure=is_prod,
         samesite="lax",
     )
+    response.delete_cookie(
+        key="csrf_token",
+        path="/",
+        httponly=False,
+        secure=is_prod,
+        samesite="lax",
+    )
     return {"message": "Logged out successfully"}
 
 
 @router.get("/me", response_model=UserResponse)
 async def get_me(
-    current_user: User = Depends(get_current_user),
+    response: Response,
+    session_ctx=Depends(get_current_session_context),
 ):
-    """Return currently authenticated user information."""
+    """Return currently authenticated user information and active CSRF token."""
+    current_user, session, _ = session_ctx
+    is_prod = settings.ENVIRONMENT.lower() == "production"
+    response.set_cookie(
+        key="csrf_token",
+        value=session.csrf_token,
+        max_age=settings.SESSION_MAX_AGE_SECONDS,
+        httponly=False,
+        secure=is_prod,
+        samesite="lax",
+        path="/",
+    )
     return UserResponse(
         id=current_user.id,
         email=current_user.email,
         role=current_user.role.value,
         email_verified=current_user.email_verified,
         created_at=current_user.created_at.isoformat(),
+        csrf_token=session.csrf_token,
     )
 
 

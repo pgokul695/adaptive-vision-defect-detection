@@ -30,14 +30,21 @@ app = FastAPI(
 )
 
 # CORS configuration supporting credentials for cookie-based auth
+# Explicit origins read from settings (no wildcards with credentials per CORS spec)
+configured_origins = set()
+for origin_entry in [settings.FRONTEND_ORIGIN, settings.FRONTEND_BASE_URL]:
+    if origin_entry:
+        for o in origin_entry.split(","):
+            cleaned = o.strip().rstrip("/")
+            if cleaned:
+                configured_origins.add(cleaned)
+if settings.ENVIRONMENT.lower() != "production":
+    configured_origins.add("http://localhost:3000")
+    configured_origins.add("http://127.0.0.1:3000")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://localhost:3000",
-        "http://127.0.0.1:5173",
-        "http://127.0.0.1:3000",
-    ],
+    allow_origins=list(configured_origins),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

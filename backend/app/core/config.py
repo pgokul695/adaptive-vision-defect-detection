@@ -47,7 +47,9 @@ class Settings(BaseSettings):
     RESEND_API_KEY: Optional[str] = None
     RESEND_FROM_ADDRESS: str = "Adaptive Vision Defect Detection <noreply@gokulp.online>"
     RESEND_SANDBOX_FROM_ADDRESS: str = "onboarding@resend.dev"
-    FRONTEND_BASE_URL: str = "http://localhost:5173"
+    # Frontend & CORS
+    FRONTEND_BASE_URL: str = "http://localhost:3000"
+    FRONTEND_ORIGIN: str = "http://localhost:3000"
     EMAIL_RESEND_RATE_LIMIT_MAX_ATTEMPTS: int = 3
     EMAIL_RESEND_RATE_LIMIT_WINDOW_SECONDS: int = 3600  # 1 hour
 
