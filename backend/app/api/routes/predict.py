@@ -1,7 +1,6 @@
-"""Version 1 prediction and diagnostic reasoning endpoint wiring real ML inference pipeline."""
-
 import base64
 import io
+import logging
 import time
 import uuid
 from typing import Any, Dict, List, Optional
@@ -12,9 +11,29 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from backend.app.core.config import settings
 from backend.app.core.deps import Principal, get_current_principal
+from backend.app.db.models import Inspection
 from backend.app.db.session import get_db
 from backend.app.services.credits import consume_credits, log_usage_failure
 from backend.app.services.inference_service import run_inference
+
+logger = logging.getLogger(__name__)
+
+
+def create_thumbnail_b64(image_bytes: bytes, max_size: int = 256, quality: int = 75) -> str:
+    """Generate a lightweight compressed JPEG thumbnail as a base64 data URI.
+
+    Deliberately caps resolution to <=256px to ensure database row footprint remains small (< 25KB).
+    """
+    try:
+        img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
+        img.thumbnail((max_size, max_size), Image.Resampling.LANCZOS)
+        buf = io.BytesIO()
+        img.save(buf, format="JPEG", quality=quality, optimize=True)
+        encoded = base64.b64encode(buf.getvalue()).decode("ascii")
+        return f"data:image/jpeg;base64,{encoded}"
+    except Exception as exc:
+        logger.warning(f"Failed to generate thumbnail for inspection storage: {exc}")
+        return ""
 
 router = APIRouter(prefix="/v1", tags=["prediction"])
 
@@ -176,8 +195,13 @@ async def predict(
             category=resolved_category,
         )
 
+        # Generate unique prediction ID to link response and persisted record
+        prediction_id = uuid.uuid4()
+
         # Format reasoning object if generated
         reasoning_data = None
+        reasoning_text = None
+        reasoning_source = None
         if inference_result.get("reasoning"):
             r_info = inference_result["reasoning"]
             reasoning_data = ReasoningDetails(
@@ -187,11 +211,45 @@ async def predict(
                 severity=r_info["severity"],
                 steps=r_info["steps"],
             )
+            reasoning_text = r_info.get("text")
+            reasoning_source = r_info.get("source")
+
+        # Persist inspection to database for history retrieval
+        # Deliberate simplification: compressed overlays and small thumbnail (<256px) stored directly in Postgres
+        # Log any persistence error without failing the successful user inspection
+        try:
+            decision_str = "anomalous" if inference_result["class"] in ("anomaly", "anomalous") else "normal"
+            thumbnail_uri = create_thumbnail_b64(image_bytes, max_size=256, quality=75)
+            inspection_row = Inspection(
+                id=prediction_id,
+                user_id=principal.user.id,
+                decision=decision_str,
+                confidence=float(inference_result["confidence"]),
+                severity=str(inference_result["severity"]),
+                defect_type=inference_result.get("defect_type"),
+                defect_confidence=float(inference_result["defect_confidence"]) if inference_result.get("defect_confidence") is not None else None,
+                reasoning_text=reasoning_text,
+                reasoning_source=reasoning_source,
+                thumbnail=thumbnail_uri,
+                anomaly_map_overlay=inference_result["anomaly_map_overlay"],
+                gradcam_overlay=inference_result["gradcam_overlay"],
+                attention_overlay=inference_result["attention_overlay"],
+                fusion_importance=inference_result["fusion_importance_weights"],
+                credits_consumed=required_credits,
+            )
+            db.add(inspection_row)
+            await db.commit()
+        except Exception as storage_exc:
+            logger.error(
+                f"[INSPECTION PERSISTENCE ERROR] Failed to save inspection {prediction_id}: {storage_exc}",
+                exc_info=True,
+            )
+            await db.rollback()
 
         elapsed_ms = round((time.perf_counter() - start_time) * 1000, 2)
 
         return PredictResponse(
-            prediction_id=str(uuid.uuid4()),
+            prediction_id=str(prediction_id),
             **{
                 "class": inference_result["class"],
                 "confidence": inference_result["confidence"],

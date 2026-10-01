@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from starlette.concurrency import run_in_threadpool
 
-from backend.app.api.routes import admin, api_keys, auth, billing, history, inspect, metrics, predict, users
+from backend.app.api.routes import admin, api_keys, auth, billing, history, inspect, inspections, metrics, predict, users
 from backend.app.core.config import settings
 from backend.app.db.session import engine
 from backend.app.services.inference_service import models
@@ -57,6 +57,8 @@ app.include_router(admin.router)
 app.include_router(api_keys.router)
 app.include_router(billing.router)
 app.include_router(predict.router)
+app.include_router(inspections.router)
+app.include_router(inspections.router, prefix="/v1")
 app.include_router(inspect.router)
 app.include_router(history.router)
 app.include_router(metrics.router)

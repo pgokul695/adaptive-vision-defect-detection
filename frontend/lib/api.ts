@@ -43,6 +43,79 @@ export interface CreditPackage {
   price_display: string;
 }
 
+export interface FusionImportanceWeights {
+  cnn_weight: number;
+  vit_weight: number;
+}
+
+export interface ReasoningDetails {
+  text: string;
+  source: string;
+  confidence: number;
+  severity: "low" | "medium" | "high" | "critical" | string;
+  steps: string[];
+}
+
+export interface PredictResponse {
+  prediction_id: string;
+  class: "anomaly" | "normal" | string;
+  confidence: number;
+  severity: "low" | "medium" | "high" | "critical" | string;
+  anomaly_score: number;
+  defect_type: string | null;
+  defect_confidence: number | null;
+  anomaly_map_overlay: string;
+  gradcam_overlay: string;
+  attention_overlay: string;
+  fusion_importance_weights: FusionImportanceWeights;
+  reasoning: ReasoningDetails | null;
+  credits_consumed: number;
+  credits_remaining: number;
+  latency_ms: number;
+}
+
+export interface InspectionListItem {
+  id: string;
+  created_at: string;
+  decision: "anomalous" | "normal" | string;
+  confidence: number;
+  severity: "low" | "medium" | "high" | "critical" | string;
+  defect_type: string | null;
+  defect_confidence: number | null;
+  thumbnail: string;
+  credits_consumed: number;
+}
+
+export interface InspectionListResponse {
+  items: InspectionListItem[];
+  total: number;
+  page: number;
+  page_size: number;
+  total_pages: number;
+}
+
+export interface InspectionDetail {
+  id: string;
+  user_id: string;
+  created_at: string;
+  decision: "anomalous" | "normal" | string;
+  confidence: number;
+  severity: "low" | "medium" | "high" | "critical" | string;
+  defect_type: string | null;
+  defect_confidence: number | null;
+  reasoning_text: string | null;
+  reasoning_source: string | null;
+  thumbnail: string;
+  anomaly_map_overlay: string;
+  gradcam_overlay: string;
+  attention_overlay: string;
+  fusion_importance: { cnn_weight: number; vit_weight: number };
+  credits_consumed: number;
+}
+
+export const PREDICT_BASE_CREDITS = 1;
+export const REASONING_ADDITIONAL_CREDITS = 1;
+
 export class ApiError extends Error {
   status: number;
   detail: any;
@@ -274,3 +347,61 @@ export async function getBillingPackages(): Promise<CreditPackage[]> {
     method: "GET",
   });
 }
+
+/**
+ * Execute real ML inspection on an uploaded image file or Blob.
+ *
+ * @param image Image File or Blob to inspect
+ * @param includeReasoning Whether to execute Gemini multimodal diagnostic reasoning
+ * @param category Target product category (defaults to 'bottle')
+ * @param signal Optional AbortSignal for request cancellation
+ */
+export async function predict(
+  image: File | Blob,
+  includeReasoning: boolean = true,
+  category: string = "bottle",
+  signal?: AbortSignal
+): Promise<PredictResponse> {
+  const formData = new FormData();
+  // Name the file properly if it's a File or Blob
+  const fileName = image instanceof File ? image.name : "inspection.png";
+  formData.append("file", image, fileName);
+  formData.append("include_reasoning", includeReasoning ? "true" : "false");
+  formData.append("category", category);
+
+  return apiFetch<PredictResponse>("/v1/predict", {
+    method: "POST",
+    body: formData,
+    signal,
+  });
+}
+
+/**
+ * Retrieve paginated inspection history for the current user (newest first).
+ *
+ * @param page 1-indexed page number
+ * @param pageSize Number of items per page (default 12)
+ */
+export async function listInspections(
+  page: number = 1,
+  pageSize: number = 12
+): Promise<InspectionListResponse> {
+  return apiFetch<InspectionListResponse>(
+    `/inspections?page=${page}&page_size=${pageSize}`,
+    {
+      method: "GET",
+    }
+  );
+}
+
+/**
+ * Retrieve full inspection details by ID, including all explainability overlays and diagnostic text.
+ *
+ * @param id UUID of the inspection
+ */
+export async function getInspection(id: string): Promise<InspectionDetail> {
+  return apiFetch<InspectionDetail>(`/inspections/${id}`, {
+    method: "GET",
+  });
+}
+

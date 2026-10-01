@@ -198,9 +198,22 @@ def render_heatmap_to_base64_overlay(
     heatmap: np.ndarray,
     alpha: float = 0.5,
     colormap: int = cv2.COLORMAP_JET,
+    max_dim: int = 512,
+    quality: int = 85,
 ) -> str:
-    """Blend a 2D float heatmap in [0, 1] onto an RGB image and return Base64 data URI."""
+    """Blend a 2D float heatmap in [0, 1] onto an RGB image and return lightweight Base64 JPEG data URI.
+
+    Downsamples to <=512px and compresses as JPEG to maintain small database row footprint (<60 KB per overlay)
+    while preserving high visual clarity for web inspection display.
+    """
     h, w = image_rgb.shape[:2]
+    # Downscale base image if excessively large
+    if max(h, w) > max_dim:
+        scale = max_dim / float(max(h, w))
+        target_w, target_h = int(round(w * scale)), int(round(h * scale))
+        image_rgb = cv2.resize(image_rgb, (target_w, target_h), interpolation=cv2.INTER_AREA)
+        h, w = target_h, target_w
+
     map_norm = np.clip(heatmap, 0.0, 1.0)
     if map_norm.shape != (h, w):
         map_norm = cv2.resize(map_norm, (w, h), interpolation=cv2.INTER_LINEAR)
@@ -212,9 +225,9 @@ def render_heatmap_to_base64_overlay(
 
     pil_img = Image.fromarray(blended)
     buffer = io.BytesIO()
-    pil_img.save(buffer, format="PNG")
+    pil_img.save(buffer, format="JPEG", quality=quality, optimize=True)
     b64_str = base64.b64encode(buffer.getvalue()).decode("utf-8")
-    return f"data:image/png;base64,{b64_str}"
+    return f"data:image/jpeg;base64,{b64_str}"
 
 
 def _sync_gpu_inference(

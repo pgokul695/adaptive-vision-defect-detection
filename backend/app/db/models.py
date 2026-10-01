@@ -93,6 +93,9 @@ class User(Base):
     usage_logs: Mapped[List["UsageLog"]] = relationship(
         "UsageLog", back_populates="user", cascade="all, delete-orphan"
     )
+    inspections: Mapped[List["Inspection"]] = relationship(
+        "Inspection", back_populates="user", cascade="all, delete-orphan"
+    )
 
     def __repr__(self) -> str:
         return f"<User id={self.id} email={self.email} role={self.role}>"
@@ -290,6 +293,70 @@ class UsageLog(Base):
         return f"<UsageLog id={self.id} user_id={self.user_id} endpoint={self.endpoint} credits={self.credits_consumed} status={self.status}>"
 
 
-# Note: InspectionLog model schema will be introduced in Prompt 4 when wiring
-# the ML inference pipeline into /inspect.
+from sqlalchemy.dialects.postgresql import JSONB
+
+
+class Inspection(Base):
+    """Persisted inspection result and diagnostic telemetry.
+
+    NOTE: Storing compressed thumbnail and overlay images directly in Postgres (as base64 data URIs)
+    is a deliberate, disclosed simplification for current system scale, avoiding early S3 / object
+    storage complexity. Thumbnails are downsampled to <=300px JPEG to maintain small row footprint (< 250 KB).
+    """
+    __tablename__ = "inspections"
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, primary_key=True, default=uuid.uuid4
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid, ForeignKey("users.id", ondelete="CASCADE"), index=True, nullable=False
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), index=True, nullable=False
+    )
+    decision: Mapped[str] = mapped_column(
+        String(32), nullable=False  # "anomalous" or "normal"
+    )
+    confidence: Mapped[float] = mapped_column(
+        Float, nullable=False
+    )
+    severity: Mapped[str] = mapped_column(
+        String(32), nullable=False  # "low", "medium", "high", "critical"
+    )
+    defect_type: Mapped[Optional[str]] = mapped_column(
+        String(64), nullable=True  # "broken_large", "broken_small", "contamination", or None
+    )
+    defect_confidence: Mapped[Optional[float]] = mapped_column(
+        Float, nullable=True
+    )
+    reasoning_text: Mapped[Optional[str]] = mapped_column(
+        Text, nullable=True
+    )
+    reasoning_source: Mapped[Optional[str]] = mapped_column(
+        String(64), nullable=True  # "gemini-3.5-flash-lite", "template_fallback", None
+    )
+    thumbnail: Mapped[str] = mapped_column(
+        Text, nullable=False  # Base64 data URI of downscaled original (<= 300px JPEG)
+    )
+    anomaly_map_overlay: Mapped[str] = mapped_column(
+        Text, nullable=False  # Base64 data URI of localization anomaly heatmap overlay
+    )
+    gradcam_overlay: Mapped[str] = mapped_column(
+        Text, nullable=False  # Base64 data URI of CNN Grad-CAM explainability overlay
+    )
+    attention_overlay: Mapped[str] = mapped_column(
+        Text, nullable=False  # Base64 data URI of ViT Attention Rollout explainability overlay
+    )
+    fusion_importance: Mapped[dict] = mapped_column(
+        JSONB, nullable=False  # {"cnn_weight": float, "vit_weight": float}
+    )
+    credits_consumed: Mapped[int] = mapped_column(
+        Integer, default=0, nullable=False
+    )
+
+    # Relationships
+    user: Mapped["User"] = relationship("User", back_populates="inspections")
+
+    def __repr__(self) -> str:
+        return f"<Inspection id={self.id} user_id={self.user_id} decision={self.decision} defect_type={self.defect_type}>"
 
