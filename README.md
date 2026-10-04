@@ -158,8 +158,31 @@ The dashboard will be accessible at `http://localhost:3000`.
   - [x] Gemini API multimodal diagnostic reasoning (`iad_r1_reasoning`) with structured fallback
   - [x] Single-worker GPU memory safety and in-process concurrency locking
 
-- [ ] **Model (Multi product line)**
+- [ ] **Model (Multi product line)** *(in development — see [Future Work](#future-work))*
   - [ ] Multi-category routing classifier (Stage 1 router across product categories)
   - [ ] Zero-shot and few-shot cross-category expansion across full MVTec AD / AD 2 suites
   - [ ] Dynamic category-conditioned feature adapters
+
+---
+
+## Future Work
+
+### 1. Multi-Product Line Architecture (Stage 1 Routing & Expansion)
+- **Automatic Product Routing**: Implement an open-world / multi-class product router (Stage 1) to dynamically identify incoming product types (e.g., across the full 15+ MVTec AD and MVTec AD 2 categories) without requiring manual operator selection.
+- **Universal Multi-Category Backbones**: Train shared feature extractors with category-conditioned adapters (e.g., FiLM, LoRA, or prompt tuning) to localize defects across diverse industrial textures and objects in a single unified model.
+- **Few-Shot SKU Onboarding**: Support rapid onboarding of new factory SKUs using as few as 5–10 reference normal samples, minimizing setup downtime on active manufacturing lines.
+
+### 2. Custom GRPO-Tuned Vision-Language Reasoning Model
+- **Self-Hosted Industrial Reasoning**: Transition from proprietary cloud LLM APIs (Google Gemini) to an on-premise, fine-tuned Vision-Language Model (e.g., Qwen2-VL or Llama-3.2-Vision) for zero-latency, air-gapped factory deployments.
+- **Group Relative Policy Optimization (GRPO)**: Fine-tune the reasoning policy with GRPO reinforcement learning against structured verification rewards:
+  - Exact defect-type prediction matching Stage 3 subclassifier outputs.
+  - Spatial grounding accuracy aligning bounding boxes and mask coordinates.
+  - Verifiable step-by-step diagnostic chains (root-cause analysis, mechanical defect origin, severity scoring).
+- **Domain-Specific Corrective Actions**: Generate standardized 8D / CAPA (Corrective and Preventive Actions) root-cause reports tailored to industrial quality management standards.
+
+### 3. Edge Optimization & Real-Time Production Line Telemetry
+- **Hardware Acceleration**: Quantize and export CNN and Transformer backbones to TensorRT and ONNX Runtime for 60+ FPS inference on edge hardware (NVIDIA Jetson / Orin).
+- **RTSP / GigE Industrial Camera Ingestion**: Direct integration with industrial camera protocols (GigE Vision, GenICam, RTSP streams) for automated inline sorting and PLC pneumatic rejection triggers.
+- **Human-in-the-Loop Active Learning**: Continuously ingest operator overrides from the DefectLens dashboard to incrementally retrain Stage 3 subclassifier decision boundaries.
+
 
