@@ -1,0 +1,19 @@
+[Unit]
+Description=DefectLens Next.js Production Frontend
+After=network.target avdd-backend.service
+Wants=avdd-backend.service
+
+[Service]
+Type=simple
+User=gokul-p
+Group=gokul-p
+WorkingDirectory=/home/gokul-p/Project/Main Project/frontend
+ExecStart=/bin/bash "/home/gokul-p/Project/Main Project/deploy/start-frontend.sh"
+Restart=on-failure
+RestartSec=5s
+
+KillSignal=SIGTERM
+TimeoutStopSec=15s
+
+[Install]
+WantedBy=multi-user.target

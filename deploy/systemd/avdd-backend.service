@@ -1,0 +1,20 @@
+[Unit]
+Description=Adaptive Vision Defect Detection API
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=gokul-p
+Group=gokul-p
+WorkingDirectory=/home/gokul-p/Project/Main Project
+EnvironmentFile=/home/gokul-p/Project/Main Project/.env
+ExecStart=/bin/bash "/home/gokul-p/Project/Main Project/deploy/start-backend.sh"
+Restart=on-failure
+RestartSec=5s
+
+KillSignal=SIGTERM
+TimeoutStopSec=20s
+
+[Install]
+WantedBy=multi-user.target
