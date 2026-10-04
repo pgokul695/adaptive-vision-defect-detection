@@ -45,9 +45,11 @@ def create_checkout_session(
     frontend_base = settings.FRONTEND_BASE_URL.rstrip("/")
     resolved_success_url = (
         success_url
-        or f"{frontend_base}/billing/success?session_id={{CHECKOUT_SESSION_ID}}"
+        or f"{frontend_base}/account/billing?checkout=success&session_id={{CHECKOUT_SESSION_ID}}"
     )
-    resolved_cancel_url = cancel_url or f"{frontend_base}/billing/cancel"
+    resolved_cancel_url = (
+        cancel_url or f"{frontend_base}/account/billing?checkout=canceled"
+    )
 
     metadata: Dict[str, str] = {
         "user_id": str(user_id),

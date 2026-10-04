@@ -14,6 +14,7 @@ interface NavItem {
   href: string;
   badge?: string;
   authOnly?: boolean;
+  adminOnly?: boolean;
 }
 
 const navItems: NavItem[] = [
@@ -21,7 +22,7 @@ const navItems: NavItem[] = [
   { label: "Pricing", href: "/pricing" },
   { label: "Inspect", href: "/inspect", badge: "CORE" },
   { label: "History", href: "/history", authOnly: true },
-  { label: "Dashboard", href: "/admin" },
+  { label: "Admin", href: "/admin", adminOnly: true },
 ];
 
 export function Navbar() {
@@ -78,6 +79,7 @@ export function Navbar() {
         <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
           {navItems.map((item) => {
             if (item.authOnly && !isAuthenticated) return null;
+            if (item.adminOnly && (!isAuthenticated || user?.role !== "admin")) return null;
             const isActive = pathname === item.href;
             return (
               <Link
@@ -198,6 +200,7 @@ export function Navbar() {
               <div className="flex flex-col space-y-1">
                 {navItems.map((item) => {
                   if (item.authOnly && !isAuthenticated) return null;
+                  if (item.adminOnly && (!isAuthenticated || user?.role !== "admin")) return null;
                   const isActive = pathname === item.href;
                   return (
                     <Link

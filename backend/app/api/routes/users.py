@@ -161,3 +161,71 @@ async def get_my_usage(
         ],
     )
 
+
+class CreditTransactionItem(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: uuid.UUID
+    amount: int
+    type: str
+    reference: Optional[str] = None
+    created_at: str
+
+
+class UserCreditTransactionsResponse(BaseModel):
+    items: List[CreditTransactionItem]
+    total: int
+    page: int
+    page_size: int
+    total_pages: int
+
+
+@router.get("/me/credit-transactions", response_model=UserCreditTransactionsResponse)
+async def get_my_credit_transactions(
+    page: int = 1,
+    page_size: int = 20,
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+):
+    """Retrieve paginated ledger transaction history for current user, newest first."""
+    page = max(1, page)
+    page_size = max(1, min(100, page_size))
+
+    count_stmt = select(func.count(CreditTransaction.id)).where(
+        CreditTransaction.user_id == current_user.id
+    )
+    total_res = await db.execute(count_stmt)
+    total = int(total_res.scalar_one() or 0)
+    total_pages = max(1, (total + page_size - 1) // page_size) if total > 0 else 1
+    offset = (page - 1) * page_size
+
+    stmt = (
+        select(CreditTransaction)
+        .where(CreditTransaction.user_id == current_user.id)
+        .order_by(CreditTransaction.created_at.desc())
+        .offset(offset)
+        .limit(page_size)
+    )
+    res = await db.execute(stmt)
+    transactions = res.scalars().all()
+
+    items = [
+        CreditTransactionItem(
+            id=tx.id,
+            amount=tx.amount,
+            type=tx.type.value if hasattr(tx.type, "value") else str(tx.type),
+            reference=tx.reference,
+            created_at=tx.created_at.isoformat(),
+        )
+        for tx in transactions
+    ]
+
+    return UserCreditTransactionsResponse(
+        items=items,
+        total=total,
+        page=page,
+        page_size=page_size,
+        total_pages=total_pages,
+    )
+
+

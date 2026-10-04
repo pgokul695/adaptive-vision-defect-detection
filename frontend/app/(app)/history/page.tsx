@@ -35,6 +35,7 @@ import {
   InspectionResultView,
   InspectionResultData,
 } from "@/components/inspection-result-view";
+import { PaginationControls } from "@/components/pagination-controls";
 
 const PAGE_SIZE = 12;
 
@@ -357,35 +358,14 @@ export default function HistoryPage() {
       )}
 
       {/* 5. Pagination Bar */}
-      {totalPages > 1 && (
-        <div className="flex items-center justify-between border-t border-border pt-4">
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={() => setPage((p) => Math.max(1, p - 1))}
-            disabled={page <= 1 || isLoading}
-            className="font-mono text-xs gap-1 h-8"
-          >
-            <ChevronLeft className="h-3.5 w-3.5" />
-            Previous
-          </Button>
-
-          <span className="font-mono text-xs text-muted-foreground">
-            Page {page} of {totalPages}
-          </span>
-
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-            disabled={page >= totalPages || isLoading}
-            className="font-mono text-xs gap-1 h-8"
-          >
-            Next
-            <ChevronRight className="h-3.5 w-3.5" />
-          </Button>
-        </div>
-      )}
+      <PaginationControls
+        currentPage={page}
+        totalPages={totalPages}
+        onPageChange={(newPage) => setPage(newPage)}
+        totalItems={total}
+        pageSize={PAGE_SIZE}
+        isLoading={isLoading}
+      />
 
       {/* 6. Inspection Detail Modal / Drawer */}
       <AnimatePresence>

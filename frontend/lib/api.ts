@@ -405,3 +405,226 @@ export async function getInspection(id: string): Promise<InspectionDetail> {
   });
 }
 
+// --- API Keys Types & Endpoints ---
+
+export interface APIKeyItem {
+  id: string;
+  key_prefix: string;
+  label: string;
+  created_at: string;
+  last_used_at: string | null;
+  revoked_at: string | null;
+  is_active: boolean;
+}
+
+export interface CreatedAPIKeyResponse {
+  message: string;
+  id: string;
+  raw_key: string;
+  key_prefix: string;
+  label: string;
+  created_at: string;
+}
+
+export async function listApiKeys(): Promise<APIKeyItem[]> {
+  return apiFetch<APIKeyItem[]>("/api-keys", {
+    method: "GET",
+  });
+}
+
+export async function createApiKey(label: string): Promise<CreatedAPIKeyResponse> {
+  return apiFetch<CreatedAPIKeyResponse>("/api-keys", {
+    method: "POST",
+    body: JSON.stringify({ label }),
+  });
+}
+
+export async function revokeApiKey(
+  id: string
+): Promise<{ message: string; id: string; revoked_at: string }> {
+  return apiFetch<{ message: string; id: string; revoked_at: string }>(
+    `/api-keys/${id}`,
+    {
+      method: "DELETE",
+    }
+  );
+}
+
+// --- User Credits & Transaction Types & Endpoints ---
+
+export interface UserCreditBalanceResponse {
+  user_id: string;
+  email: string;
+  credit_balance: number;
+}
+
+export interface CreditTransactionItem {
+  id: string;
+  amount: number;
+  type: string;
+  reference: string | null;
+  created_at: string;
+}
+
+export interface UserCreditTransactionsResponse {
+  items: CreditTransactionItem[];
+  total: number;
+  page: number;
+  page_size: number;
+  total_pages: number;
+}
+
+export interface CreateCheckoutSessionResponse {
+  checkout_url: string;
+  session_id: string;
+  package_id: string;
+  credit_amount: number;
+}
+
+export async function getUserCredits(): Promise<UserCreditBalanceResponse> {
+  return apiFetch<UserCreditBalanceResponse>("/users/me/credits", {
+    method: "GET",
+  });
+}
+
+export async function getCreditTransactions(
+  page: number = 1,
+  pageSize: number = 20
+): Promise<UserCreditTransactionsResponse> {
+  return apiFetch<UserCreditTransactionsResponse>(
+    `/users/me/credit-transactions?page=${page}&page_size=${pageSize}`,
+    {
+      method: "GET",
+    }
+  );
+}
+
+export async function createCheckoutSession(
+  packageId: string
+): Promise<CreateCheckoutSessionResponse> {
+  return apiFetch<CreateCheckoutSessionResponse>("/billing/checkout-session", {
+    method: "POST",
+    body: JSON.stringify({ package_id: packageId }),
+  });
+}
+
+// --- Usage Types & Endpoints ---
+
+export interface EndpointBreakdown {
+  endpoint: string;
+  requests: number;
+  credits_consumed: number;
+}
+
+export interface UsageSummary {
+  total_requests_all_time: number;
+  total_credits_consumed_all_time: number;
+  total_requests_last_30_days: number;
+  total_credits_consumed_last_30_days: number;
+  breakdown_by_endpoint: EndpointBreakdown[];
+}
+
+export interface UsageLogItem {
+  id: string;
+  endpoint: string;
+  credits_consumed: number;
+  status: string;
+  latency_ms: number;
+  created_at: string;
+  api_key_id: string | null;
+}
+
+export interface UserUsageResponse {
+  summary: UsageSummary;
+  total_logs: number;
+  page: number;
+  page_size: number;
+  logs: UsageLogItem[];
+}
+
+export async function getUsage(
+  page: number = 1,
+  pageSize: number = 50
+): Promise<UserUsageResponse> {
+  return apiFetch<UserUsageResponse>(
+    `/users/me/usage?page=${page}&page_size=${pageSize}`,
+    {
+      method: "GET",
+    }
+  );
+}
+
+// --- Admin Types & Endpoints ---
+
+export interface AdminUserItem {
+  id: string;
+  email: string;
+  role: "user" | "admin" | string;
+  email_verified: boolean;
+  created_at: string;
+  credit_balance: number;
+}
+
+export interface AdjustCreditsResponse {
+  message: string;
+  user_id: string;
+  email: string;
+  adjusted_amount: number;
+  new_balance: number;
+  reference?: string;
+}
+
+export interface AdminUsageLogItem {
+  id: string;
+  user_id: string;
+  endpoint: string;
+  credits_consumed: number;
+  status: string;
+  latency_ms: number;
+  created_at: string;
+  api_key_id: string | null;
+}
+
+export interface AdminUsageResponse {
+  summary: UsageSummary;
+  total_logs: number;
+  page: number;
+  page_size: number;
+  logs: AdminUsageLogItem[];
+}
+
+export async function listAllUsers(): Promise<AdminUserItem[]> {
+  return apiFetch<AdminUserItem[]>("/admin/users", {
+    method: "GET",
+  });
+}
+
+export async function adjustUserCredits(
+  userId: string,
+  amount: number,
+  reference?: string
+): Promise<AdjustCreditsResponse> {
+  return apiFetch<AdjustCreditsResponse>(`/admin/users/${userId}/credits`, {
+    method: "POST",
+    body: JSON.stringify({ amount, reference }),
+  });
+}
+
+export async function getAdminUsage(
+  page: number = 1,
+  pageSize: number = 50,
+  userId?: string
+): Promise<AdminUsageResponse> {
+  const query = new URLSearchParams({
+    page: String(page),
+    page_size: String(pageSize),
+  });
+  if (userId) {
+    query.set("user_id", userId);
+  }
+  return apiFetch<AdminUsageResponse>(`/admin/usage?${query.toString()}`, {
+    method: "GET",
+  });
+}
+
+
