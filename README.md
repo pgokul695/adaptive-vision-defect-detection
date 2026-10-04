@@ -53,14 +53,12 @@ adaptive-vision-defect-detection/
 │   │   └── fusion_importance.py       # Learned fusion gate importance extractor (stub)
 │   └── reasoning/
 │       └── iad_r1_reasoning.py        # Gemini API multimodal diagnostic reasoning (stub)
-└── frontend/                          # "DefectLens" inspection dashboard (Vite + React + Tailwind CSS)
+└── frontend/                          # "DefectLens" inspection dashboard (Next.js 16 + Tailwind CSS + shadcn/ui)
     ├── package.json
-    ├── vite.config.js
-    ├── index.html
-    └── src/
-        ├── App.jsx                    # DefectLens placeholder landing page (stub)
-        ├── index.css                  # Tailwind CSS configuration & base styling
-        └── main.jsx                   # React 19 entrypoint
+    ├── next.config.ts
+    ├── app/                           # Next.js App Router (Inspect, History, Account, Admin)
+    ├── components/                    # UI primitives & dashboard components
+    └── lib/                           # Typed API client & utilities
 ```
 
 ---
@@ -123,25 +121,45 @@ Navigate to the `frontend/` directory and install JavaScript dependencies:
 cd frontend
 npm install
 
-# Start Vite development server
+# Start Next.js development server
 npm run dev
 ```
 
-The placeholder dashboard will be accessible at `http://localhost:5173`.
+The dashboard will be accessible at `http://localhost:3000`.
 
 ---
 
 ## Project Status
 
-- [x] Initial repository skeleton and directory hierarchy
-- [x] Clean stub definitions with explicit `# TODO` milestones
-- [x] Architecture and dataset evaluation specifications
-- [x] Frontend scaffold with Vite, React 19, and Tailwind CSS
-- [ ] Module 1: MVTec dataset loading and synthetic defect generation
-- [ ] Module 2: CNN & Swin Transformer backbones with hierarchical adaptive fusion
-- [ ] Module 3: Localization head and one-class training pipeline
-- [ ] Module 4: Explainability suite (Grad-CAM, Rollout, Gate Weights)
-- [ ] Module 5: Gemini API multimodal reasoning integration
-- [ ] Module 6: Defect-type RoI subclassifier
-- [ ] Module 7: FastAPI inference services & endpoints
-- [ ] Module 8: Full DefectLens React dashboard
+- [x] **Backend**
+  - [x] FastAPI REST API with asyncpg and PostgreSQL persistence
+  - [x] Session-based cookie authentication & CSRF protection
+  - [x] Role-based access control (Admin & User roles)
+  - [x] API key generation, hashing, and usage metering ledger
+  - [x] Stripe Checkout billing integration & test-mode webhook credit provisioning
+  - [x] Transactional email dispatch via Resend (verification & password resets)
+  - [x] Production systemd deployment behind Cloudflare Tunnel (`127.0.0.1:4018`)
+
+- [x] **Frontend**
+  - [x] "DefectLens" industrial inspection dashboard with Next.js (App Router), Tailwind CSS, shadcn/ui, and Motion
+  - [x] Complete Auth flows: Signup, Email Verification, Login, Password Reset
+  - [x] Live Inspector: Drag-and-drop image upload, dual-threshold sliders, overlay toggles, RoI bounding boxes, and Gemini diagnostic reasoning
+  - [x] Defect History: Paginated inspection logs with thumbnail previews and drill-down views
+  - [x] Account & Billing: API key management, usage ledger, and Stripe credit package purchases
+  - [x] Admin Analytics: Platform-wide telemetry, user management, and manual credit grants
+  - [x] Production systemd deployment behind Cloudflare Tunnel (`127.0.0.1:4017`)
+
+- [x] **Model (Single product — `bottle`)**
+  - [x] Hierarchical CNN (ResNet-50) & Swin Transformer (Swin-T) backbones
+  - [x] Learned multi-scale adaptive gate fusion across 4 pyramid levels
+  - [x] Stage 2 Pixel-level localization head (one-class surface anomaly detection)
+  - [x] Stage 3 Linear SVM defect-type subclassifier with 5-view Test-Time Augmentation (TTA, 84% LOOCV)
+  - [x] Multi-angle explainability suite (Grad-CAM, Attention Rollout, Fusion Gate Importance maps)
+  - [x] Gemini API multimodal diagnostic reasoning (`iad_r1_reasoning`) with structured fallback
+  - [x] Single-worker GPU memory safety and in-process concurrency locking
+
+- [ ] **Model (Multi product line)**
+  - [ ] Multi-category routing classifier (Stage 1 router across product categories)
+  - [ ] Zero-shot and few-shot cross-category expansion across full MVTec AD / AD 2 suites
+  - [ ] Dynamic category-conditioned feature adapters
+
