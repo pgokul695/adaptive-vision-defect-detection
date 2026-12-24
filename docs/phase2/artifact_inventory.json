@@ -1,0 +1,12 @@
+{
+  "closed_set_router": {
+    "path": "runs/phase2/artifacts/closed_set_router.joblib",
+    "size_bytes": 125111,
+    "sha256": "a33d87203454ad7da782aaef590c19cca9d415d7fd90e4c998748f093c87a6b7"
+  },
+  "open_set_router": {
+    "path": "runs/phase2/artifacts/open_set_router.joblib",
+    "size_bytes": 8538776,
+    "sha256": "fea3b78091b5a0c1fe8d25a7f19313b159377e66e6dea2472609699d429cab1a"
+  }
+}

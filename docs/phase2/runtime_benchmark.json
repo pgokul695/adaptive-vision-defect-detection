@@ -1,0 +1,25 @@
+{
+  "cpu": {
+    "preprocess_p50_ms": 6.807,
+    "feature_extract_p50_ms": 17.008,
+    "classify_and_novelty_p50_ms": 4.912,
+    "total_p50_ms": 29.959,
+    "total_p95_ms": 125.149,
+    "peak_gpu_mb": 0.0,
+    "artifact_bytes": 8538776
+  },
+  "cuda": {
+    "preprocess_p50_ms": 32.081,
+    "feature_extract_p50_ms": 5.675,
+    "classify_and_novelty_p50_ms": 4.639,
+    "total_p50_ms": 41.76,
+    "total_p95_ms": 53.206,
+    "peak_gpu_mb": 9.15,
+    "artifact_bytes": 8538776
+  },
+  "feature_sharing_check": {
+    "stage2_p50_ms": 46.028,
+    "mobilenetv3_overhead_pct_of_stage2": 90.73,
+    "max_abs_diff_pretrained_resnet50_vs_finetuned_stage2_cnn": 0.0
+  }
+}

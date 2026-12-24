@@ -1,0 +1,167 @@
+{
+  "selected_model": {
+    "backbone": "mobilenetv3_small",
+    "method": "msp",
+    "score_direction": "higher_is_known",
+    "target_known_acc": 0.95,
+    "threshold": 1.0,
+    "unknown_auroc": 1.0,
+    "unknown_aupr": 1.0,
+    "fpr_at_95_unknown_tpr": 0.0,
+    "oscr_auc": 0.9969,
+    "dev_unknown_recall": 1.0,
+    "val_known_frr": 0.026
+  },
+  "combined": {
+    "num_known": 1076,
+    "num_unknown": 330,
+    "unknown_auroc": 0.9977,
+    "unknown_aupr": 0.9894,
+    "fpr_at_95_unknown_tpr": 0.0093,
+    "oscr_auc": 0.9944,
+    "threshold": 1.0,
+    "known_vs_unknown_cm": [
+      [
+        939,
+        137
+      ],
+      [
+        0,
+        330
+      ]
+    ],
+    "unknown_recall": 1.0,
+    "unknown_precision": 0.7066,
+    "known_false_rejection_rate": 0.1273,
+    "unknown_false_acceptance_rate": 0.0,
+    "accepted_known_accuracy": 1.0,
+    "known_accuracy_rejected_as_error": 0.8727
+  },
+  "known_normal_vs_unknown": {
+    "num_known": 270,
+    "num_unknown": 330,
+    "unknown_auroc": 0.9999,
+    "unknown_aupr": 0.9999,
+    "fpr_at_95_unknown_tpr": 0.0,
+    "oscr_auc": 0.9969,
+    "threshold": 1.0,
+    "known_vs_unknown_cm": [
+      [
+        256,
+        14
+      ],
+      [
+        0,
+        330
+      ]
+    ],
+    "unknown_recall": 1.0,
+    "unknown_precision": 0.9593,
+    "known_false_rejection_rate": 0.0519,
+    "unknown_false_acceptance_rate": 0.0,
+    "accepted_known_accuracy": 1.0,
+    "known_accuracy_rejected_as_error": 0.9481
+  },
+  "known_anomalous_vs_unknown": {
+    "num_known": 806,
+    "num_unknown": 330,
+    "unknown_auroc": 0.9969,
+    "unknown_aupr": 0.9895,
+    "fpr_at_95_unknown_tpr": 0.0124,
+    "oscr_auc": 0.9936,
+    "threshold": 1.0,
+    "known_vs_unknown_cm": [
+      [
+        683,
+        123
+      ],
+      [
+        0,
+        330
+      ]
+    ],
+    "unknown_recall": 1.0,
+    "unknown_precision": 0.7285,
+    "known_false_rejection_rate": 0.1526,
+    "unknown_false_acceptance_rate": 0.0,
+    "accepted_known_accuracy": 1.0,
+    "known_accuracy_rejected_as_error": 0.8474
+  },
+  "per_unknown_category": {
+    "transistor": {
+      "num_known": 1076,
+      "num_unknown": 100,
+      "unknown_auroc": 0.9992,
+      "unknown_aupr": 0.983,
+      "fpr_at_95_unknown_tpr": 0.0019,
+      "oscr_auc": 0.9887,
+      "threshold": 1.0,
+      "known_vs_unknown_cm": [
+        [
+          939,
+          137
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "unknown_recall": 1.0,
+      "unknown_precision": 0.4219,
+      "known_false_rejection_rate": 0.1273,
+      "unknown_false_acceptance_rate": 0.0,
+      "accepted_known_accuracy": 1.0,
+      "known_accuracy_rejected_as_error": 0.8727
+    },
+    "wood": {
+      "num_known": 1076,
+      "num_unknown": 79,
+      "unknown_auroc": 0.9927,
+      "unknown_aupr": 0.8127,
+      "fpr_at_95_unknown_tpr": 0.0158,
+      "oscr_auc": 0.9924,
+      "threshold": 1.0,
+      "known_vs_unknown_cm": [
+        [
+          939,
+          137
+        ],
+        [
+          0,
+          79
+        ]
+      ],
+      "unknown_recall": 1.0,
+      "unknown_precision": 0.3657,
+      "known_false_rejection_rate": 0.1273,
+      "unknown_false_acceptance_rate": 0.0,
+      "accepted_known_accuracy": 1.0,
+      "known_accuracy_rejected_as_error": 0.8727
+    },
+    "zipper": {
+      "num_known": 1076,
+      "num_unknown": 151,
+      "unknown_auroc": 0.9993,
+      "unknown_aupr": 0.991,
+      "fpr_at_95_unknown_tpr": 0.0019,
+      "oscr_auc": 0.9922,
+      "threshold": 1.0,
+      "known_vs_unknown_cm": [
+        [
+          939,
+          137
+        ],
+        [
+          0,
+          151
+        ]
+      ],
+      "unknown_recall": 1.0,
+      "unknown_precision": 0.5243,
+      "known_false_rejection_rate": 0.1273,
+      "unknown_false_acceptance_rate": 0.0,
+      "accepted_known_accuracy": 1.0,
+      "known_accuracy_rejected_as_error": 0.8727
+    }
+  }
+}

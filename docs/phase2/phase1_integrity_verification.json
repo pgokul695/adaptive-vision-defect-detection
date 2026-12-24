@@ -1,0 +1,328 @@
+{
+  "p1_manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+  "p1_audit_passed": true,
+  "p4_manifest_hash": "1716045c2715648423c577ea71dcb9c29afb4c904930111b8c0808b45676afef",
+  "p4_audit_passed": true,
+  "p4_categories": {
+    "seen_categories": [
+      "bottle",
+      "cable",
+      "capsule",
+      "carpet",
+      "grid",
+      "hazelnut",
+      "leather",
+      "metal_nut",
+      "pill"
+    ],
+    "dev_categories": [
+      "screw",
+      "tile",
+      "toothbrush"
+    ],
+    "eval_categories": [
+      "transistor",
+      "wood",
+      "zipper"
+    ],
+    "few_shot_k": 5
+  },
+  "exact_duplicates": 0,
+  "total_near_duplicates": 108175,
+  "near_duplicates_by_category": {
+    "bottle": {
+      "total": 38910,
+      "within_split": 16556,
+      "cross_split": 22354,
+      "examples": [
+        {
+          "a": "mvtec_ad1:bottle:train/good/000.png",
+          "b": "mvtec_ad1:bottle:train/good/001.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 0
+        },
+        {
+          "a": "mvtec_ad1:bottle:train/good/000.png",
+          "b": "mvtec_ad1:bottle:train/good/002.png",
+          "split_a": "train_nominal",
+          "split_b": "calib_nominal",
+          "dist": 0
+        }
+      ]
+    },
+    "cable": {
+      "total": 29,
+      "within_split": 14,
+      "cross_split": 15,
+      "examples": [
+        {
+          "a": "mvtec_ad1:cable:train/good/026.png",
+          "b": "mvtec_ad1:cable:train/good/037.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:cable:train/good/026.png",
+          "b": "mvtec_ad1:cable:train/good/207.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        }
+      ]
+    },
+    "capsule": {
+      "total": 29767,
+      "within_split": 11993,
+      "cross_split": 17774,
+      "examples": [
+        {
+          "a": "mvtec_ad1:capsule:train/good/000.png",
+          "b": "mvtec_ad1:capsule:train/good/001.png",
+          "split_a": "val_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:capsule:train/good/000.png",
+          "b": "mvtec_ad1:capsule:train/good/003.png",
+          "split_a": "val_nominal",
+          "split_b": "val_nominal",
+          "dist": 3
+        }
+      ]
+    },
+    "grid": {
+      "total": 17,
+      "within_split": 10,
+      "cross_split": 7,
+      "examples": [
+        {
+          "a": "mvtec_ad1:grid:train/good/003.png",
+          "b": "mvtec_ad1:grid:train/good/106.png",
+          "split_a": "calib_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:grid:train/good/003.png",
+          "b": "mvtec_ad1:grid:train/good/253.png",
+          "split_a": "calib_nominal",
+          "split_b": "train_nominal",
+          "dist": 3
+        }
+      ]
+    },
+    "hazelnut": {
+      "total": 235,
+      "within_split": 128,
+      "cross_split": 107,
+      "examples": [
+        {
+          "a": "mvtec_ad1:hazelnut:train/good/001.png",
+          "b": "mvtec_ad1:hazelnut:train/good/026.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:hazelnut:train/good/001.png",
+          "b": "mvtec_ad1:hazelnut:train/good/056.png",
+          "split_a": "train_nominal",
+          "split_b": "val_nominal",
+          "dist": 4
+        }
+      ]
+    },
+    "leather": {
+      "total": 380,
+      "within_split": 285,
+      "cross_split": 95,
+      "examples": [
+        {
+          "a": "mvtec_ad1:leather:train/good/004.png",
+          "b": "mvtec_ad1:leather:train/good/015.png",
+          "split_a": "calib_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:leather:train/good/004.png",
+          "b": "mvtec_ad1:leather:train/good/113.png",
+          "split_a": "calib_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        }
+      ]
+    },
+    "metal_nut": {
+      "total": 1733,
+      "within_split": 765,
+      "cross_split": 968,
+      "examples": [
+        {
+          "a": "mvtec_ad1:metal_nut:train/good/000.png",
+          "b": "mvtec_ad1:metal_nut:train/good/019.png",
+          "split_a": "train_nominal",
+          "split_b": "calib_nominal",
+          "dist": 3
+        },
+        {
+          "a": "mvtec_ad1:metal_nut:train/good/000.png",
+          "b": "mvtec_ad1:metal_nut:train/good/131.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        }
+      ]
+    },
+    "pill": {
+      "total": 24782,
+      "within_split": 9856,
+      "cross_split": 14926,
+      "examples": [
+        {
+          "a": "mvtec_ad1:pill:train/good/000.png",
+          "b": "mvtec_ad1:pill:train/good/017.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:pill:train/good/000.png",
+          "b": "mvtec_ad1:pill:train/good/028.png",
+          "split_a": "train_nominal",
+          "split_b": "calib_nominal",
+          "dist": 4
+        }
+      ]
+    },
+    "screw": {
+      "total": 888,
+      "within_split": 405,
+      "cross_split": 483,
+      "examples": [
+        {
+          "a": "mvtec_ad1:screw:train/good/000.png",
+          "b": "mvtec_ad1:screw:test/good/038.png",
+          "split_a": "train_nominal",
+          "split_b": "test_final",
+          "dist": 3
+        },
+        {
+          "a": "mvtec_ad1:screw:train/good/002.png",
+          "b": "mvtec_ad1:screw:train/good/023.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 2
+        }
+      ]
+    },
+    "tile": {
+      "total": 2,
+      "within_split": 1,
+      "cross_split": 1,
+      "examples": [
+        {
+          "a": "mvtec_ad1:tile:train/good/113.png",
+          "b": "mvtec_ad1:tile:test/rough/002.png",
+          "split_a": "train_nominal",
+          "split_b": "test_final",
+          "dist": 1
+        },
+        {
+          "a": "mvtec_ad1:tile:train/good/148.png",
+          "b": "mvtec_ad1:tile:train/good/150.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 2
+        }
+      ]
+    },
+    "toothbrush": {
+      "total": 5021,
+      "within_split": 1970,
+      "cross_split": 3051,
+      "examples": [
+        {
+          "a": "mvtec_ad1:toothbrush:train/good/000.png",
+          "b": "mvtec_ad1:toothbrush:train/good/001.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 3
+        },
+        {
+          "a": "mvtec_ad1:toothbrush:train/good/000.png",
+          "b": "mvtec_ad1:toothbrush:train/good/002.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 3
+        }
+      ]
+    },
+    "transistor": {
+      "total": 4946,
+      "within_split": 2222,
+      "cross_split": 2724,
+      "examples": [
+        {
+          "a": "mvtec_ad1:transistor:train/good/001.png",
+          "b": "mvtec_ad1:transistor:train/good/012.png",
+          "split_a": "val_nominal",
+          "split_b": "train_nominal",
+          "dist": 2
+        },
+        {
+          "a": "mvtec_ad1:transistor:train/good/001.png",
+          "b": "mvtec_ad1:transistor:train/good/027.png",
+          "split_a": "val_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        }
+      ]
+    },
+    "wood": {
+      "total": 11,
+      "within_split": 2,
+      "cross_split": 9,
+      "examples": [
+        {
+          "a": "mvtec_ad1:wood:train/good/051.png",
+          "b": "mvtec_ad1:wood:train/good/192.png",
+          "split_a": "train_nominal",
+          "split_b": "val_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:wood:train/good/051.png",
+          "b": "mvtec_ad1:wood:train/good/193.png",
+          "split_a": "train_nominal",
+          "split_b": "calib_nominal",
+          "dist": 4
+        }
+      ]
+    },
+    "zipper": {
+      "total": 1454,
+      "within_split": 610,
+      "cross_split": 844,
+      "examples": [
+        {
+          "a": "mvtec_ad1:zipper:train/good/001.png",
+          "b": "mvtec_ad1:zipper:train/good/024.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 4
+        },
+        {
+          "a": "mvtec_ad1:zipper:train/good/001.png",
+          "b": "mvtec_ad1:zipper:train/good/063.png",
+          "split_a": "train_nominal",
+          "split_b": "train_nominal",
+          "dist": 3
+        }
+      ]
+    }
+  }
+}
