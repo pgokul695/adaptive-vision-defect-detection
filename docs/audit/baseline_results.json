@@ -1,0 +1,64 @@
+{
+  "audit_date": "2026-12-23",
+  "category": "bottle",
+  "checkpoint_stage2": "model/checkpoints/stage2_finetuned.pt",
+  "checkpoint_stage3": "model/checkpoints/subclassifier_svm.joblib",
+  "device": "cuda (NVIDIA GeForce GTX 1650, 4096 MiB)",
+  "resource_consumption": {
+    "peak_gpu_memory_mb": 876.8,
+    "stage2_mean_latency_ms": 38.33
+  },
+  "reproduced_stage2_metrics": {
+    "pool_A_bm_13_vs_test_good_20_contaminated": {
+      "image_auroc": 1.0,
+      "pixel_auroc": 0.9516,
+      "pixel_aupr": 0.8536,
+      "pixel_aupro_max_fpr_0_3": 0.9385,
+      "deployable_threshold": 0.617,
+      "image_precision_at_0_617": 1.0,
+      "image_recall_at_0_617": 1.0,
+      "image_f1_at_0_617": 1.0,
+      "fpr_at_0_617": 0.0,
+      "fnr_at_0_617": 0.0,
+      "oracle_image_f1_max": 1.0,
+      "seg_dice_at_0_5": 0.8358,
+      "seg_iou_at_0_5": 0.7179
+    },
+    "pool_B_bm_13_vs_pretrain_val_21_held_out": {
+      "image_auroc": 1.0,
+      "pixel_auroc": 0.9533,
+      "pixel_aupr": 0.8537,
+      "pixel_aupro_max_fpr_0_3": 0.9388,
+      "deployable_threshold": 0.617,
+      "image_precision_at_0_617": 1.0,
+      "image_recall_at_0_617": 1.0,
+      "image_f1_at_0_617": 1.0,
+      "fpr_at_0_617": 0.0,
+      "fnr_at_0_617": 0.0,
+      "oracle_image_f1_max": 1.0,
+      "seg_dice_at_0_5": 0.835,
+      "seg_iou_at_0_5": 0.7167
+    }
+  },
+  "calibration_provenance": {
+    "configured_threshold": 0.617,
+    "reported_calibration_auroc": 1.0,
+    "reported_max_normal_score": 0.3349,
+    "reported_min_anomaly_score": 0.899,
+    "reproduced_min_anomaly_bm": 0.899,
+    "reproduced_max_normal_val_pool_with_light_aug": 0.4774,
+    "protocol_note": "Threshold 0.617 was calibrated directly on the 13 benchmark anomalies and 21 pretrain-val normals (midpoint of 0.3349 and 0.8990). Furthermore, get_pretraining_val_pool inherits split='train' with light_aug=True (random flips), causing non-deterministic normal scores across runs."
+  },
+  "reproduced_stage3_svm_loocv": {
+    "protocol": "25-fold LOOCV on subclassifier split (N=25) with finetune split (N=25) added to each training fold + 5-view TTA on P1..P4 GAP features",
+    "accuracy": 0.84,
+    "macro_f1": 0.8381,
+    "class_names": ["broken_large", "broken_small", "contamination"],
+    "confusion_matrix": [
+      [6, 2, 0],
+      [0, 9, 0],
+      [1, 1, 6]
+    ]
+  }
+}
+
