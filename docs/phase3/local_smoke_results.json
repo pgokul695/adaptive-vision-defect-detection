@@ -1,0 +1,93 @@
+{
+  "device": "cuda",
+  "variants": {
+    "A0_CNN_ONLY": {
+      "architecture": "A0_CNN_ONLY",
+      "total_params": "27486209",
+      "trainable_params": "3978177",
+      "frozen_params": "23508032",
+      "fwd_ms_b3": "65.9",
+      "fwd_bwd_ms_b3": "542.45",
+      "peak_gpu_mb": "518.16"
+    },
+    "A1_SWIN_ONLY": {
+      "architecture": "A1_SWIN_ONLY",
+      "total_params": "30881595",
+      "trainable_params": "3363777",
+      "frozen_params": "27517818",
+      "fwd_ms_b3": "80.68",
+      "fwd_bwd_ms_b3": "636.52",
+      "peak_gpu_mb": "557.52"
+    },
+    "A2_STATIC_CONCAT": {
+      "architecture": "A2_STATIC_CONCAT",
+      "total_params": "55901051",
+      "trainable_params": "4875201",
+      "frozen_params": "51025850",
+      "fwd_ms_b3": "92.97",
+      "fwd_bwd_ms_b3": "712.44",
+      "peak_gpu_mb": "716.12"
+    },
+    "A3_FIXED_FUSION": {
+      "architecture": "A3_FIXED_FUSION",
+      "total_params": "55374715",
+      "trainable_params": "4348865",
+      "frozen_params": "51025850",
+      "fwd_ms_b3": "100.49",
+      "fwd_bwd_ms_b3": "624.25",
+      "peak_gpu_mb": "707.22"
+    },
+    "A4_ADAPTIVE_FUSION": {
+      "architecture": "A4_ADAPTIVE_FUSION",
+      "total_params": "55769467",
+      "trainable_params": "4743617",
+      "frozen_params": "51025850",
+      "fwd_ms_b3": "91.63",
+      "fwd_bwd_ms_b3": "633.91",
+      "peak_gpu_mb": "705.3"
+    },
+    "A5_CATEGORY_GATE": {
+      "architecture": "A5_CATEGORY_GATE",
+      "total_params": "55786459",
+      "trainable_params": "4760609",
+      "frozen_params": "51025850",
+      "fwd_ms_b3": "91.65",
+      "fwd_bwd_ms_b3": "636.91",
+      "peak_gpu_mb": "717.22"
+    },
+    "A6_FILM": {
+      "architecture": "A6_FILM",
+      "total_params": "55837147",
+      "trainable_params": "4811297",
+      "frozen_params": "51025850",
+      "fwd_ms_b3": "87.22",
+      "fwd_bwd_ms_b3": "640.84",
+      "peak_gpu_mb": "723.89"
+    },
+    "A7_CATEGORY_ADAPTER": {
+      "architecture": "A7_CATEGORY_ADAPTER",
+      "total_params": "55839323",
+      "trainable_params": "4813473",
+      "frozen_params": "51025850",
+      "fwd_ms_b3": "88.65",
+      "fwd_bwd_ms_b3": "643.61",
+      "peak_gpu_mb": "723.39"
+    },
+    "A8_CATEGORY_HEAD": {
+      "architecture": "A8_CATEGORY_HEAD",
+      "total_params": "57033053",
+      "trainable_params": "6007203",
+      "frozen_params": "51025850",
+      "fwd_ms_b3": "87.43",
+      "fwd_bwd_ms_b3": "655.92",
+      "peak_gpu_mb": "608.17"
+    }
+  },
+  "overfit_test": {
+    "arch": "A5_CATEGORY_GATE",
+    "initial_loss": 0.9563,
+    "final_loss": 0.2813,
+    "max_pred_pixel": 1.0,
+    "learned": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "fp32_bce_with_logits": true,
+  "silent_nan_to_num_removed": true,
+  "fp16_amp_finding": "ResNet-50 stage 4 and LocalizationHead overflow float16 on Turing (GTX 1650); FP32 enforced for GTX 1650 Mode F training.",
+  "checks_raised_NumericalStabilityError": {
+    "nan_logits": true,
+    "inf_logits": true,
+    "nan_probs": true,
+    "oob_probs": true,
+    "oob_mask": true
+  },
+  "all_passed": true
+}

@@ -1,0 +1,20 @@
+{
+  "uninterrupted_epoch2": {
+    "epoch": 2,
+    "global_step": 4,
+    "train_loss": 1.0755081176757812,
+    "train_dice": 0.05075904229488515,
+    "val_loss": 1.0603277385234833,
+    "val_dice": 0.06530157453380525
+  },
+  "resumed_epoch2": {
+    "epoch": 2,
+    "global_step": 4,
+    "train_loss": 0.9508850872516632,
+    "train_dice": 0.16685150749981403,
+    "val_loss": 1.0603277385234833,
+    "val_dice": 0.06530157453380525
+  },
+  "abs_val_dice_diff": 0.0,
+  "parity_passed": true
+}

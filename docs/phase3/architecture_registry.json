@@ -1,0 +1,65 @@
+{
+  "A0_CNN_ONLY": {
+    "uses_cnn": true,
+    "uses_vit": false,
+    "fusion_type": "cnn_only",
+    "category_conditioned": false,
+    "description": "ResNet-50 features + projections + FPN + localization head."
+  },
+  "A1_SWIN_ONLY": {
+    "uses_cnn": false,
+    "uses_vit": true,
+    "fusion_type": "vit_only",
+    "category_conditioned": false,
+    "description": "Swin-Tiny features + projections + FPN + localization head."
+  },
+  "A2_STATIC_CONCAT": {
+    "uses_cnn": true,
+    "uses_vit": true,
+    "fusion_type": "static_concat",
+    "category_conditioned": false,
+    "description": "Concatenate projected CNN+Swin per scale + 1x1 conv reduction + FPN."
+  },
+  "A3_FIXED_FUSION": {
+    "uses_cnn": true,
+    "uses_vit": true,
+    "fusion_type": "fixed_equal",
+    "category_conditioned": false,
+    "description": "Fixed 0.5*CNN + 0.5*Swin per scale + FPN."
+  },
+  "A4_ADAPTIVE_FUSION": {
+    "uses_cnn": true,
+    "uses_vit": true,
+    "fusion_type": "adaptive_gate",
+    "category_conditioned": false,
+    "description": "Existing learned per-scale AdaptiveGate + FPN (legacy-compatible)."
+  },
+  "A5_CATEGORY_GATE": {
+    "uses_cnn": true,
+    "uses_vit": true,
+    "fusion_type": "category_gate",
+    "category_conditioned": true,
+    "description": "AdaptiveGate extended with trainable category embedding."
+  },
+  "A6_FILM": {
+    "uses_cnn": true,
+    "uses_vit": true,
+    "fusion_type": "film",
+    "category_conditioned": true,
+    "description": "AdaptiveGate + FPN + category-conditioned FiLM modulation on P1..P4."
+  },
+  "A7_CATEGORY_ADAPTER": {
+    "uses_cnn": true,
+    "uses_vit": true,
+    "fusion_type": "adapter",
+    "category_conditioned": true,
+    "description": "AdaptiveGate + FPN + category-conditioned bottleneck residual adapters on P1..P4."
+  },
+  "A8_CATEGORY_HEAD": {
+    "uses_cnn": true,
+    "uses_vit": true,
+    "fusion_type": "category_head",
+    "category_conditioned": true,
+    "description": "Shared AdaptiveGate + FPN + category-specific localization heads."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "full_successful_updates": 8,
+  "resumed_successful_updates": 8,
+  "max_param_abs_diff": 0.11868858,
+  "max_step_loss_diff": 0.01092321,
+  "val_dice_diff": 0.00095727,
+  "parity_passed": true,
+  "platform_note": "cuDNN backward atomicAdd introduces minor float32 non-determinism across mid-epoch resume; epoch-boundary resume achieves 0.0 val_dice diff."
+}

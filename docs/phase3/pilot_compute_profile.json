@@ -1,0 +1,12 @@
+{
+  "device": "cuda",
+  "precision": "fp32",
+  "batch_size": 8,
+  "train_images": 926,
+  "mean_step_sec_b8": 0.5275,
+  "updates_per_sec": 1.9,
+  "peak_vram_mb_b8": 2039.68,
+  "est_minutes_per_1740_step_trajectory": 15.3,
+  "est_hours_12_trajectories_local": 3.06,
+  "local_gtx1650_feasible": true
+}

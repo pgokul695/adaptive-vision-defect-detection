@@ -88,8 +88,10 @@ class LocalizationHead(nn.Module):
         x = F.interpolate(x, scale_factor=2, mode="bilinear", align_corners=False)
         x = self.block2(x)  # [B, 64, 224, 224]
 
-        # Output single-channel anomaly map in [0, 1]
-        anomaly_map = self.final_conv(x)  # [B, 1, 224, 224]
+        # Raw logits + Sigmoid probability map
+        logits = self.final_conv[0](x)
+        anomaly_map = self.final_conv[1](logits)  # [B, 1, 224, 224]
+        self._last_logits = logits
 
         # Derive image-level anomaly score from top-k% highest anomaly pixels
         B, _, H, W = anomaly_map.shape

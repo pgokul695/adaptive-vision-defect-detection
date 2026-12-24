@@ -1,0 +1,20 @@
+{
+  "V1": {
+    "num_samples": 115,
+    "num_anomalous": 64,
+    "image_tensor_sha256": "b15bdc42d13ad73b",
+    "mask_tensor_sha256": "9a88b71490b98c63"
+  },
+  "V2": {
+    "num_samples": 115,
+    "num_anomalous": 81,
+    "image_tensor_sha256": "0e63678aa7e8cafa",
+    "mask_tensor_sha256": "f1f427168d12183d"
+  },
+  "VN": {
+    "num_samples": 115,
+    "num_anomalous": 0,
+    "image_tensor_sha256": "eb7be4ebf97d0039",
+    "mask_tensor_sha256": "d87093d095491c80"
+  }
+}

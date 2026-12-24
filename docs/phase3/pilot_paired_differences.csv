@@ -1,0 +1,13 @@
+comparison,metric,diff_seed42,diff_seed123,diff_seed456,mean_diff,std_diff,positive_seeds
+A5_CATEGORY_GATE_minus_A4,v1_macro_pixel_aupr,0.0002,0.0,0.0003,0.0002,0.0002,2
+A5_CATEGORY_GATE_minus_A4,v1_macro_aupro,0.0001,0.0003,0.0002,0.0002,0.0001,3
+A5_CATEGORY_GATE_minus_A4,v1_macro_image_auroc,0.001,-0.0011,0.0056,0.0018,0.0034,2
+A5_CATEGORY_GATE_minus_A4,v2_macro_pixel_aupr,0.0004,-0.0001,-0.0001,0.0001,0.0003,1
+A0_CNN_ONLY_minus_A4,v1_macro_pixel_aupr,-0.0069,-0.0021,-0.0014,-0.0035,0.003,0
+A0_CNN_ONLY_minus_A4,v1_macro_aupro,-0.0016,0.01,-0.001,0.0025,0.0065,1
+A0_CNN_ONLY_minus_A4,v1_macro_image_auroc,0.0039,0.0332,0.0058,0.0143,0.0164,3
+A0_CNN_ONLY_minus_A4,v2_macro_pixel_aupr,-0.0158,-0.016,-0.0058,-0.0125,0.0058,0
+A1_SWIN_ONLY_minus_A4,v1_macro_pixel_aupr,-0.0061,-0.0068,-0.0074,-0.0068,0.0007,0
+A1_SWIN_ONLY_minus_A4,v1_macro_aupro,-0.0009,0.0047,-0.009,-0.0017,0.0069,1
+A1_SWIN_ONLY_minus_A4,v1_macro_image_auroc,-0.0013,0.006,0.0016,0.0021,0.0037,2
+A1_SWIN_ONLY_minus_A4,v2_macro_pixel_aupr,-0.0272,-0.0194,-0.0277,-0.0248,0.0047,0
