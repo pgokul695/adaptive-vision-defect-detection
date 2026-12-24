@@ -1,0 +1,24 @@
+{
+  "experiment_id": "P0_LEGACY_BOTTLE_V1",
+  "created_at": "2026-12-23",
+  "git_commit": "395b9ce",
+  "status": "FROZEN_LEGACY_BASELINE",
+  "category": "bottle",
+  "dataset": "mvtec_ad1",
+  "split_manifest": "model/data/splits/bottle_real_anomaly_split.json",
+  "checkpoints": {
+    "stage2_pretrained_best": "model/checkpoints/best.pt",
+    "stage2_pretrained_last": "model/checkpoints/last.pt",
+    "stage2_finetuned": "model/checkpoints/stage2_finetuned.pt",
+    "stage3_svm": "model/checkpoints/subclassifier_svm.joblib"
+  },
+  "config_path": "model/config.yaml",
+  "known_methodological_limitations": [
+    "Threshold 0.617 was calibrated on the 13 benchmark anomalies and 21 pretrain-val normals (no untouched post-calibration test split).",
+    "Stage 2 fine-tuning used all 20 official test/good images as negative training samples.",
+    "get_pretraining_pools() inherited light_aug=True from split='train', causing random flips during val_pool evaluation.",
+    "Stage 3 LOOCV winner (84%) was selected across 12+ grid configurations on N=25 samples."
+  ],
+  "preservation_policy": "Do not overwrite or delete legacy artifacts. All new clean experiments must use independent manifest and checkpoint namespaces."
+}
+

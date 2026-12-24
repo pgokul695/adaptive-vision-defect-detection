@@ -1,0 +1,301 @@
+{
+  "version": "1.0",
+  "defects": {
+    "mvtec_ad1:bottle": {
+      "namespaced_labels": {
+        "mvtec_ad1:bottle:unknown": -1,
+        "mvtec_ad1:bottle:good": 0,
+        "mvtec_ad1:bottle:broken_large": 1,
+        "mvtec_ad1:bottle:broken_small": 2,
+        "mvtec_ad1:bottle:contamination": 3
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "broken_large": 1,
+        "broken_small": 2,
+        "contamination": 3
+      }
+    },
+    "mvtec_ad1:cable": {
+      "namespaced_labels": {
+        "mvtec_ad1:cable:unknown": -1,
+        "mvtec_ad1:cable:good": 0,
+        "mvtec_ad1:cable:bent_wire": 1,
+        "mvtec_ad1:cable:cable_swap": 2,
+        "mvtec_ad1:cable:combined": 3,
+        "mvtec_ad1:cable:cut_inner_insulation": 4,
+        "mvtec_ad1:cable:cut_outer_insulation": 5,
+        "mvtec_ad1:cable:missing_cable": 6,
+        "mvtec_ad1:cable:missing_wire": 7,
+        "mvtec_ad1:cable:poke_insulation": 8
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "bent_wire": 1,
+        "cable_swap": 2,
+        "combined": 3,
+        "cut_inner_insulation": 4,
+        "cut_outer_insulation": 5,
+        "missing_cable": 6,
+        "missing_wire": 7,
+        "poke_insulation": 8
+      }
+    },
+    "mvtec_ad1:capsule": {
+      "namespaced_labels": {
+        "mvtec_ad1:capsule:unknown": -1,
+        "mvtec_ad1:capsule:good": 0,
+        "mvtec_ad1:capsule:crack": 1,
+        "mvtec_ad1:capsule:faulty_imprint": 2,
+        "mvtec_ad1:capsule:poke": 3,
+        "mvtec_ad1:capsule:scratch": 4,
+        "mvtec_ad1:capsule:squeeze": 5
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "crack": 1,
+        "faulty_imprint": 2,
+        "poke": 3,
+        "scratch": 4,
+        "squeeze": 5
+      }
+    },
+    "mvtec_ad1:carpet": {
+      "namespaced_labels": {
+        "mvtec_ad1:carpet:unknown": -1,
+        "mvtec_ad1:carpet:good": 0,
+        "mvtec_ad1:carpet:color": 1,
+        "mvtec_ad1:carpet:cut": 2,
+        "mvtec_ad1:carpet:hole": 3,
+        "mvtec_ad1:carpet:metal_contamination": 4,
+        "mvtec_ad1:carpet:thread": 5
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "color": 1,
+        "cut": 2,
+        "hole": 3,
+        "metal_contamination": 4,
+        "thread": 5
+      }
+    },
+    "mvtec_ad1:grid": {
+      "namespaced_labels": {
+        "mvtec_ad1:grid:unknown": -1,
+        "mvtec_ad1:grid:good": 0,
+        "mvtec_ad1:grid:bent": 1,
+        "mvtec_ad1:grid:broken": 2,
+        "mvtec_ad1:grid:glue": 3,
+        "mvtec_ad1:grid:metal_contamination": 4,
+        "mvtec_ad1:grid:thread": 5
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "bent": 1,
+        "broken": 2,
+        "glue": 3,
+        "metal_contamination": 4,
+        "thread": 5
+      }
+    },
+    "mvtec_ad1:hazelnut": {
+      "namespaced_labels": {
+        "mvtec_ad1:hazelnut:unknown": -1,
+        "mvtec_ad1:hazelnut:good": 0,
+        "mvtec_ad1:hazelnut:crack": 1,
+        "mvtec_ad1:hazelnut:cut": 2,
+        "mvtec_ad1:hazelnut:hole": 3,
+        "mvtec_ad1:hazelnut:print": 4
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "crack": 1,
+        "cut": 2,
+        "hole": 3,
+        "print": 4
+      }
+    },
+    "mvtec_ad1:leather": {
+      "namespaced_labels": {
+        "mvtec_ad1:leather:unknown": -1,
+        "mvtec_ad1:leather:good": 0,
+        "mvtec_ad1:leather:color": 1,
+        "mvtec_ad1:leather:cut": 2,
+        "mvtec_ad1:leather:fold": 3,
+        "mvtec_ad1:leather:glue": 4,
+        "mvtec_ad1:leather:poke": 5
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "color": 1,
+        "cut": 2,
+        "fold": 3,
+        "glue": 4,
+        "poke": 5
+      }
+    },
+    "mvtec_ad1:metal_nut": {
+      "namespaced_labels": {
+        "mvtec_ad1:metal_nut:unknown": -1,
+        "mvtec_ad1:metal_nut:good": 0,
+        "mvtec_ad1:metal_nut:bent": 1,
+        "mvtec_ad1:metal_nut:color": 2,
+        "mvtec_ad1:metal_nut:flip": 3,
+        "mvtec_ad1:metal_nut:scratch": 4
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "bent": 1,
+        "color": 2,
+        "flip": 3,
+        "scratch": 4
+      }
+    },
+    "mvtec_ad1:pill": {
+      "namespaced_labels": {
+        "mvtec_ad1:pill:unknown": -1,
+        "mvtec_ad1:pill:good": 0,
+        "mvtec_ad1:pill:color": 1,
+        "mvtec_ad1:pill:combined": 2,
+        "mvtec_ad1:pill:contamination": 3,
+        "mvtec_ad1:pill:crack": 4,
+        "mvtec_ad1:pill:faulty_imprint": 5,
+        "mvtec_ad1:pill:pill_type": 6,
+        "mvtec_ad1:pill:scratch": 7
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "color": 1,
+        "combined": 2,
+        "contamination": 3,
+        "crack": 4,
+        "faulty_imprint": 5,
+        "pill_type": 6,
+        "scratch": 7
+      }
+    },
+    "mvtec_ad1:screw": {
+      "namespaced_labels": {
+        "mvtec_ad1:screw:unknown": -1,
+        "mvtec_ad1:screw:good": 0,
+        "mvtec_ad1:screw:manipulated_front": 1,
+        "mvtec_ad1:screw:scratch_head": 2,
+        "mvtec_ad1:screw:scratch_neck": 3,
+        "mvtec_ad1:screw:thread_side": 4,
+        "mvtec_ad1:screw:thread_top": 5
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "manipulated_front": 1,
+        "scratch_head": 2,
+        "scratch_neck": 3,
+        "thread_side": 4,
+        "thread_top": 5
+      }
+    },
+    "mvtec_ad1:tile": {
+      "namespaced_labels": {
+        "mvtec_ad1:tile:unknown": -1,
+        "mvtec_ad1:tile:good": 0,
+        "mvtec_ad1:tile:crack": 1,
+        "mvtec_ad1:tile:glue_strip": 2,
+        "mvtec_ad1:tile:gray_stroke": 3,
+        "mvtec_ad1:tile:oil": 4,
+        "mvtec_ad1:tile:rough": 5
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "crack": 1,
+        "glue_strip": 2,
+        "gray_stroke": 3,
+        "oil": 4,
+        "rough": 5
+      }
+    },
+    "mvtec_ad1:toothbrush": {
+      "namespaced_labels": {
+        "mvtec_ad1:toothbrush:unknown": -1,
+        "mvtec_ad1:toothbrush:good": 0,
+        "mvtec_ad1:toothbrush:defective": 1
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "defective": 1
+      }
+    },
+    "mvtec_ad1:transistor": {
+      "namespaced_labels": {
+        "mvtec_ad1:transistor:unknown": -1,
+        "mvtec_ad1:transistor:good": 0,
+        "mvtec_ad1:transistor:bent_lead": 1,
+        "mvtec_ad1:transistor:cut_lead": 2,
+        "mvtec_ad1:transistor:damaged_case": 3,
+        "mvtec_ad1:transistor:misplaced": 4
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "bent_lead": 1,
+        "cut_lead": 2,
+        "damaged_case": 3,
+        "misplaced": 4
+      }
+    },
+    "mvtec_ad1:wood": {
+      "namespaced_labels": {
+        "mvtec_ad1:wood:unknown": -1,
+        "mvtec_ad1:wood:good": 0,
+        "mvtec_ad1:wood:color": 1,
+        "mvtec_ad1:wood:combined": 2,
+        "mvtec_ad1:wood:hole": 3,
+        "mvtec_ad1:wood:liquid": 4,
+        "mvtec_ad1:wood:scratch": 5
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "color": 1,
+        "combined": 2,
+        "hole": 3,
+        "liquid": 4,
+        "scratch": 5
+      }
+    },
+    "mvtec_ad1:zipper": {
+      "namespaced_labels": {
+        "mvtec_ad1:zipper:unknown": -1,
+        "mvtec_ad1:zipper:good": 0,
+        "mvtec_ad1:zipper:broken_teeth": 1,
+        "mvtec_ad1:zipper:combined": 2,
+        "mvtec_ad1:zipper:fabric_border": 3,
+        "mvtec_ad1:zipper:fabric_interior": 4,
+        "mvtec_ad1:zipper:rough": 5,
+        "mvtec_ad1:zipper:split_teeth": 6,
+        "mvtec_ad1:zipper:squeezed_teeth": 7
+      },
+      "raw_labels": {
+        "good": 0,
+        "unknown": -1,
+        "broken_teeth": 1,
+        "combined": 2,
+        "fabric_border": 3,
+        "fabric_interior": 4,
+        "rough": 5,
+        "split_teeth": 6,
+        "squeezed_teeth": 7
+      }
+    }
+  }
+}

@@ -254,7 +254,17 @@ def main():
     parser.add_argument("--feature-levels", type=str, default="P1,P2,P3,P4", help="Comma-separated pyramid levels (e.g. P1,P2)")
     parser.add_argument("--head-variant", type=str, default="mlp", choices=["linear", "mlp"], help="Head variant")
     parser.add_argument("--grid-search", action="store_true", default=True, help="Run the full 12+ variant empirical comparison grid")
+    parser.add_argument("--protocol", type=str, default="P0_LEGACY", choices=["P0_LEGACY", "P3_SUBCLASSIFICATION"])
+    parser.add_argument("--manifest", type=str, default=None, help="Path to P3 deterministic manifest JSON")
     args = parser.parse_args()
+
+    if args.protocol != "P0_LEGACY":
+        if not args.manifest:
+            raise ValueError(f"Protocol {args.protocol} requires --manifest <path>.")
+        from model.data.leakage import LeakageAuditor
+        from model.data.split_manager import SplitManager
+        _m = SplitManager.load_manifest(Path(args.manifest))
+        LeakageAuditor.assert_clean(_m, expected_protocol=args.protocol)
 
     dotenv.load_dotenv()
     config_path = ROOT_DIR / args.config

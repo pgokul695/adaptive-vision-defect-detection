@@ -150,6 +150,8 @@ def main():
     parser.add_argument("--checkpoint", type=str, default=None, help="Path to model checkpoint")
     parser.add_argument("--previews-dir", type=str, default="model/evaluate_previews", help="Directory for preview PNGs")
     parser.add_argument("--num-previews", type=int, default=6, help="Number of qualitative preview images to export")
+    parser.add_argument("--protocol", type=str, default="P0_LEGACY", choices=["P0_LEGACY", "P1_ONE_CLASS", "P2_FEW_SHOT", "P4_CROSS_CATEGORY"])
+    parser.add_argument("--manifest", type=str, default=None, help="Path to deterministic manifest JSON")
     args = parser.parse_args()
 
     dotenv.load_dotenv()
@@ -191,8 +193,31 @@ def main():
     print(f"Previews Directory : {previews_dir}")
     print("-" * 78)
 
+    if args.protocol != "P0_LEGACY":
+        if not args.manifest:
+            raise ValueError(f"Protocol {args.protocol} requires --manifest <path>.")
+        from model.data.datasets import resolve_dataset_roots
+        from model.data.leakage import LeakageAuditor
+        from model.data.samplers import ManifestDataset
+        from model.data.split_manager import SplitManager
+
+        manifest_data = SplitManager.load_manifest(Path(args.manifest))
+        LeakageAuditor.assert_clean(manifest_data, expected_protocol=args.protocol)
+        ad1_root, _ = resolve_dataset_roots(config)
+        eval_split = "eval_query" if args.protocol == "P4_CROSS_CATEGORY" else "test_final"
+        cats_filter = None if category == "all" else [category]
+        eval_ds = ManifestDataset(manifest_data, ad1_root, split=eval_split, categories=cats_filter)
+
+        model = Stage2Model.from_config(config).to(device)
+        ckpt_data = torch.load(str(ckpt_path), map_location=device, weights_only=False)
+        model.load_state_dict(ckpt_data.get("model_state_dict", ckpt_data))
+        model.eval()
+        scores, labels, pred_maps, gt_masks = evaluate_dataset(model, list(eval_ds), device)
+        print(f"[{args.protocol}] {eval_split} ({len(eval_ds)} samples) | Img-AUROC={image_level_auroc(scores, labels):.4f} | Pix-AUROC={pixel_level_auroc(pred_maps, gt_masks):.4f} | AUPRO={pixel_level_aupro(pred_maps, gt_masks):.4f}")
+        return
+
     # -------------------------------------------------------------------------
-    # 1. Dataset Resolution & Negative Pool Analysis
+    # 1. Dataset Resolution & Negative Pool Analysis (P0_LEGACY)
     # -------------------------------------------------------------------------
     # Untouched benchmark split (13 real anomalies)
     bm_subset = get_real_anomaly_split(category, subset="benchmark", config=config)

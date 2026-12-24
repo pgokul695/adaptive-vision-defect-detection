@@ -561,7 +561,8 @@ def get_pretraining_pools(
     seed = int(_get_config_val(config, "training.seed", 42))
     val_holdout_ratio = float(_get_config_val(config, "training.val_holdout_ratio", 0.1))
 
-    full_train_ds = load_category_dataset(category, split="train", config=config)
+    full_train_ds = load_category_dataset(category, split="train", config=config, light_aug=True)
+    full_val_ds = load_category_dataset(category, split="train", config=config, light_aug=False)
     num_good = len(full_train_ds)
 
     indices = list(range(num_good))
@@ -573,7 +574,7 @@ def get_pretraining_pools(
     train_indices = sorted(indices[num_val:])
 
     train_pool = AnomalySubsetDataset(full_train_ds, train_indices, subset_name="train_pool")
-    val_pool = AnomalySubsetDataset(full_train_ds, val_indices, subset_name="val_pool")
+    val_pool = AnomalySubsetDataset(full_val_ds, val_indices, subset_name="val_pool")
 
     return train_pool, val_pool
 

@@ -1,0 +1,120 @@
+{
+  "version": "1.0",
+  "categories": {
+    "mvtec_ad1:bottle": {
+      "category_id": 0,
+      "dataset_id": "mvtec_ad1",
+      "category": "bottle"
+    },
+    "mvtec_ad1:cable": {
+      "category_id": 1,
+      "dataset_id": "mvtec_ad1",
+      "category": "cable"
+    },
+    "mvtec_ad1:capsule": {
+      "category_id": 2,
+      "dataset_id": "mvtec_ad1",
+      "category": "capsule"
+    },
+    "mvtec_ad1:carpet": {
+      "category_id": 3,
+      "dataset_id": "mvtec_ad1",
+      "category": "carpet"
+    },
+    "mvtec_ad1:grid": {
+      "category_id": 4,
+      "dataset_id": "mvtec_ad1",
+      "category": "grid"
+    },
+    "mvtec_ad1:hazelnut": {
+      "category_id": 5,
+      "dataset_id": "mvtec_ad1",
+      "category": "hazelnut"
+    },
+    "mvtec_ad1:leather": {
+      "category_id": 6,
+      "dataset_id": "mvtec_ad1",
+      "category": "leather"
+    },
+    "mvtec_ad1:metal_nut": {
+      "category_id": 7,
+      "dataset_id": "mvtec_ad1",
+      "category": "metal_nut"
+    },
+    "mvtec_ad1:pill": {
+      "category_id": 8,
+      "dataset_id": "mvtec_ad1",
+      "category": "pill"
+    },
+    "mvtec_ad1:screw": {
+      "category_id": 9,
+      "dataset_id": "mvtec_ad1",
+      "category": "screw"
+    },
+    "mvtec_ad1:tile": {
+      "category_id": 10,
+      "dataset_id": "mvtec_ad1",
+      "category": "tile"
+    },
+    "mvtec_ad1:toothbrush": {
+      "category_id": 11,
+      "dataset_id": "mvtec_ad1",
+      "category": "toothbrush"
+    },
+    "mvtec_ad1:transistor": {
+      "category_id": 12,
+      "dataset_id": "mvtec_ad1",
+      "category": "transistor"
+    },
+    "mvtec_ad1:wood": {
+      "category_id": 13,
+      "dataset_id": "mvtec_ad1",
+      "category": "wood"
+    },
+    "mvtec_ad1:zipper": {
+      "category_id": 14,
+      "dataset_id": "mvtec_ad1",
+      "category": "zipper"
+    },
+    "mvtec_ad2:can": {
+      "category_id": 100,
+      "dataset_id": "mvtec_ad2",
+      "category": "can"
+    },
+    "mvtec_ad2:fabric": {
+      "category_id": 101,
+      "dataset_id": "mvtec_ad2",
+      "category": "fabric"
+    },
+    "mvtec_ad2:fruit_jelly": {
+      "category_id": 102,
+      "dataset_id": "mvtec_ad2",
+      "category": "fruit_jelly"
+    },
+    "mvtec_ad2:rice": {
+      "category_id": 103,
+      "dataset_id": "mvtec_ad2",
+      "category": "rice"
+    },
+    "mvtec_ad2:sheet_metal": {
+      "category_id": 104,
+      "dataset_id": "mvtec_ad2",
+      "category": "sheet_metal"
+    },
+    "mvtec_ad2:vial": {
+      "category_id": 105,
+      "dataset_id": "mvtec_ad2",
+      "category": "vial"
+    },
+    "mvtec_ad2:wallplugs": {
+      "category_id": 106,
+      "dataset_id": "mvtec_ad2",
+      "category": "wallplugs"
+    },
+    "mvtec_ad2:walnuts": {
+      "category_id": 107,
+      "dataset_id": "mvtec_ad2",
+      "category": "walnuts"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "val_deterministic_image": true,
+  "val_deterministic_mask": true,
+  "mask_unique_values": [
+    0.0,
+    1.0
+  ],
+  "sample_metadata": {
+    "orig_width": 900,
+    "orig_height": 900,
+    "target_width": 224,
+    "target_height": 224,
+    "scale_x": 0.24888888888888888,
+    "scale_y": 0.24888888888888888,
+    "profile": "val",
+    "hflip": false,
+    "vflip": false,
+    "rotation_deg": 0.0
+  }
+}

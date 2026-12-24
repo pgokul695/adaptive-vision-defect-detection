@@ -1,0 +1,70 @@
+{
+  "P1_ONE_CLASS": {
+    "protocol": "P1_ONE_CLASS",
+    "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+    "passed": true,
+    "checks": {
+      "no_sample_id_overlap": true,
+      "no_source_image_overlap": true,
+      "no_group_overlap": true,
+      "no_content_hash_overlap": true,
+      "p1_strict_one_class_isolation": true,
+      "no_test_good_in_train_or_calib": true,
+      "p4_category_disjoint": true,
+      "no_test_in_reasoning": true
+    },
+    "violations": [],
+    "warnings": []
+  },
+  "P2_FEW_SHOT": {
+    "protocol": "P2_FEW_SHOT",
+    "manifest_hash": "8b5dbfcb0a6f17f75c47630fa37dae295ccb4467e97824837d39073675770081",
+    "passed": true,
+    "checks": {
+      "no_sample_id_overlap": true,
+      "no_source_image_overlap": true,
+      "no_group_overlap": true,
+      "no_content_hash_overlap": true,
+      "p1_strict_one_class_isolation": true,
+      "no_test_good_in_train_or_calib": true,
+      "p4_category_disjoint": true,
+      "no_test_in_reasoning": true
+    },
+    "violations": [],
+    "warnings": []
+  },
+  "P3_SUBCLASSIFICATION": {
+    "protocol": "P3_SUBCLASSIFICATION",
+    "manifest_hash": "718e5f39632fbcef641fa6a5f3efedde6375084b43551f4ac65c56ef047d0254",
+    "passed": true,
+    "checks": {
+      "no_sample_id_overlap": true,
+      "no_source_image_overlap": true,
+      "no_group_overlap": true,
+      "no_content_hash_overlap": true,
+      "p1_strict_one_class_isolation": true,
+      "no_test_good_in_train_or_calib": true,
+      "p4_category_disjoint": true,
+      "no_test_in_reasoning": true
+    },
+    "violations": [],
+    "warnings": []
+  },
+  "P4_CROSS_CATEGORY": {
+    "protocol": "P4_CROSS_CATEGORY",
+    "manifest_hash": "1716045c2715648423c577ea71dcb9c29afb4c904930111b8c0808b45676afef",
+    "passed": true,
+    "checks": {
+      "no_sample_id_overlap": true,
+      "no_source_image_overlap": true,
+      "no_group_overlap": true,
+      "no_content_hash_overlap": true,
+      "p1_strict_one_class_isolation": true,
+      "no_test_good_in_train_or_calib": true,
+      "p4_category_disjoint": true,
+      "no_test_in_reasoning": true
+    },
+    "violations": [],
+    "warnings": []
+  }
+}

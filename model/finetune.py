@@ -166,6 +166,8 @@ def main():
     parser.add_argument("--lr", type=float, default=None, help="Learning rate")
     parser.add_argument("--patience", type=int, default=None, help="Early stopping patience")
     parser.add_argument("--batch-size", type=int, default=4, help="Batch size for fine-tuning")
+    parser.add_argument("--protocol", type=str, default="P0_LEGACY", choices=["P0_LEGACY", "P2_FEW_SHOT"], help="Experimental protocol")
+    parser.add_argument("--manifest", type=str, default=None, help="Path to deterministic manifest JSON")
     args = parser.parse_args()
 
     dotenv.load_dotenv()
@@ -200,10 +202,25 @@ def main():
         raise FileNotFoundError(f"Initial checkpoint not found: {init_ckpt_path}")
 
     # Checkpoint and log destinations
-    save_ckpt_path = ROOT_DIR / ft_cfg.get("checkpoint_path", "model/checkpoints/stage2_finetuned.pt")
-    save_ckpt_path.parent.mkdir(parents=True, exist_ok=True)
+    if args.protocol != "P0_LEGACY":
+        if not args.manifest:
+            raise ValueError(f"Protocol {args.protocol} requires --manifest <path>.")
+        from model.data.datasets import resolve_dataset_roots
+        from model.data.leakage import LeakageAuditor
+        from model.data.samplers import ManifestDataset
+        from model.data.split_manager import SplitManager
 
-    log_dir = ROOT_DIR / config.get("training", {}).get("log_dir", "model/logs")
+        manifest_data = SplitManager.load_manifest(Path(args.manifest))
+        LeakageAuditor.assert_clean(manifest_data, expected_protocol=args.protocol)
+        run_root = ROOT_DIR / "runs" / args.protocol / f"{category}_{manifest_data['manifest_hash'][:8]}"
+        save_ckpt_path = run_root / "checkpoints" / "stage2_finetuned.pt"
+        log_dir = run_root / "logs"
+    else:
+        manifest_data = None
+        save_ckpt_path = ROOT_DIR / ft_cfg.get("checkpoint_path", "model/checkpoints/stage2_finetuned.pt")
+        log_dir = ROOT_DIR / config.get("training", {}).get("log_dir", "model/logs")
+
+    save_ckpt_path.parent.mkdir(parents=True, exist_ok=True)
     log_dir.mkdir(parents=True, exist_ok=True)
     csv_path = log_dir / "stage2_finetune_log.csv"
 
@@ -232,41 +249,51 @@ def main():
     # -------------------------------------------------------------------------
     # 1. Dataset Construction
     # -------------------------------------------------------------------------
-    # Load 25 real anomalies reserved for fine-tuning
-    finetune_subset = get_real_anomaly_split(category, subset="finetune", config=config)
-    num_ft_total = len(finetune_subset)
-    if num_ft_total < val_holdout + 1:
-        raise ValueError(f"Finetune split only has {num_ft_total} samples; cannot hold out {val_holdout}.")
+    if manifest_data is not None:
+        ad1_root, _ = resolve_dataset_roots(config)
+        cats_filter = None if category == "all" else [category]
+        train_anom_ds = ManifestDataset(manifest_data, ad1_root, split="adapt_anomaly", categories=cats_filter, seed=seed)
+        train_norm_ds = ManifestDataset(manifest_data, ad1_root, split="train_nominal", categories=cats_filter, seed=seed)
+        val_anom_ds = ManifestDataset(manifest_data, ad1_root, split="val_anomaly", categories=cats_filter, seed=seed)
+        train_dataset = ConcatDataset([train_anom_ds, train_norm_ds])
+        val_dataset = val_anom_ds
+        print(f"Clean {args.protocol} Data Partitioning (no test/good access):")
+        print(f"  • Adapt Anomalies : {len(train_anom_ds)}")
+        print(f"  • Train Normals   : {len(train_norm_ds)}")
+        print(f"  • Val Anomalies   : {len(val_anom_ds)}")
+    else:
+        # Legacy P0_LEGACY path (preserved for historical reproducibility only)
+        finetune_subset = get_real_anomaly_split(category, subset="finetune", config=config)
+        num_ft_total = len(finetune_subset)
+        if num_ft_total < val_holdout + 1:
+            raise ValueError(f"Finetune split only has {num_ft_total} samples; cannot hold out {val_holdout}.")
 
-    # Seeded partition into 20 training anomalies and 5 held-out validation anomalies
-    ft_indices = list(range(num_ft_total))
-    rng = random.Random(seed)
-    rng.shuffle(ft_indices)
+        ft_indices = list(range(num_ft_total))
+        rng = random.Random(seed)
+        rng.shuffle(ft_indices)
 
-    val_anom_indices = sorted(ft_indices[:val_holdout])
-    train_anom_indices = sorted(ft_indices[val_holdout:])
+        val_anom_indices = sorted(ft_indices[:val_holdout])
+        train_anom_indices = sorted(ft_indices[val_holdout:])
 
-    train_anom_subset = AnomalySubsetDataset(finetune_subset, train_anom_indices, subset_name="ft_train_anom")
-    val_anom_subset = AnomalySubsetDataset(finetune_subset, val_anom_indices, subset_name="ft_val_anom")
+        train_anom_subset = AnomalySubsetDataset(finetune_subset, train_anom_indices, subset_name="ft_train_anom")
+        val_anom_subset = AnomalySubsetDataset(finetune_subset, val_anom_indices, subset_name="ft_val_anom")
 
-    # Load 20 real "good" test images as negatives
-    test_ds = load_category_dataset(category, split="test", config=config)
-    good_indices = [i for i, s in enumerate(test_ds.samples) if s["label"] == 0]
-    good_test_subset = AnomalySubsetDataset(test_ds, good_indices, subset_name="test_good_negatives")
+        test_ds = load_category_dataset(category, split="test", config=config)
+        good_indices = [i for i, s in enumerate(test_ds.samples) if s["label"] == 0]
+        good_test_subset = AnomalySubsetDataset(test_ds, good_indices, subset_name="test_good_negatives")
 
-    print(f"Data Partitioning:")
-    print(f"  • Real Anomalies (total) : {num_ft_total}")
-    print(f"  • Training Anomalies     : {len(train_anom_subset)} images (augmented)")
-    print(f"  • Nominal Negatives      : {len(good_test_subset)} images (real test/good, augmented)")
-    print(f"  • Fine-Tuning Train Set  : {len(train_anom_subset) + len(good_test_subset)} images total")
-    print(f"  • Internal Validation Set: {len(val_anom_subset)} images (real anomalies, unaugmented)")
+        print(f"Data Partitioning (P0_LEGACY):")
+        print(f"  • Real Anomalies (total) : {num_ft_total}")
+        print(f"  • Training Anomalies     : {len(train_anom_subset)} images (augmented)")
+        print(f"  • Nominal Negatives      : {len(good_test_subset)} images (real test/good, augmented)")
+        print(f"  • Fine-Tuning Train Set  : {len(train_anom_subset) + len(good_test_subset)} images total")
+        print(f"  • Internal Validation Set: {len(val_anom_subset)} images (real anomalies, unaugmented)")
 
-    # Build datasets with appropriate augmentation
-    train_dataset = ConcatDataset([
-        RealSampleDataset(train_anom_subset, augment=True),
-        RealSampleDataset(good_test_subset, augment=True),
-    ])
-    val_dataset = RealSampleDataset(val_anom_subset, augment=False)
+        train_dataset = ConcatDataset([
+            RealSampleDataset(train_anom_subset, augment=True),
+            RealSampleDataset(good_test_subset, augment=True),
+        ])
+        val_dataset = RealSampleDataset(val_anom_subset, augment=False)
 
     num_workers = 2 if os.name != "nt" else 0
     train_loader = DataLoader(

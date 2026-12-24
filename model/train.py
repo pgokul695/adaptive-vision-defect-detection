@@ -225,6 +225,8 @@ def main():
     parser.add_argument("--batch-size", type=int, default=None, help="Training batch size")
     parser.add_argument("--freeze-epochs", type=int, default=None, help="Number of epochs backbones stay frozen")
     parser.add_argument("--category", type=str, default=None, help="Product category")
+    parser.add_argument("--protocol", type=str, default="P0_LEGACY", choices=["P0_LEGACY", "P1_ONE_CLASS", "P4_CROSS_CATEGORY"], help="Experimental protocol")
+    parser.add_argument("--manifest", type=str, default=None, help="Path to deterministic dataset manifest JSON")
     parser.add_argument("--smoke-test", action="store_true", help="Run a quick 2-epoch smoke test verification")
     args = parser.parse_args()
 
@@ -245,8 +247,24 @@ def main():
     weight_decay = float(train_cfg.get("weight_decay", 1e-4))
     diag_every = 1 if args.smoke_test else train_cfg.get("diagnostic_eval_every", 5)
 
-    ckpt_dir = ROOT_DIR / train_cfg.get("checkpoint_dir", "model/checkpoints")
-    log_dir = ROOT_DIR / train_cfg.get("log_dir", "model/logs")
+    if args.protocol != "P0_LEGACY":
+        if not args.manifest:
+            raise ValueError(f"Protocol {args.protocol} requires --manifest <path>.")
+        from model.data.leakage import LeakageAuditor
+        from model.data.samplers import ManifestDataset
+        from model.data.split_manager import SplitManager
+
+        manifest_data = SplitManager.load_manifest(Path(args.manifest))
+        LeakageAuditor.assert_clean(manifest_data, expected_protocol=args.protocol)
+        manifest_hash = manifest_data.get("manifest_hash", "unknown")
+        run_root = ROOT_DIR / "runs" / args.protocol / f"{category}_{manifest_hash[:8]}"
+        ckpt_dir = run_root / "checkpoints"
+        log_dir = run_root / "logs"
+    else:
+        manifest_data = None
+        manifest_hash = "legacy_p0"
+        ckpt_dir = ROOT_DIR / train_cfg.get("checkpoint_dir", "model/checkpoints")
+        log_dir = ROOT_DIR / train_cfg.get("log_dir", "model/logs")
     ckpt_dir.mkdir(parents=True, exist_ok=True)
     log_dir.mkdir(parents=True, exist_ok=True)
 
@@ -278,8 +296,17 @@ def main():
     # -------------------------------------------------------------------------
     # 1. Split Nominal Training Set into Train Pool and Held-out Val Pool
     # -------------------------------------------------------------------------
-    train_pool, val_pool = get_pretraining_pools(category, config=config)
-    num_good = len(train_pool) + len(val_pool)
+    if manifest_data is not None:
+        ad1_root, _ = resolve_dataset_roots(config)
+        train_split_name = "seen_train" if args.protocol == "P4_CROSS_CATEGORY" else "train_nominal"
+        val_split_name = "seen_val" if args.protocol == "P4_CROSS_CATEGORY" else "val_nominal"
+        cats_filter = None if category == "all" else [category]
+        train_pool = ManifestDataset(manifest_data, ad1_root, split=train_split_name, categories=cats_filter, seed=seed)
+        val_pool = ManifestDataset(manifest_data, ad1_root, split=val_split_name, categories=cats_filter, seed=seed)
+        num_good = len(train_pool) + len(val_pool)
+    else:
+        train_pool, val_pool = get_pretraining_pools(category, config=config)
+        num_good = len(train_pool) + len(val_pool)
 
     print(f"Data Splitting (seed={seed}, holdout={val_holdout_ratio*100:.0f}%):")
     print(f"  • Total nominal samples : {num_good}")
@@ -425,7 +452,7 @@ def main():
         diag_pixel_auroc = ""
         diag_aupro = ""
 
-        if epoch % diag_every == 0 or epoch == total_epochs:
+        if args.protocol == "P0_LEGACY" and (epoch % diag_every == 0 or epoch == total_epochs):
             img_auc, pix_auc, aupro_val = evaluate_diagnostic_split(
                 model=model,
                 category=category,

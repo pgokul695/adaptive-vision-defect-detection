@@ -5,9 +5,11 @@ pool (genuinely normal images held out from gradient updates) and the untouched
 benchmark anomaly split, then persists the calibrated threshold into model/config.yaml.
 """
 
+import argparse
+import json
 from pathlib import Path
 import sys
-from typing import Dict, Tuple
+from typing import Dict, Optional, Tuple
 
 import numpy as np
 from sklearn.metrics import roc_auc_score, roc_curve
@@ -18,8 +20,90 @@ import yaml
 ROOT_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT_DIR))
 
-from model.data.datasets import get_pretraining_val_pool, get_real_anomaly_split
+from model.data.datasets import get_pretraining_val_pool, get_real_anomaly_split, resolve_dataset_roots
 from model.pipeline import Stage2Model
+
+
+def calibrate_threshold_clean(
+    category: str,
+    protocol: str,
+    manifest_path: Path,
+    checkpoint_path: Path,
+    config_path: Path = ROOT_DIR / "model/config.yaml",
+    target_fpr: float = 0.05,
+    out_path: Optional[Path] = None,
+) -> Dict[str, float]:
+    """Protocol-safe threshold calibration that NEVER touches test_final/benchmark samples."""
+    from model.data.leakage import LeakageAuditor
+    from model.data.samplers import ManifestDataset
+    from model.data.split_manager import SplitManager
+
+    if protocol not in ("P1_ONE_CLASS", "P2_FEW_SHOT"):
+        raise ValueError(f"Clean calibration supports P1_ONE_CLASS or P2_FEW_SHOT, got {protocol}")
+
+    manifest_data = SplitManager.load_manifest(manifest_path)
+    LeakageAuditor.assert_clean(manifest_data, expected_protocol=protocol)
+
+    with open(config_path, "r", encoding="utf-8") as f:
+        config = yaml.safe_load(f)
+
+    ad1_root, _ = resolve_dataset_roots(config)
+    cats_filter = None if category == "all" else [category]
+    calib_norm = ManifestDataset(manifest_data, ad1_root, split="calib_nominal", categories=cats_filter)
+
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    model = Stage2Model.from_config(config).to(device)
+    ckpt = torch.load(checkpoint_path, map_location=device, weights_only=False)
+    model.load_state_dict(ckpt.get("model_state_dict", ckpt))
+    model.eval()
+
+    norm_scores = []
+    with torch.no_grad():
+        for s in calib_norm:
+            out = model(s["image"].unsqueeze(0).to(device))
+            norm_scores.append(float(out["anomaly_score"].item()))
+
+    norm_arr = np.array(norm_scores, dtype=np.float64)
+    if protocol == "P1_ONE_CLASS":
+        # Normal-only quantile calibration for predeclared target FPR
+        chosen_thresh = float(np.quantile(norm_arr, 1.0 - target_fpr))
+        result = {
+            "protocol": protocol,
+            "manifest_hash": manifest_data["manifest_hash"],
+            "calibration_method": f"normal_quantile_fpr_{target_fpr}",
+            "target_fpr": target_fpr,
+            "num_calib_nominal": len(norm_arr),
+            "mean_normal": float(norm_arr.mean()),
+            "max_normal": float(norm_arr.max()),
+            "chosen_threshold": round(chosen_thresh, 6),
+        }
+    else:
+        calib_anom = ManifestDataset(manifest_data, ad1_root, split="calib_anomaly", categories=cats_filter)
+        anom_scores = []
+        with torch.no_grad():
+            for s in calib_anom:
+                out = model(s["image"].unsqueeze(0).to(device))
+                anom_scores.append(float(out["anomaly_score"].item()))
+        scores_arr = np.array(norm_scores + anom_scores)
+        labels_arr = np.array([0] * len(norm_scores) + [1] * len(anom_scores))
+        fpr, tpr, thresholds = roc_curve(labels_arr, scores_arr)
+        j_scores = tpr - fpr
+        best_idx = int(np.argmax(j_scores))
+        chosen_thresh = float(thresholds[best_idx])
+        result = {
+            "protocol": protocol,
+            "manifest_hash": manifest_data["manifest_hash"],
+            "calibration_method": "youden_j_calib_split",
+            "auroc": float(roc_auc_score(labels_arr, scores_arr)),
+            "num_calib_nominal": len(norm_scores),
+            "num_calib_anomaly": len(anom_scores),
+            "chosen_threshold": round(chosen_thresh, 6),
+        }
+
+    if out_path is not None:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(result, indent=2), encoding="utf-8")
+    return result
 
 
 def calibrate_threshold(
@@ -124,4 +208,26 @@ def calibrate_threshold(
 
 
 if __name__ == "__main__":
-    calibrate_threshold()
+    parser = argparse.ArgumentParser(description="Calibrate anomaly decision threshold")
+    parser.add_argument("--protocol", default="P0_LEGACY", choices=["P0_LEGACY", "P1_ONE_CLASS", "P2_FEW_SHOT"])
+    parser.add_argument("--category", default="bottle")
+    parser.add_argument("--manifest", default=None)
+    parser.add_argument("--checkpoint", default="model/checkpoints/stage2_finetuned.pt")
+    parser.add_argument("--target-fpr", type=float, default=0.05)
+    parser.add_argument("--out", default=None)
+    args = parser.parse_args()
+
+    if args.protocol == "P0_LEGACY":
+        calibrate_threshold(category=args.category, checkpoint_path=Path(args.checkpoint))
+    else:
+        if not args.manifest:
+            raise ValueError(f"Protocol {args.protocol} requires --manifest.")
+        res = calibrate_threshold_clean(
+            category=args.category,
+            protocol=args.protocol,
+            manifest_path=Path(args.manifest),
+            checkpoint_path=Path(args.checkpoint),
+            target_fpr=args.target_fpr,
+            out_path=Path(args.out) if args.out else None,
+        )
+        print(json.dumps(res, indent=2))
