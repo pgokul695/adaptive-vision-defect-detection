@@ -1,0 +1,88 @@
+{
+  "phase": "3D",
+  "locked_at_utc": "2026-12-25T13:16:32.356777+00:00",
+  "git_revision": "59254a32b0d88fe9c4ab45863cf38d0e46d13e4a",
+  "git_dirty_files": [
+    "M model/stage2/trainer.py",
+    " M sdk/python/smoke_test.py",
+    "?? docs/phase3c1/",
+    "?? docs/phase3c2/",
+    "?? model/stage2/phase3c1_analyze.py",
+    "?? model/stage2/phase3c1_runner.py",
+    "?? model/stage2/phase3c2_analyze.py",
+    "?? model/stage2/phase3c2_runner.py",
+    "?? model/stage2/phase3d_gate_and_calibrate.py",
+    "?? tests/test_phase3c2_accumulation_and_runner.py"
+  ],
+  "source_hashes": {
+    "docs/phase3c2/phase3c2_matrix.yaml": "9829a29b951d7273ad4326e442d43f322c900b0b0affc03ee314e1de6fec6347",
+    "docs/phase3c2/phase3d_evaluation_plan.md": "5e9c7ec2e525f5fd9ee9bac93671a288c03624a169dd5f13158bad3fe82bf0e6",
+    "model/stage2/trainer.py": "1d92e19a33ed26be2a9311845eb1a58eca165153c24b1bfd49b1065771ef5413",
+    "model/stage2/calibration.py": "af420c8b7652bf69188b3d8200d90acf4d893cc76774ce9a11af7cf3b7ab748f",
+    "model/stage2/evaluator.py": "147181814cdcb8df8c2877d6946241eda0ab8d65037369f23a47add4a173fa60",
+    "model/metrics.py": "147730f5ee4172f9c3b6b026e4e1c79872ca2585ada2a9a38195610791499044",
+    "model/data/manifests/v1/p1_one_class_mvtec_ad1.json": "30bedbfbea6f65cee01f5ee09c8e65d591bbb2d88ec6b3fe7019d9543d7045cd"
+  },
+  "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+  "split_counts": {
+    "calib_nominal": 362,
+    "test_final": 1725,
+    "train_nominal": 2905,
+    "val_nominal": 362
+  },
+  "categories": [
+    "bottle",
+    "cable",
+    "capsule",
+    "carpet",
+    "grid",
+    "hazelnut",
+    "leather",
+    "metal_nut",
+    "pill",
+    "screw",
+    "tile",
+    "toothbrush",
+    "transistor",
+    "wood",
+    "zipper"
+  ],
+  "architectures": [
+    "A0_CNN_ONLY",
+    "A3_FIXED_FUSION",
+    "A4_ADAPTIVE_FUSION",
+    "A6_FILM"
+  ],
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "checkpoint_tag": "endpoint_5460",
+  "resolution": 224,
+  "precision": "fp32",
+  "conditioning": "ground_truth_category_id",
+  "primary_endpoint": "macro_pixel_ap (sklearn.metrics.average_precision_score, per-category macro average)",
+  "primary_comparisons": [
+    "A4_ADAPTIVE_FUSION - A3_FIXED_FUSION",
+    "A6_FILM - A4_ADAPTIVE_FUSION",
+    "A4_ADAPTIVE_FUSION - A0_CNN_ONLY",
+    "A3_FIXED_FUSION - A0_CNN_ONLY"
+  ],
+  "calibration_policy": "P1 calib_nominal (N=362) quantile 0.95 (target_fpr=0.05), global + per-category logged",
+  "checkpoint_hashes": {
+    "A0_CNN_ONLY_seed42": "04b55eab7ab3a62be30561a03be6c7b8026ccd6ef22f138fd64350833a63d091",
+    "A0_CNN_ONLY_seed123": "1aa5df70450a9157b19acd3a072e9b4acaa1432eeafbcccffe4e95422740f5d7",
+    "A0_CNN_ONLY_seed456": "64302686eca79300bb1398ae6ef2a3acf7c77a056d1c33a6be45fa10633b1a97",
+    "A3_FIXED_FUSION_seed42": "c8bb142a41dca527f018d96050b02f8ef9bdc75fa65845de71e090dbf7beeac4",
+    "A3_FIXED_FUSION_seed123": "b02e9c905134b764d50156016e43841ada335508fa50acf4ffb7ffb4de5bf953",
+    "A3_FIXED_FUSION_seed456": "e1e5c00579b331cc607653c53a23b9ef794e048f02805a9d31e8f43e652f859b",
+    "A4_ADAPTIVE_FUSION_seed42": "a62ecb6feb2de2386fdd56ed1426c86d17ae1ed102428c78cbae02b8f79db345",
+    "A4_ADAPTIVE_FUSION_seed123": "b021ab1d4d72d7c36df79f8734d9b8253ab1714cef9d8ea52eabd99bfac71bca",
+    "A4_ADAPTIVE_FUSION_seed456": "83cc9607412071d1218e3f7f71f7c9dc67088bad8013671766fa7bec7abee1c9",
+    "A6_FILM_seed42": "0ecbdaf12eb00dc50426c74a0d8dfe6233446fe7fb9177c1f56ddd540069e14e",
+    "A6_FILM_seed123": "b30b53a9e05aba765b25d59f6b9fcd856b9744cb362af10376481d566828a684",
+    "A6_FILM_seed456": "a72b03a82a0e66e3b5713a24758c8327f74c571d0a6a61669bc5886ff85db2a8"
+  },
+  "free_disk_gb": 32.19
+}

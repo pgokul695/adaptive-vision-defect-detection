@@ -1,0 +1,1967 @@
+{
+  "protocol": "P1_ONE_CLASS",
+  "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+  "target_fpr": 0.05,
+  "quantile_method": "numpy.quantile(linear)",
+  "comparison_operator": ">=",
+  "score_composition": "image_score=top_k_mean, pixel_calibration=quantile_0.95_of_per_image_p99",
+  "num_calib_total": 362,
+  "runs": {
+    "A0_CNN_ONLY_seed42": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 3e-06,
+      "global_pixel_threshold": 2e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1.2e-05,
+          "max_score": 0.000219,
+          "image_threshold": 1.3e-05,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 3.9e-05,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 5e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 5e-06,
+          "max_score": 6.8e-05,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 1.1e-05,
+          "image_threshold": 6e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "31bd77343f6211f6e6d5db1855741171f1ffbbe724c44562d9a9a9a046464c95"
+    },
+    "A0_CNN_ONLY_seed123": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 9e-06,
+      "global_pixel_threshold": 7e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 5e-06,
+          "max_score": 2e-05,
+          "image_threshold": 1e-05,
+          "pixel_threshold": 9e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 6e-06,
+          "max_score": 1.5e-05,
+          "image_threshold": 1e-05,
+          "pixel_threshold": 7e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 4e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 1.7e-05,
+          "image_threshold": 1.3e-05,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 6e-06,
+          "max_score": 5.5e-05,
+          "image_threshold": 2e-05,
+          "pixel_threshold": 1.4e-05,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 6e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 5e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 1e-05,
+          "image_threshold": 9e-06,
+          "pixel_threshold": 7e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 8e-06,
+          "max_score": 0.000158,
+          "image_threshold": 9e-06,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 8e-06,
+          "image_threshold": 6e-06,
+          "pixel_threshold": 5e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 5e-06,
+          "max_score": 1e-05,
+          "image_threshold": 9e-06,
+          "pixel_threshold": 7e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 8e-06,
+          "max_score": 4e-05,
+          "image_threshold": 2.7e-05,
+          "pixel_threshold": 1.5e-05,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 7e-06,
+          "max_score": 0.000112,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 9e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "562b6304a61ea411c7ba540174cdcce801c8eae50e9368e19b6440a36d977b1a"
+    },
+    "A0_CNN_ONLY_seed456": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 1.4e-05,
+      "global_pixel_threshold": 1.1e-05,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 9e-06,
+          "image_threshold": 9e-06,
+          "pixel_threshold": 7e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 7e-06,
+          "max_score": 2.2e-05,
+          "image_threshold": 1.2e-05,
+          "pixel_threshold": 9e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 8e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 1.4e-05,
+          "image_threshold": 7e-06,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1.3e-05,
+          "max_score": 0.0002,
+          "image_threshold": 1.2e-05,
+          "pixel_threshold": 1e-05,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 7e-06,
+          "max_score": 8.4e-05,
+          "image_threshold": 1e-05,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1.4e-05,
+          "max_score": 3.6e-05,
+          "image_threshold": 2e-05,
+          "pixel_threshold": 1.7e-05,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 9e-06,
+          "image_threshold": 8e-06,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 5e-06,
+          "max_score": 3.7e-05,
+          "image_threshold": 6e-06,
+          "pixel_threshold": 5e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 6e-06,
+          "max_score": 1.2e-05,
+          "image_threshold": 1.1e-05,
+          "pixel_threshold": 7e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 6e-06,
+          "max_score": 2.4e-05,
+          "image_threshold": 8e-06,
+          "pixel_threshold": 7e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 5e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3.8e-05,
+          "max_score": 0.000595,
+          "image_threshold": 3.4e-05,
+          "pixel_threshold": 2.2e-05,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2.9e-05,
+          "max_score": 0.000632,
+          "image_threshold": 8e-06,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 6e-06,
+          "max_score": 1.9e-05,
+          "image_threshold": 1.3e-05,
+          "pixel_threshold": 1e-05,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "b5e80aa2c4c1033d9248826ab929c429a58d7b15a57a5a1000be16cdabc794ae"
+    },
+    "A3_FIXED_FUSION_seed42": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 1e-06,
+      "global_pixel_threshold": 1e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 0.0,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 4e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 8e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 8e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "bde022273c460e6e1f5978a014741b4e548c21aead00ff7af80ad2a6f5f6eb40"
+    },
+    "A3_FIXED_FUSION_seed123": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 3e-06,
+      "global_pixel_threshold": 3e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 1.6e-05,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 5e-05,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 5e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 2.1e-05,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 1.7e-05,
+          "image_threshold": 1.6e-05,
+          "pixel_threshold": 1.1e-05,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "9bfa2d72df62c6bf25e3985c5cc3577a6902a605c8d7395400218b845b783fd3"
+    },
+    "A3_FIXED_FUSION_seed456": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 3e-05,
+      "global_pixel_threshold": 2.3e-05,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1.1e-05,
+          "max_score": 8.9e-05,
+          "image_threshold": 3.6e-05,
+          "pixel_threshold": 2.9e-05,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 5e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 6e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 6e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 9e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 7.3e-05,
+          "max_score": 0.000423,
+          "image_threshold": 0.000281,
+          "pixel_threshold": 0.000167,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 5e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3.4e-05,
+          "max_score": 0.000678,
+          "image_threshold": 1.1e-05,
+          "pixel_threshold": 8e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 5e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 8e-06,
+          "max_score": 5e-05,
+          "image_threshold": 1.9e-05,
+          "pixel_threshold": 1.4e-05,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 7e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "f437f8063e03f50005cef4be2c9984c8f5b91d02c334f6c773ded37792aafd03"
+    },
+    "A4_ADAPTIVE_FUSION_seed42": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 1e-06,
+      "global_pixel_threshold": 1e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 0.0,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 8e-06,
+          "image_threshold": 7e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 0.0,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 1.1e-05,
+          "image_threshold": 6e-06,
+          "pixel_threshold": 5e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "6ac7adfbde24b6a1337f2768927ef5463ec1dd9a9ed3b6bb63deddb584073ca8"
+    },
+    "A4_ADAPTIVE_FUSION_seed123": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 3e-06,
+      "global_pixel_threshold": 3e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 5e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 1.8e-05,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 1.1e-05,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 5e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 5e-06,
+          "max_score": 8.3e-05,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 1.8e-05,
+          "image_threshold": 1.5e-05,
+          "pixel_threshold": 1.2e-05,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "4fefc3f62ffd673f713297abd33e8325cd1035f85d2729fbe5b7b90e1783056f"
+    },
+    "A4_ADAPTIVE_FUSION_seed456": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 8e-06,
+      "global_pixel_threshold": 6e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 6e-06,
+          "max_score": 6.7e-05,
+          "image_threshold": 1.1e-05,
+          "pixel_threshold": 8e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 5e-06,
+          "max_score": 1.7e-05,
+          "image_threshold": 1.2e-05,
+          "pixel_threshold": 9e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 6e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 6e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-05,
+          "max_score": 0.00018,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 8e-06,
+          "max_score": 5.4e-05,
+          "image_threshold": 5.3e-05,
+          "pixel_threshold": 2.9e-05,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 9e-06,
+          "max_score": 6.8e-05,
+          "image_threshold": 2.3e-05,
+          "pixel_threshold": 1.3e-05,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "d6bf62e7a00612316e328021607c30b7f546aa831b73cfbda9a5a253a8081698"
+    },
+    "A6_FILM_seed42": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 1e-06,
+      "global_pixel_threshold": 1e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 0.0,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 0.0,
+          "image_threshold": 0.0,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 5e-06,
+          "image_threshold": 5e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 0.0,
+          "max_score": 1e-06,
+          "image_threshold": 1e-06,
+          "pixel_threshold": 0.0,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "7d9892e94473ac6dc9f79ff2f07ffebb008c6419cfa2e72d44bf6aa8dd4dd059"
+    },
+    "A6_FILM_seed123": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 3e-06,
+      "global_pixel_threshold": 2e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 4e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 5e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 5e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 1.1e-05,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 5e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 4e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 1e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 7e-06,
+          "max_score": 0.000138,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 4e-06,
+          "max_score": 2.3e-05,
+          "image_threshold": 1.8e-05,
+          "pixel_threshold": 1.4e-05,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "ae497cff5f1d2c4a4f9a4c164d5242e31c1913353a87aec26f4e674de6614495"
+    },
+    "A6_FILM_seed456": {
+      "protocol": "P1_ONE_CLASS",
+      "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+      "calibration_method": "normal_quantile_fpr_0.05",
+      "target_fpr": 0.05,
+      "num_calib_total": 362,
+      "global_image_threshold": 7e-06,
+      "global_pixel_threshold": 5e-06,
+      "global_empirical_calib_fpr": 0.0525,
+      "per_category": {
+        "bottle": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "cable": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-05,
+          "max_score": 6.6e-05,
+          "image_threshold": 3.4e-05,
+          "pixel_threshold": 1.3e-05,
+          "empirical_calib_fpr": 0.0909
+        },
+        "capsule": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 4e-06,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "carpet": {
+          "num_samples": 28,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 5e-06,
+          "max_score": 1.3e-05,
+          "image_threshold": 1.1e-05,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0714
+        },
+        "grid": {
+          "num_samples": 26,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 2.3e-05,
+          "image_threshold": 9e-06,
+          "pixel_threshold": 6e-06,
+          "empirical_calib_fpr": 0.0769
+        },
+        "hazelnut": {
+          "num_samples": 39,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 4e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0513
+        },
+        "leather": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 1e-06,
+          "max_score": 2e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        },
+        "metal_nut": {
+          "num_samples": 22,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 1.1e-05,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0909
+        },
+        "pill": {
+          "num_samples": 27,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 5e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0741
+        },
+        "screw": {
+          "num_samples": 32,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 1.3e-05,
+          "image_threshold": 4e-06,
+          "pixel_threshold": 3e-06,
+          "empirical_calib_fpr": 0.0625
+        },
+        "tile": {
+          "num_samples": 23,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2.4e-05,
+          "max_score": 0.000518,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.087
+        },
+        "toothbrush": {
+          "num_samples": 6,
+          "sufficient_for_target_fpr": false,
+          "min_samples_needed": 20,
+          "mean_score": 3e-06,
+          "max_score": 7e-06,
+          "image_threshold": 6e-06,
+          "pixel_threshold": 4e-06,
+          "empirical_calib_fpr": 0.1667
+        },
+        "transistor": {
+          "num_samples": 21,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 6e-06,
+          "max_score": 3.7e-05,
+          "image_threshold": 1.2e-05,
+          "pixel_threshold": 9e-06,
+          "empirical_calib_fpr": 0.0476
+        },
+        "wood": {
+          "num_samples": 25,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 5e-06,
+          "image_threshold": 2e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.08
+        },
+        "zipper": {
+          "num_samples": 24,
+          "sufficient_for_target_fpr": true,
+          "min_samples_needed": 20,
+          "mean_score": 2e-06,
+          "max_score": 3e-06,
+          "image_threshold": 3e-06,
+          "pixel_threshold": 2e-06,
+          "empirical_calib_fpr": 0.0833
+        }
+      },
+      "artifact_sha256": "5cbda2d659a01dc185d57fd22ada99e1202e8d1ae8ce24b2aeda11959a892b1a"
+    }
+  }
+}
