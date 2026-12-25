@@ -1,0 +1,51 @@
+{
+  "A0_CNN_ONLY": {
+    "b1_p50_ms": 23.28,
+    "b1_p95_ms": 24.54,
+    "b1_peak_vram_mb": 807.33,
+    "trainable_params": 3978177,
+    "total_params": 27486209
+  },
+  "A1_SWIN_ONLY": {
+    "b1_p50_ms": 26.65,
+    "b1_p95_ms": 27.42,
+    "b1_peak_vram_mb": 826.77,
+    "trainable_params": 3363777,
+    "total_params": 30881595
+  },
+  "A3_FIXED_FUSION": {
+    "b1_p50_ms": 39.34,
+    "b1_p95_ms": 40.01,
+    "b1_peak_vram_mb": 1026.24,
+    "trainable_params": 4348865,
+    "total_params": 55374715
+  },
+  "A4_ADAPTIVE_FUSION": {
+    "b1_p50_ms": 40.83,
+    "b1_p95_ms": 41.49,
+    "b1_peak_vram_mb": 1032.83,
+    "trainable_params": 4743617,
+    "total_params": 55769467
+  },
+  "A5_CATEGORY_GATE": {
+    "b1_p50_ms": 40.38,
+    "b1_p95_ms": 41.42,
+    "b1_peak_vram_mb": 1033.82,
+    "trainable_params": 4760673,
+    "total_params": 55786523
+  },
+  "A6_FILM": {
+    "b1_p50_ms": 40.27,
+    "b1_p95_ms": 40.89,
+    "b1_peak_vram_mb": 1038.54,
+    "trainable_params": 4811361,
+    "total_params": 55837211
+  },
+  "A7_CATEGORY_ADAPTER": {
+    "b1_p50_ms": 40.62,
+    "b1_p95_ms": 41.57,
+    "b1_peak_vram_mb": 1039.7,
+    "trainable_params": 4813537,
+    "total_params": 55839387
+  }
+}

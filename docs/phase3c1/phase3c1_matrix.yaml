@@ -1,0 +1,42 @@
+name: phase3c1_matrix
+manifest_path: model/data/manifests/v1/p1_one_class_mvtec_ad1.json
+dataset_root: mvtec_anomaly_detection
+output_root: runs/phase3c1/matrix
+categories:
+  - bottle
+  - cable
+  - transistor
+  - carpet
+  - tile
+architectures:
+  - A3_FIXED_FUSION
+  - A6_FILM
+  - A7_CATEGORY_ADAPTER
+seeds:
+  - 42
+  - 123
+  - 456
+train_config:
+  training_mode: F
+  emb_dim: 32
+  image_size: 224
+  batch_size: 4
+  grad_accum_steps: 2
+  epochs: 15
+  backbone_lr: 1.0e-5
+  head_lr: 1.0e-4
+  weight_decay: 1.0e-4
+  grad_clip_norm: 1.0
+  use_amp: false
+  sampling: category_balanced
+  synthetic_strategy: mixed
+  synthetic_prob: 0.5
+  loss_mode: focal_dice
+  patience: 999
+  snapshot_steps:
+    - 0
+    - 435
+    - 870
+    - 1305
+    - 1740
+

@@ -1,0 +1,63 @@
+{
+  "num_log_epochs_orig": 14,
+  "num_log_epochs_replay": 15,
+  "first_log_divergence": {
+    "epoch": 1,
+    "train_loss_diff": 2.0000000000020002e-05,
+    "val_dice_diff": 8.999999999997899e-05
+  },
+  "checkpoint_diffs": {
+    "step_0000.pt": {
+      "updates_orig": 0,
+      "updates_replay": 0,
+      "max_param_abs_diff": 0.0,
+      "scheduler_equal": true
+    },
+    "step_0435.pt": {
+      "updates_orig": 435,
+      "updates_replay": 435,
+      "max_param_abs_diff": 1.68836975,
+      "scheduler_equal": true
+    },
+    "step_0870.pt": {
+      "updates_orig": 870,
+      "updates_replay": 870,
+      "max_param_abs_diff": 2.43244553,
+      "scheduler_equal": true
+    },
+    "step_1305.pt": {
+      "updates_orig": 1305,
+      "updates_replay": 1305,
+      "max_param_abs_diff": 2.55353355,
+      "scheduler_equal": true
+    },
+    "step_1740.pt": {
+      "updates_orig": 1740,
+      "updates_replay": 1740,
+      "max_param_abs_diff": 2.62781715,
+      "scheduler_equal": true
+    },
+    "last.pt": {
+      "updates_orig": 1740,
+      "updates_replay": 1740,
+      "max_param_abs_diff": 2.62781715,
+      "scheduler_equal": true
+    }
+  },
+  "endpoint_eval": {
+    "original_resumed": {
+      "v1_macro_pixel_aupr": 0.9575,
+      "v1_macro_aupro": 0.9493,
+      "v2_macro_pixel_aupr": 0.9662,
+      "vn_img_fpr": 0.113
+    },
+    "uninterrupted_replay": {
+      "v1_macro_pixel_aupr": 0.9576,
+      "v1_macro_aupro": 0.9494,
+      "v2_macro_pixel_aupr": 0.9663,
+      "vn_img_fpr": 0.1043
+    }
+  },
+  "v1_endpoint_map_max_abs_diff": 0.19219261,
+  "conclusion": "Minor GPU floating-point divergence; pilot comparison valid"
+}

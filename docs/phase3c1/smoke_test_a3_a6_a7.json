@@ -1,0 +1,20 @@
+{
+  "A3_FIXED_FUSION": {
+    "trainable_params": 4348865,
+    "sec_per_b4_step": 0.2967,
+    "peak_vram_mb_b4": 1630.99,
+    "matched_shared_tensors": 92
+  },
+  "A6_FILM": {
+    "trainable_params": 4811361,
+    "sec_per_b4_step": 0.2537,
+    "peak_vram_mb_b4": 1664.31,
+    "matched_shared_tensors": 108
+  },
+  "A7_CATEGORY_ADAPTER": {
+    "trainable_params": 4813537,
+    "sec_per_b4_step": 0.2595,
+    "peak_vram_mb_b4": 1664.59,
+    "matched_shared_tensors": 108
+  }
+}

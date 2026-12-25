@@ -1,0 +1,39 @@
+{
+  "phase": "Phase 3C.1",
+  "exploratory_note": "V1 and V2 have already informed this follow-up; all findings are exploratory.",
+  "git_commit": "59254a32b0d88fe9c4ab45863cf38d0e46d13e4a",
+  "p1_manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+  "validation_suites": {
+    "V1": {
+      "num_samples": 115,
+      "num_anomalous": 64,
+      "image_tensor_sha256": "b15bdc42d13ad73b",
+      "mask_tensor_sha256": "9a88b71490b98c63"
+    },
+    "V2": {
+      "num_samples": 115,
+      "num_anomalous": 81,
+      "image_tensor_sha256": "0e63678aa7e8cafa",
+      "mask_tensor_sha256": "f1f427168d12183d"
+    },
+    "VN": {
+      "num_samples": 115,
+      "num_anomalous": 0,
+      "image_tensor_sha256": "eb7be4ebf97d0039",
+      "mask_tensor_sha256": "d87093d095491c80"
+    }
+  },
+  "matrix_yaml_sha256": "a245332a9d9642cb3600d9d2dd72a682c38a71c1c48d46f1caf4013bf45b3bbf",
+  "primary_metric": "fixed_step_1740_v1_macro_pixel_aupr",
+  "secondary_metrics": [
+    "v2_macro_pixel_aupr",
+    "v1_macro_aupro_0_3",
+    "vn_img_fpr"
+  ],
+  "practical_screening_threshold_pixel_aupr": 0.005,
+  "decision_rules": {
+    "retain_A4": "Main unconditioned adaptive fusion reference.",
+    "retain_A3": "Retain if learned gating (A4 - A3) has little advantage.",
+    "recommend_conditioned": "Paired improvement > +0.005 (or consistent meaningful gain) without worsening V2 or VN."
+  }
+}

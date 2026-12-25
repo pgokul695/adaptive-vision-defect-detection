@@ -1,0 +1,34 @@
+{
+  "A6_FILM": {
+    "correct_id": {
+      "v1_macro_pixel_aupr": 0.9613,
+      "v1_macro_aupro": 0.9513
+    },
+    "wrong_id": {
+      "v1_macro_pixel_aupr": 0.9613,
+      "v1_macro_aupro": 0.9513
+    },
+    "disabled_zero_emb": {
+      "v1_macro_pixel_aupr": 0.9613,
+      "v1_macro_aupro": 0.9513
+    },
+    "map_max_diff_correct_vs_wrong": 0.016394,
+    "map_max_diff_correct_vs_disabled": 0.014914
+  },
+  "A7_CATEGORY_ADAPTER": {
+    "correct_id": {
+      "v1_macro_pixel_aupr": 0.9614,
+      "v1_macro_aupro": 0.9515
+    },
+    "wrong_id": {
+      "v1_macro_pixel_aupr": 0.9614,
+      "v1_macro_aupro": 0.9515
+    },
+    "disabled_zero_emb": {
+      "v1_macro_pixel_aupr": 0.9614,
+      "v1_macro_aupro": 0.9515
+    },
+    "map_max_diff_correct_vs_wrong": 0.000665,
+    "map_max_diff_correct_vs_disabled": 0.000526
+  }
+}
