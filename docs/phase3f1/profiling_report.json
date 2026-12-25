@@ -1,0 +1,13 @@
+{
+  "profile_category": "hazelnut",
+  "profile_train_images": 313,
+  "profile_bank_patches": 24539,
+  "profile_bank_mb": 143.78,
+  "profile_build_sec": 16.12,
+  "b1_resident_mean_ms": 73.536,
+  "b1_resident_p95_ms": 75.492,
+  "peak_vram_mb": 351.67,
+  "host_max_rss_mb": 4411.14,
+  "projected_total_minutes": 5.69,
+  "cap_minutes": 30.0
+}

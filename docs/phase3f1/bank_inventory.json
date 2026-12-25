@@ -1,0 +1,170 @@
+{
+  "total_bank_disk_mb": 1336.53,
+  "banks": [
+    {
+      "category": "bottle",
+      "category_id": 0,
+      "num_train_images": 167,
+      "total_patches": 130928,
+      "bank_patches": 13092,
+      "bank_sha256": "5fd4ffe87913b509652cb95bb174d2559d81d72dca2887697c7f3c0f4fc8b7a8",
+      "file_sha256": "7ed77f701d205afd5483473c2340dbfd85ba90115707d9f9bec5f986f2efcb7c",
+      "file_mb": 76.83,
+      "build_sec": 5.88
+    },
+    {
+      "category": "cable",
+      "category_id": 1,
+      "num_train_images": 180,
+      "total_patches": 141120,
+      "bank_patches": 14112,
+      "bank_sha256": "f9c9f076dc914ffffe7c174550c3c213e95f6304ee4f75e8e72174165b928846",
+      "file_sha256": "6f0e5a6a28544b686b8474569d900938c40a8ebadb346c5d2adc54a12c2133ca",
+      "file_mb": 82.82,
+      "build_sec": 9.17
+    },
+    {
+      "category": "capsule",
+      "category_id": 2,
+      "num_train_images": 175,
+      "total_patches": 137200,
+      "bank_patches": 13720,
+      "bank_sha256": "0f962ef617bd6d5e10df16af02435edca06d2cc5efc45ee3e81ada530c8547a9",
+      "file_sha256": "184095abe75df089f65bd88c938597643c9ffbb0de2ab47bf9a5346a6442e21f",
+      "file_mb": 80.52,
+      "build_sec": 8.77
+    },
+    {
+      "category": "carpet",
+      "category_id": 3,
+      "num_train_images": 224,
+      "total_patches": 175616,
+      "bank_patches": 17561,
+      "bank_sha256": "0afee2ecb46f286cea548d173c31470e109453b88438b54b8fb0d7e89f40b29a",
+      "file_sha256": "085e8f78f66a819fde94d7aec3512d43abbbd2a17c11ddf32a8e3ae4b30fd089",
+      "file_mb": 103.06,
+      "build_sec": 11.19
+    },
+    {
+      "category": "grid",
+      "category_id": 4,
+      "num_train_images": 212,
+      "total_patches": 166208,
+      "bank_patches": 16620,
+      "bank_sha256": "dfa627639e0a8d5835fc88cad2371c0a387c546633884688c0455fe8c6ca80a8",
+      "file_sha256": "97cf9093067194d36d440f15e4d70727dd03949399ac01559281c60eaebdd52c",
+      "file_mb": 97.53,
+      "build_sec": 6.95
+    },
+    {
+      "category": "hazelnut",
+      "category_id": 5,
+      "num_train_images": 313,
+      "total_patches": 245392,
+      "bank_patches": 24539,
+      "bank_sha256": "3d865530eebb6c2b9e8f9fba06934bc9f738b6646bcb1199eb743d7f5074ceca",
+      "file_sha256": "45dc3660642b4011b9727e14891d96115505c98f9251d299714fb6a5eed91f91",
+      "file_mb": 144.01,
+      "build_sec": 15.14
+    },
+    {
+      "category": "leather",
+      "category_id": 6,
+      "num_train_images": 197,
+      "total_patches": 154448,
+      "bank_patches": 15444,
+      "bank_sha256": "ae19d580cf9300713517c8caf8fbfea64907b9f8ff2bfe8448db87ebe17768cc",
+      "file_sha256": "f00f1bbe356e5a3f278f5fdb5980f48a4e4e610c62c8f1edd435df9a79119824",
+      "file_mb": 90.63,
+      "build_sec": 9.05
+    },
+    {
+      "category": "metal_nut",
+      "category_id": 7,
+      "num_train_images": 176,
+      "total_patches": 137984,
+      "bank_patches": 13798,
+      "bank_sha256": "3a5aaa7e0fef581f8200dafeadb18e043855a6c40a3efd3737c49e42df391091",
+      "file_sha256": "a4387ff86c93b130a5d8db3e90dac736818e964ca54ab9be46a4e789a3834195",
+      "file_mb": 80.98,
+      "build_sec": 5.19
+    },
+    {
+      "category": "pill",
+      "category_id": 8,
+      "num_train_images": 213,
+      "total_patches": 166992,
+      "bank_patches": 16699,
+      "bank_sha256": "e2aca3b1f471e265d23ee4aa1b24f26ea4aed3d4bfce766d5b45dbc15c25978c",
+      "file_sha256": "f3fa8e567eb5546294e99d1c0c4e28f99c71e8da62a39da83de66ae17dfaeb41",
+      "file_mb": 98.0,
+      "build_sec": 7.84
+    },
+    {
+      "category": "screw",
+      "category_id": 9,
+      "num_train_images": 256,
+      "total_patches": 200704,
+      "bank_patches": 20070,
+      "bank_sha256": "6ac1ba080f1eaeb97ccf3c8c3f9490405b5bf398f470c4ac241445d68c615c2d",
+      "file_sha256": "a1b666393f1283746b5a970ad5a3df44263294b7ebf4ae71b66da223be87e97a",
+      "file_mb": 117.78,
+      "build_sec": 8.28
+    },
+    {
+      "category": "tile",
+      "category_id": 10,
+      "num_train_images": 184,
+      "total_patches": 144256,
+      "bank_patches": 14425,
+      "bank_sha256": "4745b841561cfba670068831312bafc678371db99e8aa9d0d9c736a40e81afb3",
+      "file_sha256": "6ee43757011cc316b1a79f4190360e15508f18679969c846ca8df78b69936cca",
+      "file_mb": 84.65,
+      "build_sec": 7.29
+    },
+    {
+      "category": "toothbrush",
+      "category_id": 11,
+      "num_train_images": 48,
+      "total_patches": 37632,
+      "bank_patches": 3763,
+      "bank_sha256": "42ed493c7dfba95ba9eac465d57b0f95ddb24251001eb371504de7fd1b0be7c8",
+      "file_sha256": "84f81ffc9fa75c85ed9f5d7ba30ac89a30b1652061a9204b0da196e7cbfe0686",
+      "file_mb": 22.08,
+      "build_sec": 2.38
+    },
+    {
+      "category": "transistor",
+      "category_id": 12,
+      "num_train_images": 171,
+      "total_patches": 134064,
+      "bank_patches": 13406,
+      "bank_sha256": "129fd6f9faec016a596e656d5e65a7d68aaa217ce1220cfa189fd07c60fa1b7d",
+      "file_sha256": "dbc2f8e2cd616a7d1cb87f6ab9be1af27ac6b4f48d252ee66e12ad98b3cf32f9",
+      "file_mb": 78.68,
+      "build_sec": 9.06
+    },
+    {
+      "category": "wood",
+      "category_id": 13,
+      "num_train_images": 197,
+      "total_patches": 154448,
+      "bank_patches": 15444,
+      "bank_sha256": "7ca7b5218299b8fc79c5040bf52c622bc418eb3de639f3c3b615baa0400bf57a",
+      "file_sha256": "a69ab845b1922d85a2fe06f7536ee93063fc3e9d84174195f5ab3d295bfbbd28",
+      "file_mb": 90.63,
+      "build_sec": 9.88
+    },
+    {
+      "category": "zipper",
+      "category_id": 14,
+      "num_train_images": 192,
+      "total_patches": 150528,
+      "bank_patches": 15052,
+      "bank_sha256": "309a720108a5915e9f23d260c5131e6a47bb89bfa28db2b7b5e62395da8109de",
+      "file_sha256": "913a76dee17a01112529dfe123e4d98ab9705a8ca62852e64e2bd04b643971a4",
+      "file_mb": 88.33,
+      "build_sec": 5.82
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "model": "P0_PATCH_NN",
+  "num_records": 1725,
+  "npz_path": "runs/phase3f1/p0_patch_nn_test_final.npz",
+  "npz_sha256": "55db28db69054c8f05320e1960828113e3cd6121b0ae59e8a36a8c37a9c30c92",
+  "npz_size_mb": 268.88,
+  "mean_cat_switch_ms": 49.01,
+  "mean_per_image_b8_ms": 42.007,
+  "total_runtime_minutes": 5.28,
+  "peak_vram_mb": 486.38,
+  "host_max_rss_mb": 4770.61
+}

@@ -1,0 +1,44 @@
+protocol_version: "3F-2.0"
+status: "frozen_pre_execution"
+date_frozen: "2026-12-25"
+supersedes: "docs/phase3e1/phase3f_protocol.yaml (454cca850969415879507b05583ed74d644f2d6af40434b5247ba1b5b7ea03c7)"
+
+common_settings:
+  backbone: "timm.create_model('resnet50', pretrained=True, features_only=True, out_indices=(2, 3))"
+  pretrained_weights: "timm/resnet50.a1_in1k (resnet50_a1_0-14fe96d1.pth)"
+  verified_parity_vs_a0_a3: "max_abs_diff == 0.0 across all 258 parameter & BatchNorm buffer tensors"
+  feature_layers: ["layer2", "layer3"]  # 512 + 1024 = 1536 channels
+  feature_aggregation: "bilinear_resize_layer3_14x14_to_28x28_align_corners_false_then_concat_1536d"
+  patch_pooling: "none (direct 28x28 feature vectors)"
+  patch_normalization: "none_or_fp32_raw_concat_vectors_with_l2_normalized_euclidean_1nn"
+  # Note: per user decision: "concatenate to 1,536 dimensions, and use those vectors directly" + "Use FP32 bank storage and distance calculations, chunked exact nearest-neighbor search"
+  distance_metric: "fp32_exact_euclidean_1nn_on_1536d_vectors"
+  input_size: [224, 224]
+  preprocessing: "PairedTransform(profile='test', image_size=224) — ImageNet mean/std, exact match to A0/A3"
+  category_routing: "ground_truth_category_id"
+  memory_sampling: "floor(0.10 * category_patch_count) patches uniformly without replacement via numpy.random.Generator(PCG64(SeedSequence([42, stable_category_id]))) after sorting by stable manifest sample_id and row-major patch order"
+  bank_storage: "fp32_one_category_resident_at_a_time"
+  map_postprocessing: "bilinear_resize_28x28_to_224x224_align_corners_false"
+  primary_image_score: "max_valid_pixel_score_from_final_224x224_map"
+  diagnostic_image_score: "mean_of_top_ceil(0.01 * valid_pixel_count)_scores"
+  calibration_policy: "P1 calib_nominal (N=362) global 95th percentile (np.quantile linear, >= operator), frozen before test_final access"
+  deterministic_bank_repeats: "single_deterministic_run_never_counted_as_3_seeds"
+
+arm_3f1_exploratory_ad1:
+  label: "exploratory_already_observed_ad1"
+  dataset: "mvtec_ad1"
+  manifest: "model/data/manifests/v1/p1_one_class_mvtec_ad1.json"
+  manifest_hash: "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef"
+  bank_fit_split: "train_nominal"  # 2,905 normals across 15 categories
+  calibration_split: "calib_nominal"  # 362 normals
+  eval_split: "test_final"  # 1,725 images (already observed in Phase 3D)
+  baselines: ["archived_A0_CNN_ONLY", "archived_A3_FIXED_FUSION"]
+  candidate: "P0_PATCH_NN_patchcore_inspired"
+  metrics: ["macro_pixel_ap", "aupro_ref_0_30", "aupro_ref_0_05", "image_auroc", "pooled_recall", "pooled_fpr", "macro_fpr", "latency_ms", "ram_mb", "vram_mb", "bank_storage_mb"]
+  exploratory_decision_criteria_vs_a3_3seed_mean:
+    min_macro_pixel_ap_gain: 0.005
+    min_aupro_ref_0_30_gain: 0.005
+    min_pooled_recall_gain: 0.03
+    max_macro_fpr: "must not exceed unrounded A3 3-seed mean (0.127584)"
+    max_pooled_fpr: "must not exceed unrounded A3 3-seed mean (0.135617)"
+

@@ -1,0 +1,225 @@
+[
+  {
+    "category": "bottle",
+    "num_defect_classes": 3,
+    "total_anomalous": 63,
+    "min_class_count": 20,
+    "max_class_count": 22,
+    "classes_ge_10": 3,
+    "class_counts": {
+      "broken_large": 20,
+      "broken_small": 22,
+      "contamination": 21
+    }
+  },
+  {
+    "category": "cable",
+    "num_defect_classes": 8,
+    "total_anomalous": 92,
+    "min_class_count": 10,
+    "max_class_count": 14,
+    "classes_ge_10": 8,
+    "class_counts": {
+      "bent_wire": 13,
+      "cable_swap": 12,
+      "combined": 11,
+      "cut_inner_insulation": 14,
+      "cut_outer_insulation": 10,
+      "missing_cable": 12,
+      "missing_wire": 10,
+      "poke_insulation": 10
+    }
+  },
+  {
+    "category": "capsule",
+    "num_defect_classes": 5,
+    "total_anomalous": 109,
+    "min_class_count": 20,
+    "max_class_count": 23,
+    "classes_ge_10": 5,
+    "class_counts": {
+      "crack": 23,
+      "faulty_imprint": 22,
+      "poke": 21,
+      "scratch": 23,
+      "squeeze": 20
+    }
+  },
+  {
+    "category": "carpet",
+    "num_defect_classes": 5,
+    "total_anomalous": 89,
+    "min_class_count": 17,
+    "max_class_count": 19,
+    "classes_ge_10": 5,
+    "class_counts": {
+      "color": 19,
+      "cut": 17,
+      "hole": 17,
+      "metal_contamination": 17,
+      "thread": 19
+    }
+  },
+  {
+    "category": "grid",
+    "num_defect_classes": 5,
+    "total_anomalous": 57,
+    "min_class_count": 11,
+    "max_class_count": 12,
+    "classes_ge_10": 5,
+    "class_counts": {
+      "bent": 12,
+      "broken": 12,
+      "glue": 11,
+      "metal_contamination": 11,
+      "thread": 11
+    }
+  },
+  {
+    "category": "hazelnut",
+    "num_defect_classes": 4,
+    "total_anomalous": 70,
+    "min_class_count": 17,
+    "max_class_count": 18,
+    "classes_ge_10": 4,
+    "class_counts": {
+      "crack": 18,
+      "cut": 17,
+      "hole": 18,
+      "print": 17
+    }
+  },
+  {
+    "category": "leather",
+    "num_defect_classes": 5,
+    "total_anomalous": 92,
+    "min_class_count": 17,
+    "max_class_count": 19,
+    "classes_ge_10": 5,
+    "class_counts": {
+      "color": 19,
+      "cut": 19,
+      "fold": 17,
+      "glue": 19,
+      "poke": 18
+    }
+  },
+  {
+    "category": "metal_nut",
+    "num_defect_classes": 4,
+    "total_anomalous": 93,
+    "min_class_count": 22,
+    "max_class_count": 25,
+    "classes_ge_10": 4,
+    "class_counts": {
+      "bent": 25,
+      "color": 22,
+      "flip": 23,
+      "scratch": 23
+    }
+  },
+  {
+    "category": "pill",
+    "num_defect_classes": 7,
+    "total_anomalous": 141,
+    "min_class_count": 9,
+    "max_class_count": 26,
+    "classes_ge_10": 6,
+    "class_counts": {
+      "color": 25,
+      "combined": 17,
+      "contamination": 21,
+      "crack": 26,
+      "faulty_imprint": 19,
+      "pill_type": 9,
+      "scratch": 24
+    }
+  },
+  {
+    "category": "screw",
+    "num_defect_classes": 5,
+    "total_anomalous": 119,
+    "min_class_count": 23,
+    "max_class_count": 25,
+    "classes_ge_10": 5,
+    "class_counts": {
+      "manipulated_front": 24,
+      "scratch_head": 24,
+      "scratch_neck": 25,
+      "thread_side": 23,
+      "thread_top": 23
+    }
+  },
+  {
+    "category": "tile",
+    "num_defect_classes": 5,
+    "total_anomalous": 84,
+    "min_class_count": 15,
+    "max_class_count": 18,
+    "classes_ge_10": 5,
+    "class_counts": {
+      "crack": 17,
+      "glue_strip": 18,
+      "gray_stroke": 16,
+      "oil": 18,
+      "rough": 15
+    }
+  },
+  {
+    "category": "toothbrush",
+    "num_defect_classes": 1,
+    "total_anomalous": 30,
+    "min_class_count": 30,
+    "max_class_count": 30,
+    "classes_ge_10": 1,
+    "class_counts": {
+      "defective": 30
+    }
+  },
+  {
+    "category": "transistor",
+    "num_defect_classes": 4,
+    "total_anomalous": 40,
+    "min_class_count": 10,
+    "max_class_count": 10,
+    "classes_ge_10": 4,
+    "class_counts": {
+      "bent_lead": 10,
+      "cut_lead": 10,
+      "damaged_case": 10,
+      "misplaced": 10
+    }
+  },
+  {
+    "category": "wood",
+    "num_defect_classes": 5,
+    "total_anomalous": 60,
+    "min_class_count": 8,
+    "max_class_count": 21,
+    "classes_ge_10": 4,
+    "class_counts": {
+      "color": 8,
+      "combined": 11,
+      "hole": 10,
+      "liquid": 10,
+      "scratch": 21
+    }
+  },
+  {
+    "category": "zipper",
+    "num_defect_classes": 7,
+    "total_anomalous": 119,
+    "min_class_count": 16,
+    "max_class_count": 19,
+    "classes_ge_10": 7,
+    "class_counts": {
+      "broken_teeth": 19,
+      "combined": 16,
+      "fabric_border": 17,
+      "fabric_interior": 16,
+      "rough": 17,
+      "split_teeth": 18,
+      "squeezed_teeth": 16
+    }
+  }
+]

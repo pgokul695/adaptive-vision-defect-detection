@@ -1,0 +1,29 @@
+{
+  "protocol_version": "3F-2.0",
+  "protocol_v2_sha256": "96c897096e2f82aecd190e6e777f9d0135187d4110b889d4f52ce9bd7481021e",
+  "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+  "num_calib_total": 362,
+  "target_fpr": 0.05,
+  "quantile_method": "numpy.quantile(linear)",
+  "comparison_operator": ">=",
+  "global_image_threshold": 57.887162590026854,
+  "global_empirical_calib_fpr": 0.052486,
+  "diag_top1pct_threshold": 51.550668716430664,
+  "per_category_calib_counts": {
+    "bottle": 21,
+    "cable": 22,
+    "capsule": 22,
+    "carpet": 28,
+    "grid": 26,
+    "hazelnut": 39,
+    "leather": 24,
+    "metal_nut": 22,
+    "pill": 27,
+    "screw": 32,
+    "tile": 23,
+    "toothbrush": 6,
+    "transistor": 21,
+    "wood": 25,
+    "zipper": 24
+  }
+}

@@ -1,0 +1,9 @@
+baseline,fn_baseline,fn_p0,recovered_misses,new_misses,net_miss_reduction,fp_baseline,fp_p0,recovered_fps,new_fps,net_fp_reduction
+A3_FIXED_FUSION_seed42,386,597,68,279,-211,83,39,66,22,44
+A3_FIXED_FUSION_seed123,394,597,74,277,-203,54,39,41,26,15
+A3_FIXED_FUSION_seed456,500,597,116,213,-97,53,39,50,36,14
+A3_FIXED_FUSION_3of3_persistent,331,280,51,0,51,19,3,16,0,16
+A0_CNN_ONLY_seed42,422,597,72,247,-175,56,39,49,32,17
+A0_CNN_ONLY_seed123,413,597,61,245,-184,58,39,50,31,19
+A0_CNN_ONLY_seed456,393,597,71,275,-204,77,39,66,28,38
+A0_CNN_ONLY_3of3_persistent,339,293,46,0,46,25,5,20,0,20
