@@ -1,0 +1,40 @@
+{
+  "manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+  "split_counts": {
+    "calib_nominal": 362,
+    "test_final": 1725,
+    "train_nominal": 2905,
+    "val_nominal": 362
+  },
+  "train_per_category": {
+    "bottle": 167,
+    "cable": 180,
+    "capsule": 175,
+    "carpet": 224,
+    "grid": 212,
+    "hazelnut": 313,
+    "leather": 197,
+    "metal_nut": 176,
+    "pill": 213,
+    "screw": 256,
+    "tile": 184,
+    "toothbrush": 48,
+    "transistor": 171,
+    "wood": 197,
+    "zipper": 192
+  },
+  "physical_batch_size": 4,
+  "grad_accum_steps": 2,
+  "effective_batch_size": 8,
+  "batches_per_epoch_no_drop_last": 727,
+  "updates_per_epoch_no_drop_last": 364,
+  "total_updates_15_epochs": 5460,
+  "reconciliation_note": "5,445 = 363*15 assumes drop_last=True (discarding 1 image/epoch). Preserving drop_last=False (no discarded images) yields 364 updates/epoch = 5,460 updates over 15 epochs.",
+  "snapshot_steps_5460": [
+    0,
+    1365,
+    2730,
+    4095,
+    5460
+  ]
+}

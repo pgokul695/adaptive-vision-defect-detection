@@ -1,0 +1,18 @@
+{
+  "fixture_ap": 0.833333,
+  "fixture_trapz_pr": 0.791667,
+  "fixture_aupro_perfect": 1.0,
+  "v1_pooled_pixel_ap": 0.9527,
+  "v1_pooled_trapz_pr": 0.9527,
+  "v1_soft_dice_all_images_incl_normal": 0.4843,
+  "v1_soft_dice_anomalous_only": 0.8676,
+  "v1_hard_dice_at_0_5": 0.931,
+  "v1_hard_dice_at_calib_pix_th": 0.905,
+  "calib_pix_th": 0.066846,
+  "v1_oracle_best_dice": 0.9312,
+  "v1_oracle_best_th": 0.6,
+  "gt_mask_area_ratio": 0.07394,
+  "pred_area_ratio_at_0_5": 0.0712,
+  "pred_area_ratio_at_calib": 0.07937,
+  "explanation": "Training val_dice (~0.44) is per-image Soft Dice averaged across 50% normal images (where gt=0 gives near-zero Soft Dice = 1/(sum(p)+1)), whereas evaluation Dice (~0.93) is pooled hard Dice where normal empty masks contribute 0 to numerator/denominator."
+}

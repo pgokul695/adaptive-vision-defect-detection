@@ -1,0 +1,2916 @@
+{
+  "endpoint_5460": {
+    "A4_vs_A3": {
+      "V1": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0014,
+            "123": -0.002,
+            "456": -0.0011
+          },
+          "mean_diff": -0.000567,
+          "paired_std": 0.001762,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": 0.0003,
+            "123": -0.0006,
+            "456": -0.0003
+          },
+          "mean_diff": -0.0002,
+          "paired_std": 0.000458,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0027,
+            "123": 0.0002,
+            "456": 0.0007
+          },
+          "mean_diff": 0.0012,
+          "paired_std": 0.001323,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0009,
+            "123": 0.0001,
+            "456": 0.001
+          },
+          "mean_diff": 0.000667,
+          "paired_std": 0.000493,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0007,
+            "123": 0.0,
+            "456": 0.0004
+          },
+          "mean_diff": 0.000367,
+          "paired_std": 0.000351,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0028,
+            "123": -0.0057,
+            "456": -0.0042
+          },
+          "mean_diff": -0.002367,
+          "paired_std": 0.004537,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": 0.0003,
+              "456": -0.0003
+            },
+            "mean_diff": 0.0001,
+            "paired_std": 0.000346,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0004,
+              "456": 0.0005
+            },
+            "mean_diff": 0.000367,
+            "paired_std": 0.000153,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0002,
+              "456": 0.0004
+            },
+            "mean_diff": 0.000267,
+            "paired_std": 0.000115,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0001,
+              "123": -0.0006,
+              "456": -0.0003
+            },
+            "mean_diff": -0.000267,
+            "paired_std": 0.000351,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": 0.0142,
+              "123": -0.0273,
+              "456": -0.0195
+            },
+            "mean_diff": -0.010867,
+            "paired_std": 0.022056,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0018,
+              "456": 0.0001
+            },
+            "mean_diff": 0.000933,
+            "paired_std": 0.00085,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0004,
+              "456": 0.0001
+            },
+            "mean_diff": -0.0,
+            "paired_std": 0.000361,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": 0.0044,
+              "123": -0.008,
+              "456": 0.0028
+            },
+            "mean_diff": -0.000267,
+            "paired_std": 0.006745,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": 0.0001,
+              "456": 0.0001
+            },
+            "mean_diff": 0.000167,
+            "paired_std": 0.000115,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": -0.001,
+              "123": 0.0032,
+              "456": -0.0003
+            },
+            "mean_diff": 0.000633,
+            "paired_std": 0.00225,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": -0.0001,
+              "456": -0.0001
+            },
+            "mean_diff": 0.0,
+            "paired_std": 0.000173,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": -0.0003,
+              "456": -0.0002
+            },
+            "mean_diff": -0.000167,
+            "paired_std": 0.000153,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0013,
+              "123": 0.0015,
+              "456": 0.0
+            },
+            "mean_diff": 0.000933,
+            "paired_std": 0.000814,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": -0.0007,
+              "123": 0.0,
+              "456": -0.001
+            },
+            "mean_diff": -0.000567,
+            "paired_std": 0.000513,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0001,
+              "123": -0.0001,
+              "456": 0.0004
+            },
+            "mean_diff": 0.000133,
+            "paired_std": 0.000252,
+            "wins": 2,
+            "total_seeds": 3
+          }
+        }
+      },
+      "V2": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0007,
+            "123": 0.001,
+            "456": 0.0013
+          },
+          "mean_diff": 0.001,
+          "paired_std": 0.0003,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": -0.0002,
+            "123": 0.0002,
+            "456": 0.0013
+          },
+          "mean_diff": 0.000433,
+          "paired_std": 0.000777,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0,
+            "123": 0.0,
+            "456": 0.0
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.0,
+          "wins": 0,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0011,
+            "123": 0.0018,
+            "456": 0.0028
+          },
+          "mean_diff": 0.0019,
+          "paired_std": 0.000854,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0006,
+            "123": 0.0008,
+            "456": 0.0013
+          },
+          "mean_diff": 0.0009,
+          "paired_std": 0.000361,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0007,
+            "123": 0.0013,
+            "456": 0.0012
+          },
+          "mean_diff": 0.001067,
+          "paired_std": 0.000321,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": -0.0003,
+              "456": -0.0011
+            },
+            "mean_diff": -0.000567,
+            "paired_std": 0.000462,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0019,
+              "123": -0.0002,
+              "456": 0.0013
+            },
+            "mean_diff": 0.001,
+            "paired_std": 0.001082,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": 0.001,
+              "456": 0.0012
+            },
+            "mean_diff": 0.000833,
+            "paired_std": 0.000473,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0007,
+              "123": 0.0014,
+              "456": 0.001
+            },
+            "mean_diff": 0.001033,
+            "paired_std": 0.000351,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": -0.0002,
+              "123": 0.0007,
+              "456": 0.0017
+            },
+            "mean_diff": 0.000733,
+            "paired_std": 0.00095,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": 0.0009,
+              "456": 0.0011
+            },
+            "mean_diff": 0.000767,
+            "paired_std": 0.000416,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0007,
+              "456": 0.0016
+            },
+            "mean_diff": 0.001067,
+            "paired_std": 0.000473,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0012,
+              "456": 0.0009
+            },
+            "mean_diff": 0.0006,
+            "paired_std": 0.000794,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0006,
+              "123": 0.001,
+              "456": 0.0001
+            },
+            "mean_diff": 0.000567,
+            "paired_std": 0.000451,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0007,
+              "456": 0.0004
+            },
+            "mean_diff": 0.000667,
+            "paired_std": 0.000252,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0016,
+              "123": 0.0019,
+              "456": 0.0006
+            },
+            "mean_diff": 0.001367,
+            "paired_std": 0.000681,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0023,
+              "123": 0.0024,
+              "456": 0.0043
+            },
+            "mean_diff": 0.003,
+            "paired_std": 0.001127,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0008,
+              "123": 0.001,
+              "456": 0.0027
+            },
+            "mean_diff": 0.0015,
+            "paired_std": 0.001044,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": 0.0016,
+              "456": 0.001
+            },
+            "mean_diff": 0.001033,
+            "paired_std": 0.000551,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0006,
+              "456": 0.0026
+            },
+            "mean_diff": 0.000967,
+            "paired_std": 0.001484,
+            "wins": 2,
+            "total_seeds": 3
+          }
+        }
+      },
+      "VN": {
+        "vn_img_fpr": {
+          "per_seed_diff": {
+            "42": -0.013812,
+            "123": 0.0,
+            "456": -0.008287
+          },
+          "mean_diff": -0.007366,
+          "paired_std": 0.006952,
+          "wins": 0,
+          "total_seeds": 3
+        }
+      }
+    },
+    "A6_vs_A4": {
+      "V1": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": -0.0012,
+            "123": 0.0003,
+            "456": -0.0003
+          },
+          "mean_diff": -0.0004,
+          "paired_std": 0.000755,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": -0.0011,
+            "123": 0.0001,
+            "456": 0.0004
+          },
+          "mean_diff": -0.0002,
+          "paired_std": 0.000794,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": -0.0009,
+            "123": -0.0058,
+            "456": 0.0001
+          },
+          "mean_diff": -0.0022,
+          "paired_std": 0.003158,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": -0.0007,
+            "123": 0.0001,
+            "456": 0.0002
+          },
+          "mean_diff": -0.000133,
+          "paired_std": 0.000493,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": -0.0011,
+            "123": 0.0,
+            "456": 0.0001
+          },
+          "mean_diff": -0.000333,
+          "paired_std": 0.000666,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": -0.0012,
+            "123": 0.0006,
+            "456": -0.0009
+          },
+          "mean_diff": -0.0005,
+          "paired_std": 0.000964,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0004,
+              "456": 0.0003
+            },
+            "mean_diff": 6.7e-05,
+            "paired_std": 0.000404,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0,
+              "456": 0.0001
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 5.8e-05,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0001,
+              "456": 0.0
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 5.8e-05,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": 0.0002,
+              "456": -0.0004
+            },
+            "mean_diff": -0.0001,
+            "paired_std": 0.0003,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": -0.0067,
+              "123": 0.0023,
+              "456": -0.0057
+            },
+            "mean_diff": -0.003367,
+            "paired_std": 0.004933,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": -0.0009,
+              "123": 0.0005,
+              "456": 0.0003
+            },
+            "mean_diff": -3.3e-05,
+            "paired_std": 0.000757,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0,
+              "456": -0.0001
+            },
+            "mean_diff": -0.000133,
+            "paired_std": 0.000153,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": -0.0066,
+              "123": 0.0031,
+              "456": -0.0006
+            },
+            "mean_diff": -0.001367,
+            "paired_std": 0.004895,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0001,
+              "456": 0.0
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 5.8e-05,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": -0.003,
+              "123": -0.0014,
+              "456": 0.0008
+            },
+            "mean_diff": -0.0012,
+            "paired_std": 0.001908,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0,
+              "456": 0.0002
+            },
+            "mean_diff": 6.7e-05,
+            "paired_std": 0.000115,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0,
+              "456": 0.0003
+            },
+            "mean_diff": 0.0001,
+            "paired_std": 0.000173,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": -0.0004,
+              "123": -0.0013,
+              "456": 0.0006
+            },
+            "mean_diff": -0.000367,
+            "paired_std": 0.00095,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": 0.0008,
+              "123": 0.0007,
+              "456": 0.0012
+            },
+            "mean_diff": 0.0009,
+            "paired_std": 0.000265,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0001,
+              "123": -0.0001,
+              "456": -0.0005
+            },
+            "mean_diff": -0.000167,
+            "paired_std": 0.000306,
+            "wins": 1,
+            "total_seeds": 3
+          }
+        }
+      },
+      "V2": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0001,
+            "123": -0.0005,
+            "456": -0.0001
+          },
+          "mean_diff": -0.000167,
+          "paired_std": 0.000306,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": 0.0005,
+            "123": -0.0004,
+            "456": 0.0001
+          },
+          "mean_diff": 6.7e-05,
+          "paired_std": 0.000451,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0,
+            "123": 0.0,
+            "456": 0.0
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.0,
+          "wins": 0,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0006,
+            "123": 0.0,
+            "456": -0.0006
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.0006,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0002,
+            "123": -0.0005,
+            "456": 0.0
+          },
+          "mean_diff": -0.0001,
+          "paired_std": 0.000361,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0001,
+            "123": -0.0005,
+            "456": -0.0002
+          },
+          "mean_diff": -0.0002,
+          "paired_std": 0.0003,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": -0.0024,
+              "456": 0.0012
+            },
+            "mean_diff": -0.000233,
+            "paired_std": 0.001909,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": -0.0003,
+              "456": 0.0004
+            },
+            "mean_diff": 0.000333,
+            "paired_std": 0.000603,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0,
+              "456": 0.0001
+            },
+            "mean_diff": 0.0001,
+            "paired_std": 0.0001,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": -0.0004,
+              "456": -0.0008
+            },
+            "mean_diff": -0.000233,
+            "paired_std": 0.000666,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": -0.0003,
+              "456": 0.0004
+            },
+            "mean_diff": -6.7e-05,
+            "paired_std": 0.000404,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": -0.0004,
+              "456": 0.0
+            },
+            "mean_diff": -0.000167,
+            "paired_std": 0.000208,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": -0.0003,
+              "456": -0.0007
+            },
+            "mean_diff": -0.000333,
+            "paired_std": 0.000351,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": 0.0006,
+              "123": -0.0003,
+              "456": -0.0002
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 0.000493,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": 0.0002,
+              "456": 0.0005
+            },
+            "mean_diff": 0.0002,
+            "paired_std": 0.0003,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": -0.0004,
+              "456": 0.0001
+            },
+            "mean_diff": -0.0002,
+            "paired_std": 0.000265,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0012,
+              "456": 0.0005
+            },
+            "mean_diff": -0.000133,
+            "paired_std": 0.000929,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0002,
+              "456": -0.0008
+            },
+            "mean_diff": -0.000233,
+            "paired_std": 0.000551,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": -0.0006,
+              "123": -0.0003,
+              "456": -0.001
+            },
+            "mean_diff": -0.000633,
+            "paired_std": 0.000351,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": -0.0001,
+              "456": -0.0001
+            },
+            "mean_diff": -0.0001,
+            "paired_std": 0.0,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": -0.0006,
+              "456": -0.0005
+            },
+            "mean_diff": -0.0002,
+            "paired_std": 0.000608,
+            "wins": 1,
+            "total_seeds": 3
+          }
+        }
+      },
+      "VN": {
+        "vn_img_fpr": {
+          "per_seed_diff": {
+            "42": -0.01105,
+            "123": -0.022099,
+            "456": -0.008288
+          },
+          "mean_diff": -0.013812,
+          "paired_std": 0.007308,
+          "wins": 0,
+          "total_seeds": 3
+        }
+      }
+    },
+    "A4_vs_A0": {
+      "V1": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0075,
+            "123": 0.0055,
+            "456": 0.0067
+          },
+          "mean_diff": 0.006567,
+          "paired_std": 0.001007,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": 0.0018,
+            "123": 0.0043,
+            "456": 0.005
+          },
+          "mean_diff": 0.0037,
+          "paired_std": 0.001682,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0018,
+            "123": 0.0002,
+            "456": 0.0011
+          },
+          "mean_diff": 0.001033,
+          "paired_std": 0.000802,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0117,
+            "123": 0.012,
+            "456": 0.0128
+          },
+          "mean_diff": 0.012167,
+          "paired_std": 0.000569,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0059,
+            "123": 0.0045,
+            "456": 0.0055
+          },
+          "mean_diff": 0.0053,
+          "paired_std": 0.000721,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0105,
+            "123": 0.0074,
+            "456": 0.009
+          },
+          "mean_diff": 0.008967,
+          "paired_std": 0.00155,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0033,
+              "456": 0.0028
+            },
+            "mean_diff": 0.0021,
+            "paired_std": 0.001664,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0019,
+              "123": 0.0049,
+              "456": 0.0031
+            },
+            "mean_diff": 0.0033,
+            "paired_std": 0.00151,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0005,
+              "456": 0.0005
+            },
+            "mean_diff": 0.000333,
+            "paired_std": 0.000289,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0011,
+              "123": -0.0002,
+              "456": -0.0001
+            },
+            "mean_diff": 0.000267,
+            "paired_std": 0.000723,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": 0.0462,
+              "123": 0.0316,
+              "456": 0.035
+            },
+            "mean_diff": 0.0376,
+            "paired_std": 0.007639,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0087,
+              "123": 0.0116,
+              "456": 0.0044
+            },
+            "mean_diff": 0.008233,
+            "paired_std": 0.003623,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0052,
+              "123": 0.0038,
+              "456": 0.0043
+            },
+            "mean_diff": 0.004433,
+            "paired_std": 0.000709,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": -0.0093,
+              "123": -0.0248,
+              "456": -0.0071
+            },
+            "mean_diff": -0.013733,
+            "paired_std": 0.009647,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0001,
+              "456": -0.0002
+            },
+            "mean_diff": -0.0,
+            "paired_std": 0.000265,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": 0.0336,
+              "123": 0.0233,
+              "456": 0.0301
+            },
+            "mean_diff": 0.029,
+            "paired_std": 0.005237,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": 0.0007,
+              "456": 0.0009
+            },
+            "mean_diff": 0.0007,
+            "paired_std": 0.0002,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0008,
+              "123": 0.0009,
+              "456": 0.0004
+            },
+            "mean_diff": 0.0007,
+            "paired_std": 0.000265,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0227,
+              "123": 0.0259,
+              "456": 0.0199
+            },
+            "mean_diff": 0.022833,
+            "paired_std": 0.003002,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": -0.0006,
+              "123": 0.0012,
+              "456": 0.0053
+            },
+            "mean_diff": 0.001967,
+            "paired_std": 0.003024,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0006,
+              "456": 0.0003
+            },
+            "mean_diff": 0.0,
+            "paired_std": 0.00052,
+            "wins": 2,
+            "total_seeds": 3
+          }
+        }
+      },
+      "V2": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0024,
+            "123": 0.0047,
+            "456": 0.0053
+          },
+          "mean_diff": 0.004133,
+          "paired_std": 0.001531,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": 0.0042,
+            "123": 0.0011,
+            "456": 0.0036
+          },
+          "mean_diff": 0.002967,
+          "paired_std": 0.001644,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0,
+            "123": 0.0,
+            "456": 0.0
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.0,
+          "wins": 0,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0106,
+            "123": 0.0128,
+            "456": 0.0125
+          },
+          "mean_diff": 0.011967,
+          "paired_std": 0.001193,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.001,
+            "123": 0.005,
+            "456": 0.0045
+          },
+          "mean_diff": 0.0035,
+          "paired_std": 0.002179,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0052,
+            "123": 0.0039,
+            "456": 0.0071
+          },
+          "mean_diff": 0.0054,
+          "paired_std": 0.001609,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": -0.0175,
+              "123": -0.0071,
+              "456": -0.0084
+            },
+            "mean_diff": -0.011,
+            "paired_std": 0.005667,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0051,
+              "123": 0.0162,
+              "456": 0.0131
+            },
+            "mean_diff": 0.011467,
+            "paired_std": 0.005727,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0019,
+              "123": 0.0033,
+              "456": 0.0046
+            },
+            "mean_diff": 0.003267,
+            "paired_std": 0.00135,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0066,
+              "123": 0.0037,
+              "456": 0.01
+            },
+            "mean_diff": 0.006767,
+            "paired_std": 0.003153,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": 0.0047,
+              "123": 0.0073,
+              "456": 0.0108
+            },
+            "mean_diff": 0.0076,
+            "paired_std": 0.003061,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0028,
+              "123": 0.0049,
+              "456": 0.0041
+            },
+            "mean_diff": 0.003933,
+            "paired_std": 0.00106,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0038,
+              "123": 0.0012,
+              "456": 0.0042
+            },
+            "mean_diff": 0.003067,
+            "paired_std": 0.001629,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": 0.0016,
+              "123": 0.0025,
+              "456": 0.0035
+            },
+            "mean_diff": 0.002533,
+            "paired_std": 0.00095,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0024,
+              "123": 0.0026,
+              "456": 0.0023
+            },
+            "mean_diff": 0.002433,
+            "paired_std": 0.000153,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": 0.0012,
+              "123": 0.0021,
+              "456": 0.0013
+            },
+            "mean_diff": 0.001533,
+            "paired_std": 0.000493,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0056,
+              "123": 0.0051,
+              "456": 0.0044
+            },
+            "mean_diff": 0.005033,
+            "paired_std": 0.000603,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0034,
+              "123": 0.0028,
+              "456": 0.0063
+            },
+            "mean_diff": 0.004167,
+            "paired_std": 0.001872,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0088,
+              "123": 0.0213,
+              "456": 0.0138
+            },
+            "mean_diff": 0.014633,
+            "paired_std": 0.006292,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": 0.005,
+              "123": 0.0023,
+              "456": 0.0057
+            },
+            "mean_diff": 0.004333,
+            "paired_std": 0.001795,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0019,
+              "456": 0.0044
+            },
+            "mean_diff": 0.0024,
+            "paired_std": 0.001803,
+            "wins": 3,
+            "total_seeds": 3
+          }
+        }
+      },
+      "VN": {
+        "vn_img_fpr": {
+          "per_seed_diff": {
+            "42": 0.052487,
+            "123": 0.01105,
+            "456": -0.002762
+          },
+          "mean_diff": 0.020258,
+          "paired_std": 0.028753,
+          "wins": 2,
+          "total_seeds": 3
+        }
+      }
+    }
+  },
+  "best_val": {
+    "A4_vs_A3": {
+      "V1": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0014,
+            "123": -0.0024,
+            "456": -0.0018
+          },
+          "mean_diff": -0.000933,
+          "paired_std": 0.002043,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": 0.0003,
+            "123": -0.0014,
+            "456": -0.0021
+          },
+          "mean_diff": -0.001067,
+          "paired_std": 0.001234,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0027,
+            "123": -0.001,
+            "456": -0.0032
+          },
+          "mean_diff": -0.0005,
+          "paired_std": 0.002982,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0009,
+            "123": -0.0001,
+            "456": 0.0004
+          },
+          "mean_diff": 0.0004,
+          "paired_std": 0.0005,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0007,
+            "123": -0.0005,
+            "456": 0.0
+          },
+          "mean_diff": 6.7e-05,
+          "paired_std": 0.000603,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0028,
+            "123": -0.0064,
+            "456": -0.0054
+          },
+          "mean_diff": -0.003,
+          "paired_std": 0.005048,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0004,
+              "456": 0.0
+            },
+            "mean_diff": -3.3e-05,
+            "paired_std": 0.000351,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0005,
+              "456": 0.0005
+            },
+            "mean_diff": 0.0004,
+            "paired_std": 0.000173,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0001,
+              "456": 0.0002
+            },
+            "mean_diff": 0.000167,
+            "paired_std": 5.8e-05,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0001,
+              "123": -0.0004,
+              "456": -0.0003
+            },
+            "mean_diff": -0.0002,
+            "paired_std": 0.000265,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": 0.0142,
+              "123": -0.031,
+              "456": -0.0252
+            },
+            "mean_diff": -0.014,
+            "paired_std": 0.024593,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0021,
+              "456": 0.0007
+            },
+            "mean_diff": 0.001233,
+            "paired_std": 0.000757,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0006,
+              "456": 0.0001
+            },
+            "mean_diff": -6.7e-05,
+            "paired_std": 0.000473,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": 0.0044,
+              "123": -0.0099,
+              "456": -0.0007
+            },
+            "mean_diff": -0.002067,
+            "paired_std": 0.007247,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": 0.0,
+              "456": 0.0002
+            },
+            "mean_diff": 0.000167,
+            "paired_std": 0.000153,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": -0.001,
+              "123": 0.0024,
+              "456": 0.0003
+            },
+            "mean_diff": 0.000567,
+            "paired_std": 0.001716,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0,
+              "456": -0.0001
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 0.000153,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": -0.0001,
+              "456": 0.0
+            },
+            "mean_diff": -3.3e-05,
+            "paired_std": 5.8e-05,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0013,
+              "123": 0.0006,
+              "456": -0.0022
+            },
+            "mean_diff": -0.0001,
+            "paired_std": 0.001852,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": -0.0007,
+              "123": 0.0,
+              "456": -0.0011
+            },
+            "mean_diff": -0.0006,
+            "paired_std": 0.000557,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0001,
+              "123": 0.0001,
+              "456": 0.0003
+            },
+            "mean_diff": 0.000167,
+            "paired_std": 0.000115,
+            "wins": 3,
+            "total_seeds": 3
+          }
+        }
+      },
+      "V2": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0007,
+            "123": 0.0009,
+            "456": 0.0012
+          },
+          "mean_diff": 0.000933,
+          "paired_std": 0.000252,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": -0.0002,
+            "123": -0.0003,
+            "456": 0.0017
+          },
+          "mean_diff": 0.0004,
+          "paired_std": 0.001127,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0,
+            "123": 0.0,
+            "456": 0.0
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.0,
+          "wins": 0,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0011,
+            "123": 0.0008,
+            "456": 0.0005
+          },
+          "mean_diff": 0.0008,
+          "paired_std": 0.0003,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0006,
+            "123": 0.0007,
+            "456": 0.0012
+          },
+          "mean_diff": 0.000833,
+          "paired_std": 0.000321,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0007,
+            "123": 0.0012,
+            "456": 0.0014
+          },
+          "mean_diff": 0.0011,
+          "paired_std": 0.000361,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0001,
+              "456": 0.0007
+            },
+            "mean_diff": 0.000167,
+            "paired_std": 0.000503,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0019,
+              "123": -0.0004,
+              "456": 0.0004
+            },
+            "mean_diff": 0.000633,
+            "paired_std": 0.001168,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": 0.0011,
+              "456": 0.0012
+            },
+            "mean_diff": 0.000867,
+            "paired_std": 0.000493,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0007,
+              "123": 0.0017,
+              "456": 0.0014
+            },
+            "mean_diff": 0.001267,
+            "paired_std": 0.000513,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": -0.0002,
+              "123": 0.0007,
+              "456": 0.0031
+            },
+            "mean_diff": 0.0012,
+            "paired_std": 0.001706,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": 0.0005,
+              "456": 0.0011
+            },
+            "mean_diff": 0.000633,
+            "paired_std": 0.000416,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0006,
+              "456": 0.0014
+            },
+            "mean_diff": 0.000967,
+            "paired_std": 0.000404,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0009,
+              "456": 0.001
+            },
+            "mean_diff": 0.000533,
+            "paired_std": 0.000723,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0006,
+              "123": 0.0011,
+              "456": 0.0006
+            },
+            "mean_diff": 0.000767,
+            "paired_std": 0.000289,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0004,
+              "456": 0.0006
+            },
+            "mean_diff": 0.000633,
+            "paired_std": 0.000252,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0016,
+              "123": 0.0016,
+              "456": 0.001
+            },
+            "mean_diff": 0.0014,
+            "paired_std": 0.000346,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0023,
+              "123": 0.0022,
+              "456": 0.0035
+            },
+            "mean_diff": 0.002667,
+            "paired_std": 0.000723,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0008,
+              "123": 0.001,
+              "456": -0.0001
+            },
+            "mean_diff": 0.000567,
+            "paired_std": 0.000586,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": 0.0015,
+              "456": 0.0002
+            },
+            "mean_diff": 0.000733,
+            "paired_std": 0.000681,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0001,
+              "456": 0.0023
+            },
+            "mean_diff": 0.0007,
+            "paired_std": 0.0014,
+            "wins": 2,
+            "total_seeds": 3
+          }
+        }
+      },
+      "VN": {
+        "vn_img_fpr": {
+          "per_seed_diff": {
+            "42": -0.013812,
+            "123": -0.013812,
+            "456": 0.005525
+          },
+          "mean_diff": -0.007366,
+          "paired_std": 0.011164,
+          "wins": 1,
+          "total_seeds": 3
+        }
+      }
+    },
+    "A6_vs_A4": {
+      "V1": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": -0.0012,
+            "123": 0.0004,
+            "456": 0.0004
+          },
+          "mean_diff": -0.000133,
+          "paired_std": 0.000924,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": -0.0011,
+            "123": 0.0004,
+            "456": 0.0004
+          },
+          "mean_diff": -0.0001,
+          "paired_std": 0.000866,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": -0.0009,
+            "123": -0.0083,
+            "456": 0.0005
+          },
+          "mean_diff": -0.0029,
+          "paired_std": 0.004729,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": -0.0007,
+            "123": 0.0006,
+            "456": 0.0003
+          },
+          "mean_diff": 6.7e-05,
+          "paired_std": 0.000681,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": -0.0011,
+            "123": 0.0001,
+            "456": 0.0004
+          },
+          "mean_diff": -0.0002,
+          "paired_std": 0.000794,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": -0.0012,
+            "123": 0.001,
+            "456": 0.0004
+          },
+          "mean_diff": 6.7e-05,
+          "paired_std": 0.001137,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0007,
+              "456": 0.0003
+            },
+            "mean_diff": -3.3e-05,
+            "paired_std": 0.000577,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0,
+              "456": 0.0
+            },
+            "mean_diff": 0.0,
+            "paired_std": 0.0,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0001,
+              "456": 0.0
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 5.8e-05,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": 0.0003,
+              "456": 0.0
+            },
+            "mean_diff": 6.7e-05,
+            "paired_std": 0.000208,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": -0.0067,
+              "123": 0.004,
+              "456": 0.001
+            },
+            "mean_diff": -0.000567,
+            "paired_std": 0.005519,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": -0.0009,
+              "123": 0.0005,
+              "456": 0.0001
+            },
+            "mean_diff": -0.0001,
+            "paired_std": 0.000721,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0001,
+              "456": -0.0007
+            },
+            "mean_diff": -0.0003,
+            "paired_std": 0.0004,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": -0.0066,
+              "123": 0.0029,
+              "456": -0.0011
+            },
+            "mean_diff": -0.0016,
+            "paired_std": 0.00477,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0002,
+              "456": -0.0001
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 0.000153,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": -0.003,
+              "123": -0.0014,
+              "456": 0.0028
+            },
+            "mean_diff": -0.000533,
+            "paired_std": 0.002996,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0,
+              "456": 0.0002
+            },
+            "mean_diff": 6.7e-05,
+            "paired_std": 0.000115,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0,
+              "456": 0.0
+            },
+            "mean_diff": 0.0,
+            "paired_std": 0.0,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": -0.0004,
+              "123": -0.0009,
+              "456": 0.003
+            },
+            "mean_diff": 0.000567,
+            "paired_std": 0.002122,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": 0.0008,
+              "123": 0.001,
+              "456": 0.0014
+            },
+            "mean_diff": 0.001067,
+            "paired_std": 0.000306,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0001,
+              "123": -0.0001,
+              "456": -0.0006
+            },
+            "mean_diff": -0.0002,
+            "paired_std": 0.000361,
+            "wins": 1,
+            "total_seeds": 3
+          }
+        }
+      },
+      "V2": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0001,
+            "123": -0.0003,
+            "456": -0.0002
+          },
+          "mean_diff": -0.000133,
+          "paired_std": 0.000208,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": 0.0005,
+            "123": 0.0002,
+            "456": -0.0007
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.000624,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0,
+            "123": 0.0,
+            "456": 0.0
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.0,
+          "wins": 0,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0006,
+            "123": 0.0001,
+            "456": 0.0004
+          },
+          "mean_diff": 0.000367,
+          "paired_std": 0.000252,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0002,
+            "123": -0.0004,
+            "456": -0.0002
+          },
+          "mean_diff": -0.000133,
+          "paired_std": 0.000306,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0001,
+            "123": 0.0,
+            "456": -0.0003
+          },
+          "mean_diff": -6.7e-05,
+          "paired_std": 0.000208,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": -0.0024,
+              "456": -0.0001
+            },
+            "mean_diff": -0.000667,
+            "paired_std": 0.001531,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0002,
+              "456": 0.0011
+            },
+            "mean_diff": 0.000733,
+            "paired_std": 0.000473,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": -0.0001,
+              "456": -0.0002
+            },
+            "mean_diff": -3.3e-05,
+            "paired_std": 0.000208,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": 0.0001,
+              "456": -0.0005
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 0.000503,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": 0.0006,
+              "456": -0.0004
+            },
+            "mean_diff": -3.3e-05,
+            "paired_std": 0.000551,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": -0.0001,
+              "456": -0.0002
+            },
+            "mean_diff": -0.000133,
+            "paired_std": 5.8e-05,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0,
+              "456": -0.0007
+            },
+            "mean_diff": -0.000233,
+            "paired_std": 0.000404,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": 0.0006,
+              "123": -0.0003,
+              "456": 0.0
+            },
+            "mean_diff": 0.0001,
+            "paired_std": 0.000458,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": 0.0001,
+              "456": -0.0002
+            },
+            "mean_diff": -6.7e-05,
+            "paired_std": 0.000153,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": -0.0003,
+              "123": -0.0003,
+              "456": -0.0001
+            },
+            "mean_diff": -0.000233,
+            "paired_std": 0.000115,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0007,
+              "456": 0.0001
+            },
+            "mean_diff": -0.0001,
+            "paired_std": 0.000529,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0003,
+              "123": -0.0001,
+              "456": -0.0007
+            },
+            "mean_diff": -0.000167,
+            "paired_std": 0.000503,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": -0.0006,
+              "123": -0.0001,
+              "456": -0.0006
+            },
+            "mean_diff": -0.000433,
+            "paired_std": 0.000289,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": -0.0001,
+              "123": 0.0002,
+              "456": 0.0
+            },
+            "mean_diff": 3.3e-05,
+            "paired_std": 0.000153,
+            "wins": 1,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0005,
+              "123": -0.0004,
+              "456": -0.0004
+            },
+            "mean_diff": -0.0001,
+            "paired_std": 0.00052,
+            "wins": 1,
+            "total_seeds": 3
+          }
+        }
+      },
+      "VN": {
+        "vn_img_fpr": {
+          "per_seed_diff": {
+            "42": -0.01105,
+            "123": -0.005525,
+            "456": -0.013812
+          },
+          "mean_diff": -0.010129,
+          "paired_std": 0.00422,
+          "wins": 0,
+          "total_seeds": 3
+        }
+      }
+    },
+    "A4_vs_A0": {
+      "V1": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0081,
+            "123": 0.0062,
+            "456": 0.007
+          },
+          "mean_diff": 0.0071,
+          "paired_std": 0.000954,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": 0.0003,
+            "123": 0.0046,
+            "456": 0.005
+          },
+          "mean_diff": 0.0033,
+          "paired_std": 0.002606,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0012,
+            "123": -0.0004,
+            "456": -0.0015
+          },
+          "mean_diff": -0.000233,
+          "paired_std": 0.001358,
+          "wins": 1,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0127,
+            "123": 0.0127,
+            "456": 0.0105
+          },
+          "mean_diff": 0.011967,
+          "paired_std": 0.00127,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0064,
+            "123": 0.0046,
+            "456": 0.0058
+          },
+          "mean_diff": 0.0056,
+          "paired_std": 0.000917,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0114,
+            "123": 0.0093,
+            "456": 0.0094
+          },
+          "mean_diff": 0.010033,
+          "paired_std": 0.001185,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": 0.0026,
+              "456": 0.002
+            },
+            "mean_diff": 0.0016,
+            "paired_std": 0.001249,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0018,
+              "123": 0.0062,
+              "456": 0.0036
+            },
+            "mean_diff": 0.003867,
+            "paired_std": 0.002212,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": 0.0005,
+              "456": 0.0002
+            },
+            "mean_diff": 0.000233,
+            "paired_std": 0.000252,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.0002,
+              "456": 0.0001
+            },
+            "mean_diff": 0.0004,
+            "paired_std": 0.000436,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": 0.0497,
+              "123": 0.0405,
+              "456": 0.0355
+            },
+            "mean_diff": 0.0419,
+            "paired_std": 0.007203,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0095,
+              "123": 0.0122,
+              "456": 0.0054
+            },
+            "mean_diff": 0.009033,
+            "paired_std": 0.003424,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.0063,
+              "123": 0.004,
+              "456": 0.005
+            },
+            "mean_diff": 0.0051,
+            "paired_std": 0.001153,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": -0.0105,
+              "123": -0.0266,
+              "456": -0.0083
+            },
+            "mean_diff": -0.015133,
+            "paired_std": 0.009991,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0002,
+              "123": -0.0001,
+              "456": 0.0001
+            },
+            "mean_diff": 6.7e-05,
+            "paired_std": 0.000153,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": 0.0368,
+              "123": 0.0236,
+              "456": 0.033
+            },
+            "mean_diff": 0.031133,
+            "paired_std": 0.006795,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0006,
+              "123": 0.0008,
+              "456": 0.0008
+            },
+            "mean_diff": 0.000733,
+            "paired_std": 0.000115,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0006,
+              "123": 0.0016,
+              "456": 0.0006
+            },
+            "mean_diff": 0.000933,
+            "paired_std": 0.000577,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0255,
+              "123": 0.0261,
+              "456": 0.0205
+            },
+            "mean_diff": 0.024033,
+            "paired_std": 0.003075,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": -0.0002,
+              "123": 0.0007,
+              "456": 0.006
+            },
+            "mean_diff": 0.002167,
+            "paired_std": 0.00335,
+            "wins": 2,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0,
+              "123": -0.0004,
+              "456": 0.0002
+            },
+            "mean_diff": -6.7e-05,
+            "paired_std": 0.000306,
+            "wins": 1,
+            "total_seeds": 3
+          }
+        }
+      },
+      "V2": {
+        "pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0016,
+            "123": 0.0049,
+            "456": 0.0056
+          },
+          "mean_diff": 0.004033,
+          "paired_std": 0.002136,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "pixel_aupro_0_3": {
+          "per_seed_diff": {
+            "42": -0.0007,
+            "123": 0.0012,
+            "456": 0.0048
+          },
+          "mean_diff": 0.001767,
+          "paired_std": 0.002793,
+          "wins": 2,
+          "total_seeds": 3
+        },
+        "image_auroc": {
+          "per_seed_diff": {
+            "42": 0.0,
+            "123": 0.0,
+            "456": 0.0
+          },
+          "mean_diff": 0.0,
+          "paired_std": 0.0,
+          "wins": 0,
+          "total_seeds": 3
+        },
+        "dice": {
+          "per_seed_diff": {
+            "42": 0.0086,
+            "123": 0.0123,
+            "456": 0.0093
+          },
+          "mean_diff": 0.010067,
+          "paired_std": 0.001966,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "obj_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0008,
+            "123": 0.0048,
+            "456": 0.0056
+          },
+          "mean_diff": 0.003733,
+          "paired_std": 0.002572,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "tex_pixel_aupr": {
+          "per_seed_diff": {
+            "42": 0.0032,
+            "123": 0.005,
+            "456": 0.0054
+          },
+          "mean_diff": 0.004533,
+          "paired_std": 0.001172,
+          "wins": 3,
+          "total_seeds": 3
+        },
+        "per_category_pixel_aupr": {
+          "bottle": {
+            "per_seed_diff": {
+              "42": -0.0176,
+              "123": -0.0064,
+              "456": -0.0061
+            },
+            "mean_diff": -0.010033,
+            "paired_std": 0.006555,
+            "wins": 0,
+            "total_seeds": 3
+          },
+          "cable": {
+            "per_seed_diff": {
+              "42": 0.0048,
+              "123": 0.0141,
+              "456": 0.0172
+            },
+            "mean_diff": 0.012033,
+            "paired_std": 0.006453,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "capsule": {
+            "per_seed_diff": {
+              "42": 0.002,
+              "123": 0.0021,
+              "456": 0.0048
+            },
+            "mean_diff": 0.002967,
+            "paired_std": 0.001589,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "carpet": {
+            "per_seed_diff": {
+              "42": 0.0029,
+              "123": 0.0051,
+              "456": 0.0083
+            },
+            "mean_diff": 0.005433,
+            "paired_std": 0.002715,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "grid": {
+            "per_seed_diff": {
+              "42": 0.0044,
+              "123": 0.0084,
+              "456": 0.0093
+            },
+            "mean_diff": 0.007367,
+            "paired_std": 0.002608,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "hazelnut": {
+            "per_seed_diff": {
+              "42": 0.0025,
+              "123": 0.0046,
+              "456": 0.0031
+            },
+            "mean_diff": 0.0034,
+            "paired_std": 0.001082,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "leather": {
+            "per_seed_diff": {
+              "42": 0.002,
+              "123": 0.0017,
+              "456": 0.002
+            },
+            "mean_diff": 0.0019,
+            "paired_std": 0.000173,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "metal_nut": {
+            "per_seed_diff": {
+              "42": 0.0009,
+              "123": 0.003,
+              "456": 0.0035
+            },
+            "mean_diff": 0.002467,
+            "paired_std": 0.00138,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "pill": {
+            "per_seed_diff": {
+              "42": 0.0022,
+              "123": 0.0027,
+              "456": 0.0026
+            },
+            "mean_diff": 0.0025,
+            "paired_std": 0.000265,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "screw": {
+            "per_seed_diff": {
+              "42": 0.0013,
+              "123": 0.0017,
+              "456": 0.0012
+            },
+            "mean_diff": 0.0014,
+            "paired_std": 0.000265,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "tile": {
+            "per_seed_diff": {
+              "42": 0.0034,
+              "123": 0.0064,
+              "456": 0.0046
+            },
+            "mean_diff": 0.0048,
+            "paired_std": 0.00151,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "toothbrush": {
+            "per_seed_diff": {
+              "42": 0.0016,
+              "123": 0.0039,
+              "456": 0.006
+            },
+            "mean_diff": 0.003833,
+            "paired_std": 0.002201,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "transistor": {
+            "per_seed_diff": {
+              "42": 0.0094,
+              "123": 0.0197,
+              "456": 0.0208
+            },
+            "mean_diff": 0.016633,
+            "paired_std": 0.006288,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "wood": {
+            "per_seed_diff": {
+              "42": 0.0032,
+              "123": 0.0034,
+              "456": 0.003
+            },
+            "mean_diff": 0.0032,
+            "paired_std": 0.0002,
+            "wins": 3,
+            "total_seeds": 3
+          },
+          "zipper": {
+            "per_seed_diff": {
+              "42": 0.0012,
+              "123": 0.0027,
+              "456": 0.0029
+            },
+            "mean_diff": 0.002267,
+            "paired_std": 0.000929,
+            "wins": 3,
+            "total_seeds": 3
+          }
+        }
+      },
+      "VN": {
+        "vn_img_fpr": {
+          "per_seed_diff": {
+            "42": 0.060774,
+            "123": -0.041437,
+            "456": 0.005525
+          },
+          "mean_diff": 0.008287,
+          "paired_std": 0.051161,
+          "wins": 2,
+          "total_seeds": 3
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "note": "Development validation data only (val_nominal, 362 images); independent of calib_nominal and test_final.",
+  "per_category_counts": {
+    "bottle": 21,
+    "cable": 22,
+    "capsule": 22,
+    "carpet": 28,
+    "grid": 26,
+    "hazelnut": 39,
+    "leather": 24,
+    "metal_nut": 22,
+    "pill": 27,
+    "screw": 32,
+    "tile": 23,
+    "toothbrush": 6,
+    "transistor": 21,
+    "wood": 25,
+    "zipper": 24
+  },
+  "suites": {
+    "V1": {
+      "num_samples": 362,
+      "num_anomalous": 167,
+      "prevalence": 0.4613,
+      "image_sha256": "12a4ef3a063260db",
+      "mask_sha256": "3f7a7aa5d4594f58"
+    },
+    "V2": {
+      "num_samples": 362,
+      "num_anomalous": 264,
+      "prevalence": 0.7293,
+      "image_sha256": "f7de879f693c5b09",
+      "mask_sha256": "1e19ea6307a5c019"
+    },
+    "VN": {
+      "num_samples": 362,
+      "num_anomalous": 0,
+      "prevalence": 0.0,
+      "image_sha256": "f77dc6bf7eba7e10",
+      "mask_sha256": "91244a92da6f953c"
+    }
+  }
+}

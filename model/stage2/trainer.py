@@ -276,7 +276,10 @@ def run_stage2_training(
             with torch.amp.autocast("cuda", enabled=amp_enabled):
                 out = model(imgs, category_ids=cat_ids)
                 loss, met = loss_fn(out["anomaly_map"], masks, pred_logits=out.get("anomaly_logits"))
-                scaled_loss = loss / cfg.grad_accum_steps
+                window_start = ((step_idx - 1) // cfg.grad_accum_steps) * cfg.grad_accum_steps + 1
+                window_end = min(len(train_loader), window_start + cfg.grad_accum_steps - 1)
+                actual_window = max(1, window_end - window_start + 1)
+                scaled_loss = loss / float(actual_window)
 
             scaler.scale(scaled_loss).backward()
             step_losses.append(met["total"])

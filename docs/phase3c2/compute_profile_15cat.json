@@ -1,0 +1,18 @@
+{
+  "device": "cuda",
+  "precision": "fp32",
+  "batch_size": 4,
+  "grad_accum_steps": 2,
+  "updates_per_trajectory": 5460,
+  "sec_per_update_b4x2": 0.4944,
+  "val_pass_sec_362_imgs": 12.82,
+  "ckpt_save_sec": 0.22,
+  "ckpt_size_mb": 250.24,
+  "peak_vram_mb": 1214.04,
+  "est_minutes_per_trajectory_local_gtx1650": 48.3,
+  "est_hours_12_trajectories_local_gtx1650": 9.65,
+  "est_storage_gb_12_trajectories": 17.59,
+  "proposed_colab_gpu": "NVIDIA L4 (24GB, bf16) or T4 (16GB, fp32)",
+  "estimated_colab_hours": "2.5 - 4.0 GPU hours (L4) / 4.5 - 6.5 GPU hours (T4)",
+  "requested_compute_unit_cap": "25 Colab compute units"
+}

@@ -1,0 +1,95 @@
+{
+  "note": "zero_emb keeps gamma_proj.bias & beta_proj.bias active; explicit_bypass skips FiLMBlock completely.",
+  "seeds": {
+    "42": {
+      "film_bias_norms": [
+        0.073969,
+        0.052812,
+        0.056834,
+        0.06033
+      ],
+      "suites": {
+        "V1": {
+          "correct_pixel_aupr": 0.9613,
+          "wrong_pixel_aupr": 0.9613,
+          "zero_emb_pixel_aupr": 0.9613,
+          "explicit_bypass_pixel_aupr": 0.9613,
+          "map_max_diff_corr_vs_wrong": 0.016394,
+          "map_max_diff_corr_vs_zero_emb": 0.014914,
+          "map_max_diff_corr_vs_explicit_bypass": 0.033479,
+          "zero_emb_vs_explicit_bypass_max_diff": 0.019087
+        },
+        "V2": {
+          "correct_pixel_aupr": 0.9733,
+          "wrong_pixel_aupr": 0.9733,
+          "zero_emb_pixel_aupr": 0.9733,
+          "explicit_bypass_pixel_aupr": 0.9733,
+          "map_max_diff_corr_vs_wrong": 0.012564,
+          "map_max_diff_corr_vs_zero_emb": 0.01167,
+          "map_max_diff_corr_vs_explicit_bypass": 0.019878,
+          "zero_emb_vs_explicit_bypass_max_diff": 0.015154
+        }
+      }
+    },
+    "123": {
+      "film_bias_norms": [
+        0.073403,
+        0.052738,
+        0.060032,
+        0.059239
+      ],
+      "suites": {
+        "V1": {
+          "correct_pixel_aupr": 0.9575,
+          "wrong_pixel_aupr": 0.9575,
+          "zero_emb_pixel_aupr": 0.9575,
+          "explicit_bypass_pixel_aupr": 0.9575,
+          "map_max_diff_corr_vs_wrong": 0.020335,
+          "map_max_diff_corr_vs_zero_emb": 0.013997,
+          "map_max_diff_corr_vs_explicit_bypass": 0.0295,
+          "zero_emb_vs_explicit_bypass_max_diff": 0.022382
+        },
+        "V2": {
+          "correct_pixel_aupr": 0.9662,
+          "wrong_pixel_aupr": 0.9661,
+          "zero_emb_pixel_aupr": 0.9662,
+          "explicit_bypass_pixel_aupr": 0.9661,
+          "map_max_diff_corr_vs_wrong": 0.012462,
+          "map_max_diff_corr_vs_zero_emb": 0.008866,
+          "map_max_diff_corr_vs_explicit_bypass": 0.019301,
+          "zero_emb_vs_explicit_bypass_max_diff": 0.017256
+        }
+      }
+    },
+    "456": {
+      "film_bias_norms": [
+        0.077224,
+        0.051571,
+        0.060354,
+        0.061491
+      ],
+      "suites": {
+        "V1": {
+          "correct_pixel_aupr": 0.9584,
+          "wrong_pixel_aupr": 0.9584,
+          "zero_emb_pixel_aupr": 0.9584,
+          "explicit_bypass_pixel_aupr": 0.9584,
+          "map_max_diff_corr_vs_wrong": 0.017611,
+          "map_max_diff_corr_vs_zero_emb": 0.011609,
+          "map_max_diff_corr_vs_explicit_bypass": 0.023302,
+          "zero_emb_vs_explicit_bypass_max_diff": 0.019814
+        },
+        "V2": {
+          "correct_pixel_aupr": 0.9618,
+          "wrong_pixel_aupr": 0.9618,
+          "zero_emb_pixel_aupr": 0.9618,
+          "explicit_bypass_pixel_aupr": 0.9618,
+          "map_max_diff_corr_vs_wrong": 0.013009,
+          "map_max_diff_corr_vs_zero_emb": 0.010276,
+          "map_max_diff_corr_vs_explicit_bypass": 0.025414,
+          "zero_emb_vs_explicit_bypass_max_diff": 0.015917
+        }
+      }
+    }
+  }
+}
