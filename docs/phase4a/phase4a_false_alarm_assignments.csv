@@ -1,0 +1,6 @@
+detector,eligible_normals,normal_fps,top_assigned_classes
+P0_global_orig,455,37,"{""cable:combined"": 19, ""transistor:misplaced"": 12, ""grid:thread"": 2, ""screw:thread_side"": 2, ""grid:bent"": 1, ""grid:broken"": 1}"
+P0_percat_diag,455,42,"{""tile:rough"": 7, ""capsule:squeeze"": 6, ""screw:thread_side"": 5, ""cable:combined"": 4, ""zipper:fabric_border"": 4, ""leather:glue"": 3}"
+A3_s42_global,455,78,"{""cable:combined"": 14, ""cable:cut_outer_insulation"": 10, ""cable:poke_insulation"": 10, ""transistor:bent_lead"": 6, ""carpet:color"": 4, ""wood:liquid"": 4}"
+A3_s123_global,455,52,"{""cable:cut_outer_insulation"": 8, ""cable:poke_insulation"": 7, ""cable:combined"": 3, ""transistor:bent_lead"": 3, ""transistor:misplaced"": 3, ""wood:scratch"": 3}"
+A3_s456_global,455,53,"{""leather:fold"": 10, ""leather:color"": 9, ""leather:glue"": 7, ""wood:scratch"": 6, ""cable:poke_insulation"": 5, ""cable:cut_outer_insulation"": 4}"

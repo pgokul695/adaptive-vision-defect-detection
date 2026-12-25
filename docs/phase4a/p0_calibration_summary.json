@@ -1,0 +1,26 @@
+{
+  "orig_global": {
+    "tp": 661,
+    "fp": 39,
+    "tn": 428,
+    "fn": 597,
+    "pooled_recall": 0.5254,
+    "pooled_fpr": 0.0835,
+    "macro_recall": 0.59,
+    "macro_fpr": 0.0622
+  },
+  "alt_per_category": {
+    "tp": 914,
+    "fp": 45,
+    "tn": 422,
+    "fn": 344,
+    "pooled_recall": 0.7266,
+    "pooled_fpr": 0.0964,
+    "macro_recall": 0.7471,
+    "macro_fpr": 0.1039
+  },
+  "recovered_misses": 307,
+  "new_misses": 54,
+  "net_miss_reduction": 253,
+  "pixel_ap_and_aupro_unchanged": true
+}

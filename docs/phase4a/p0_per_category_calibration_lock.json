@@ -1,0 +1,158 @@
+{
+  "note": "calibration_lock.json in phase3f1 archived global_image_threshold only; calib_nominal scores recomputed from frozen archived banks on P1 calib_nominal (never test normals).",
+  "target_fpr": 0.05,
+  "quantile_method": "numpy.quantile(linear)",
+  "comparison_operator": ">=",
+  "per_category": {
+    "bottle": {
+      "num_calib_normals": 21,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0476,
+      "threshold_95pct": 45.25877380371094,
+      "empirical_calib_fpr": 0.095238,
+      "calib_mean": 37.4639,
+      "calib_p50": 36.2096,
+      "calib_max": 47.4757
+    },
+    "cable": {
+      "num_calib_normals": 22,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0455,
+      "threshold_95pct": 63.11694488525391,
+      "empirical_calib_fpr": 0.090909,
+      "calib_mean": 56.8577,
+      "calib_p50": 55.3466,
+      "calib_max": 68.9687
+    },
+    "capsule": {
+      "num_calib_normals": 22,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0455,
+      "threshold_95pct": 42.944932746887204,
+      "empirical_calib_fpr": 0.090909,
+      "calib_mean": 37.9302,
+      "calib_p50": 37.8438,
+      "calib_max": 45.8017
+    },
+    "carpet": {
+      "num_calib_normals": 28,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0357,
+      "threshold_95pct": 38.89907169342041,
+      "empirical_calib_fpr": 0.071429,
+      "calib_mean": 35.4507,
+      "calib_p50": 35.4124,
+      "calib_max": 39.2535
+    },
+    "grid": {
+      "num_calib_normals": 26,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0385,
+      "threshold_95pct": 62.16757583618164,
+      "empirical_calib_fpr": 0.076923,
+      "calib_mean": 56.4465,
+      "calib_p50": 56.4017,
+      "calib_max": 64.1618
+    },
+    "hazelnut": {
+      "num_calib_normals": 39,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0256,
+      "threshold_95pct": 52.39137229919434,
+      "empirical_calib_fpr": 0.051282,
+      "calib_mean": 47.62,
+      "calib_p50": 47.8201,
+      "calib_max": 57.9049
+    },
+    "leather": {
+      "num_calib_normals": 24,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0417,
+      "threshold_95pct": 39.43515625,
+      "empirical_calib_fpr": 0.083333,
+      "calib_mean": 35.5501,
+      "calib_p50": 35.3473,
+      "calib_max": 40.6587
+    },
+    "metal_nut": {
+      "num_calib_normals": 22,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0455,
+      "threshold_95pct": 50.1367883682251,
+      "empirical_calib_fpr": 0.090909,
+      "calib_mean": 45.9712,
+      "calib_p50": 45.7477,
+      "calib_max": 51.4076
+    },
+    "pill": {
+      "num_calib_normals": 27,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.037,
+      "threshold_95pct": 48.66522636413574,
+      "empirical_calib_fpr": 0.074074,
+      "calib_mean": 44.9413,
+      "calib_p50": 44.9727,
+      "calib_max": 49.6128
+    },
+    "screw": {
+      "num_calib_normals": 32,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0312,
+      "threshold_95pct": 54.24236946105957,
+      "empirical_calib_fpr": 0.0625,
+      "calib_mean": 49.1009,
+      "calib_p50": 48.3566,
+      "calib_max": 59.845
+    },
+    "tile": {
+      "num_calib_normals": 23,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0435,
+      "threshold_95pct": 47.53500328063965,
+      "empirical_calib_fpr": 0.086957,
+      "calib_mean": 45.0365,
+      "calib_p50": 44.6359,
+      "calib_max": 52.2824
+    },
+    "toothbrush": {
+      "num_calib_normals": 6,
+      "conformal_95_valid_ge_19": false,
+      "empirical_resolution": 0.1667,
+      "threshold_95pct": 48.631614685058594,
+      "empirical_calib_fpr": 0.166667,
+      "calib_mean": 47.4004,
+      "calib_p50": 47.9993,
+      "calib_max": 48.7847
+    },
+    "transistor": {
+      "num_calib_normals": 21,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0476,
+      "threshold_95pct": 62.9111213684082,
+      "empirical_calib_fpr": 0.095238,
+      "calib_mean": 53.2443,
+      "calib_p50": 52.4313,
+      "calib_max": 63.1356
+    },
+    "wood": {
+      "num_calib_normals": 25,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.04,
+      "threshold_95pct": 48.249864196777345,
+      "empirical_calib_fpr": 0.08,
+      "calib_mean": 41.305,
+      "calib_p50": 41.1752,
+      "calib_max": 48.9677
+    },
+    "zipper": {
+      "num_calib_normals": 24,
+      "conformal_95_valid_ge_19": true,
+      "empirical_resolution": 0.0417,
+      "threshold_95pct": 42.23470630645752,
+      "empirical_calib_fpr": 0.083333,
+      "calib_mean": 33.1319,
+      "calib_p50": 31.0678,
+      "calib_max": 49.1103
+    }
+  }
+}

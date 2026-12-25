@@ -1,0 +1,26 @@
+{
+  "protocol": "PHASE4A_EXPLORATORY_SUPERVISED_CV",
+  "cv_manifest_hash": "0da9166088147b55ccf4e59f8c75fa09f4455b32c7929bc25ed6c61b52320bff",
+  "n_eligible_categories": 14,
+  "n_eligible_images": 1228,
+  "n_eligible_classes": 72,
+  "excluded": [
+    {
+      "category": "toothbrush",
+      "reason": "single_defect_class",
+      "num_images": 30,
+      "classes": [
+        "defective"
+      ]
+    }
+  ],
+  "crop_rules": {
+    "full_image": "PairedTransform(profile='test', image_size=224)",
+    "gt_crop": "Union bbox of gt_mask > 0.5 in 224x224 space with 16px margin clipped to [0, 224), resized bilinear to 224x224",
+    "pred_crop": "Bbox of (anomaly_map >= 0.5 * anomaly_map.max()) in 224x224 space with 16px margin clipped to [0, 224), fallback to full image if empty, resized bilinear to 224x224 (zero GT access)"
+  },
+  "feature_extractor": "timm resnet50.a1_in1k frozen eval mode global_pool='avg' (2048-d FP32)",
+  "classifier": "Per-category train-fold-only StandardScaler + LogisticRegression(C=1.0, class_weight='balanced', max_iter=1000, random_state=42)",
+  "baseline": "Per-category train-fold-only MajorityClass",
+  "aggregation": "Unweighted macro mean across 14 eligible categories (per-category macro_f1 and balanced_accuracy)"
+}

@@ -1,0 +1,6 @@
+detector,eligible_defects,missed_detection,detected_misclassified,detected_and_correct,end_to_end_accuracy,cond_acc_given_detected
+P0_global_orig,1228,584,354,290,0.2362,0.4503
+P0_percat_diag,1228,342,526,360,0.2932,0.4063
+A3_s42_global,1228,382,400,446,0.3632,0.5272
+A3_s123_global,1228,387,374,467,0.3803,0.5553
+A3_s456_global,1228,490,308,430,0.3502,0.5827
