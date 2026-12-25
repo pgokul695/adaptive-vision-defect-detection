@@ -1,0 +1,157 @@
+{
+  "id_reconciliation_passed": true,
+  "num_runs_verified": 12,
+  "num_ids_per_run": 1725,
+  "aupro_comparison_mean_over_12_runs": {
+    "A0_CNN_ONLY": {
+      "100_step_linear": 0.259,
+      "high_res_600_quantile": 0.566
+    },
+    "A3_FIXED_FUSION": {
+      "100_step_linear": 0.2229,
+      "high_res_600_quantile": 0.5778
+    },
+    "A4_ADAPTIVE_FUSION": {
+      "100_step_linear": 0.2127,
+      "high_res_600_quantile": 0.5734
+    },
+    "A6_FILM": {
+      "100_step_linear": 0.2165,
+      "high_res_600_quantile": 0.5783
+    }
+  },
+  "reconciled_paired": [
+    {
+      "comparison": "A4_vs_A3",
+      "metric": "macro_pixel_aupr",
+      "diff_s42": -0.005661,
+      "diff_s123": -0.003335,
+      "diff_s456": -0.020848,
+      "mean_diff": -0.009948,
+      "paired_std": 0.009511,
+      "abs_mean_over_sd": 1.0459,
+      "exceeds_1_sd": true
+    },
+    {
+      "comparison": "A4_vs_A3",
+      "metric": "macro_aupro_100",
+      "diff_s42": -0.013163,
+      "diff_s123": 0.012546,
+      "diff_s456": -0.029946,
+      "mean_diff": -0.010187,
+      "paired_std": 0.021402,
+      "abs_mean_over_sd": 0.476,
+      "exceeds_1_sd": false
+    },
+    {
+      "comparison": "A4_vs_A3",
+      "metric": "macro_fpr",
+      "diff_s42": -0.018941,
+      "diff_s123": -0.00467,
+      "diff_s456": 0.007712,
+      "mean_diff": -0.005299,
+      "paired_std": 0.013338,
+      "abs_mean_over_sd": 0.3973,
+      "exceeds_1_sd": false
+    },
+    {
+      "comparison": "A6_vs_A4",
+      "metric": "macro_pixel_aupr",
+      "diff_s42": 0.001337,
+      "diff_s123": 0.000137,
+      "diff_s456": 0.004248,
+      "mean_diff": 0.001907,
+      "paired_std": 0.002114,
+      "abs_mean_over_sd": 0.9021,
+      "exceeds_1_sd": false
+    },
+    {
+      "comparison": "A6_vs_A4",
+      "metric": "macro_aupro_100",
+      "diff_s42": -0.000358,
+      "diff_s123": -0.004732,
+      "diff_s456": 0.0166,
+      "mean_diff": 0.003837,
+      "paired_std": 0.011268,
+      "abs_mean_over_sd": 0.3405,
+      "exceeds_1_sd": false
+    },
+    {
+      "comparison": "A6_vs_A4",
+      "metric": "macro_fpr",
+      "diff_s42": 0.008184,
+      "diff_s123": 0.010908,
+      "diff_s456": 0.001295,
+      "mean_diff": 0.006796,
+      "paired_std": 0.004954,
+      "abs_mean_over_sd": 1.3717,
+      "exceeds_1_sd": true
+    },
+    {
+      "comparison": "A4_vs_A0",
+      "metric": "macro_pixel_aupr",
+      "diff_s42": 0.00938,
+      "diff_s123": 0.007869,
+      "diff_s456": -0.018252,
+      "mean_diff": -0.000334,
+      "paired_std": 0.015536,
+      "abs_mean_over_sd": 0.0215,
+      "exceeds_1_sd": false
+    },
+    {
+      "comparison": "A4_vs_A0",
+      "metric": "macro_aupro_100",
+      "diff_s42": -0.02793,
+      "diff_s123": -0.042971,
+      "diff_s456": -0.068086,
+      "mean_diff": -0.046329,
+      "paired_std": 0.020287,
+      "abs_mean_over_sd": 2.2837,
+      "exceeds_1_sd": true
+    },
+    {
+      "comparison": "A4_vs_A0",
+      "metric": "macro_fpr",
+      "diff_s42": 0.029412,
+      "diff_s123": -0.020713,
+      "diff_s456": -0.037007,
+      "mean_diff": -0.009436,
+      "paired_std": 0.034616,
+      "abs_mean_over_sd": 0.2726,
+      "exceeds_1_sd": false
+    },
+    {
+      "comparison": "A3_vs_A0",
+      "metric": "macro_pixel_aupr",
+      "diff_s42": 0.015041,
+      "diff_s123": 0.011204,
+      "diff_s456": 0.002596,
+      "mean_diff": 0.009614,
+      "paired_std": 0.006373,
+      "abs_mean_over_sd": 1.5084,
+      "exceeds_1_sd": true
+    },
+    {
+      "comparison": "A3_vs_A0",
+      "metric": "macro_aupro_100",
+      "diff_s42": -0.014768,
+      "diff_s123": -0.055517,
+      "diff_s456": -0.03814,
+      "mean_diff": -0.036142,
+      "paired_std": 0.020448,
+      "abs_mean_over_sd": 1.7675,
+      "exceeds_1_sd": true
+    },
+    {
+      "comparison": "A3_vs_A0",
+      "metric": "macro_fpr",
+      "diff_s42": 0.048353,
+      "diff_s123": -0.016044,
+      "diff_s456": -0.04472,
+      "mean_diff": -0.004137,
+      "paired_std": 0.047665,
+      "abs_mean_over_sd": 0.0868,
+      "exceeds_1_sd": false
+    }
+  ]
+}

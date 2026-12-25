@@ -1,0 +1,5 @@
+arch,norm_total,norm_fp_0_of_3,norm_fp_1_or_2_of_3,norm_fp_3_of_3,anom_total,anom_fn_0_of_3,anom_fn_1_or_2_of_3,anom_fn_3_of_3
+A0_CNN_ONLY,467,350,92,25,1258,785,134,339
+A3_FIXED_FUSION,467,337,111,19,1258,733,194,331
+A4_ADAPTIVE_FUSION,467,353,94,20,1258,733,209,316
+A6_FILM,467,362,81,24,1258,728,199,331

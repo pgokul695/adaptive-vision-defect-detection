@@ -1,0 +1,163 @@
+{
+  "unique_orig_dims": [
+    [
+      700,
+      700
+    ],
+    [
+      800,
+      800
+    ],
+    [
+      840,
+      840
+    ],
+    [
+      900,
+      900
+    ],
+    [
+      1000,
+      1000
+    ],
+    [
+      1024,
+      1024
+    ]
+  ],
+  "non_square_dims": [],
+  "mvtec_ad_2_sample_files": [
+    "fruit_jelly",
+    "fabric",
+    "rice",
+    "walnuts",
+    "wallplugs",
+    "license.txt",
+    "sheet_metal",
+    "readme.txt",
+    "can",
+    "vial",
+    "fruit_jelly/train",
+    "fruit_jelly/validation",
+    "fruit_jelly/test_private",
+    "fruit_jelly/test_public",
+    "fruit_jelly/test_private_mixed",
+    "fruit_jelly/train/good",
+    "fruit_jelly/train/good/167_regular.png",
+    "fruit_jelly/train/good/071_regular.png",
+    "fruit_jelly/train/good/000_regular.png",
+    "fruit_jelly/train/good/048_regular.png",
+    "fruit_jelly/train/good/244_regular.png",
+    "fruit_jelly/train/good/232_regular.png",
+    "fruit_jelly/train/good/123_regular.png",
+    "fruit_jelly/train/good/052_regular.png",
+    "fruit_jelly/train/good/133_regular.png",
+    "fruit_jelly/train/good/142_regular.png",
+    "fruit_jelly/train/good/042_regular.png",
+    "fruit_jelly/train/good/214_regular.png",
+    "fruit_jelly/train/good/022_regular.png",
+    "fruit_jelly/train/good/095_regular.png"
+  ],
+  "test_normal_score_quantiles_seed42": {
+    "A0_CNN_ONLY": {
+      "p50": 1.1400960602259147e-06,
+      "p90": 3.3791342048061784e-06,
+      "p95": 1.0304971510777236e-05,
+      "p99": 0.007086905576288556,
+      "max": 0.9967007040977478
+    },
+    "A3_FIXED_FUSION": {
+      "p50": 6.214186782926845e-07,
+      "p90": 1.514263840363129e-06,
+      "p95": 3.498177420624414e-06,
+      "p99": 0.2971913537383036,
+      "max": 0.9974828362464905
+    },
+    "A4_ADAPTIVE_FUSION": {
+      "p50": 5.569647214542783e-07,
+      "p90": 1.5411216054417311e-06,
+      "p95": 3.98630284053069e-06,
+      "p99": 0.47869673609732855,
+      "max": 0.9979379773139954
+    },
+    "A6_FILM": {
+      "p50": 5.663972046932031e-07,
+      "p90": 1.346855992778729e-06,
+      "p95": 2.5654944238340234e-06,
+      "p99": 0.23625996232032515,
+      "max": 0.9978747367858887
+    }
+  },
+  "failure_mode_examples": [
+    {
+      "mode": "1_LowScore_Defect",
+      "sample_id": "mvtec_ad1:bottle:test/broken_small/001.png",
+      "cat_defect": "bottle/broken_small",
+      "gt_area": 743,
+      "A0_pred_area": 0,
+      "A0_cov": 0.0,
+      "A3_pred_area": 0,
+      "A3_cov": 0.0,
+      "A4_pred_area": 0,
+      "A4_cov": 0.0,
+      "A6_pred_area": 0,
+      "A6_cov": 0.0
+    },
+    {
+      "mode": "2_HighScore_OffDefect",
+      "sample_id": "mvtec_ad1:bottle:test/broken_large/017.png",
+      "cat_defect": "bottle/broken_large",
+      "gt_area": 7045,
+      "A0_pred_area": 65,
+      "A0_cov": 0.0092,
+      "A3_pred_area": 11,
+      "A3_cov": 0.0016,
+      "A4_pred_area": 53,
+      "A4_cov": 0.0075,
+      "A6_pred_area": 52,
+      "A6_cov": 0.0074
+    },
+    {
+      "mode": "3_Partial_LargeDefect",
+      "sample_id": "mvtec_ad1:bottle:test/broken_large/001.png",
+      "cat_defect": "bottle/broken_large",
+      "gt_area": 4732,
+      "A0_pred_area": 2836,
+      "A0_cov": 0.2614,
+      "A3_pred_area": 2487,
+      "A3_cov": 0.2303,
+      "A4_pred_area": 2168,
+      "A4_cov": 0.2361,
+      "A6_pred_area": 2165,
+      "A6_cov": 0.228
+    },
+    {
+      "mode": "4_Missed_SmallThin",
+      "sample_id": "mvtec_ad1:cable:test/poke_insulation/002.png",
+      "cat_defect": "cable/poke_insulation",
+      "gt_area": 73,
+      "A0_pred_area": 0,
+      "A0_cov": 0.0,
+      "A3_pred_area": 0,
+      "A3_cov": 0.0,
+      "A4_pred_area": 0,
+      "A4_cov": 0.0,
+      "A6_pred_area": 0,
+      "A6_cov": 0.0
+    },
+    {
+      "mode": "5_FalseAlarm_Normal",
+      "sample_id": "mvtec_ad1:cable:test/good/001.png",
+      "cat_defect": "cable/good",
+      "gt_area": 0,
+      "A0_pred_area": 0,
+      "A0_cov": null,
+      "A3_pred_area": 0,
+      "A3_cov": null,
+      "A4_pred_area": 0,
+      "A4_cov": null,
+      "A6_pred_area": 0,
+      "A6_cov": null
+    }
+  ]
+}

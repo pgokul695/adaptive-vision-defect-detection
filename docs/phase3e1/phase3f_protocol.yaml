@@ -1,0 +1,46 @@
+protocol_version: "3F-1.0"
+status: "frozen_pre_execution"
+date_frozen: "2026-12-25"
+
+common_settings:
+  backbone: "resnet50"
+  pretrained_weights: "torchvision.models.ResNet50_Weights.IMAGENET1K_V1"
+  feature_layers: ["layer2", "layer3"]  # 512 + 1024 = 1536 channels at 28x28
+  input_size: [224, 224]
+  normalization: "imagenet_mean_std"
+  category_routing: "ground_truth_category_id"
+  memory_sampling: "deterministic_strided_or_coreset_10pct_per_category"
+  patch_distance: "l2_normalized_euclidean_1nn"
+  map_resize: "bilinear_224x224_align_corners_false"
+  image_scoring: "max_pixel_score_and_top_k_mean_reported_separately"
+  calibration_policy: "normal_only_quantile_fpr_0.05_global_and_per_category_compared"
+  deterministic_bank_repeats: "single_deterministic_run_never_counted_as_3_seeds"
+
+arm_3f1_exploratory_ad1:
+  label: "exploratory_already_observed_ad1"
+  dataset: "mvtec_ad1"
+  manifest: "model/data/manifests/v1/p1_one_class_mvtec_ad1.json"
+  bank_fit_split: "train_nominal"  # 2,905 normals across 15 categories
+  calibration_split: "calib_nominal"  # 362 normals
+  eval_split: "test_final"  # 1,725 images (already observed in Phase 3D)
+  baselines: ["archived_A0_CNN_ONLY", "archived_A3_FIXED_FUSION"]
+  candidate: "P0_PATCH_NN_patchcore_inspired"
+  metrics: ["macro_pixel_ap", "aupro_ref_0_30", "aupro_ref_0_05", "image_auroc", "recall", "actual_fpr", "latency_ms", "ram_mb", "vram_mb", "bank_storage_mb"]
+
+arm_3f2_matched_ad2:
+  label: "in_domain_ad2_matched_plus_ad1_transfer_arm"
+  dataset: "mvtec_ad_2"
+  categories: ["can", "fabric", "fruit_jelly", "rice", "sheet_metal", "vial", "wallplugs", "walnuts"]
+  train_normal_counts: {can: 412, fabric: 387, fruit_jelly: 263, rice: 313, sheet_metal: 137, vial: 291, wallplugs: 293, walnuts: 432}
+  val_normal_counts: {can: 46, fabric: 43, fruit_jelly: 37, rice: 35, sheet_metal: 19, vial: 41, wallplugs: 33, walnuts: 48}
+  low_count_policy: "sheet_metal val=19 has min FPR granularity 1/19=0.0526; report exact empirical granularity alongside global 302-image calibration"
+  val_calib_split: "disjoint_50_50_stratified_split_of_ad2_validation_good"
+  local_eval_split: "test_public"
+  official_private_split: "test_private_and_test_private_mixed_export_only"
+  primary_metric: "aupro_ref_0_05"
+  secondary_metrics: ["macro_pixel_ap", "image_auroc", "recall", "actual_normal_fpr", "latency_ms", "ram_mb", "vram_mb", "bank_storage_mb"]
+  estimated_gtx1650_cost:
+    p0_patch_nn_ad1_fit_and_eval_min: "10-15 min (needs profiling)"
+    p0_patch_nn_ad2_fit_and_eval_min: "8-12 min (needs profiling)"
+    ad2_a0_a3_synthetic_training_per_seed_hr: "3.0-4.0 hr (needs profiling)"
+
