@@ -1,0 +1,6 @@
+detector,eligible_defects,missed_detection,detected_total,full_det_correct,full_det_wrong,full_e2e_acc,full_cond_acc,gt_predcrop_e2e_acc,gt_predcrop_cond_acc,paired_both_ok,paired_both_bad,paired_full_wins,paired_gt_predcrop_wins,eligible_normal_fps
+P0_global_orig,1228,584,644,451,193,0.3673,0.7003,0.2362,0.4503,228,131,223,62,37
+P0_percat_diag,1228,342,886,595,291,0.4845,0.6716,0.2932,0.4063,277,208,318,83,42
+A3_s42_global,1228,382,846,576,270,0.4691,0.6809,0.3632,0.5272,351,175,225,95,78
+A3_s123_global,1228,387,841,582,259,0.4739,0.692,0.3803,0.5553,360,152,222,107,52
+A3_s456_global,1228,490,738,518,220,0.4218,0.7019,0.3502,0.5827,337,127,181,93,53

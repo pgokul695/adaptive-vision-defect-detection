@@ -1,0 +1,15 @@
+setting,crop_source,macro_f1,balanced_acc
+A_full_to_full,full,0.6268,0.6288
+B_gt_to_gt_oracle,gt_crop,0.7734,0.778
+C_gt_to_pred,P0,0.2788,0.3652
+D_pred_to_pred,P0,0.602,0.6032
+E_full_plus_pred,P0,0.6215,0.622
+C_gt_to_pred,A3_s42,0.4016,0.4267
+D_pred_to_pred,A3_s42,0.5599,0.5659
+E_full_plus_pred,A3_s42,0.6139,0.6171
+C_gt_to_pred,A3_s123,0.4284,0.451
+D_pred_to_pred,A3_s123,0.5402,0.5433
+E_full_plus_pred,A3_s123,0.6281,0.6314
+C_gt_to_pred,A3_s456,0.4364,0.4582
+D_pred_to_pred,A3_s456,0.554,0.5594
+E_full_plus_pred,A3_s456,0.625,0.6268

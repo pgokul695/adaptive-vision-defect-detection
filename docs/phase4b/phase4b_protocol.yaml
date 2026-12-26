@@ -1,0 +1,23 @@
+protocol_version: "4B-1.0"
+status: "frozen_pre_fitting"
+date_frozen: "2026-12-25"
+source_manifest: "docs/phase4a/phase4a_cv_manifest.json"
+source_manifest_hash: "0da9166088149aa873b0c46747e969128d882a21b930c18162c67028191e0bc4"
+embedding_cache: "runs/phase4a/embeddings_cache.npz"
+
+settings:
+  n_eligible_categories: 14
+  n_eligible_images: 1228
+  n_eligible_classes: 72
+  n_folds: 5
+  feature_extractor: "timm/resnet50.a1_in1k frozen eval mode global_pool='avg' (2048-d FP32)"
+  classifier: "Per-category train-fold-only StandardScaler + LogisticRegression(C=1.0, class_weight='balanced', max_iter=1000, random_state=42)"
+  p0_gate_invariance: "P0_global and P0_percat share identical crop maps and classifier outputs; only image gate differs"
+
+comparisons:
+  A_full_to_full: "Full image -> Full image (reused from Phase 4A)"
+  B_gt_to_gt: "GT crop -> GT crop (oracle-input diagnostic, reused from Phase 4A)"
+  C_gt_to_pred: "GT crop -> Predicted crop (reused from Phase 4A)"
+  D_pred_to_pred: "Predicted crop -> Predicted crop (primary new comparison, trained on all train-fold defective images per crop source)"
+  E_full_plus_pred: "Concat(Full image, Predicted crop) [4096-d] -> Concat(Full image, Predicted crop) (secondary comparison)"
+

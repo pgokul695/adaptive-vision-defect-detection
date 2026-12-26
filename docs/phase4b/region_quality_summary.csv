@@ -1,0 +1,5 @@
+crop_source,mean_gt_recall_in_crop,mean_crop_area_frac,mean_crop_defect_density,peak_inside_gt_rate,crop_missed_defect_count,crop_missed_defect_rate
+P0,0.9992,0.8405,0.0543,0.6702,0,0.0
+A3_s42,0.7673,0.3748,0.2013,0.5375,79,0.0643
+A3_s123,0.767,0.3493,0.2092,0.535,66,0.0537
+A3_s456,0.7544,0.3013,0.2129,0.557,88,0.0717
