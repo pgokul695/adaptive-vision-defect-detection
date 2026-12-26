@@ -1,0 +1,3680 @@
+{
+  "P0_PATCH_NN": {
+    "can": [
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/000_regular.png",
+        "score": 40.883094787597656
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/001_regular.png",
+        "score": 60.89230728149414
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/002_regular.png",
+        "score": 55.83396530151367
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/003_regular.png",
+        "score": 42.83563995361328
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/004_regular.png",
+        "score": 43.07091522216797
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/005_regular.png",
+        "score": 47.18320083618164
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/006_regular.png",
+        "score": 55.59444808959961
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/007_regular.png",
+        "score": 58.0463752746582
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/008_regular.png",
+        "score": 41.037906646728516
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/009_regular.png",
+        "score": 52.81802749633789
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/010_regular.png",
+        "score": 48.2943229675293
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/011_regular.png",
+        "score": 56.161190032958984
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/012_regular.png",
+        "score": 67.01936340332031
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/013_regular.png",
+        "score": 58.591331481933594
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/014_regular.png",
+        "score": 68.52073669433594
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/015_regular.png",
+        "score": 48.25126266479492
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/016_regular.png",
+        "score": 49.994869232177734
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/017_regular.png",
+        "score": 45.8858528137207
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/018_regular.png",
+        "score": 57.01538848876953
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/019_regular.png",
+        "score": 41.682525634765625
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/020_regular.png",
+        "score": 55.858306884765625
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/021_regular.png",
+        "score": 56.285316467285156
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/022_regular.png",
+        "score": 58.793880462646484
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/023_regular.png",
+        "score": 60.23432922363281
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/024_regular.png",
+        "score": 56.715858459472656
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/025_regular.png",
+        "score": 54.0186882019043
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/026_regular.png",
+        "score": 55.67719268798828
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/027_regular.png",
+        "score": 47.996009826660156
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/028_regular.png",
+        "score": 55.38798904418945
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/029_regular.png",
+        "score": 55.69234848022461
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/030_regular.png",
+        "score": 38.66421890258789
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/031_regular.png",
+        "score": 45.0247917175293
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/032_regular.png",
+        "score": 62.37078857421875
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/033_regular.png",
+        "score": 47.46199417114258
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/034_regular.png",
+        "score": 42.98540496826172
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/035_regular.png",
+        "score": 56.69392776489258
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/036_regular.png",
+        "score": 40.095645904541016
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/037_regular.png",
+        "score": 49.271366119384766
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/038_regular.png",
+        "score": 53.99251174926758
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/039_regular.png",
+        "score": 56.95920944213867
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/040_regular.png",
+        "score": 56.582881927490234
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/041_regular.png",
+        "score": 46.577842712402344
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/042_regular.png",
+        "score": 45.148719787597656
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/043_regular.png",
+        "score": 44.767696380615234
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/044_regular.png",
+        "score": 42.95690155029297
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/045_regular.png",
+        "score": 39.550636291503906
+      }
+    ],
+    "fabric": [
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/000_regular.png",
+        "score": 63.395408630371094
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/001_regular.png",
+        "score": 63.53858947753906
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/002_regular.png",
+        "score": 60.970455169677734
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/003_regular.png",
+        "score": 65.73042297363281
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/004_regular.png",
+        "score": 62.076934814453125
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/005_regular.png",
+        "score": 63.966514587402344
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/006_regular.png",
+        "score": 62.749290466308594
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/007_regular.png",
+        "score": 56.31227493286133
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/008_regular.png",
+        "score": 58.583961486816406
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/009_regular.png",
+        "score": 59.04521179199219
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/010_regular.png",
+        "score": 62.944461822509766
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/011_regular.png",
+        "score": 60.353668212890625
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/012_regular.png",
+        "score": 64.31104278564453
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/013_regular.png",
+        "score": 66.71279907226562
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/014_regular.png",
+        "score": 64.78305053710938
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/015_regular.png",
+        "score": 58.01969909667969
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/016_regular.png",
+        "score": 66.64705657958984
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/017_regular.png",
+        "score": 66.18728637695312
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/018_regular.png",
+        "score": 64.49142456054688
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/019_regular.png",
+        "score": 59.891117095947266
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/020_regular.png",
+        "score": 66.06527709960938
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/021_regular.png",
+        "score": 59.849853515625
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/022_regular.png",
+        "score": 55.89815902709961
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/023_regular.png",
+        "score": 69.302978515625
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/024_regular.png",
+        "score": 61.330692291259766
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/025_regular.png",
+        "score": 59.737510681152344
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/026_regular.png",
+        "score": 72.79132080078125
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/027_regular.png",
+        "score": 62.6453857421875
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/028_regular.png",
+        "score": 62.88288116455078
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/029_regular.png",
+        "score": 64.69530487060547
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/030_regular.png",
+        "score": 64.16464233398438
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/031_regular.png",
+        "score": 67.3385238647461
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/032_regular.png",
+        "score": 61.28887939453125
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/033_regular.png",
+        "score": 59.574039459228516
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/034_regular.png",
+        "score": 63.77639389038086
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/035_regular.png",
+        "score": 57.290184020996094
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/036_regular.png",
+        "score": 59.914852142333984
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/037_regular.png",
+        "score": 66.77181243896484
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/038_regular.png",
+        "score": 61.655921936035156
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/039_regular.png",
+        "score": 62.26243209838867
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/040_regular.png",
+        "score": 64.69482421875
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/041_regular.png",
+        "score": 59.62919616699219
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/042_regular.png",
+        "score": 71.48857879638672
+      }
+    ],
+    "fruit_jelly": [
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/000_regular.png",
+        "score": 53.09124755859375
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/001_regular.png",
+        "score": 64.40511322021484
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/002_regular.png",
+        "score": 48.85307312011719
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/003_regular.png",
+        "score": 55.60211181640625
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/004_regular.png",
+        "score": 53.45394515991211
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/005_regular.png",
+        "score": 57.20380401611328
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/006_regular.png",
+        "score": 55.32261276245117
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/007_regular.png",
+        "score": 57.17244338989258
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/008_regular.png",
+        "score": 52.212947845458984
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/009_regular.png",
+        "score": 50.4213981628418
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/010_regular.png",
+        "score": 50.35734176635742
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/011_regular.png",
+        "score": 54.0022087097168
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/012_regular.png",
+        "score": 57.231781005859375
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/013_regular.png",
+        "score": 57.8074836730957
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/014_regular.png",
+        "score": 52.1760139465332
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/015_regular.png",
+        "score": 49.38850402832031
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/016_regular.png",
+        "score": 56.80109786987305
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/017_regular.png",
+        "score": 54.24489974975586
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/018_regular.png",
+        "score": 52.70273971557617
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/019_regular.png",
+        "score": 54.1310920715332
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/020_regular.png",
+        "score": 49.21527862548828
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/021_regular.png",
+        "score": 51.70045852661133
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/022_regular.png",
+        "score": 53.071868896484375
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/023_regular.png",
+        "score": 56.54742431640625
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/024_regular.png",
+        "score": 49.223182678222656
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/025_regular.png",
+        "score": 54.9941291809082
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/026_regular.png",
+        "score": 51.10509490966797
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/027_regular.png",
+        "score": 54.300174713134766
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/028_regular.png",
+        "score": 52.93613052368164
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/029_regular.png",
+        "score": 49.995567321777344
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/030_regular.png",
+        "score": 48.91000747680664
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/031_regular.png",
+        "score": 52.97373580932617
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/032_regular.png",
+        "score": 51.08907699584961
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/033_regular.png",
+        "score": 61.02591323852539
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/034_regular.png",
+        "score": 56.55440902709961
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/035_regular.png",
+        "score": 57.10578536987305
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/036_regular.png",
+        "score": 53.36729431152344
+      }
+    ],
+    "rice": [
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/000_regular.png",
+        "score": 43.17818069458008
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/001_regular.png",
+        "score": 43.54471969604492
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/002_regular.png",
+        "score": 52.51438903808594
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/003_regular.png",
+        "score": 40.770538330078125
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/004_regular.png",
+        "score": 39.06471252441406
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/005_regular.png",
+        "score": 45.93309020996094
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/006_regular.png",
+        "score": 42.4620361328125
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/007_regular.png",
+        "score": 43.29916000366211
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/008_regular.png",
+        "score": 42.00674819946289
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/009_regular.png",
+        "score": 40.5411491394043
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/010_regular.png",
+        "score": 49.135623931884766
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/011_regular.png",
+        "score": 45.42314529418945
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/012_regular.png",
+        "score": 43.91880798339844
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/013_regular.png",
+        "score": 47.0095100402832
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/014_regular.png",
+        "score": 45.66208267211914
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/015_regular.png",
+        "score": 46.58064651489258
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/016_regular.png",
+        "score": 42.86735916137695
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/017_regular.png",
+        "score": 43.30165100097656
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/018_regular.png",
+        "score": 44.59675979614258
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/019_regular.png",
+        "score": 44.03959274291992
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/020_regular.png",
+        "score": 50.39266586303711
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/021_regular.png",
+        "score": 44.59334945678711
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/022_regular.png",
+        "score": 45.79217529296875
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/023_regular.png",
+        "score": 41.640869140625
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/024_regular.png",
+        "score": 39.522804260253906
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/025_regular.png",
+        "score": 40.0311279296875
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/026_regular.png",
+        "score": 47.66802978515625
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/027_regular.png",
+        "score": 40.57294845581055
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/028_regular.png",
+        "score": 43.132572174072266
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/029_regular.png",
+        "score": 49.90727615356445
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/030_regular.png",
+        "score": 44.34113311767578
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/031_regular.png",
+        "score": 43.192508697509766
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/032_regular.png",
+        "score": 44.73107147216797
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/033_regular.png",
+        "score": 47.72205352783203
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/034_regular.png",
+        "score": 51.897029876708984
+      }
+    ],
+    "sheet_metal": [
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/000_regular.png",
+        "score": 50.34983825683594
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/001_regular.png",
+        "score": 47.35563659667969
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/002_regular.png",
+        "score": 47.62588882446289
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/003_regular.png",
+        "score": 49.47408676147461
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/004_regular.png",
+        "score": 45.397621154785156
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/005_regular.png",
+        "score": 50.951663970947266
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/006_regular.png",
+        "score": 47.46288299560547
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/007_regular.png",
+        "score": 47.641239166259766
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/008_regular.png",
+        "score": 48.36100387573242
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/009_regular.png",
+        "score": 50.49859619140625
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/010_regular.png",
+        "score": 46.4661979675293
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/011_regular.png",
+        "score": 47.637577056884766
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/012_regular.png",
+        "score": 48.04764938354492
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/013_regular.png",
+        "score": 43.68711471557617
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/014_regular.png",
+        "score": 47.90534210205078
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/015_regular.png",
+        "score": 47.69807434082031
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/016_regular.png",
+        "score": 49.273956298828125
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/017_regular.png",
+        "score": 51.27769470214844
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/018_regular.png",
+        "score": 48.52397537231445
+      }
+    ],
+    "vial": [
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/000_regular.png",
+        "score": 52.90384292602539
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/001_regular.png",
+        "score": 51.127685546875
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/002_regular.png",
+        "score": 58.010459899902344
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/003_regular.png",
+        "score": 49.93583297729492
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/004_regular.png",
+        "score": 63.439918518066406
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/005_regular.png",
+        "score": 57.26933670043945
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/006_regular.png",
+        "score": 60.16242980957031
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/007_regular.png",
+        "score": 52.64075469970703
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/008_regular.png",
+        "score": 57.32469177246094
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/009_regular.png",
+        "score": 55.399452209472656
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/010_regular.png",
+        "score": 59.06468200683594
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/011_regular.png",
+        "score": 56.58649826049805
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/012_regular.png",
+        "score": 51.503013610839844
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/013_regular.png",
+        "score": 62.759464263916016
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/014_regular.png",
+        "score": 52.901153564453125
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/015_regular.png",
+        "score": 56.54362106323242
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/016_regular.png",
+        "score": 57.47185516357422
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/017_regular.png",
+        "score": 62.78404998779297
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/018_regular.png",
+        "score": 56.861976623535156
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/019_regular.png",
+        "score": 52.603965759277344
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/020_regular.png",
+        "score": 54.47190856933594
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/021_regular.png",
+        "score": 61.20624923706055
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/022_regular.png",
+        "score": 56.92139434814453
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/023_regular.png",
+        "score": 50.705596923828125
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/024_regular.png",
+        "score": 55.68328857421875
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/025_regular.png",
+        "score": 53.66960525512695
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/026_regular.png",
+        "score": 51.01071548461914
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/027_regular.png",
+        "score": 51.15522766113281
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/028_regular.png",
+        "score": 53.04910659790039
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/029_regular.png",
+        "score": 55.66963577270508
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/030_regular.png",
+        "score": 52.00836944580078
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/031_regular.png",
+        "score": 55.22906494140625
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/032_regular.png",
+        "score": 53.06010818481445
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/033_regular.png",
+        "score": 57.88263702392578
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/034_regular.png",
+        "score": 59.21574783325195
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/035_regular.png",
+        "score": 51.777442932128906
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/036_regular.png",
+        "score": 53.505794525146484
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/037_regular.png",
+        "score": 53.52892303466797
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/038_regular.png",
+        "score": 54.461517333984375
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/039_regular.png",
+        "score": 60.86156463623047
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/040_regular.png",
+        "score": 56.317649841308594
+      }
+    ],
+    "wallplugs": [
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/000_regular.png",
+        "score": 78.75684356689453
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/001_regular.png",
+        "score": 68.43518829345703
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/002_regular.png",
+        "score": 66.11041259765625
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/003_regular.png",
+        "score": 63.928565979003906
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/004_regular.png",
+        "score": 74.52066802978516
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/005_regular.png",
+        "score": 116.64308166503906
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/006_regular.png",
+        "score": 75.0096664428711
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/007_regular.png",
+        "score": 69.2128677368164
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/008_regular.png",
+        "score": 73.23158264160156
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/009_regular.png",
+        "score": 64.23056030273438
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/010_regular.png",
+        "score": 64.0465316772461
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/011_regular.png",
+        "score": 71.63555908203125
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/012_regular.png",
+        "score": 69.93326568603516
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/013_regular.png",
+        "score": 71.08932495117188
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/014_regular.png",
+        "score": 69.25520324707031
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/015_regular.png",
+        "score": 75.45855712890625
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/016_regular.png",
+        "score": 63.92816162109375
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/017_regular.png",
+        "score": 78.63756561279297
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/018_regular.png",
+        "score": 70.86134338378906
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/019_regular.png",
+        "score": 69.83634948730469
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/020_regular.png",
+        "score": 67.75955200195312
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/021_regular.png",
+        "score": 62.91335678100586
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/022_regular.png",
+        "score": 69.8917465209961
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/023_regular.png",
+        "score": 77.5878677368164
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/024_regular.png",
+        "score": 73.21006774902344
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/025_regular.png",
+        "score": 71.82220458984375
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/026_regular.png",
+        "score": 71.4826889038086
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/027_regular.png",
+        "score": 65.60698699951172
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/028_regular.png",
+        "score": 69.84053039550781
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/029_regular.png",
+        "score": 74.98281860351562
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/030_regular.png",
+        "score": 75.27271270751953
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/031_regular.png",
+        "score": 66.97682189941406
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/032_regular.png",
+        "score": 67.51327514648438
+      }
+    ],
+    "walnuts": [
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/000_regular.png",
+        "score": 68.66032409667969
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/001_regular.png",
+        "score": 52.60032653808594
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/002_regular.png",
+        "score": 68.46094512939453
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/003_regular.png",
+        "score": 54.1180534362793
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/004_regular.png",
+        "score": 65.55931091308594
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/005_regular.png",
+        "score": 58.237945556640625
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/006_regular.png",
+        "score": 72.64714813232422
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/007_regular.png",
+        "score": 55.907344818115234
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/008_regular.png",
+        "score": 52.870643615722656
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/009_regular.png",
+        "score": 65.84886932373047
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/010_regular.png",
+        "score": 63.097984313964844
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/011_regular.png",
+        "score": 72.06751251220703
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/012_regular.png",
+        "score": 77.64769744873047
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/013_regular.png",
+        "score": 36.12275695800781
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/014_regular.png",
+        "score": 73.84156036376953
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/015_regular.png",
+        "score": 65.35507202148438
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/016_regular.png",
+        "score": 68.8893814086914
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/017_regular.png",
+        "score": 62.476322174072266
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/018_regular.png",
+        "score": 53.55756759643555
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/019_regular.png",
+        "score": 51.16388702392578
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/020_regular.png",
+        "score": 62.3647346496582
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/021_regular.png",
+        "score": 67.5693359375
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/022_regular.png",
+        "score": 53.75145721435547
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/023_regular.png",
+        "score": 72.12830352783203
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/024_regular.png",
+        "score": 62.073673248291016
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/025_regular.png",
+        "score": 64.20821380615234
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/026_regular.png",
+        "score": 56.08060073852539
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/027_regular.png",
+        "score": 66.07674407958984
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/028_regular.png",
+        "score": 54.241207122802734
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/029_regular.png",
+        "score": 59.77705001831055
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/030_regular.png",
+        "score": 58.14612579345703
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/031_regular.png",
+        "score": 54.12290954589844
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/032_regular.png",
+        "score": 63.55022430419922
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/033_regular.png",
+        "score": 61.16260528564453
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/034_regular.png",
+        "score": 61.35029602050781
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/035_regular.png",
+        "score": 47.863243103027344
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/036_regular.png",
+        "score": 57.441410064697266
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/037_regular.png",
+        "score": 65.5754623413086
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/038_regular.png",
+        "score": 65.82203674316406
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/039_regular.png",
+        "score": 63.01105499267578
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/040_regular.png",
+        "score": 52.822025299072266
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/041_regular.png",
+        "score": 57.583473205566406
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/042_regular.png",
+        "score": 53.20206069946289
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/043_regular.png",
+        "score": 53.45562744140625
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/044_regular.png",
+        "score": 59.642276763916016
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/045_regular.png",
+        "score": 54.20244216918945
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/046_regular.png",
+        "score": 67.49507904052734
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/047_regular.png",
+        "score": 61.7658805847168
+      }
+    ]
+  },
+  "A3_FIXED_FUSION_seed42": {
+    "can": [
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/000_regular.png",
+        "score": 5.589474767475622e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/001_regular.png",
+        "score": 0.00019831831741612405
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/002_regular.png",
+        "score": 0.0021020967978984118
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/003_regular.png",
+        "score": 5.9660478655132465e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/004_regular.png",
+        "score": 9.645607860875316e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/005_regular.png",
+        "score": 1.3511245015251916e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/006_regular.png",
+        "score": 0.00022348115453496575
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/007_regular.png",
+        "score": 0.00024513801326975226
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/008_regular.png",
+        "score": 2.2602564058615826e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/009_regular.png",
+        "score": 0.0013293816009536386
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/010_regular.png",
+        "score": 0.00026258212164975703
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/011_regular.png",
+        "score": 7.444572838721797e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/012_regular.png",
+        "score": 0.16857022047042847
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/013_regular.png",
+        "score": 0.00013734947424381971
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/014_regular.png",
+        "score": 0.0001346589851891622
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/015_regular.png",
+        "score": 0.0011100944830104709
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/016_regular.png",
+        "score": 2.079428122669924e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/017_regular.png",
+        "score": 1.8623990399646573e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/018_regular.png",
+        "score": 0.0005416898638941348
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/019_regular.png",
+        "score": 1.4352403013617732e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/020_regular.png",
+        "score": 0.000867159164045006
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/021_regular.png",
+        "score": 0.0006478133727796376
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/022_regular.png",
+        "score": 0.023592716082930565
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/023_regular.png",
+        "score": 0.00023387190594803542
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/024_regular.png",
+        "score": 0.0012103364570066333
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/025_regular.png",
+        "score": 0.0007541754166595638
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/026_regular.png",
+        "score": 0.0029916036874055862
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/027_regular.png",
+        "score": 0.0009989343816414475
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/028_regular.png",
+        "score": 0.0002691840345505625
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/029_regular.png",
+        "score": 0.0005377387278713286
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/030_regular.png",
+        "score": 1.4197943528415635e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/031_regular.png",
+        "score": 9.086812497116625e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/032_regular.png",
+        "score": 0.0004973592003807425
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/033_regular.png",
+        "score": 9.950471394404303e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/034_regular.png",
+        "score": 5.869409051229013e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/035_regular.png",
+        "score": 0.00018565336358733475
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/036_regular.png",
+        "score": 8.379767677979544e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/037_regular.png",
+        "score": 0.00019540339417289943
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/038_regular.png",
+        "score": 5.2028652135049924e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/039_regular.png",
+        "score": 0.000616612785961479
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/040_regular.png",
+        "score": 0.0003961921902373433
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/041_regular.png",
+        "score": 1.6463614883832633e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/042_regular.png",
+        "score": 3.435216422076337e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/043_regular.png",
+        "score": 6.242556264624e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/044_regular.png",
+        "score": 0.0001005269805318676
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/045_regular.png",
+        "score": 6.8978692979726475e-06
+      }
+    ],
+    "fabric": [
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/000_regular.png",
+        "score": 0.0739426240324974
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/001_regular.png",
+        "score": 0.0773366242647171
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/002_regular.png",
+        "score": 0.06988342851400375
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/003_regular.png",
+        "score": 0.06384560465812683
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/004_regular.png",
+        "score": 0.06555923819541931
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/005_regular.png",
+        "score": 0.06676003336906433
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/006_regular.png",
+        "score": 0.06652712821960449
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/007_regular.png",
+        "score": 0.06622137874364853
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/008_regular.png",
+        "score": 0.06374114751815796
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/009_regular.png",
+        "score": 0.08701380342245102
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/010_regular.png",
+        "score": 0.21920543909072876
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/011_regular.png",
+        "score": 0.06337417662143707
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/012_regular.png",
+        "score": 0.06605333834886551
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/013_regular.png",
+        "score": 0.07325054705142975
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/014_regular.png",
+        "score": 0.06781546771526337
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/015_regular.png",
+        "score": 0.0640232264995575
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/016_regular.png",
+        "score": 0.063628189265728
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/017_regular.png",
+        "score": 0.06385958939790726
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/018_regular.png",
+        "score": 0.06685280799865723
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/019_regular.png",
+        "score": 0.06563406437635422
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/020_regular.png",
+        "score": 0.05922067165374756
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/021_regular.png",
+        "score": 0.062050867825746536
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/022_regular.png",
+        "score": 0.07032792270183563
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/023_regular.png",
+        "score": 0.03590352088212967
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/024_regular.png",
+        "score": 0.0637313574552536
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/025_regular.png",
+        "score": 0.06273655593395233
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/026_regular.png",
+        "score": 0.07348355650901794
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/027_regular.png",
+        "score": 0.06711328029632568
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/028_regular.png",
+        "score": 0.07159528136253357
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/029_regular.png",
+        "score": 0.08272284269332886
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/030_regular.png",
+        "score": 0.062061671167612076
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/031_regular.png",
+        "score": 0.07300811260938644
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/032_regular.png",
+        "score": 0.08393147587776184
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/033_regular.png",
+        "score": 0.06828891485929489
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/034_regular.png",
+        "score": 0.06721373647451401
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/035_regular.png",
+        "score": 0.09396875649690628
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/036_regular.png",
+        "score": 0.06750014424324036
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/037_regular.png",
+        "score": 0.06595801562070847
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/038_regular.png",
+        "score": 0.16123877465724945
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/039_regular.png",
+        "score": 0.07116996496915817
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/040_regular.png",
+        "score": 0.06627388298511505
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/041_regular.png",
+        "score": 0.0671701729297638
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/042_regular.png",
+        "score": 0.06566029787063599
+      }
+    ],
+    "fruit_jelly": [
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/000_regular.png",
+        "score": 5.428428266895935e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/001_regular.png",
+        "score": 1.0010501682700124e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/002_regular.png",
+        "score": 6.8912563619960565e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/003_regular.png",
+        "score": 7.040813670755597e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/004_regular.png",
+        "score": 5.4421202548837755e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/005_regular.png",
+        "score": 8.551317478122655e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/006_regular.png",
+        "score": 4.757978786074091e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/007_regular.png",
+        "score": 5.908796993026044e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/008_regular.png",
+        "score": 9.92976583802374e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/009_regular.png",
+        "score": 6.912795925018145e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/010_regular.png",
+        "score": 4.8063279791676905e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/011_regular.png",
+        "score": 1.265964237973094e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/012_regular.png",
+        "score": 6.218982434802456e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/013_regular.png",
+        "score": 7.448693850165e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/014_regular.png",
+        "score": 9.033798960444983e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/015_regular.png",
+        "score": 5.4345700846170075e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/016_regular.png",
+        "score": 5.5917071222211234e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/017_regular.png",
+        "score": 4.686895408667624e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/018_regular.png",
+        "score": 5.768698429164942e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/019_regular.png",
+        "score": 6.5494182308611926e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/020_regular.png",
+        "score": 5.433629667095374e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/021_regular.png",
+        "score": 6.3959428189264145e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/022_regular.png",
+        "score": 6.256078449951019e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/023_regular.png",
+        "score": 6.3522124946757685e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/024_regular.png",
+        "score": 6.022428351570852e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/025_regular.png",
+        "score": 7.128620381990913e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/026_regular.png",
+        "score": 6.887051313242409e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/027_regular.png",
+        "score": 5.336458798410604e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/028_regular.png",
+        "score": 5.963066996628186e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/029_regular.png",
+        "score": 4.224777512717992e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/030_regular.png",
+        "score": 9.474384569330141e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/031_regular.png",
+        "score": 5.770175448560622e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/032_regular.png",
+        "score": 1.0842059054994024e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/033_regular.png",
+        "score": 7.560556696262211e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/034_regular.png",
+        "score": 6.112415121606318e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/035_regular.png",
+        "score": 4.6727864173590206e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/036_regular.png",
+        "score": 7.405556971207261e-06
+      }
+    ],
+    "rice": [
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/000_regular.png",
+        "score": 0.0854019969701767
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/001_regular.png",
+        "score": 0.11083292216062546
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/002_regular.png",
+        "score": 0.10060589015483856
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/003_regular.png",
+        "score": 0.11104992032051086
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/004_regular.png",
+        "score": 0.0905764177441597
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/005_regular.png",
+        "score": 0.14578990638256073
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/006_regular.png",
+        "score": 0.08712425827980042
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/007_regular.png",
+        "score": 0.1397797018289566
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/008_regular.png",
+        "score": 0.10109023749828339
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/009_regular.png",
+        "score": 0.10572364181280136
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/010_regular.png",
+        "score": 0.1146586537361145
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/011_regular.png",
+        "score": 0.09030797332525253
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/012_regular.png",
+        "score": 0.15502962470054626
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/013_regular.png",
+        "score": 0.10774854570627213
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/014_regular.png",
+        "score": 0.11978162825107574
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/015_regular.png",
+        "score": 0.08004637062549591
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/016_regular.png",
+        "score": 0.08845125883817673
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/017_regular.png",
+        "score": 0.0835862085223198
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/018_regular.png",
+        "score": 0.12195607274770737
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/019_regular.png",
+        "score": 0.1019650250673294
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/020_regular.png",
+        "score": 0.10337355732917786
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/021_regular.png",
+        "score": 0.09937906265258789
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/022_regular.png",
+        "score": 0.1012636125087738
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/023_regular.png",
+        "score": 0.09985393285751343
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/024_regular.png",
+        "score": 0.08876011520624161
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/025_regular.png",
+        "score": 0.14790478348731995
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/026_regular.png",
+        "score": 0.12792152166366577
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/027_regular.png",
+        "score": 0.290581077337265
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/028_regular.png",
+        "score": 0.07859352976083755
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/029_regular.png",
+        "score": 0.13634994626045227
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/030_regular.png",
+        "score": 0.15553954243659973
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/031_regular.png",
+        "score": 0.1084921807050705
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/032_regular.png",
+        "score": 0.10469941794872284
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/033_regular.png",
+        "score": 0.0873054787516594
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/034_regular.png",
+        "score": 0.14886474609375
+      }
+    ],
+    "sheet_metal": [
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/000_regular.png",
+        "score": 0.05343864858150482
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/001_regular.png",
+        "score": 0.05010038986802101
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/002_regular.png",
+        "score": 0.049972210079431534
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/003_regular.png",
+        "score": 0.04644550755620003
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/004_regular.png",
+        "score": 0.07235465198755264
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/005_regular.png",
+        "score": 0.025087764486670494
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/006_regular.png",
+        "score": 0.05813486874103546
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/007_regular.png",
+        "score": 0.03555307164788246
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/008_regular.png",
+        "score": 0.043470390141010284
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/009_regular.png",
+        "score": 0.0422302670776844
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/010_regular.png",
+        "score": 0.05720014497637749
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/011_regular.png",
+        "score": 0.054436713457107544
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/012_regular.png",
+        "score": 0.04763013496994972
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/013_regular.png",
+        "score": 0.050708670169115067
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/014_regular.png",
+        "score": 0.06399200856685638
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/015_regular.png",
+        "score": 0.06319111585617065
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/016_regular.png",
+        "score": 0.05484166741371155
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/017_regular.png",
+        "score": 0.07496535032987595
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/018_regular.png",
+        "score": 0.051178306341171265
+      }
+    ],
+    "vial": [
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/000_regular.png",
+        "score": 1.8704946342040785e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/001_regular.png",
+        "score": 1.476096804253757e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/002_regular.png",
+        "score": 1.9633396732388064e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/003_regular.png",
+        "score": 1.9437738956185058e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/004_regular.png",
+        "score": 2.0096431398997083e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/005_regular.png",
+        "score": 2.1525180272874422e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/006_regular.png",
+        "score": 2.034044337051455e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/007_regular.png",
+        "score": 1.65535257110605e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/008_regular.png",
+        "score": 2.0095376385143027e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/009_regular.png",
+        "score": 1.3949169442639686e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/010_regular.png",
+        "score": 1.3455121916194912e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/011_regular.png",
+        "score": 1.5511186575167812e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/012_regular.png",
+        "score": 1.918386624311097e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/013_regular.png",
+        "score": 1.3701112948183436e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/014_regular.png",
+        "score": 2.8516227757791057e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/015_regular.png",
+        "score": 1.1884589184774086e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/016_regular.png",
+        "score": 1.7549529729876667e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/017_regular.png",
+        "score": 2.972342917928472e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/018_regular.png",
+        "score": 1.8706607079366222e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/019_regular.png",
+        "score": 1.2446173059288412e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/020_regular.png",
+        "score": 3.184762681485154e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/021_regular.png",
+        "score": 1.267822335648816e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/022_regular.png",
+        "score": 2.593545286799781e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/023_regular.png",
+        "score": 1.5098153198778164e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/024_regular.png",
+        "score": 1.172812972072279e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/025_regular.png",
+        "score": 2.1335912606446072e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/026_regular.png",
+        "score": 1.630333463253919e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/027_regular.png",
+        "score": 2.8613996619242243e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/028_regular.png",
+        "score": 2.216989014414139e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/029_regular.png",
+        "score": 1.7007143469527364e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/030_regular.png",
+        "score": 2.0245264749974012e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/031_regular.png",
+        "score": 7.209653995232657e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/032_regular.png",
+        "score": 2.2701642592437565e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/033_regular.png",
+        "score": 1.4650134289695416e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/034_regular.png",
+        "score": 1.1341489880578592e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/035_regular.png",
+        "score": 2.3634007447981276e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/036_regular.png",
+        "score": 2.1412020942079835e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/037_regular.png",
+        "score": 1.4302188901638146e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/038_regular.png",
+        "score": 1.7708081941236742e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/039_regular.png",
+        "score": 2.221582872152794e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/040_regular.png",
+        "score": 2.9028164135525003e-05
+      }
+    ],
+    "wallplugs": [
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/000_regular.png",
+        "score": 1.8433220247970894e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/001_regular.png",
+        "score": 2.3921471438370645e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/002_regular.png",
+        "score": 3.4978183975908905e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/003_regular.png",
+        "score": 2.544858398323413e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/004_regular.png",
+        "score": 2.0563869838952087e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/005_regular.png",
+        "score": 3.2987925806082785e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/006_regular.png",
+        "score": 3.411568104638718e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/007_regular.png",
+        "score": 2.1312835087883286e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/008_regular.png",
+        "score": 2.7125664928462356e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/009_regular.png",
+        "score": 3.307591759948991e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/010_regular.png",
+        "score": 2.641325227159541e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/011_regular.png",
+        "score": 2.3502034309785813e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/012_regular.png",
+        "score": 1.9191676983609796e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/013_regular.png",
+        "score": 2.6772728233481757e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/014_regular.png",
+        "score": 1.7319673133897595e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/015_regular.png",
+        "score": 2.2276202798821032e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/016_regular.png",
+        "score": 2.6009880457422696e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/017_regular.png",
+        "score": 2.9843215088476427e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/018_regular.png",
+        "score": 2.3785461962688714e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/019_regular.png",
+        "score": 1.8308388462173752e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/020_regular.png",
+        "score": 2.6810821509570815e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/021_regular.png",
+        "score": 2.9684824767173268e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/022_regular.png",
+        "score": 2.1080599253764376e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/023_regular.png",
+        "score": 2.2592801542486995e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/024_regular.png",
+        "score": 2.404508995823562e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/025_regular.png",
+        "score": 2.3414375391439535e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/026_regular.png",
+        "score": 1.820003308239393e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/027_regular.png",
+        "score": 3.841693978756666e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/028_regular.png",
+        "score": 1.907078876683954e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/029_regular.png",
+        "score": 2.3077474907040596e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/030_regular.png",
+        "score": 1.7855187252280302e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/031_regular.png",
+        "score": 2.148357634723652e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/032_regular.png",
+        "score": 2.1556577848969027e-05
+      }
+    ],
+    "walnuts": [
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/000_regular.png",
+        "score": 3.7584162782877684e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/001_regular.png",
+        "score": 7.945490324345883e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/002_regular.png",
+        "score": 9.465194125368726e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/003_regular.png",
+        "score": 4.391045149532147e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/004_regular.png",
+        "score": 6.54105497233104e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/005_regular.png",
+        "score": 4.2016952647827566e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/006_regular.png",
+        "score": 5.730732482334133e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/007_regular.png",
+        "score": 1.4491235560853966e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/008_regular.png",
+        "score": 1.698495907476172e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/009_regular.png",
+        "score": 1.1367959814378992e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/010_regular.png",
+        "score": 9.759411113918759e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/011_regular.png",
+        "score": 1.5278475984814577e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/012_regular.png",
+        "score": 8.784362580627203e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/013_regular.png",
+        "score": 0.0007832778501324356
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/014_regular.png",
+        "score": 2.136816328857094e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/015_regular.png",
+        "score": 7.695965905440971e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/016_regular.png",
+        "score": 2.2427720978157595e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/017_regular.png",
+        "score": 7.51833204049035e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/018_regular.png",
+        "score": 8.967352187028155e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/019_regular.png",
+        "score": 1.4176740478433203e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/020_regular.png",
+        "score": 2.8836097044404596e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/021_regular.png",
+        "score": 8.748124855628703e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/022_regular.png",
+        "score": 1.533458816993516e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/023_regular.png",
+        "score": 0.010179441422224045
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/024_regular.png",
+        "score": 6.86882003719802e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/025_regular.png",
+        "score": 7.653939974261448e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/026_regular.png",
+        "score": 0.00020898868388030678
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/027_regular.png",
+        "score": 1.1599890058278106e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/028_regular.png",
+        "score": 1.1078651368734427e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/029_regular.png",
+        "score": 0.0001412330020684749
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/030_regular.png",
+        "score": 4.4712280214298517e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/031_regular.png",
+        "score": 5.9738263189501595e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/032_regular.png",
+        "score": 1.831094778026454e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/033_regular.png",
+        "score": 1.3836865946359467e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/034_regular.png",
+        "score": 8.59514420881169e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/035_regular.png",
+        "score": 8.961615822045133e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/036_regular.png",
+        "score": 1.56530222739093e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/037_regular.png",
+        "score": 0.0005886249127797782
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/038_regular.png",
+        "score": 1.5646319297957234e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/039_regular.png",
+        "score": 2.136013426934369e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/040_regular.png",
+        "score": 2.6960085961036384e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/041_regular.png",
+        "score": 6.9853012973908335e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/042_regular.png",
+        "score": 3.461411688476801e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/043_regular.png",
+        "score": 9.67793312156573e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/044_regular.png",
+        "score": 2.0997484170948155e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/045_regular.png",
+        "score": 2.304616464243736e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/046_regular.png",
+        "score": 1.5293842807295732e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/047_regular.png",
+        "score": 2.1424959413707256e-05
+      }
+    ]
+  },
+  "A0_CNN_ONLY_seed42": {
+    "can": [
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/000_regular.png",
+        "score": 1.6418447557953186e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/001_regular.png",
+        "score": 2.9523040211643092e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/002_regular.png",
+        "score": 8.697147131897509e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/003_regular.png",
+        "score": 1.7161595678771846e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/004_regular.png",
+        "score": 1.9030356270377524e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/005_regular.png",
+        "score": 1.525900006527081e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/006_regular.png",
+        "score": 3.202376319677569e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/007_regular.png",
+        "score": 2.435724854876753e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/008_regular.png",
+        "score": 3.575465234462172e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/009_regular.png",
+        "score": 6.993665010668337e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/010_regular.png",
+        "score": 3.3563879696885124e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/011_regular.png",
+        "score": 3.682738679344766e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/012_regular.png",
+        "score": 0.00045103917364031076
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/013_regular.png",
+        "score": 6.205563113326207e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/014_regular.png",
+        "score": 2.374486211920157e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/015_regular.png",
+        "score": 5.2929550292901695e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/016_regular.png",
+        "score": 2.223906631115824e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/017_regular.png",
+        "score": 1.9539500499377027e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/018_regular.png",
+        "score": 7.133234612410888e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/019_regular.png",
+        "score": 6.311969627859071e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/020_regular.png",
+        "score": 4.2475377995288e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/021_regular.png",
+        "score": 4.507113044383004e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/022_regular.png",
+        "score": 0.00014338578330352902
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/023_regular.png",
+        "score": 4.69913829874713e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/024_regular.png",
+        "score": 4.697138865594752e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/025_regular.png",
+        "score": 0.005558710545301437
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/026_regular.png",
+        "score": 0.00013566704001277685
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/027_regular.png",
+        "score": 0.0001134795238613151
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/028_regular.png",
+        "score": 6.290083547355607e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/029_regular.png",
+        "score": 4.596439248416573e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/030_regular.png",
+        "score": 3.1324041628977284e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/031_regular.png",
+        "score": 1.9804905605269596e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/032_regular.png",
+        "score": 5.900281394133344e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/033_regular.png",
+        "score": 1.851348497439176e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/034_regular.png",
+        "score": 1.6676429368089885e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/035_regular.png",
+        "score": 4.253246515872888e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/036_regular.png",
+        "score": 2.130851316906046e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/037_regular.png",
+        "score": 3.162987923133187e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/038_regular.png",
+        "score": 2.1475063476827927e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/039_regular.png",
+        "score": 2.412681897112634e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/040_regular.png",
+        "score": 0.00018677915795706213
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/041_regular.png",
+        "score": 2.1733005269197747e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/042_regular.png",
+        "score": 1.967616844922304e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/043_regular.png",
+        "score": 4.001580600743182e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/044_regular.png",
+        "score": 2.880140527850017e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:can:validation/good/045_regular.png",
+        "score": 2.736777787504252e-05
+      }
+    ],
+    "fabric": [
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/000_regular.png",
+        "score": 0.03362346440553665
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/001_regular.png",
+        "score": 0.035431936383247375
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/002_regular.png",
+        "score": 0.04104578495025635
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/003_regular.png",
+        "score": 0.027533654123544693
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/004_regular.png",
+        "score": 0.017391066998243332
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/005_regular.png",
+        "score": 0.07859331369400024
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/006_regular.png",
+        "score": 0.031971268355846405
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/007_regular.png",
+        "score": 0.04040510579943657
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/008_regular.png",
+        "score": 0.038787513971328735
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/009_regular.png",
+        "score": 0.04954450577497482
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/010_regular.png",
+        "score": 0.09403816610574722
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/011_regular.png",
+        "score": 0.0487985834479332
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/012_regular.png",
+        "score": 0.052263759076595306
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/013_regular.png",
+        "score": 0.055085450410842896
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/014_regular.png",
+        "score": 0.034631770104169846
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/015_regular.png",
+        "score": 0.03845367953181267
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/016_regular.png",
+        "score": 0.03382012993097305
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/017_regular.png",
+        "score": 0.023061176761984825
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/018_regular.png",
+        "score": 0.18536511063575745
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/019_regular.png",
+        "score": 0.03995463624596596
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/020_regular.png",
+        "score": 0.0574057474732399
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/021_regular.png",
+        "score": 0.07651519030332565
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/022_regular.png",
+        "score": 0.041733622550964355
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/023_regular.png",
+        "score": 0.022617202252149582
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/024_regular.png",
+        "score": 0.039868034422397614
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/025_regular.png",
+        "score": 0.03515643626451492
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/026_regular.png",
+        "score": 0.04776918515563011
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/027_regular.png",
+        "score": 0.024823462590575218
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/028_regular.png",
+        "score": 0.052346326410770416
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/029_regular.png",
+        "score": 0.04040582850575447
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/030_regular.png",
+        "score": 0.03686073422431946
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/031_regular.png",
+        "score": 0.047790322452783585
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/032_regular.png",
+        "score": 0.033494461327791214
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/033_regular.png",
+        "score": 0.04621731862425804
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/034_regular.png",
+        "score": 0.053103379905223846
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/035_regular.png",
+        "score": 0.18843571841716766
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/036_regular.png",
+        "score": 0.045273926109075546
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/037_regular.png",
+        "score": 0.027744067832827568
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/038_regular.png",
+        "score": 0.08970802277326584
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/039_regular.png",
+        "score": 0.03611898049712181
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/040_regular.png",
+        "score": 0.043977923691272736
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/041_regular.png",
+        "score": 0.04782596975564957
+      },
+      {
+        "sample_id": "mvtec_ad2:fabric:validation/good/042_regular.png",
+        "score": 0.04289652407169342
+      }
+    ],
+    "fruit_jelly": [
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/000_regular.png",
+        "score": 1.0679063052521087e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/001_regular.png",
+        "score": 1.7267087969230488e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/002_regular.png",
+        "score": 1.4325383745017461e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/003_regular.png",
+        "score": 7.651165105926339e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/004_regular.png",
+        "score": 9.147350283456035e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/005_regular.png",
+        "score": 9.190729542751797e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/006_regular.png",
+        "score": 8.16656211100053e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/007_regular.png",
+        "score": 8.803134733170737e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/008_regular.png",
+        "score": 1.0881635716941673e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/009_regular.png",
+        "score": 8.208121471398044e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/010_regular.png",
+        "score": 7.380330771411536e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/011_regular.png",
+        "score": 1.5089283806446474e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/012_regular.png",
+        "score": 2.392968781350646e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/013_regular.png",
+        "score": 1.3020829101151321e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/014_regular.png",
+        "score": 1.6409392628702335e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/015_regular.png",
+        "score": 0.00011390578583814204
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/016_regular.png",
+        "score": 1.04337068478344e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/017_regular.png",
+        "score": 1.066151526174508e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/018_regular.png",
+        "score": 8.846441232890356e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/019_regular.png",
+        "score": 1.0385719178884756e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/020_regular.png",
+        "score": 9.768530617293436e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/021_regular.png",
+        "score": 9.658729140937794e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/022_regular.png",
+        "score": 7.953903150337283e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/023_regular.png",
+        "score": 1.1936117516597733e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/024_regular.png",
+        "score": 8.476585207972676e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/025_regular.png",
+        "score": 2.1830204786965623e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/026_regular.png",
+        "score": 2.2121672373032197e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/027_regular.png",
+        "score": 9.267841960536316e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/028_regular.png",
+        "score": 8.96959681995213e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/029_regular.png",
+        "score": 7.89959176472621e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/030_regular.png",
+        "score": 0.00013156153727322817
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/031_regular.png",
+        "score": 1.3533527635445353e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/032_regular.png",
+        "score": 1.7626574845053256e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/033_regular.png",
+        "score": 9.028093336382881e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/034_regular.png",
+        "score": 1.1051062756450847e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/035_regular.png",
+        "score": 9.326408871856984e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:fruit_jelly:validation/good/036_regular.png",
+        "score": 7.307560281333281e-06
+      }
+    ],
+    "rice": [
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/000_regular.png",
+        "score": 0.0654582753777504
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/001_regular.png",
+        "score": 0.08274270594120026
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/002_regular.png",
+        "score": 0.08719144761562347
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/003_regular.png",
+        "score": 0.09168308973312378
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/004_regular.png",
+        "score": 0.07310714572668076
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/005_regular.png",
+        "score": 0.06558901071548462
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/006_regular.png",
+        "score": 0.06145256757736206
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/007_regular.png",
+        "score": 0.15404736995697021
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/008_regular.png",
+        "score": 0.07042832672595978
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/009_regular.png",
+        "score": 0.0718240812420845
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/010_regular.png",
+        "score": 0.08988924324512482
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/011_regular.png",
+        "score": 0.06540938466787338
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/012_regular.png",
+        "score": 0.23480890691280365
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/013_regular.png",
+        "score": 0.06871780753135681
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/014_regular.png",
+        "score": 0.07334426045417786
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/015_regular.png",
+        "score": 0.06465498358011246
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/016_regular.png",
+        "score": 0.080467090010643
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/017_regular.png",
+        "score": 0.07429195195436478
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/018_regular.png",
+        "score": 0.13225379586219788
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/019_regular.png",
+        "score": 0.09900706261396408
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/020_regular.png",
+        "score": 0.05836770310997963
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/021_regular.png",
+        "score": 0.06711181253194809
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/022_regular.png",
+        "score": 0.1338583081960678
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/023_regular.png",
+        "score": 0.06971297413110733
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/024_regular.png",
+        "score": 0.07263748347759247
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/025_regular.png",
+        "score": 0.1008472740650177
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/026_regular.png",
+        "score": 0.06807026267051697
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/027_regular.png",
+        "score": 0.08814796805381775
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/028_regular.png",
+        "score": 0.06390010565519333
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/029_regular.png",
+        "score": 0.12680159509181976
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/030_regular.png",
+        "score": 0.08069918304681778
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/031_regular.png",
+        "score": 0.07151665538549423
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/032_regular.png",
+        "score": 0.08609418570995331
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/033_regular.png",
+        "score": 0.06894134730100632
+      },
+      {
+        "sample_id": "mvtec_ad2:rice:validation/good/034_regular.png",
+        "score": 0.08425959944725037
+      }
+    ],
+    "sheet_metal": [
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/000_regular.png",
+        "score": 0.004430052358657122
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/001_regular.png",
+        "score": 0.003117118263617158
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/002_regular.png",
+        "score": 0.005527425557374954
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/003_regular.png",
+        "score": 0.0019767750054597855
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/004_regular.png",
+        "score": 0.0019596656784415245
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/005_regular.png",
+        "score": 0.0012461444130167365
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/006_regular.png",
+        "score": 0.0033624134957790375
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/007_regular.png",
+        "score": 0.0019200206734240055
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/008_regular.png",
+        "score": 0.0031509080436080694
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/009_regular.png",
+        "score": 0.0012358804233372211
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/010_regular.png",
+        "score": 0.004915439989417791
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/011_regular.png",
+        "score": 0.002556644845753908
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/012_regular.png",
+        "score": 0.002119017532095313
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/013_regular.png",
+        "score": 0.0007816128199920058
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/014_regular.png",
+        "score": 0.0017251481767743826
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/015_regular.png",
+        "score": 0.00453226501122117
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/016_regular.png",
+        "score": 0.002951547270640731
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/017_regular.png",
+        "score": 0.022509124130010605
+      },
+      {
+        "sample_id": "mvtec_ad2:sheet_metal:validation/good/018_regular.png",
+        "score": 0.001960108056664467
+      }
+    ],
+    "vial": [
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/000_regular.png",
+        "score": 8.812227861199062e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/001_regular.png",
+        "score": 8.087886271823663e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/002_regular.png",
+        "score": 6.534175099659478e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/003_regular.png",
+        "score": 6.022601155564189e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/004_regular.png",
+        "score": 9.350975233246572e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/005_regular.png",
+        "score": 7.886694220360368e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/006_regular.png",
+        "score": 1.3525570466299541e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/007_regular.png",
+        "score": 6.545021733472822e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/008_regular.png",
+        "score": 7.729571734671481e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/009_regular.png",
+        "score": 1.3038295037404168e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/010_regular.png",
+        "score": 7.601653123856522e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/011_regular.png",
+        "score": 8.088116373983212e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/012_regular.png",
+        "score": 6.747181942046154e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/013_regular.png",
+        "score": 1.1111413186881691e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/014_regular.png",
+        "score": 6.582926289411262e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/015_regular.png",
+        "score": 7.2511384132667445e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/016_regular.png",
+        "score": 7.5587345236272085e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/017_regular.png",
+        "score": 7.358942184509942e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/018_regular.png",
+        "score": 6.520736860693432e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/019_regular.png",
+        "score": 5.947444606135832e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/020_regular.png",
+        "score": 6.544757980009308e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/021_regular.png",
+        "score": 8.064539542829152e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/022_regular.png",
+        "score": 7.441697107424261e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/023_regular.png",
+        "score": 7.808349437254947e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/024_regular.png",
+        "score": 7.804153028700966e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/025_regular.png",
+        "score": 7.644248398719355e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/026_regular.png",
+        "score": 8.017469554033596e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/027_regular.png",
+        "score": 1.8856771930586547e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/028_regular.png",
+        "score": 6.915698122611502e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/029_regular.png",
+        "score": 6.366065463225823e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/030_regular.png",
+        "score": 8.00693487690296e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/031_regular.png",
+        "score": 1.411237917636754e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/032_regular.png",
+        "score": 9.301626050728373e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/033_regular.png",
+        "score": 9.003526429296471e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/034_regular.png",
+        "score": 7.0868759394215886e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/035_regular.png",
+        "score": 8.554022315365728e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/036_regular.png",
+        "score": 6.658157872152515e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/037_regular.png",
+        "score": 9.702161150926258e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/038_regular.png",
+        "score": 7.85825977800414e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/039_regular.png",
+        "score": 8.113025614875369e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:vial:validation/good/040_regular.png",
+        "score": 8.318397703988012e-06
+      }
+    ],
+    "wallplugs": [
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/000_regular.png",
+        "score": 0.0057127890177071095
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/001_regular.png",
+        "score": 0.014732829295098782
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/002_regular.png",
+        "score": 0.014698454178869724
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/003_regular.png",
+        "score": 0.012548066675662994
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/004_regular.png",
+        "score": 0.022088896483182907
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/005_regular.png",
+        "score": 0.03847499564290047
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/006_regular.png",
+        "score": 0.014186550863087177
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/007_regular.png",
+        "score": 0.00893909391015768
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/008_regular.png",
+        "score": 0.0063623907044529915
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/009_regular.png",
+        "score": 0.013691007159650326
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/010_regular.png",
+        "score": 0.014602910727262497
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/011_regular.png",
+        "score": 0.010688915848731995
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/012_regular.png",
+        "score": 0.011691439896821976
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/013_regular.png",
+        "score": 0.01624838262796402
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/014_regular.png",
+        "score": 0.015123199671506882
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/015_regular.png",
+        "score": 0.018491744995117188
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/016_regular.png",
+        "score": 0.009631828404963017
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/017_regular.png",
+        "score": 0.06498724967241287
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/018_regular.png",
+        "score": 0.15651415288448334
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/019_regular.png",
+        "score": 0.006058018188923597
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/020_regular.png",
+        "score": 0.039436325430870056
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/021_regular.png",
+        "score": 0.01517889928072691
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/022_regular.png",
+        "score": 0.005387749522924423
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/023_regular.png",
+        "score": 0.05608038976788521
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/024_regular.png",
+        "score": 0.016359133645892143
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/025_regular.png",
+        "score": 0.018153881654143333
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/026_regular.png",
+        "score": 0.015065663494169712
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/027_regular.png",
+        "score": 0.01083985436707735
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/028_regular.png",
+        "score": 0.008368240669369698
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/029_regular.png",
+        "score": 0.007013359572738409
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/030_regular.png",
+        "score": 0.01373463124036789
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/031_regular.png",
+        "score": 0.010347100906074047
+      },
+      {
+        "sample_id": "mvtec_ad2:wallplugs:validation/good/032_regular.png",
+        "score": 0.009989991784095764
+      }
+    ],
+    "walnuts": [
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/000_regular.png",
+        "score": 1.6939389752224088e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/001_regular.png",
+        "score": 2.542391484894324e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/002_regular.png",
+        "score": 9.664813660492655e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/003_regular.png",
+        "score": 2.57995052379556e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/004_regular.png",
+        "score": 1.0788814506668132e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/005_regular.png",
+        "score": 4.301440640119836e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/006_regular.png",
+        "score": 9.181045243167318e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/007_regular.png",
+        "score": 1.4165979337121826e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/008_regular.png",
+        "score": 1.2481662452046294e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/009_regular.png",
+        "score": 1.68389524333179e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/010_regular.png",
+        "score": 1.3937301446276251e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/011_regular.png",
+        "score": 1.5190172234724741e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/012_regular.png",
+        "score": 0.0001009035695460625
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/013_regular.png",
+        "score": 4.735490074381232e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/014_regular.png",
+        "score": 1.0240178198728245e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/015_regular.png",
+        "score": 1.10056389530655e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/016_regular.png",
+        "score": 2.0628927813959308e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/017_regular.png",
+        "score": 1.2810731277568266e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/018_regular.png",
+        "score": 9.190333912556525e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/019_regular.png",
+        "score": 1.0930305506917648e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/020_regular.png",
+        "score": 9.680030416348018e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/021_regular.png",
+        "score": 1.2934804544784129e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/022_regular.png",
+        "score": 9.94406764220912e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/023_regular.png",
+        "score": 0.00021135817223694175
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/024_regular.png",
+        "score": 2.212740946561098e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/025_regular.png",
+        "score": 1.1019612429663539e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/026_regular.png",
+        "score": 9.730399142426904e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/027_regular.png",
+        "score": 1.532943861093372e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/028_regular.png",
+        "score": 1.175465058622649e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/029_regular.png",
+        "score": 6.042850873200223e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/030_regular.png",
+        "score": 1.2563187738123816e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/031_regular.png",
+        "score": 8.852940482029226e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/032_regular.png",
+        "score": 1.787938890629448e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/033_regular.png",
+        "score": 1.8137534425477497e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/034_regular.png",
+        "score": 8.053003512031864e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/035_regular.png",
+        "score": 1.3356004274100997e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/036_regular.png",
+        "score": 1.0337595085729845e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/037_regular.png",
+        "score": 0.0001663679868215695
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/038_regular.png",
+        "score": 2.603133543743752e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/039_regular.png",
+        "score": 1.0076556463900488e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/040_regular.png",
+        "score": 9.67052619671449e-06
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/041_regular.png",
+        "score": 1.071832866728073e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/042_regular.png",
+        "score": 1.0336927516618744e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/043_regular.png",
+        "score": 1.611159495951142e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/044_regular.png",
+        "score": 1.157338556367904e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/045_regular.png",
+        "score": 1.4675933925900608e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/046_regular.png",
+        "score": 1.2789671018254012e-05
+      },
+      {
+        "sample_id": "mvtec_ad2:walnuts:validation/good/047_regular.png",
+        "score": 1.3738305824517738e-05
+      }
+    ]
+  }
+}

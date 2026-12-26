@@ -1,0 +1,98 @@
+{
+  "model": "P0_PATCH_NN",
+  "dataset": "mvtec_ad_2",
+  "fit_split": "ad2_train_fit",
+  "total_fit_images": 2276,
+  "total_bank_mb": 1047.16,
+  "total_build_sec": 288.85,
+  "banks": [
+    {
+      "category": "can",
+      "category_id": 100,
+      "num_fit_images": 371,
+      "total_patches": 290864,
+      "bank_patches": 29086,
+      "bank_sha256": "d4cca184f22f95e5d86d756eac9c87e45ffdb7cc016e4156c62d9ceef3bbb3b3",
+      "file_sha256": "e8fac90e718dfdbc85ac21c6b1341dec646e9f74e979519e06e64377b950c681",
+      "file_mb": 170.69,
+      "build_sec": 31.8
+    },
+    {
+      "category": "fabric",
+      "category_id": 101,
+      "num_fit_images": 348,
+      "total_patches": 272832,
+      "bank_patches": 27283,
+      "bank_sha256": "023af15c89f44657349509b4488d806ed8cfb8d098b1f4972b9a9131ced9a8db",
+      "file_sha256": "8b63d1828176c0b2bb3b6ceec50a1333590cb1506fbbafbafb43f499103750d6",
+      "file_mb": 160.11,
+      "build_sec": 64.23
+    },
+    {
+      "category": "fruit_jelly",
+      "category_id": 102,
+      "num_fit_images": 237,
+      "total_patches": 185808,
+      "bank_patches": 18580,
+      "bank_sha256": "439194fa52df30e1952ba436cd9210682f4bae98424812dfecde2b914b0e8371",
+      "file_sha256": "bca2df08477e3b7654420a90608f054d85d972f4e45424438c4fafea15c4e51d",
+      "file_mb": 109.04,
+      "build_sec": 20.98
+    },
+    {
+      "category": "rice",
+      "category_id": 103,
+      "num_fit_images": 282,
+      "total_patches": 221088,
+      "bank_patches": 22108,
+      "bank_sha256": "23d29427e794df60233871d2c257fb3bdf7ec14465589c14c89ec2882a0aa109",
+      "file_sha256": "90fd572eacbde777b9c85b85aa8e7bc3c32624dc9469f9fed8beec2ad29525e1",
+      "file_mb": 129.74,
+      "build_sec": 53.25
+    },
+    {
+      "category": "sheet_metal",
+      "category_id": 104,
+      "num_fit_images": 123,
+      "total_patches": 96432,
+      "bank_patches": 9643,
+      "bank_sha256": "734bdc2af0596378c3b813da969ad970ac46adb7767c69fd192cee90bfaa192d",
+      "file_sha256": "f2e851af2e65574d7db4de0febfaeedeea99bd98663dd8d059e8461919c450f9",
+      "file_mb": 56.59,
+      "build_sec": 8.9
+    },
+    {
+      "category": "vial",
+      "category_id": 105,
+      "num_fit_images": 262,
+      "total_patches": 205408,
+      "bank_patches": 20540,
+      "bank_sha256": "90a9b8d4cf8e75271408e846d4d8eaa5717c76596c93c61a633866d2b4b7434f",
+      "file_sha256": "62b3ef8033c01371b53003fe1001add1ff7d2a7d8436eadd9253cc4384b87d9b",
+      "file_mb": 120.54,
+      "build_sec": 12.56
+    },
+    {
+      "category": "wallplugs",
+      "category_id": 106,
+      "num_fit_images": 264,
+      "total_patches": 206976,
+      "bank_patches": 20697,
+      "bank_sha256": "eb131644b332ced6eed3b3d7d6db2319bc2a2b294420864313db6ef7f55160cd",
+      "file_sha256": "32fb403766430e0b2c753edebc99db896eb02487ed5fb23446af7b14449a9d22",
+      "file_mb": 121.46,
+      "build_sec": 22.03
+    },
+    {
+      "category": "walnuts",
+      "category_id": 107,
+      "num_fit_images": 389,
+      "total_patches": 304976,
+      "bank_patches": 30497,
+      "bank_sha256": "61c9304e6608ff1362e9905769f9f5b2142573fbaf0f37c95612e123b09a8318",
+      "file_sha256": "697dbce96d3a9e37f9a4802d7250af200bde2d78f004472023dda6615d949284",
+      "file_mb": 178.98,
+      "build_sec": 73.11
+    }
+  ]
+}
