@@ -1,0 +1,31 @@
+protocol_version: "4C-1.0"
+status: "frozen_pre_execution"
+date_frozen: "2026-12-26"
+source_manifest: "docs/phase4a/phase4a_cv_manifest.json"
+source_manifest_hash: "0da9166088149aa873b0c46747e969128d882a21b930c18162c67028191e0bc4"
+p0_maps_archive: "runs/phase3f1/p0_patch_nn_test_final.npz"
+p0_calibration_lock: "docs/phase4a/p0_per_category_calibration_lock.json"
+
+settings:
+  n_eligible_categories: 14
+  n_eligible_images: 1228
+  n_eligible_classes: 72
+  n_folds: 5
+  input_grid: [224, 224]
+  window_size: [112, 112]
+  valid_geometry: "All 224x224 pixels valid (no padding in PairedTransform test profile)"
+  crop_resize: "bilinear to 224x224, align_corners=False, identical ImageNet normalization as Phase 4A"
+  feature_extractor: "timm/resnet50.a1_in1k frozen eval mode global_pool='avg' (2048-d FP32)"
+  classifier: "Per-category train-fold-only StandardScaler + LogisticRegression(C=1.0, class_weight='balanced', max_iter=1000, random_state=42)"
+
+arms:
+  A_full_image: "Existing full-image OOF predictions reused from Phase 4A"
+  F_center_crop: "Fixed 112x112 center crop [56:168, 56:168] on 224x224 grid"
+  G_anomaly_crop: "Valid 112x112 window maximizing sum of continuous P0 anomaly map (exact summed-area table); ties broken by min squared distance to center (56, 56), then row-major (y0, x0). Constant map -> (56, 56)."
+
+decision_rule:
+  primary_gate: "P0_percat_diag (886 detected, 342 missed, 42 normal FPs)"
+  secondary_sensitivity_gate: "P0_global_orig"
+  recommend_G_over_A_if:
+    - "G end-to-end correct >= A + 25 (>= 620 / 1228)"
+    - "G end-to-end correct > F end-to-end correct"

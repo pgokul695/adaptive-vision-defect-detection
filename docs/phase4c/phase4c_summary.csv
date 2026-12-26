@@ -1,0 +1,7 @@
+gate,method,missed,det_wrong,det_correct,e2e_acc,cond_acc,ungated_macro_f1,ungated_bal_acc,normal_fps
+P0_percat_diag,A_full,342,291,595,0.4845,0.6716,0.6268,0.6288,42
+P0_percat_diag,F_center_112,342,382,504,0.4104,0.5688,0.5368,0.5367,42
+P0_percat_diag,G_anom_112,342,292,594,0.4837,0.6704,0.615,0.6163,42
+P0_global_orig,A_full,584,193,451,0.3673,0.7003,0.6268,0.6288,37
+P0_global_orig,F_center_112,584,257,387,0.3151,0.6009,0.5368,0.5367,37
+P0_global_orig,G_anom_112,584,197,447,0.364,0.6941,0.615,0.6163,37

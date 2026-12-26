@@ -1,0 +1,13 @@
+{
+  "det_total": 886,
+  "missed": 342,
+  "A_ok": 595,
+  "D_ok": 566,
+  "E_ok": 587,
+  "A_vs_E_on_886": {
+    "both_correct": 536,
+    "only_A_correct": 59,
+    "only_E_correct": 51,
+    "both_wrong": 240
+  }
+}

@@ -1,0 +1,3 @@
+crop,mean_gt_recall,mean_defect_density,complete_misses,defects_larger_than_112x112
+F_center_112,0.5555,0.0984,192,50
+G_anom_112,0.8261,0.1253,61,50
