@@ -1,0 +1,20 @@
+{
+  "measured": {
+    "p0_40imgs_build_sec": 3.51,
+    "p0_peak_vram_mb": 190.45,
+    "a0_microbatch_sec": 0.185,
+    "a0_train_vram_mb": 1002.07,
+    "a3_microbatch_sec": 0.2471,
+    "a3_train_vram_mb": 1161.13,
+    "fullres_2448x2048_aupro05_10imgs_sec": 13.03,
+    "host_max_rss_mb": 6242.48
+  },
+  "projected_full_ad2": {
+    "p0_only_minutes": 5.33,
+    "p0_bank_storage_gb": 1.02,
+    "a0_per_seed_hours": 0.44,
+    "a3_per_seed_hours": 0.59,
+    "full_matrix_3seeds_hours": 3.16,
+    "lower_cost_option": "Run P0 (~4 min) + 1 seed each of A3 & A0 (~4.5 hr) or P0-only (~4 min) before committing to 3 seeds (~13.5 hr)"
+  }
+}

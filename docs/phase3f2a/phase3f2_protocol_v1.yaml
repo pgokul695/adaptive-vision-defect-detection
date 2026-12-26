@@ -1,0 +1,40 @@
+protocol_version: "3F.2-1.0"
+status: "frozen_pre_execution"
+date_frozen: "2026-12-26"
+supersedes: "docs/phase3e1/phase3f_protocol.yaml (arm_3f2_matched_ad2)"
+normal_manifest: "docs/phase3f2a/ad2_normal_manifest.json"
+normal_manifest_hash: "b311eeaadad00ba0dae0878c8a45b9613c6e61d1d792ab6c5f50571d1c05ec32"  # verified dynamically from manifest
+
+dataset:
+  name: "mvtec_ad_2"
+  categories: ["can", "fabric", "fruit_jelly", "rice", "sheet_metal", "vial", "wallplugs", "walnuts"]
+  splits:
+    fit_normals: "ad2_train_fit (2,276 images; 90% of train/good, identical for P0 banks and A0/A3 training)"
+    dev_val_normals: "ad2_dev_val (252 images; 10% of train/good, excluded from all fitting)"
+    calib_normals: "ad2_calib_nominal (302 images; 100% of validation/good, reserved strictly for calibration)"
+    local_eval: "test_public (with GT masks; never opened during 3F.2A)"
+    private_eval: "test_private & test_private_mixed (export-only, never used for tuning)"
+
+models:
+  primary_comparison: "P0_PATCH_NN vs A3_FIXED_FUSION"
+  resource_baseline: "A0_CNN_ONLY"
+  category_routing: "ground_truth_category_id"
+  p0_spec:
+    implementation: "Phase 3F.1 v2 (timm resnet50.a1_in1k out_indices=(2,3), bilinear layer3->28x28, 1536d FP32, PCG64(SeedSequence([42, cat_id])) 10% uniform bank, chunked exact 1-NN, category-specific memory)"
+    repeats: "Single deterministic run (never counted as 3 seeds)"
+  a0_a3_spec:
+    recipe: "Phase 3C.2 FP32, batch_size=4, grad_accum=2, 15 epochs, frozen backbones in eval(), CutPaste synthetic anomalies"
+    seeds: [42, 123, 456]
+
+geometry_and_metrics:
+  input_preprocessing: "PairedTransform(profile='test', image_size=224) — bilinear resize to 224x224, ImageNet mean/std (no padding)"
+  small_defect_risk: "High-aspect non-square inputs (e.g., sheet_metal 4224x1056 -> 18.86x horizontal compression; can 2232x1024 -> 9.96x) may attenuate thin/small defects at 224x224; fixed per protocol (no resolution sweep)."
+  map_reconstruction: "invert_map_to_original bilinear resize from 224x224 back to each image's original (H, W) for original-resolution evaluation"
+  primary_localization_metric: "category_macro_aupro_ref_0_05 (exact all-distinct-score AUPRO@0.05, 4-connectivity, all valid negative pixels including normals)"
+  secondary_metrics: ["macro_pixel_ap", "macro_image_auroc", "pooled_recall", "pooled_fpr", "macro_fpr", "tp_fp_tn_fn", "latency_ms", "vram_mb", "ram_mb", "disk_gb"]
+
+calibration_and_reporting:
+  primary_operating_point: "Per-category 95th-percentile image threshold on ad2_calib_nominal (np.quantile linear, >= operator)"
+  secondary_control: "Global pooled 95th-percentile threshold per model"
+  low_count_note: "sheet_metal has calib=19 (min rank resolution 1/19=0.0526; exact 95% split-conformal upper bound is borderline/limited); no 5% test FPR guarantee."
+  paired_reporting: "P0 vs A3 paired by category, with A3 seeds 42, 123, 456 shown separately; distinguish localization vs recall/FPR tradeoffs."
