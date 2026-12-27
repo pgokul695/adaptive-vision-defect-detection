@@ -1,0 +1,107 @@
+{
+  "routing_accuracy": {
+    "all_1725": {
+      "correct": 1724,
+      "total": 1725,
+      "acc": 0.9994202898550725
+    },
+    "normal_467": {
+      "correct": 467,
+      "total": 467,
+      "acc": 1.0
+    },
+    "defective_1258": {
+      "correct": 1257,
+      "total": 1258,
+      "acc": 0.9992050874403816
+    },
+    "eligible_defective_1228": {
+      "correct": 1227,
+      "total": 1228,
+      "acc": 0.999185667752443
+    }
+  },
+  "defective_1228_outcomes": {
+    "incorrect_product_route": 1,
+    "correct_route_missed_defect": 342,
+    "correct_route_detected_wrong_or_unsupported_type": 291,
+    "correct_route_detected_and_correct_type": 594
+  },
+  "paired_595_survival": {
+    "both_correct": 594,
+    "only_known_correct": 1,
+    "only_auto_correct": 0,
+    "both_wrong": 633,
+    "changed_or_misrouted_records": [
+      {
+        "sample_id": "mvtec_ad1:cable:test/missing_cable/006.png",
+        "true_category": "cable",
+        "pred_category": "metal_nut",
+        "true_defect": "missing_cable",
+        "known_det": 1,
+        "known_strict_success": 1,
+        "auto_det": 1,
+        "auto_strict_success": 0,
+        "auto_outcome": "incorrect_product_route",
+        "p0_score_true_bank": 74.41871643066406,
+        "p0_score_pred_bank": 76.74591827392578
+      }
+    ]
+  },
+  "normal_breakdown": {
+    "all_15_normals": {
+      "total": 467,
+      "wrong_product_route": 0,
+      "false_anomaly_alarms": 45
+    },
+    "eligible_14_normals": {
+      "total": 455,
+      "wrong_product_route": 0,
+      "false_anomaly_alarms": 42
+    }
+  },
+  "detection_all_15": {
+    "n_total": 1725,
+    "tp": 914,
+    "fp": 45,
+    "tn": 422,
+    "fn": 344,
+    "pooled_recall": 0.7265500794912559,
+    "pooled_fpr": 0.09635974304068523,
+    "macro_recall": 0.7470674223438711,
+    "macro_fpr": 0.10390022525025547
+  },
+  "detection_eligible_14": {
+    "n_total": 1683,
+    "tp": 886,
+    "fp": 42,
+    "tn": 413,
+    "fn": 342,
+    "pooled_recall": 0.7214983713355049,
+    "pooled_fpr": 0.09230769230769231,
+    "macro_recall": 0.7337627144160523,
+    "macro_fpr": 0.09346452705384514
+  },
+  "open_set_descriptive_9known": {
+    "note": "9-known / 3-unknown R-OPEN benchmark (archived Phase 2; never mixed into 15-category primary arm).",
+    "threshold": 1.0,
+    "known_normal": {
+      "total": 270,
+      "accepted": 256,
+      "rejected_as_unknown": 14,
+      "frr": 0.0519
+    },
+    "known_anomalous": {
+      "total": 806,
+      "accepted": 683,
+      "rejected_as_unknown": 123,
+      "frr": 0.1526
+    },
+    "eval_unknown": {
+      "total": 330,
+      "accepted_as_unknown": 330,
+      "falsely_accepted_as_known": 0,
+      "unknown_recall": 1.0
+    }
+  }
+}

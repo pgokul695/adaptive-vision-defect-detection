@@ -1,0 +1,53 @@
+phase: 5A
+title: End-to-end AD1 Automatic Product Routing Evaluation (Archived Replay)
+dataset: mvtec_ad1
+status: exploratory_post_exposure_ad1
+prior_exposure_note: >
+  AD1 test_final results and Phase 4A diagnostic per-category thresholds were selected
+  after AD1 results had been observed. This study evaluates automatic Stage 1 routing
+  integration on AD1 without retraining, threshold tuning, or router selection.
+
+primary_arm:
+  name: r_closed_stage1_router
+  artifact: runs/phase2/artifacts/closed_set_router.joblib
+  artifact_sha256: a33d87203454ad7da782aaef590c19cca9d415d7fd90e4c998748f093c87a6b7
+  cached_features: runs/phase2/cache/mobilenetv3_small_final_gap_test_final_e43625ac0048.npz
+  cached_meta: runs/phase2/cache/mobilenetv3_small_final_gap_test_final_e43625ac0048.meta.json
+  added_rejection_threshold: null
+
+comparator:
+  name: known_product_routing
+  baseline_counts_14cat_defects:
+    detected_and_correctly_typed: 595
+    detected_but_mistyped: 291
+    missed: 342
+    eligible_defects: 1228
+  baseline_false_alarms_14cat_normals: 42
+  baseline_false_alarms_15cat_normals: 45
+
+downstream_components:
+  detector:
+    name: P0_PATCH_NN
+    banks_dir: runs/phase3f1/banks
+    bank_inventory: docs/phase3f1/bank_inventory.json
+    archived_test_final_npz: runs/phase3f1/p0_patch_nn_test_final.npz
+    calibration_lock: docs/phase4a/p0_per_category_calibration_lock.json
+    comparison_operator: ">="
+    wrong_route_rule: score_against_predicted_category_bank_and_threshold
+  defect_classifier:
+    name: phase4a_full_image_logreg_oof
+    oof_predictions: docs/phase4a/oof_predictions.csv
+    cv_manifest: docs/phase4a/phase4a_cv_manifest.json
+    excluded_category: toothbrush
+    wrong_route_rule: fail_strict_joint_correctness_and_record_unsupported_or_wrong_route
+
+strict_joint_success_rule: >
+  Strict joint correctness holds iff (pred_category == true_category) AND
+  (det_under_pred_category == 1) AND (pred_defect_type == true_defect_type within true_category).
+  Identical defect folder names across different products never count as a match.
+
+open_set_separation:
+  r_open_artifact: runs/phase2/artifacts/open_set_router.joblib
+  r_open_results: docs/phase2/open_set_results.json
+  policy: descriptive_only_never_mixed_into_15cat_primary_arm
+

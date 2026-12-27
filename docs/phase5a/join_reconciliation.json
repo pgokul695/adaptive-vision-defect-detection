@@ -1,0 +1,35 @@
+{
+  "p1_manifest_hash": "8e12762a4c8f9888fa3ce0f881851fbf4f9c2436e19bad56b6316ea8e5fcf2ef",
+  "r_closed_manifest_hash": "e43625ac0048f0bf9f6a0c932f1b0d18def69d64153c3b774d5eea7b9cad3dd3",
+  "closed_set_router_sha256": "a33d87203454ad7da782aaef590c19cca9d415d7fd90e4c998748f093c87a6b7",
+  "phase4a_cv_manifest_hash": "0da9166088147b55ccf4e59f8c75fa09f4455b32c7929bc25ed6c61b52320bff",
+  "population_reconciliation": {
+    "total_test_final_15": 1725,
+    "normal_15": 467,
+    "defective_15": 1258,
+    "toothbrush_excluded": {
+      "normal": 12,
+      "defective": 30,
+      "total": 42
+    },
+    "eligible_14": {
+      "normal": 455,
+      "defective": 1228,
+      "total": 1683
+    }
+  },
+  "leakage_checks": {
+    "r_closed_id_overlap": 0,
+    "r_closed_exact_image_hash_overlap": 0,
+    "p0_bank_id_overlap": 0,
+    "p0_bank_exact_image_hash_overlap": 0,
+    "phase4a_oof_fold_and_id_verified": true
+  },
+  "known_routing_baseline_verified": {
+    "detected_and_correctly_typed": 595,
+    "detected_but_mistyped": 291,
+    "missed": 342,
+    "false_alarms_eligible_14": 42,
+    "false_alarms_all_15": 45
+  }
+}
