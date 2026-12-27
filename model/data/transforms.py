@@ -62,6 +62,7 @@ def invert_map_to_original(
     pred_map: np.ndarray,
     meta: TransformMetadata,
     is_mask: bool = False,
+    clip_0_1: bool = True,
 ) -> np.ndarray:
     """Resize a 2D [H, W] prediction map or binary mask back to original image resolution."""
     pil_mode = "L"
@@ -71,7 +72,7 @@ def invert_map_to_original(
         out = Image.fromarray(arr, mode=pil_mode).resize((meta.orig_width, meta.orig_height), interp)
         return (np.asarray(out) > 127).astype(np.uint8)
     else:
-        arr = np.clip(pred_map, 0.0, 1.0).astype(np.float32)
+        arr = np.clip(pred_map, 0.0, 1.0).astype(np.float32) if clip_0_1 else np.asarray(pred_map, dtype=np.float32)
         pil_f = Image.fromarray(arr, mode="F")
         out = pil_f.resize((meta.orig_width, meta.orig_height), Image.Resampling.BILINEAR)
         return np.asarray(out, dtype=np.float32)

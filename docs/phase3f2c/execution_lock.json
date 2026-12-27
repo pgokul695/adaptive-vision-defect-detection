@@ -1,0 +1,30 @@
+{
+  "final_eval_lock_sha256": "efad7a598bbad98c6a338b6dd0872421a6e78e6486b253cc21aafc6d220954e6",
+  "git_revision": "f1a8a82f1efd2115fe81b5e5cd041a4e08e31cf9",
+  "git_dirty": [
+    "M model/stage2/aupro_bounded.py",
+    " M model/stage2/phase3f2b_train_runner.py",
+    " M model/stage2/trainer.py",
+    " M sdk/python/smoke_test.py",
+    " M tests/test_phase3f2b_aupro_bounded.py",
+    "?? docs/phase3f2b/calibration_scores_all7.json",
+    "?? docs/phase3f2b/calibration_summary_all7.csv",
+    "?? docs/phase3f2b/evaluator_capacity_audit.json",
+    "?? docs/phase3f2b/final_7run_inventory.json",
+    "?? docs/phase3f2b/phase3f2_final_eval_lock.json",
+    "?? docs/phase3f2b/phase3f2b_completion_addendum.md",
+    "?? docs/phase3f2c/",
+    "?? docs/phase3f2cr/",
+    "?? model/stage2/phase3f2b_calibrate_all7.py",
+    "?? model/stage2/phase3f2b_create_lock.py",
+    "?? model/stage2/phase3f2b_evaluator_audit.py",
+    "?? model/stage2/phase3f2c_eval_public.py",
+    "?? model/stage2/phase3f2cr_stress_test.py",
+    "?? tests/test_phase3f2c_eval_public.py"
+  ],
+  "python": "3.11.5",
+  "torch": "2.13.0+cu130",
+  "device": "NVIDIA GeForce GTX 1650",
+  "num_public_images": 1084,
+  "started_at_utc": "2026-12-27T05:09:53.273720+00:00"
+}

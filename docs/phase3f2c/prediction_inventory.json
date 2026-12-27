@@ -1,0 +1,82 @@
+{
+  "total_public_images": 1084,
+  "runs": [
+    {
+      "run_key": "P0_PATCH_NN",
+      "num_records": 1084,
+      "npz_path": "runs/phase3f2c/predictions/P0_PATCH_NN.npz",
+      "npz_sha256": "f195f1e0f281f0a1355b8474809a1a76ad43a3bbb143963f72d42751401ca46e",
+      "npz_size_mb": 169.99,
+      "elapsed_sec": 211.55,
+      "mean_infer_ms_per_img": 68.69,
+      "mean_bank_switch_ms": 73.48,
+      "peak_vram_mb": 519.31
+    },
+    {
+      "run_key": "A3_FIXED_FUSION_seed42",
+      "num_records": 1084,
+      "npz_path": "runs/phase3f2c/predictions/A3_FIXED_FUSION_seed42.npz",
+      "npz_sha256": "4e8c5083819993bf272cc50f591236c6789f4a51d67d5e0a5b50a8b43f769335",
+      "npz_size_mb": 182.24,
+      "elapsed_sec": 168.89,
+      "mean_infer_ms_per_img": 34.515,
+      "mean_bank_switch_ms": 0.0,
+      "peak_vram_mb": 1242.37
+    },
+    {
+      "run_key": "A0_CNN_ONLY_seed42",
+      "num_records": 1084,
+      "npz_path": "runs/phase3f2c/predictions/A0_CNN_ONLY_seed42.npz",
+      "npz_sha256": "fedf82879c0bb402d47fad5f9025de993f3fb0abb66db0e8793a2782e9240eae",
+      "npz_size_mb": 183.37,
+      "elapsed_sec": 214.92,
+      "mean_infer_ms_per_img": 20.111,
+      "mean_bank_switch_ms": 0.0,
+      "peak_vram_mb": 986.24
+    },
+    {
+      "run_key": "A3_FIXED_FUSION_seed123",
+      "num_records": 1084,
+      "npz_path": "runs/phase3f2c/predictions/A3_FIXED_FUSION_seed123.npz",
+      "npz_sha256": "83d3485130218838a26699dc978a54f24103740d456a2d41d607ba0e0655aeea",
+      "npz_size_mb": 182.42,
+      "elapsed_sec": 179.9,
+      "mean_infer_ms_per_img": 33.435,
+      "mean_bank_switch_ms": 0.0,
+      "peak_vram_mb": 1245.01
+    },
+    {
+      "run_key": "A0_CNN_ONLY_seed123",
+      "num_records": 1084,
+      "npz_path": "runs/phase3f2c/predictions/A0_CNN_ONLY_seed123.npz",
+      "npz_sha256": "45e9a12b176e9b9f9d1585f7fad3010b6dc7256540435f127162cf7fa075716b",
+      "npz_size_mb": 183.21,
+      "elapsed_sec": 158.63,
+      "mean_infer_ms_per_img": 20.17,
+      "mean_bank_switch_ms": 0.0,
+      "peak_vram_mb": 991.26
+    },
+    {
+      "run_key": "A3_FIXED_FUSION_seed456",
+      "num_records": 1084,
+      "npz_path": "runs/phase3f2c/predictions/A3_FIXED_FUSION_seed456.npz",
+      "npz_sha256": "8c621a66d80849b9fe11f06184510cbb5708e9d08947060ec2939c2a8a583561",
+      "npz_size_mb": 179.75,
+      "elapsed_sec": 169.97,
+      "mean_infer_ms_per_img": 33.397,
+      "mean_bank_switch_ms": 0.0,
+      "peak_vram_mb": 1247.26
+    },
+    {
+      "run_key": "A0_CNN_ONLY_seed456",
+      "num_records": 1084,
+      "npz_path": "runs/phase3f2c/predictions/A0_CNN_ONLY_seed456.npz",
+      "npz_sha256": "6eed4b3c4a480978dde456d899fab030ed73f2ee35628fda80be500cf1cd7de1",
+      "npz_size_mb": 182.42,
+      "elapsed_sec": 148.49,
+      "mean_infer_ms_per_img": 19.555,
+      "mean_bank_switch_ms": 0.0,
+      "peak_vram_mb": 988.51
+    }
+  ]
+}
