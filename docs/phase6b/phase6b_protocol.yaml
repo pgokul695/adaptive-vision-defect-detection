@@ -1,0 +1,45 @@
+phase: 6B
+title: Five-Product Pilot of Hierarchical Adaptive CNN-Transformer Normal-Patch Fusion
+status: exploratory_pilot_post_ad1_exposure
+product_selection_disclosure: >
+  The five products (screw, cable, grid, capsule, wood) were selected after observing
+  AD1 results in Phase 3D-6A. This is an exploratory pilot, not independent validation.
+
+categories: [screw, cable, grid, capsule, wood]
+resolution: 224
+backbones:
+  cnn: timm resnet50 (out_indices=(1, 2, 3, 4), frozen eval)
+  vit: timm swin_tiny_patch4_window7_224 (out_indices=(0, 1, 2, 3), frozen eval)
+
+paired_memory_bank:
+  source_split: train_nominal
+  max_patches_per_scale: 4096
+  sampling: deterministic PCG64 SeedSequence([42, category_id, scale_idx])
+  identical_patch_ids_across_arms: true
+  loo_normalization: train_nominal_mean_min_sq_dist_excluding_self_image
+
+arms:
+  - B0_CNN_ONLY_NN
+  - B1_SWIN_ONLY_NN
+  - B2_FIXED_EQUAL_NN
+  - B3_STATIC_LEARNED_NN
+  - B4_ADAPTIVE_GATE_NN
+  - B4_MEAN_GATE_NN
+  - B4_SHUFFLED_GATE_NN
+
+scale_aggregation: mean_of_4_bilinearly_upsampled_224x224_scale_maps
+image_score_rule: max_over_224x224_map
+calibration:
+  split: calib_nominal
+  quantile: 0.95
+  quantile_method: numpy.quantile(linear)
+  comparison_operator: ">="
+
+training_gates:
+  seed: 42
+  data: train_nominal + synthetic anomalies (never real AD1 defects or masks)
+  self_match_masked: true
+  epochs: 5
+  batch_size: 2
+  lr: 1.0e-3
+

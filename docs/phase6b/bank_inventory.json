@@ -1,0 +1,69 @@
+{
+  "banks": [
+    {
+      "category": "screw",
+      "file_sha256": "2626ab55430848b142696d153b55748e81eea90125c99f2bb36f046c105799f4",
+      "file_mb": 82.72,
+      "num_train_images": 256,
+      "bank_patches_per_scale": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "build_sec": 20.65
+    },
+    {
+      "category": "cable",
+      "file_sha256": "8527c45086ccd0d4e3a80ce7184133a9e3c497b4466535ebd276155b7258aea1",
+      "file_mb": 82.71,
+      "num_train_images": 180,
+      "bank_patches_per_scale": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "build_sec": 17.77
+    },
+    {
+      "category": "grid",
+      "file_sha256": "490699f90a245a3f94fe5a50ed66786ec83596c2ed6efff8cc1c53bf1c99e148",
+      "file_mb": 82.71,
+      "num_train_images": 212,
+      "bank_patches_per_scale": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "build_sec": 16.83
+    },
+    {
+      "category": "capsule",
+      "file_sha256": "de77b4578e54b666d0794a872d867c0d064c2fee79e75fe48471d952ca4b1aa4",
+      "file_mb": 82.71,
+      "num_train_images": 175,
+      "bank_patches_per_scale": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "build_sec": 17.15
+    },
+    {
+      "category": "wood",
+      "file_sha256": "4689c41f1dc02fa457ad964e0bcfa33889df8cce54f5fcb748a81538e4b18f03",
+      "file_mb": 82.71,
+      "num_train_images": 197,
+      "bank_patches_per_scale": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "build_sec": 19.1
+    }
+  ]
+}

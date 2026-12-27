@@ -1,0 +1,85 @@
+{
+  "b0_vs_b1_anom": {
+    "total_anom": 437,
+    "both_detected": 155,
+    "b0_cnn_only": 56,
+    "b1_swin_only": 80,
+    "both_missed": 146,
+    "b4_recovered_from_b0_only": 16,
+    "b4_recovered_from_b1_only": 61
+  },
+  "val_nominal_b4_gates_by_cat": {
+    "screw": {
+      "mean_per_scale": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "std_per_scale": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "cable": {
+      "mean_per_scale": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "std_per_scale": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "grid": {
+      "mean_per_scale": [
+        0.0,
+        0.0,
+        1.0,
+        9.999999747378752e-05
+      ],
+      "std_per_scale": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "capsule": {
+      "mean_per_scale": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "std_per_scale": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "wood": {
+      "mean_per_scale": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "std_per_scale": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "peak_host_rss_mb": 5297.07,
+  "peak_vram_mb": 644.08
+}
