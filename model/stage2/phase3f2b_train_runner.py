@@ -138,6 +138,26 @@ def run_ad2_matrix(seeds: List[int]) -> None:
                 snapshot_steps=[0, 1069, 2138, 3207, 4275],
             )
             t0 = time.perf_counter()
+            rolling_id = hashlib.sha256()
+            rolling_img = hashlib.sha256()
+            rolling_msk = hashlib.sha256()
+            mb_count = 0
+            checkpoints_fp: Dict[str, Any] = {}
+
+            def _on_mb(ep: int, st: int, sids: List[str], b_img: torch.Tensor, b_msk: torch.Tensor) -> None:
+                nonlocal mb_count
+                mb_count += 1
+                rolling_id.update("|".join(sids).encode("utf-8"))
+                rolling_img.update(b_img.detach().cpu().numpy().tobytes())
+                rolling_msk.update(b_msk.detach().cpu().numpy().tobytes())
+                if st == 569:  # end of each epoch (includes final 4-image microbatch)
+                    checkpoints_fp[f"epoch_{ep}"] = {
+                        "microbatches": mb_count,
+                        "ids_sha256": rolling_id.hexdigest(),
+                        "imgs_sha256": rolling_img.hexdigest(),
+                        "masks_sha256": rolling_msk.hexdigest(),
+                    }
+
             res = run_stage2_training(
                 manifest_path=runtime_manifest,
                 dataset_root=AD2_ROOT,
@@ -146,10 +166,21 @@ def run_ad2_matrix(seeds: List[int]) -> None:
                 resume_from=resume_ckpt,
                 matched_ref_state=ref_sd,
                 record_witness=True,
+                on_microbatch_fn=_on_mb,
             )
             elapsed = time.perf_counter() - t0
             assert int(res["successful_updates"]) == EXPECTED_UPDATES
             bn_diff = _check_frozen_backbone_invariance(ref_sd, last_pt)
+            fp_out = {
+                "arch_name": arch,
+                "seed": seed,
+                "total_microbatches": mb_count,
+                "final_ids_sha256": rolling_id.hexdigest(),
+                "final_imgs_sha256": rolling_img.hexdigest(),
+                "final_masks_sha256": rolling_msk.hexdigest(),
+                "epoch_checkpoints": checkpoints_fp,
+            }
+            _atomic_write_json(run_dir / "input_fingerprints.json", fp_out)
             done_rec = {
                 "arch_name": arch,
                 "seed": seed,
@@ -164,7 +195,14 @@ def run_ad2_matrix(seeds: List[int]) -> None:
                 "status": "completed",
             }
             _atomic_write_json(done_path, done_rec)
-            print(f"<<< Completed AD2 {arch} seed={seed} in {elapsed:.1f}s | updates={res['successful_updates']} | witness={done_rec['witness_head_sha256']}")
+            print(f"<<< Completed AD2 {arch} seed={seed} in {elapsed:.1f}s | updates={res['successful_updates']} | ids={fp_out['final_ids_sha256'][:12]}")
+
+        # Verify paired input fingerprints match identically between A3 and A0 before next seed
+        fp_a3 = json.loads((runs_root / f"A3_FIXED_FUSION_seed{seed}" / "input_fingerprints.json").read_text(encoding="utf-8"))
+        fp_a0 = json.loads((runs_root / f"A0_CNN_ONLY_seed{seed}" / "input_fingerprints.json").read_text(encoding="utf-8"))
+        for k in ("total_microbatches", "final_ids_sha256", "final_imgs_sha256", "final_masks_sha256", "epoch_checkpoints"):
+            assert fp_a3[k] == fp_a0[k], f"Paired input mismatch on seed={seed} key={k}!"
+        print(f"[PAIRED-VERIFIED] seed={seed}: all {fp_a3['total_microbatches']} microbatches (IDs, inputs, masks) matched 100% between A3 and A0!")
 
 
 if __name__ == "__main__":

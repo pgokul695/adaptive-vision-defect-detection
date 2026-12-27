@@ -1,0 +1,52 @@
+{
+  "phase": "3F.2",
+  "status": "authorized_final_eval",
+  "locked_at_utc": "2026-12-27T04:33:56.857824+00:00",
+  "protocol_file": "docs/phase3f2a/phase3f2_protocol_v1.yaml",
+  "protocol_sha256": "7cecd9a83b70d94b975d0bbc5d23f47fe03f721c5a5e464eab959f13d8d2d2c7",
+  "normal_manifest_hash": "b311eeaadad00ba0dae0878c8a45b9613c6e61d1d792ab6c5f50571d1c05ec32",
+  "git_revision": "f1a8a82f1efd2115fe81b5e5cd041a4e08e31cf9",
+  "git_dirty_files": [
+    "M model/stage2/phase3f2b_train_runner.py",
+    " M model/stage2/trainer.py",
+    " M sdk/python/smoke_test.py",
+    " M tests/test_phase3f2b_aupro_bounded.py",
+    "?? docs/phase3f2b/calibration_scores_all7.json",
+    "?? docs/phase3f2b/calibration_summary_all7.csv",
+    "?? docs/phase3f2b/evaluator_capacity_audit.json",
+    "?? docs/phase3f2b/final_7run_inventory.json",
+    "?? model/stage2/phase3f2b_calibrate_all7.py",
+    "?? model/stage2/phase3f2b_create_lock.py",
+    "?? model/stage2/phase3f2b_evaluator_audit.py"
+  ],
+  "environment": {
+    "python": "3.11.5",
+    "torch": "2.13.0+cu130",
+    "timm": "1.0.28",
+    "numpy": "1.26.4",
+    "scipy": "1.11.1",
+    "sklearn": "1.8.0"
+  },
+  "bank_hashes": {
+    "can": "e8fac90e718dfdbc85ac21c6b1341dec646e9f74e979519e06e64377b950c681",
+    "fabric": "8b63d1828176c0b2bb3b6ceec50a1333590cb1506fbbafbafb43f499103750d6",
+    "fruit_jelly": "bca2df08477e3b7654420a90608f054d85d972f4e45424438c4fafea15c4e51d",
+    "rice": "90fd572eacbde777b9c85b85aa8e7bc3c32624dc9469f9fed8beec2ad29525e1",
+    "sheet_metal": "f2e851af2e65574d7db4de0febfaeedeea99bd98663dd8d059e8461919c450f9",
+    "vial": "62b3ef8033c01371b53003fe1001add1ff7d2a7d8436eadd9253cc4384b87d9b",
+    "wallplugs": "32fb403766430e0b2c753edebc99db896eb02487ed5fb23446af7b14449a9d22",
+    "walnuts": "697dbce96d3a9e37f9a4802d7250af200bde2d78f004472023dda6615d949284"
+  },
+  "checkpoint_hashes": {
+    "A3_FIXED_FUSION_seed42": "7a8512c37d475eacf2ebe52de7194ff81fd5233640f5befb0e5a5be309872279",
+    "A0_CNN_ONLY_seed42": "f34bcf654339a03e49424badeaef17ba9cadf5156c41543c2f7457db7cb57b1e",
+    "A3_FIXED_FUSION_seed123": "55cc170eb47c16687f3e0542726d42a49da4c7c4736c3cce9a316ba2365f6729",
+    "A0_CNN_ONLY_seed123": "c8e9932918fcd8e3783895b3ad1ee7ac0419371c1ba1a9d505c7977beea19833",
+    "A3_FIXED_FUSION_seed456": "dbb6d4e914904d8bfc99ed145932f687853f2c0358867a7001b9eb230fa8e674",
+    "A0_CNN_ONLY_seed456": "6e952d3ffed1130f74c55e20b1ac07b5c8cbb0b5533665f8909e0bc8be5befdf"
+  },
+  "calibration_summary_sha256": "2ffd62240b641f9b08c8764d4841b25c8e8e12369eb0cc230ff0ec9282b5e2fd",
+  "calibration_scores_sha256": "0f0046fd4a5d5ccae5de13dde7135b3e388b54b785a8d01c46215f3b0006ec4a",
+  "metric_implementation": "model/stage2/aupro_bounded.py@v1.0.0 (max_fpr=0.05, connectivity=4)",
+  "evaluation_split": "test_public"
+}

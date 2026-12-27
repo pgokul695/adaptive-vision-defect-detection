@@ -118,6 +118,7 @@ def run_stage2_training(
     max_steps_per_epoch: Optional[int] = None,
     matched_ref_state: Optional[Dict[str, torch.Tensor]] = None,
     record_witness: bool = False,
+    on_microbatch_fn: Optional[Any] = None,
 ) -> Dict[str, Any]:
     """Run controlled P1 multi-category Stage 2 training with step-level recovery & stability tracking."""
     manifest = SplitManager.load_manifest(manifest_path)
@@ -268,6 +269,9 @@ def run_stage2_training(
                     "category_ids": batch["category_id"].tolist(),
                     "mask_sum": float(batch["mask"].sum().item()),
                 })
+
+            if on_microbatch_fn is not None:
+                on_microbatch_fn(epoch, step_idx, batch["sample_id"], batch["image"], batch["mask"])
 
             imgs = batch["image"].to(device)
             masks = batch["mask"].to(device)

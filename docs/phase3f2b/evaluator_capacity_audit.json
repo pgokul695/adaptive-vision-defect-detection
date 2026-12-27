@@ -1,0 +1,26 @@
+{
+  "constant_scores": {
+    "ref": 0.025000000000000022,
+    "bounded": 0.025000000000000022,
+    "abs_diff": 0.0
+  },
+  "tightly_clustered": {
+    "ref": 0.3044620377953712,
+    "bounded": 0.3044620377953712,
+    "abs_diff": 0.0
+  },
+  "native_2448x2048_n10_clustered": {
+    "aupro": 0.9999999999999454,
+    "elapsed_sec": 5.81,
+    "peak_rss_mb": 4374.8,
+    "temp_mb": 382.5,
+    "note": "img_meta holds N * 8B/px in RAM + single dominant bucket holds N * 8B/px when >95% scores are identical; fits in 20 GiB available RAM for single-category AD2 evaluation (~40-150 imgs -> ~2-7 GB RSS)."
+  },
+  "storage_budget_gb": {
+    "retained_training_and_banks_actual_gb": 8.642,
+    "archived_224x224_predictions_7runs_est_gb": 1.75,
+    "native_res_reconstruction_streaming_gb": 0.0,
+    "aupro_eval_scratch_peak_gb": 4.5,
+    "total_peak_additional_needed_gb": 6.25
+  }
+}
