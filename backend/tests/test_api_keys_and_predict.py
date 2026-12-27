@@ -1,8 +1,10 @@
 """End-to-end integration tests for API keys, /v1/predict credit metering, and usage tracking."""
 
+import base64
 import io
 import re
 from pathlib import Path
+from PIL import Image
 import pytest
 from httpx import ASGITransport, AsyncClient
 
@@ -117,9 +119,11 @@ async def test_api_keys_and_predict_flow():
         assert "anomaly_score" in pred_data
         assert pred_data["defect_type"] == "broken_large"
         assert pred_data["defect_confidence"] is not None
-        assert pred_data["anomaly_map_overlay"].startswith("data:image/png;base64,")
-        assert pred_data["gradcam_overlay"].startswith("data:image/png;base64,")
-        assert pred_data["attention_overlay"].startswith("data:image/png;base64,")
+        for overlay_key in ("anomaly_map_overlay", "gradcam_overlay", "attention_overlay"):
+            uri = pred_data[overlay_key]
+            assert uri.startswith("data:image/jpeg;base64,")
+            raw_bytes = base64.b64decode(uri.split(",", 1)[1])
+            assert Image.open(io.BytesIO(raw_bytes)).format == "JPEG"
         assert "cnn_weight" in pred_data["fusion_importance_weights"]
         assert "vit_weight" in pred_data["fusion_importance_weights"]
         assert pred_data["reasoning"] is not None

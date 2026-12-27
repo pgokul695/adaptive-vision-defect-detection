@@ -95,10 +95,14 @@ async def test_real_inference_anomalous_bottle():
         assert result["defect_type"] in ("broken_large", "broken_small", "contamination")
         assert result["defect_confidence"] is not None and result["defect_confidence"] > 0.0
 
-        # Base64 overlays
-        assert result["anomaly_map_overlay"].startswith("data:image/png;base64,")
-        assert result["gradcam_overlay"].startswith("data:image/png;base64,")
-        assert result["attention_overlay"].startswith("data:image/png;base64,")
+        # Base64 JPEG overlays (matching render_heatmap_to_base64_overlay contract)
+        import base64 as _b64, io as _io
+        from PIL import Image as _PILImage
+        for key in ("anomaly_map_overlay", "gradcam_overlay", "attention_overlay"):
+            uri = result[key]
+            assert uri.startswith("data:image/jpeg;base64,")
+            raw = _b64.b64decode(uri.split(",", 1)[1])
+            assert _PILImage.open(_io.BytesIO(raw)).format == "JPEG"
 
         # Fusion weights
         fusion = result["fusion_importance_weights"]
@@ -137,7 +141,11 @@ async def test_real_inference_normal_bottle():
         assert result["defect_type"] is None
         assert result["defect_confidence"] is None
         assert result["severity"] == "low"
-        assert result["anomaly_map_overlay"].startswith("data:image/png;base64,")
+        assert result["anomaly_map_overlay"].startswith("data:image/jpeg;base64,")
+        import base64 as _b64, io as _io
+        from PIL import Image as _PILImage
+        raw_norm = _b64.b64decode(result["anomaly_map_overlay"].split(",", 1)[1])
+        assert _PILImage.open(_io.BytesIO(raw_norm)).format == "JPEG"
 
 
 @pytest.mark.asyncio
