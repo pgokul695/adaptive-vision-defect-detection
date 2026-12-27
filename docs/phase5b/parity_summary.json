@@ -1,0 +1,25 @@
+{
+  "total_images": 1725,
+  "elapsed_sec": 271.28,
+  "frozen_score_atol": 0.0001,
+  "max_score_abs_diff": 9.1552734375e-05,
+  "route_mismatches_vs_archive": 0,
+  "decision_mismatches_vs_archive": 0,
+  "type_mismatches_vs_archive": 43,
+  "reconciled_counts": {
+    "correct_routes_15": 1724,
+    "all_15_confusion": {
+      "tp": 914,
+      "fp": 45,
+      "tn": 422,
+      "fn": 344
+    },
+    "eligible_defects_1228": {
+      "strict_success": 594,
+      "detected_mistyped": 291,
+      "correctly_routed_missed": 342,
+      "incorrect_route": 1
+    },
+    "eligible_normals_455_false_alarms": 42
+  }
+}

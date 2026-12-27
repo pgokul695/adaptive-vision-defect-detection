@@ -1,0 +1,9 @@
+{
+  "bundle_path": "runs/phase5b/ad1_demo_defect_classifiers.joblib",
+  "bundle_sha256": "3f203307e5e27bdfc7ef72d0c0e0424ad7835d919e2f6ef571abd2934c19d4bf",
+  "bundle_size_mb": 1.618,
+  "num_categories": 14,
+  "total_training_images": 1228,
+  "save_load_parity_verified": true,
+  "validation_disclaimer": "594/1,228 reflects the exploratory 5-fold OOF replay (Phase 5A/5B), NOT independent validation of this all-data demo bundle."
+}
