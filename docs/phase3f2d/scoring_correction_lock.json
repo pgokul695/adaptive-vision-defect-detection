@@ -1,0 +1,27 @@
+{
+  "phase": "3F.2D",
+  "description": "Post-access scoring correction addendum lock (unclipped float32 native-resolution upsampling for P0_PATCH_NN; unchanged saved predictions).",
+  "created_at_utc": "2026-12-27T10:49:52.095351+00:00",
+  "original_final_eval_lock_sha256": "efad7a598bbad98c6a338b6dd0872421a6e78e6486b253cc21aafc6d220954e6",
+  "original_execution_lock_sha256": "67f94edcbbcf474fb782d4f82e1e03c32bb8bdcacde2d737960fbab5c7029ba0",
+  "artifacts": {
+    "docs/phase3f2b/phase3f2_final_eval_lock.json": "efad7a598bbad98c6a338b6dd0872421a6e78e6486b253cc21aafc6d220954e6",
+    "docs/phase3f2c/execution_lock.json": "67f94edcbbcf474fb782d4f82e1e03c32bb8bdcacde2d737960fbab5c7029ba0",
+    "model/data/transforms.py": "e5be4ae428a344e6a448271a6ce58b007200260322cac8aac92a3ff0cf95c885",
+    "model/stage2/phase3f2c_eval_public.py": "84826cd7f7679d4752a99fb57e399250dff57bae987e5dd82335217ed7b4b8f7",
+    "model/stage2/aupro_bounded.py": "f38a1a9569398f7537fa732f602d2ef9658a9c2d2c5d86a979f3535e21517f84",
+    "docs/phase3f2c/ad2_public_per_category_results.csv": "3df4ce474b731415d45ea86e8536fc796a500133d0e347db00a7acd7e9ac9af1",
+    "docs/phase3f2c/ad2_public_per_run_results.csv": "8927051ea91fe545b7d11fb52248485936480edd8a0e72de2969e21f1cc0b4fa",
+    "docs/phase3f2c/ad2_public_comparisons.json": "3670fdb2a7b84199500b030dff3d3c4a81d021370e6a7ba28e0ab2e2cf8245b1",
+    "docs/phase3f2c/prediction_inventory.json": "13cff525e60e7843cd068a3d8636e549807f09aeace84990b84b7551a747cbb4",
+    "docs/phase3f2d/phase3f2d_audit_summary.json": "2b4ec923b0efbee104b02eac16c8ef54c6fa995b12a0de4238f0a202ed94985d",
+    "docs/phase3f2d/calib_vs_public_fpr.csv": "6c1ca961e4440b70a0c370ea00d4df4a2bc2935c977fadf36412cabcbad29966",
+    "runs/phase3f2c/predictions/P0_PATCH_NN.npz": "f195f1e0f281f0a1355b8474809a1a76ad43a3bbb143963f72d42751401ca46e",
+    "runs/phase3f2c/predictions/A3_FIXED_FUSION_seed42.npz": "4e8c5083819993bf272cc50f591236c6789f4a51d67d5e0a5b50a8b43f769335",
+    "runs/phase3f2c/predictions/A0_CNN_ONLY_seed42.npz": "fedf82879c0bb402d47fad5f9025de993f3fb0abb66db0e8793a2782e9240eae",
+    "runs/phase3f2c/predictions/A3_FIXED_FUSION_seed123.npz": "83d3485130218838a26699dc978a54f24103740d456a2d41d607ba0e0655aeea",
+    "runs/phase3f2c/predictions/A0_CNN_ONLY_seed123.npz": "45e9a12b176e9b9f9d1585f7fad3010b6dc7256540435f127162cf7fa075716b",
+    "runs/phase3f2c/predictions/A3_FIXED_FUSION_seed456.npz": "8c621a66d80849b9fe11f06184510cbb5708e9d08947060ec2939c2a8a583561",
+    "runs/phase3f2c/predictions/A0_CNN_ONLY_seed456.npz": "6eed4b3c4a480978dde456d899fab030ed73f2ee35628fda80be500cf1cd7de1"
+  }
+}

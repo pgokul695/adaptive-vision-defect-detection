@@ -1,0 +1,94 @@
+{
+  "verified_unique_public_ids": 1084,
+  "verified_all_56_confusion_and_threshold_rows": true,
+  "score_range_audit": {
+    "P0_PATCH_NN": {
+      "score_min": 39.69926071166992,
+      "score_max": 84.3810043334961,
+      "map_min": 0.46809902787208557,
+      "map_max": 84.3810043334961,
+      "strictly_in_0_1": false,
+      "max_abs_diff_score_vs_map_max": 0.0
+    },
+    "A3_FIXED_FUSION_seed42": {
+      "score_min": 4.4924149733560625e-06,
+      "score_max": 0.9971374273300171,
+      "map_min": 1.0929064586662207e-07,
+      "map_max": 0.9993343949317932,
+      "strictly_in_0_1": true,
+      "max_abs_diff_score_vs_map_max": 0.9092229902744293
+    },
+    "A0_CNN_ONLY_seed42": {
+      "score_min": 6.394722277036635e-06,
+      "score_max": 0.9998834133148193,
+      "map_min": 3.3695903312036535e-07,
+      "map_max": 0.9999687671661377,
+      "strictly_in_0_1": true,
+      "max_abs_diff_score_vs_map_max": 0.9035262987017632
+    },
+    "A3_FIXED_FUSION_seed123": {
+      "score_min": 1.7063047152987565e-06,
+      "score_max": 0.9996351599693298,
+      "map_min": 8.908226334369829e-08,
+      "map_max": 0.9999258518218994,
+      "strictly_in_0_1": true,
+      "max_abs_diff_score_vs_map_max": 0.9243064895272255
+    },
+    "A0_CNN_ONLY_seed123": {
+      "score_min": 6.031497832736932e-06,
+      "score_max": 0.9998071193695068,
+      "map_min": 2.716677727221395e-07,
+      "map_max": 0.9999699592590332,
+      "strictly_in_0_1": true,
+      "max_abs_diff_score_vs_map_max": 0.9491495005786419
+    },
+    "A3_FIXED_FUSION_seed456": {
+      "score_min": 2.331467840122059e-06,
+      "score_max": 0.9994532465934753,
+      "map_min": 6.723397660834962e-08,
+      "map_max": 0.9998860359191895,
+      "strictly_in_0_1": true,
+      "max_abs_diff_score_vs_map_max": 0.8813727796077728
+    },
+    "A0_CNN_ONLY_seed456": {
+      "score_min": 7.3255373536085244e-06,
+      "score_max": 0.999186098575592,
+      "map_min": 5.673597343047732e-07,
+      "map_max": 0.9999169111251831,
+      "strictly_in_0_1": true,
+      "max_abs_diff_score_vs_map_max": 0.9237490892410278
+    }
+  },
+  "posthoc_share": {
+    "top3_categories": [
+      "fruit_jelly",
+      "vial",
+      "walnuts"
+    ],
+    "other5_categories": [
+      "can",
+      "fabric",
+      "rice",
+      "sheet_metal",
+      "wallplugs"
+    ],
+    "aupro_0_05": {
+      "macro_mean_delta": 0.11745154166666669,
+      "top3_sum_delta": 0.855607,
+      "top3_mean_delta": 0.28520233333333334,
+      "top3_share_of_net_pct": 91.05957527874082,
+      "other5_sum_delta": 0.08400533333333333,
+      "other5_mean_delta": 0.016801066666666666,
+      "other5_share_of_net_pct": 8.940424721259156
+    },
+    "pixel_ap": {
+      "macro_mean_delta": 0.05194608333333332,
+      "top3_sum_delta": 0.4425823333333333,
+      "top3_mean_delta": 0.14752744444444443,
+      "top3_share_of_net_pct": 106.5004098801161,
+      "other5_sum_delta": -0.02701366666666668,
+      "other5_mean_delta": -0.005402733333333336,
+      "other5_share_of_net_pct": -6.500409880116086
+    }
+  }
+}
