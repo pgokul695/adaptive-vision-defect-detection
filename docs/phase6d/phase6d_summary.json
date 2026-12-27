@@ -1,0 +1,173 @@
+{
+  "unique_source_images": 127,
+  "total_fixture_evaluations": 381,
+  "coverage_224_vs_448": {
+    "screw": {
+      "scale_0": {
+        "cov_224": 0.005102,
+        "cov_448": 0.001276
+      },
+      "scale_1": {
+        "cov_224": 0.020408,
+        "cov_448": 0.005102
+      },
+      "scale_2": {
+        "cov_224": 0.081633,
+        "cov_448": 0.020408
+      },
+      "scale_3": {
+        "cov_224": 0.326531,
+        "cov_448": 0.081633
+      }
+    },
+    "cable": {
+      "scale_0": {
+        "cov_224": 0.007256,
+        "cov_448": 0.001814
+      },
+      "scale_1": {
+        "cov_224": 0.029025,
+        "cov_448": 0.007256
+      },
+      "scale_2": {
+        "cov_224": 0.1161,
+        "cov_448": 0.029025
+      },
+      "scale_3": {
+        "cov_224": 0.464399,
+        "cov_448": 0.1161
+      }
+    },
+    "grid": {
+      "scale_0": {
+        "cov_224": 0.006161,
+        "cov_448": 0.00154
+      },
+      "scale_1": {
+        "cov_224": 0.024644,
+        "cov_448": 0.006161
+      },
+      "scale_2": {
+        "cov_224": 0.098575,
+        "cov_448": 0.024644
+      },
+      "scale_3": {
+        "cov_224": 0.394301,
+        "cov_448": 0.098575
+      }
+    },
+    "capsule": {
+      "scale_0": {
+        "cov_224": 0.007464,
+        "cov_448": 0.001866
+      },
+      "scale_1": {
+        "cov_224": 0.029854,
+        "cov_448": 0.007464
+      },
+      "scale_2": {
+        "cov_224": 0.119417,
+        "cov_448": 0.029854
+      },
+      "scale_3": {
+        "cov_224": 0.477668,
+        "cov_448": 0.119417
+      }
+    },
+    "wood": {
+      "scale_0": {
+        "cov_224": 0.00663,
+        "cov_448": 0.001658
+      },
+      "scale_1": {
+        "cov_224": 0.02652,
+        "cov_448": 0.00663
+      },
+      "scale_2": {
+        "cov_224": 0.106081,
+        "cov_448": 0.02652
+      },
+      "scale_3": {
+        "cov_224": 0.424324,
+        "cov_448": 0.106081
+      }
+    }
+  },
+  "tiny_defect_disappeared_counts": {
+    "tiny_zero_224": 0,
+    "tiny_zero_448": 0,
+    "tiny_total": 127
+  },
+  "primary_diagnostic_tiny_pix_ap_delta_FIXED_0010": {
+    "mean_source_paired_delta": 0.221345,
+    "sd_source_paired": 0.201398,
+    "se_source_paired": 0.017871,
+    "n_unique_sources": 127,
+    "helped_count": 116,
+    "harmed_count": 10
+  },
+  "macro_summary": [
+    {
+      "arm": "B0_CNN_ONLY_NN",
+      "resolution": 224,
+      "image_auroc": 0.697236,
+      "all_pixel_ap": 0.193893,
+      "all_aupro_0_30": 0.775404,
+      "all_aupro_0_05": 0.470004,
+      "tiny_pixel_ap": 0.019885,
+      "tiny_aupro_0_05": 0.456213
+    },
+    {
+      "arm": "B0_CNN_ONLY_NN",
+      "resolution": 448,
+      "image_auroc": 0.579498,
+      "all_pixel_ap": 0.093844,
+      "all_aupro_0_30": 0.859067,
+      "all_aupro_0_05": 0.465793,
+      "tiny_pixel_ap": 0.00867,
+      "tiny_aupro_0_05": 0.543114
+    },
+    {
+      "arm": "B1_SWIN_ONLY_NN",
+      "resolution": 224,
+      "image_auroc": 0.843678,
+      "all_pixel_ap": 0.401047,
+      "all_aupro_0_30": 0.911443,
+      "all_aupro_0_05": 0.69672,
+      "tiny_pixel_ap": 0.071389,
+      "tiny_aupro_0_05": 0.712989
+    },
+    {
+      "arm": "B1_SWIN_ONLY_NN",
+      "resolution": 448,
+      "image_auroc": 0.862054,
+      "all_pixel_ap": 0.277827,
+      "all_aupro_0_30": 0.958326,
+      "all_aupro_0_05": 0.825466,
+      "tiny_pixel_ap": 0.21267,
+      "tiny_aupro_0_05": 0.93041
+    },
+    {
+      "arm": "FIXED_0010_NN",
+      "resolution": 224,
+      "image_auroc": 0.808306,
+      "all_pixel_ap": 0.377839,
+      "all_aupro_0_30": 0.901782,
+      "all_aupro_0_05": 0.662994,
+      "tiny_pixel_ap": 0.085387,
+      "tiny_aupro_0_05": 0.691736
+    },
+    {
+      "arm": "FIXED_0010_NN",
+      "resolution": 448,
+      "image_auroc": 0.824053,
+      "all_pixel_ap": 0.353396,
+      "all_aupro_0_30": 0.964033,
+      "all_aupro_0_05": 0.835729,
+      "tiny_pixel_ap": 0.247168,
+      "tiny_aupro_0_05": 0.920985
+    }
+  ],
+  "peak_host_rss_mb": 14808.79,
+  "peak_vram_mb": 1351.4
+}

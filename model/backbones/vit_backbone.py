@@ -39,7 +39,8 @@ class ViTBackbone(nn.Module):
         # Empirically probe native output format once at initialization
         self.needs_permute = False
         with torch.no_grad():
-            dummy = torch.zeros(1, 3, 224, 224)
+            probe_sz = int(kwargs.get("img_size", 224))
+            dummy = torch.zeros(1, 3, probe_sz, probe_sz)
             dummy_out = self.model(dummy)
             first_feat = dummy_out[0]
             expected_c0 = self.out_channels[0]

@@ -1,0 +1,18 @@
+phase: 6D
+title: Matched 224x224 vs 448x448 Resolution Study at Fixed 4,096 Bank Size (Dev Only)
+status: development_only_no_test_final_or_calib_access
+categories: [screw, cable, grid, capsule, wood]
+resolutions: [224, 448]
+arms: [B0_CNN_ONLY_NN, B1_SWIN_ONLY_NN, FIXED_0010_NN]
+fixed_bank_patches_per_scale: 4096
+bank_448_mapping: exact_2x_spatial_coords_from_224_bank_ids
+scale_aggregation: equal_mean_across_4_scales
+image_score_rule: max_over_fused_map
+synthetic_fixtures:
+  source_split: val_nominal (127 unique source images; reused from 6C dev, strictly disjoint from train/calib/test)
+  variants_per_source: [clean, tiny_scar, medium_texture_or_cutpaste]
+  corrupt_at_source_resolution: true
+  evaluation_mask_geometry: original_source_image_resolution
+primary_diagnostic: paired_delta_category_macro_pixel_ap_tiny_under_FIXED_0010
+gpu_cap_minutes: 30
+
