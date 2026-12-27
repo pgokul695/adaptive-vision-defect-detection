@@ -1,6 +1,7 @@
 """Unit tests for Phase 3F.2B bounded-memory exact AUPRO evaluator."""
 from __future__ import annotations
 
+from pathlib import Path
 import numpy as np
 
 from model.stage2.aupro_bounded import compute_bounded_aupro
@@ -34,4 +35,18 @@ def test_bounded_aupro_temp_cleanup():
         res = compute_bounded_aupro((pred, gt), max_fpr=0.05, temp_root=td_p)
         assert 0.0 <= res["aupro"] <= 1.0
         assert list(td_p.iterdir()) == []  # temp subdir cleaned up
+
+
+def test_final_eval_lock_valid_and_blocks_tampered(tmp_path: Path):
+    import json
+    from model.stage2.phase3f2_prepare import verify_ad2_eval_lock
+    lock_path = Path(__file__).resolve().parent.parent / "docs/phase3f2b/phase3f2_final_eval_lock.json"
+    if lock_path.is_file():
+        lock = verify_ad2_eval_lock(lock_path)
+        assert len(lock["bank_hashes"]) == 8 and len(lock["checkpoint_hashes"]) == 6
+    tampered = tmp_path / "bad_lock.json"
+    tampered.write_text(json.dumps({"status": "authorized_final_eval", "protocol_sha256": ""}), encoding="utf-8")
+    import pytest
+    with pytest.raises(RuntimeError):
+        verify_ad2_eval_lock(tampered)
 
