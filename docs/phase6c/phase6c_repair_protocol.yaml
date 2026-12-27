@@ -1,0 +1,33 @@
+phase: 6C
+title: Controlled Repair of Adaptive Gate Collapse via Spatial Patch-Level Gate (Development Data Only)
+status: development_only_no_test_final_access
+repair:
+  name: B5_PATCH_GATE_NN
+  change_from_b4: >
+    Replace global average pooling (GAP) in PerScaleAdaptiveGate with a per-patch
+    spatial gate MLP taking aligned local L2-normalized CNN/Swin patch descriptors
+    and normalized branch min-distances [q_cnn_norm, q_swin_norm, d_cnn_min, d_swin_min]
+    -> Linear(C_cnn + C_swin + 2, 32) -> ReLU -> Linear(32, 1) -> Sigmoid.
+  preserved_from_phase6b:
+    - 5 products (screw, cable, grid, capsule, wood)
+    - 224x224 resolution, frozen ResNet-50 & Swin-T
+    - identical paired normal banks (runs/phase6b/banks/)
+    - joint paired distance alpha * d_cnn_norm + (1 - alpha) * d_swin_norm over SAME reference patch index
+    - equal 4-scale aggregation (0.25 * sum_s Upsample_224)
+    - identical synthetic training budget (5 epochs, batch_size=2, lr=1e-3, seed=42, self-match masked)
+
+development_evaluation:
+  split: val_nominal (149 clean normals) + held-out synthetic anomalies (cutpaste, texture_corruption, scar; 150 anomalous)
+  primary_metric: dev_image_auroc and dev_pixel_auroc (no real AD1 test_final or calib_nominal access)
+  comparators:
+    - B1_SWIN_ONLY_NN
+    - B3_STATIC_LEARNED_NN
+    - FIXED_0010_NN
+    - B5_PATCH_GATE_NN
+    - B5_MEAN_GATE_NN
+    - B5_SHUFFLED_GATE_NN
+  advancement_rule: >
+    Advance only if B5_PATCH_GATE_NN improves dev_image_auroc and dev_pixel_auroc over
+    FIXED_0010_NN and B3_STATIC_LEARNED_NN, AND disabling adaptation (B5_MEAN / B5_SHUFFLED)
+    removes the advantage.
+

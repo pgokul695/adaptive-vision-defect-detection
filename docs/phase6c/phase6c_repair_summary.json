@@ -1,0 +1,215 @@
+{
+  "train_sec": 402.25,
+  "epoch_losses": [
+    0.50046,
+    0.29034,
+    0.21449,
+    0.17393,
+    0.15352
+  ],
+  "b5_train_mean_alpha_per_scale": [
+    0.0001,
+    0.0,
+    0.2217,
+    0.7115
+  ],
+  "dev_summary": {
+    "B1_SWIN_ONLY_NN": {
+      "dev_image_auroc": 0.971901,
+      "dev_pixel_auroc": 0.957154,
+      "dev_pixel_ap": 0.465387
+    },
+    "B3_STATIC_LEARNED_NN": {
+      "dev_image_auroc": 0.953719,
+      "dev_pixel_auroc": 0.957582,
+      "dev_pixel_ap": 0.465116
+    },
+    "B5_MEAN_GATE_NN": {
+      "dev_image_auroc": 0.978512,
+      "dev_pixel_auroc": 0.952431,
+      "dev_pixel_ap": 0.440924
+    },
+    "B5_PATCH_GATE_NN": {
+      "dev_image_auroc": 0.966942,
+      "dev_pixel_auroc": 0.962926,
+      "dev_pixel_ap": 0.517844
+    },
+    "B5_SHUFFLED_GATE_NN": {
+      "dev_image_auroc": 0.966942,
+      "dev_pixel_auroc": 0.959049,
+      "dev_pixel_ap": 0.458683
+    },
+    "FIXED_0010_NN": {
+      "dev_image_auroc": 0.971901,
+      "dev_pixel_auroc": 0.966946,
+      "dev_pixel_ap": 0.532159
+    }
+  },
+  "explainability_evidence_samples": [
+    {
+      "category": "screw",
+      "kind": "cutpaste",
+      "b5_score": 7.868966102600098,
+      "b5_mean_score": 8.699891090393066,
+      "b5_shuffled_score": 8.77683162689209,
+      "b5_spatial_alpha_stats": {
+        "scale_0": {
+          "mean": 0.0001,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0002
+        },
+        "scale_1": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "scale_2": {
+          "mean": 0.2232,
+          "std": 0.3373,
+          "min": 0.0001,
+          "max": 1.0
+        },
+        "scale_3": {
+          "mean": 0.6941,
+          "std": 0.4523,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "category": "cable",
+      "kind": "cutpaste",
+      "b5_score": 3.3726983070373535,
+      "b5_mean_score": 3.7081713676452637,
+      "b5_shuffled_score": 3.8075432777404785,
+      "b5_spatial_alpha_stats": {
+        "scale_0": {
+          "mean": 0.0001,
+          "std": 0.0001,
+          "min": 0.0,
+          "max": 0.0005
+        },
+        "scale_1": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0001
+        },
+        "scale_2": {
+          "mean": 0.3305,
+          "std": 0.3612,
+          "min": 0.0004,
+          "max": 0.9973
+        },
+        "scale_3": {
+          "mean": 0.3476,
+          "std": 0.4151,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "kind": "cutpaste",
+      "b5_score": 2.8799359798431396,
+      "b5_mean_score": 3.996110200881958,
+      "b5_shuffled_score": 3.631657838821411,
+      "b5_spatial_alpha_stats": {
+        "scale_0": {
+          "mean": 0.0001,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0002
+        },
+        "scale_1": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "scale_2": {
+          "mean": 0.0011,
+          "std": 0.0029,
+          "min": 0.0,
+          "max": 0.0242
+        },
+        "scale_3": {
+          "mean": 0.7424,
+          "std": 0.3939,
+          "min": 0.0008,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "category": "capsule",
+      "kind": "cutpaste",
+      "b5_score": 14.185934066772461,
+      "b5_mean_score": 15.51793384552002,
+      "b5_shuffled_score": 14.185934066772461,
+      "b5_spatial_alpha_stats": {
+        "scale_0": {
+          "mean": 0.0001,
+          "std": 0.0001,
+          "min": 0.0,
+          "max": 0.0009
+        },
+        "scale_1": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0001
+        },
+        "scale_2": {
+          "mean": 0.1097,
+          "std": 0.2675,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "scale_3": {
+          "mean": 0.645,
+          "std": 0.4587,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    {
+      "category": "wood",
+      "kind": "cutpaste",
+      "b5_score": 8.488832473754883,
+      "b5_mean_score": 15.76154899597168,
+      "b5_shuffled_score": 11.959151268005371,
+      "b5_spatial_alpha_stats": {
+        "scale_0": {
+          "mean": 0.0001,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0002
+        },
+        "scale_1": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "scale_2": {
+          "mean": 0.5993,
+          "std": 0.423,
+          "min": 0.0001,
+          "max": 1.0
+        },
+        "scale_3": {
+          "mean": 0.6665,
+          "std": 0.422,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    }
+  ]
+}
