@@ -26,7 +26,9 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Badge } from "@/components/ui/badge";
 import {
   predict,
+  predictV2,
   PredictResponse,
+  PredictV2Response,
   ApiError,
   PREDICT_BASE_CREDITS,
   REASONING_ADDITIONAL_CREDITS,
@@ -35,6 +37,7 @@ import {
   InspectionResultView,
   InspectionResultData,
 } from "@/components/inspection-result-view";
+import { InspectionV2ResultView } from "@/components/inspection-v2-result-view";
 
 const MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024; // 10MB limit
 const ALLOWED_MIME_TYPES = ["image/jpeg", "image/png", "image/webp"];
@@ -79,6 +82,7 @@ export default function InspectPage() {
   const shouldReduceMotion = useReducedMotion();
 
   // State
+  const [pipelineMode, setPipelineMode] = React.useState<"v2" | "v1">("v2");
   const [selectedFile, setSelectedFile] = React.useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = React.useState<string | null>(null);
   const [includeReasoning, setIncludeReasoning] = React.useState(true);
@@ -91,16 +95,24 @@ export default function InspectPage() {
 
   // Result & Error State
   const [result, setResult] = React.useState<PredictResponse | null>(null);
+  const [v2Result, setV2Result] = React.useState<PredictV2Response | null>(null);
   const [creditsRemaining, setCreditsRemaining] = React.useState<number | null>(null);
   const [errorMessage, setErrorMessage] = React.useState<string | null>(null);
   const [isInsufficientCreditsError, setIsInsufficientCreditsError] = React.useState(false);
+
+  // Race-safety & abort refs (prevents stale/out-of-order responses and duplicate submits)
+  const requestSeqRef = React.useRef(0);
+  const abortControllerRef = React.useRef<AbortController | null>(null);
 
   // Drag and Drop State
   const [isDragOver, setIsDragOver] = React.useState(false);
   const fileInputRef = React.useRef<HTMLInputElement | null>(null);
 
   // Dynamic credit cost calculation
-  const totalCost = PREDICT_BASE_CREDITS + (includeReasoning ? REASONING_ADDITIONAL_CREDITS : 0);
+  const totalCost =
+    pipelineMode === "v2"
+      ? PREDICT_BASE_CREDITS
+      : PREDICT_BASE_CREDITS + (includeReasoning ? REASONING_ADDITIONAL_CREDITS : 0);
 
   // Timer effect for execution duration
   React.useEffect(() => {
@@ -145,6 +157,11 @@ export default function InspectPage() {
       return;
     }
 
+    // Cancel any in-flight request and invalidate stale sequence
+    requestSeqRef.current += 1;
+    abortControllerRef.current?.abort();
+    setIsRunning(false);
+
     // Clean up previous blob URL
     if (previewUrl && previewUrl.startsWith("blob:")) {
       URL.revokeObjectURL(previewUrl);
@@ -155,6 +172,7 @@ export default function InspectPage() {
     setPreviewUrl(url);
     // Clear previous inspection result when new file is staged
     setResult(null);
+    setV2Result(null);
   };
 
   // Drag & drop handlers
@@ -199,34 +217,54 @@ export default function InspectPage() {
     }
   };
 
-  // Primary Run Inspection Handler
+  // Primary Run Inspection Handler (with duplicate-submit & out-of-order protection)
   const handleExecuteInspection = async () => {
+    if (isRunning) return;
     if (!selectedFile) {
       setErrorMessage("Please stage an image before executing inspection.");
       return;
     }
 
+    const reqSeq = ++requestSeqRef.current;
+    abortControllerRef.current?.abort();
+    const controller = new AbortController();
+    abortControllerRef.current = controller;
+
     setIsRunning(true);
     setErrorMessage(null);
     setIsInsufficientCreditsError(false);
+    setResult(null);
+    setV2Result(null);
     setCurrentStep("uploading");
 
-    // Simulated progress stage transitions during ML pipeline execution
     const stepTimer1 = setTimeout(() => setCurrentStep("localization"), 500);
     const stepTimer2 = setTimeout(() => setCurrentStep("explainability"), 1500);
     const stepTimer3 = setTimeout(() => {
-      if (includeReasoning) {
+      if (pipelineMode === "v1" && includeReasoning) {
         setCurrentStep("reasoning");
       }
     }, 2800);
 
     try {
-      const response = await predict(selectedFile, includeReasoning, category);
-      setResult(response);
-      setCreditsRemaining(response.credits_remaining);
-      setCurrentStep("complete");
+      if (pipelineMode === "v2") {
+        const response = await predictV2(selectedFile, controller.signal);
+        if (reqSeq !== requestSeqRef.current) return;
+        setV2Result(response);
+        setCreditsRemaining(response.credits_remaining);
+        setCurrentStep("complete");
+      } else {
+        const response = await predict(selectedFile, includeReasoning, category, controller.signal);
+        if (reqSeq !== requestSeqRef.current) return;
+        setResult(response);
+        setCreditsRemaining(response.credits_remaining);
+        setCurrentStep("complete");
+      }
     } catch (err: unknown) {
+      if (reqSeq !== requestSeqRef.current) return;
+      if (err instanceof DOMException && err.name === "AbortError") return;
       console.error("Inspection error:", err);
+      setResult(null);
+      setV2Result(null);
       if (err instanceof ApiError) {
         if (err.status === 402) {
           setIsInsufficientCreditsError(true);
@@ -237,8 +275,10 @@ export default function InspectPage() {
           setErrorMessage(
             err.message || "Invalid upload parameters or unsupported product category."
           );
-        } else if (err.status === 401) {
-          setErrorMessage("Authentication session expired. Please log in again.");
+        } else if (err.status === 401 || err.status === 403) {
+          setErrorMessage("Authentication required or session expired. Please log in again.");
+        } else if (err.status === 503) {
+          setErrorMessage(err.message || "Inspection model artifacts unavailable.");
         } else {
           setErrorMessage(
             err.message || `Inspection pipeline returned error code ${err.status}.`
@@ -253,7 +293,9 @@ export default function InspectPage() {
       clearTimeout(stepTimer1);
       clearTimeout(stepTimer2);
       clearTimeout(stepTimer3);
-      setIsRunning(false);
+      if (reqSeq === requestSeqRef.current) {
+        setIsRunning(false);
+      }
     }
   };
 
@@ -376,8 +418,17 @@ export default function InspectPage() {
               </CardTitle>
             </CardHeader>
             <CardContent className="p-4 space-y-4">
-              {/* Drag & Drop Dropzone */}
+              {/* Drag & Drop Dropzone (keyboard-accessible) */}
               <div
+                role="button"
+                tabIndex={0}
+                aria-label="Upload industrial specimen image"
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    fileInputRef.current?.click();
+                  }
+                }}
                 onDragOver={handleDragOver}
                 onDragLeave={handleDragLeave}
                 onDrop={handleDrop}
@@ -468,29 +519,68 @@ export default function InspectPage() {
 
               {/* Execution Controls & Settings */}
               <div className="space-y-3 pt-2 border-t border-border">
-                {/* AI Reasoning Toggle */}
-                <div className="flex items-center justify-between p-3 rounded-lg border border-border bg-secondary/20">
-                  <div className="space-y-0.5 pr-2">
-                    <label
-                      htmlFor="reasoning-toggle"
-                      className="text-xs font-mono font-medium text-foreground flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <Sparkles className="h-3.5 w-3.5 text-accent" />
-                      Include AI Reasoning
-                    </label>
-                    <p className="text-[11px] text-muted-foreground font-mono">
-                      Gemini diagnostic synthesis (+{REASONING_ADDITIONAL_CREDITS} credit)
-                    </p>
+                {/* Pipeline Version Selector (v2 Multi-Category vs Legacy v1 Bottle) */}
+                <div className="space-y-1.5">
+                  <div className="text-[11px] font-mono text-muted-foreground">
+                    Inspection Pipeline
                   </div>
-                  <input
-                    id="reasoning-toggle"
-                    type="checkbox"
-                    checked={includeReasoning}
-                    onChange={(e) => setIncludeReasoning(e.target.checked)}
-                    disabled={isRunning}
-                    className="h-4 w-4 rounded border-border text-accent focus:ring-accent accent-accent cursor-pointer"
-                  />
+                  <div className="grid grid-cols-2 gap-1.5">
+                    <Button
+                      type="button"
+                      variant={pipelineMode === "v2" ? "default" : "outline"}
+                      size="sm"
+                      disabled={isRunning}
+                      onClick={() => {
+                        setPipelineMode("v2");
+                        setResult(null);
+                        setV2Result(null);
+                      }}
+                      className="h-8 font-mono text-[11px]"
+                    >
+                      Auto-Route 15 (v2)
+                    </Button>
+                    <Button
+                      type="button"
+                      variant={pipelineMode === "v1" ? "default" : "outline"}
+                      size="sm"
+                      disabled={isRunning}
+                      onClick={() => {
+                        setPipelineMode("v1");
+                        setResult(null);
+                        setV2Result(null);
+                      }}
+                      className="h-8 font-mono text-[11px]"
+                    >
+                      Legacy Bottle (v1)
+                    </Button>
+                  </div>
                 </div>
+
+                {/* AI Reasoning Toggle (v1 only) */}
+                {pipelineMode === "v1" && (
+                  <div className="flex items-center justify-between p-3 rounded-lg border border-border bg-secondary/20">
+                    <div className="space-y-0.5 pr-2">
+                      <label
+                        htmlFor="reasoning-toggle"
+                        className="text-xs font-mono font-medium text-foreground flex items-center gap-1.5 cursor-pointer"
+                      >
+                        <Sparkles className="h-3.5 w-3.5 text-accent" />
+                        Include AI Reasoning
+                      </label>
+                      <p className="text-[11px] text-muted-foreground font-mono">
+                        Gemini diagnostic synthesis (+{REASONING_ADDITIONAL_CREDITS} credit)
+                      </p>
+                    </div>
+                    <input
+                      id="reasoning-toggle"
+                      type="checkbox"
+                      checked={includeReasoning}
+                      onChange={(e) => setIncludeReasoning(e.target.checked)}
+                      disabled={isRunning}
+                      className="h-4 w-4 rounded border-border text-accent focus:ring-accent accent-accent cursor-pointer"
+                    />
+                  </div>
+                )}
 
                 {/* Total Cost Telemetry */}
                 <div className="flex items-center justify-between text-xs font-mono text-muted-foreground px-1">
@@ -616,7 +706,17 @@ export default function InspectPage() {
           )}
 
           {/* Results Panel */}
-          {!isRunning && resultViewData && (
+          {!isRunning && pipelineMode === "v2" && v2Result && (
+            <motion.div
+              initial={{ opacity: shouldReduceMotion ? 1 : 0, scale: shouldReduceMotion ? 1 : 0.98 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.3 }}
+            >
+              <InspectionV2ResultView data={v2Result} originalImageUrl={previewUrl} />
+            </motion.div>
+          )}
+
+          {!isRunning && pipelineMode === "v1" && resultViewData && (
             <motion.div
               initial={{ opacity: shouldReduceMotion ? 1 : 0, scale: shouldReduceMotion ? 1 : 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -627,7 +727,7 @@ export default function InspectPage() {
           )}
 
           {/* Empty State / Standby Screen */}
-          {!isRunning && !resultViewData && (
+          {!isRunning && !(pipelineMode === "v2" ? v2Result : resultViewData) && (
             <Card className="border-border bg-surface border-dashed">
               <CardContent className="p-12 flex flex-col items-center justify-center text-center space-y-4">
                 <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-border bg-secondary/40 text-muted-foreground">

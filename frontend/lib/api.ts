@@ -6,6 +6,9 @@
 export const API_BASE_URL =
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
+export const V2_PREDICT_ENDPOINT =
+  process.env.NEXT_PUBLIC_V2_PREDICT_PATH || "/v2/predict";
+
 export interface User {
   id: string;
   email: string;
@@ -69,6 +72,27 @@ export interface PredictResponse {
   attention_overlay: string;
   fusion_importance_weights: FusionImportanceWeights;
   reasoning: ReasoningDetails | null;
+  credits_consumed: number;
+  credits_remaining: number;
+  latency_ms: number;
+}
+
+export interface PredictV2Response {
+  prediction_id: string;
+  predicted_product: string;
+  routing_mode: string;
+  routing_confidence: number;
+  detector_score: number;
+  detector_threshold: number;
+  decision: "anomaly" | "normal" | string;
+  typing_available: boolean;
+  defect_type: string | null;
+  defect_confidence: number | null;
+  overlay_mime: string | null;
+  anomaly_map_overlay: string;
+  heatmap_semantics: string;
+  model_versions: Record<string, string>;
+  stage_timings_ms: Record<string, number>;
   credits_consumed: number;
   credits_remaining: number;
   latency_ms: number;
@@ -370,6 +394,25 @@ export async function predict(
   formData.append("category", category);
 
   return apiFetch<PredictResponse>("/v1/predict", {
+    method: "POST",
+    body: formData,
+    signal,
+  });
+}
+
+/**
+ * Run AD1 closed-set 15-category inspection via POST /v2/predict.
+ * Sends ONLY image bytes (no ground-truth category, defect label, or fold hints).
+ */
+export async function predictV2(
+  image: File | Blob,
+  signal?: AbortSignal
+): Promise<PredictV2Response> {
+  const formData = new FormData();
+  const fileName = image instanceof File ? image.name : "inspection.png";
+  formData.append("file", image, fileName);
+
+  return apiFetch<PredictV2Response>(V2_PREDICT_ENDPOINT, {
     method: "POST",
     body: formData,
     signal,

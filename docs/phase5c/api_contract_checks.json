@@ -1,0 +1,38 @@
+[
+  {
+    "case": "normal_bottle",
+    "predicted_product": "bottle",
+    "decision": "normal",
+    "defect_type": null,
+    "typing_available": true,
+    "detector_score": 34.7511100769043,
+    "detector_threshold": 45.25877380371094
+  },
+  {
+    "case": "anomalous_bottle",
+    "predicted_product": "bottle",
+    "decision": "anomaly",
+    "defect_type": "broken_large",
+    "typing_available": true,
+    "detector_score": 63.765045166015625,
+    "detector_threshold": 45.25877380371094
+  },
+  {
+    "case": "toothbrush",
+    "predicted_product": "toothbrush",
+    "decision": "anomaly",
+    "defect_type": null,
+    "typing_available": false,
+    "detector_score": 69.50785064697266,
+    "detector_threshold": 48.631614685058594
+  },
+  {
+    "case": "misrouted_cable",
+    "predicted_product": "metal_nut",
+    "decision": "anomaly",
+    "defect_type": "scratch",
+    "typing_available": true,
+    "detector_score": 76.74591827392578,
+    "detector_threshold": 50.1367883682251
+  }
+]
