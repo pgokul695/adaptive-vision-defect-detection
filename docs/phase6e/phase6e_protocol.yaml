@@ -1,0 +1,16 @@
+phase: 6E
+title: 448x448 Reference Bank Density Study (4,096 vs 16,384 Nested 2x2 Blocks + 4,096 Random-Cell Control)
+status: development_only_no_calib_test_or_ad2_access
+categories: [screw, cable, grid, capsule, wood]
+resolution: 448
+arms: [B0_CNN_ONLY_NN, B1_SWIN_ONLY_NN, FIXED_0010_NN]
+banks:
+  A_4096: exact_phase6d_448_bank_even_2y_2x
+  B_16384: all_4_cells_of_2x2_block_per_anchor_same_source_image
+  C_4096_rand: one_seeded_random_cell_per_2x2_block_SeedSequence_605
+primary_endpoint: paired_delta_B0_image_auroc_at_448_16384_vs_4096
+bootstrap:
+  replicates: 2000
+  unit: source_id_within_category_keeping_all_3_variants_together
+gpu_cap_minutes: 30
+
