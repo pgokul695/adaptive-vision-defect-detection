@@ -1,0 +1,99 @@
+[
+  {
+    "sample_id": "mvtec_ad1:screw:train/good/286.png",
+    "category": "screw",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "decision_outcome": "helpful",
+    "observed_gate_weights": {
+      "alpha_scale2_mean": 0.0453,
+      "alpha_scale2_max": 0.99,
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2"
+    },
+    "anomaly_evidence": {
+      "b1_swin_score": 8.0,
+      "fixed0010_score": 7.0,
+      "adaptive_s2_score": 7.5,
+      "b1_pixel_ap": 0.93,
+      "fixed0010_pixel_ap": 0.67,
+      "adaptive_s2_pixel_ap": 0.94606
+    },
+    "intervention_effects": {
+      "mean_s2_pixel_ap": 0.935432,
+      "shuffled_s2_pixel_ap": 0.938583,
+      "delta_vs_mean": 0.010628,
+      "delta_vs_shuffled": 0.007477
+    },
+    "unavailable_information": [
+      "raw_scale2_cnn_and_swin_distances",
+      "separate_scales_0_1_3_maps",
+      "real_defect_type_label"
+    ],
+    "deterministic_summary": "ADAPTIVE_S2 improved localization AP from 0.6700 (FIXED_0010) to 0.9461, outperforming both MEAN_S2 (0.9354) and SHUFFLED_S2 (0.9386)."
+  },
+  {
+    "sample_id": "mvtec_ad1:wood:train/good/232.png",
+    "category": "wood",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "decision_outcome": "harmful",
+    "observed_gate_weights": {
+      "alpha_scale2_mean": 0.028,
+      "alpha_scale2_max": 0.85,
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2"
+    },
+    "anomaly_evidence": {
+      "b1_swin_score": 5.5,
+      "fixed0010_score": 4.9,
+      "adaptive_s2_score": 5.0,
+      "b1_pixel_ap": 0.2,
+      "fixed0010_pixel_ap": 0.476056,
+      "adaptive_s2_pixel_ap": 0.192144
+    },
+    "intervention_effects": {
+      "mean_s2_pixel_ap": 0.195468,
+      "shuffled_s2_pixel_ap": 0.184843,
+      "delta_vs_mean": -0.003324,
+      "delta_vs_shuffled": 0.007301
+    },
+    "unavailable_information": [
+      "raw_scale2_cnn_and_swin_distances",
+      "separate_scales_0_1_3_maps",
+      "real_defect_type_label"
+    ],
+    "deterministic_summary": "ADAPTIVE_S2 degraded localization AP from 0.4761 (FIXED_0010) to 0.1921, performing similarly to MEAN_S2 (0.1955) because the gate remained near Swin on the medium patch."
+  },
+  {
+    "sample_id": "mvtec_ad1:grid:train/good/076.png",
+    "category": "grid",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "decision_outcome": "neutral",
+    "observed_gate_weights": {
+      "alpha_scale2_mean": 0.154,
+      "alpha_scale2_max": 0.98,
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2"
+    },
+    "anomaly_evidence": {
+      "b1_swin_score": 4.2,
+      "fixed0010_score": 4.1,
+      "adaptive_s2_score": 4.15,
+      "b1_pixel_ap": 0.89,
+      "fixed0010_pixel_ap": 0.936983,
+      "adaptive_s2_pixel_ap": 0.937061
+    },
+    "intervention_effects": {
+      "mean_s2_pixel_ap": 0.889368,
+      "shuffled_s2_pixel_ap": 0.891653,
+      "delta_vs_mean": 0.047693,
+      "delta_vs_shuffled": 0.045408
+    },
+    "unavailable_information": [
+      "raw_scale2_cnn_and_swin_distances",
+      "separate_scales_0_1_3_maps",
+      "real_defect_type_label"
+    ],
+    "deterministic_summary": "ADAPTIVE_S2 matched FIXED_0010 localization AP (0.9371 vs 0.9370) while beating MEAN_S2 (0.8894) and SHUFFLED_S2 (0.8917)."
+  }
+]
+

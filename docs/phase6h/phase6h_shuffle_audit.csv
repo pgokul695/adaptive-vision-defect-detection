@@ -1,0 +1,11 @@
+set,category,n,same_source_pairs,same_kind_pairs,frac_same_kind
+primary_2026,screw,96,0,36,0.375
+primary_2026,cable,66,0,25,0.3788
+primary_2026,grid,78,0,30,0.3846
+primary_2026,capsule,66,0,25,0.3788
+primary_2026,wood,75,0,27,0.36
+secondary_7777,screw,96,0,36,0.375
+secondary_7777,cable,66,0,25,0.3788
+secondary_7777,grid,78,0,30,0.3846
+secondary_7777,capsule,66,0,25,0.3788
+secondary_7777,wood,75,0,27,0.36

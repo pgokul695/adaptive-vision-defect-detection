@@ -1,0 +1,3 @@
+set,gate_image_auroc,gate_all_pixel_ap,gate_all_aupro_0_05,gate_tiny_pixel_ap,gate_tiny_aupro_0_05,gate_med_pixel_ap,clean_alpha_mean,clean_alpha_p99
+primary_2026,0.72118,0.128671,0.609894,0.033338,0.743492,0.177076,0.066134,0.748286
+secondary_7777,0.726528,0.105028,0.592632,0.033693,0.766736,0.15041,0.066134,0.748286

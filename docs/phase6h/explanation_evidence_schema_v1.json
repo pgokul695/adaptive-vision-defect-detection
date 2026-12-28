@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "phase6h_explanation_evidence_v1",
+  "type": "object",
+  "required": [
+    "sample_id",
+    "category",
+    "fixture_set",
+    "synthetic_kind",
+    "decision_outcome",
+    "observed_gate_weights",
+    "anomaly_evidence",
+    "intervention_effects",
+    "unavailable_information",
+    "deterministic_summary"
+  ],
+  "properties": {
+    "sample_id": { "type": "string" },
+    "category": { "type": "string" },
+    "fixture_set": { "type": "string" },
+    "synthetic_kind": { "type": "string" },
+    "decision_outcome": { "enum": ["helpful", "harmful", "neutral"] },
+    "observed_gate_weights": {
+      "type": "object",
+      "required": ["alpha_scale2_mean", "alpha_scale2_max", "alpha_convention"],
+      "properties": {
+        "alpha_scale2_mean": { "type": "number" },
+        "alpha_scale2_max": { "type": "number" },
+        "alpha_convention": { "type": "string" }
+      }
+    },
+    "anomaly_evidence": {
+      "type": "object",
+      "required": ["b1_swin_score", "fixed0010_score", "adaptive_s2_score", "b1_pixel_ap", "fixed0010_pixel_ap", "adaptive_s2_pixel_ap"],
+      "properties": {
+        "b1_swin_score": { "type": "number" },
+        "fixed0010_score": { "type": "number" },
+        "adaptive_s2_score": { "type": "number" },
+        "b1_pixel_ap": { "type": "number" },
+        "fixed0010_pixel_ap": { "type": "number" },
+        "adaptive_s2_pixel_ap": { "type": "number" }
+      }
+    },
+    "intervention_effects": {
+      "type": "object",
+      "required": ["mean_s2_pixel_ap", "shuffled_s2_pixel_ap", "delta_vs_mean", "delta_vs_shuffled"],
+      "properties": {
+        "mean_s2_pixel_ap": { "type": "number" },
+        "shuffled_s2_pixel_ap": { "type": "number" },
+        "delta_vs_mean": { "type": "number" },
+        "delta_vs_shuffled": { "type": "number" }
+      }
+    },
+    "unavailable_information": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "deterministic_summary": { "type": "string" }
+  }
+}
+
