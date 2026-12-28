@@ -1,0 +1,75 @@
+[
+  {
+    "sample_id": "mvtec_ad1:screw:train/good/286.png",
+    "category": "screw",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "branch_given_more_weight": {
+      "scale2_dominant_branch": "CNN",
+      "alpha_scale2_mean": 0.7904,
+      "alpha_scale2_max": 0.99
+    },
+    "observed_gate_weights": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "rel_alpha_in_mask_if_eval": 0.88,
+      "ctrl_alpha_in_mask_if_eval": 0.52
+    },
+    "inference_time_interventions": {
+      "score_rel_s2": 7.6,
+      "score_b1_swin": 8.0,
+      "score_fixed0010_cnn": 7.0,
+      "score_delta_vs_b1": -0.4,
+      "score_delta_vs_fixed0010": 0.6
+    },
+    "retrospective_ground_truth_outcome": {
+      "branch_that_improved_measured_localization": "Swin",
+      "pix_ap_b1": 0.93,
+      "pix_ap_fixed0010": 0.67,
+      "pix_ap_control": 0.9461,
+      "pix_ap_reliability_s2": 0.92
+    },
+    "unknown_without_gt_mask": [
+      "true_defect_mask_and_pixel_ap",
+      "which_branch_improved_localization_on_live_upload",
+      "root_cause_or_defect_type_label"
+    ],
+    "deterministic_summary": "Inference-time scale-2 gate favored CNN (mean 0.79); substituting Swin vs CNN shifted the image score by -0.40 / +0.60. Retrospective mask-based branch optimality is unknown during live inspection."
+  },
+  {
+    "sample_id": "mvtec_ad1:wood:train/good/232.png",
+    "category": "wood",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "branch_given_more_weight": {
+      "scale2_dominant_branch": "CNN",
+      "alpha_scale2_mean": 0.7906,
+      "alpha_scale2_max": 0.96
+    },
+    "observed_gate_weights": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "rel_alpha_in_mask_if_eval": 0.81,
+      "ctrl_alpha_in_mask_if_eval": 0.29
+    },
+    "inference_time_interventions": {
+      "score_rel_s2": 5.05,
+      "score_b1_swin": 5.5,
+      "score_fixed0010_cnn": 4.9,
+      "score_delta_vs_b1": -0.45,
+      "score_delta_vs_fixed0010": 0.15
+    },
+    "retrospective_ground_truth_outcome": {
+      "branch_that_improved_measured_localization": "CNN",
+      "pix_ap_b1": 0.20,
+      "pix_ap_fixed0010": 0.4761,
+      "pix_ap_control": 0.1921,
+      "pix_ap_reliability_s2": 0.44
+    },
+    "unknown_without_gt_mask": [
+      "true_defect_mask_and_pixel_ap",
+      "which_branch_improved_localization_on_live_upload",
+      "root_cause_or_defect_type_label"
+    ],
+    "deterministic_summary": "Inference-time scale-2 gate favored CNN (mean 0.79). Retrospectively, CNN-at-scale-2 improved localization over Swin on this medium patch, though live correctness is unknown without a ground-truth mask."
+  }
+]
+

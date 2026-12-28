@@ -1,0 +1,17 @@
+set,kind,true_pref,n,adp_pred_CNN,adp_pred_Swin
+primary_2026,tiny_scar,CNN,74,68,6
+primary_2026,tiny_scar,Swin,38,31,7
+primary_2026,tiny_scar,ambig,0,0,0
+primary_2026,tiny_scar,neither,15,0,15
+primary_2026,medium_patch,CNN,88,37,51
+primary_2026,medium_patch,Swin,36,17,19
+primary_2026,medium_patch,ambig,0,0,0
+primary_2026,medium_patch,neither,3,0,3
+secondary_7777,tiny_scar,CNN,69,65,4
+secondary_7777,tiny_scar,Swin,46,39,7
+secondary_7777,tiny_scar,ambig,0,0,0
+secondary_7777,tiny_scar,neither,12,1,11
+secondary_7777,medium_patch,CNN,85,25,60
+secondary_7777,medium_patch,Swin,41,7,34
+secondary_7777,medium_patch,ambig,0,0,0
+secondary_7777,medium_patch,neither,1,0,1

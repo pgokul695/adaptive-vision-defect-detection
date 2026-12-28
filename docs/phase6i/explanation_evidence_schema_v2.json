@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "phase6i_explanation_evidence_v2",
+  "type": "object",
+  "required": [
+    "sample_id",
+    "category",
+    "fixture_set",
+    "synthetic_kind",
+    "branch_given_more_weight",
+    "observed_gate_weights",
+    "inference_time_interventions",
+    "retrospective_ground_truth_outcome",
+    "unknown_without_gt_mask",
+    "deterministic_summary"
+  ],
+  "properties": {
+    "sample_id": { "type": "string" },
+    "category": { "type": "string" },
+    "fixture_set": { "type": "string" },
+    "synthetic_kind": { "type": "string" },
+    "branch_given_more_weight": {
+      "type": "object",
+      "required": ["scale2_dominant_branch", "alpha_scale2_mean", "alpha_scale2_max"],
+      "properties": {
+        "scale2_dominant_branch": { "enum": ["CNN", "Swin", "Balanced"] },
+        "alpha_scale2_mean": { "type": "number" },
+        "alpha_scale2_max": { "type": "number" }
+      }
+    },
+    "observed_gate_weights": {
+      "type": "object",
+      "required": ["alpha_convention", "rel_alpha_in_mask_if_eval", "ctrl_alpha_in_mask_if_eval"],
+      "properties": {
+        "alpha_convention": { "type": "string" },
+        "rel_alpha_in_mask_if_eval": { "type": ["number", "null"] },
+        "ctrl_alpha_in_mask_if_eval": { "type": ["number", "null"] }
+      }
+    },
+    "inference_time_interventions": {
+      "type": "object",
+      "required": ["score_rel_s2", "score_b1_swin", "score_fixed0010_cnn", "score_delta_vs_b1", "score_delta_vs_fixed0010"],
+      "properties": {
+        "score_rel_s2": { "type": "number" },
+        "score_b1_swin": { "type": "number" },
+        "score_fixed0010_cnn": { "type": "number" },
+        "score_delta_vs_b1": { "type": "number" },
+        "score_delta_vs_fixed0010": { "type": "number" }
+      }
+    },
+    "retrospective_ground_truth_outcome": {
+      "type": ["object", "null"],
+      "properties": {
+        "branch_that_improved_measured_localization": { "enum": ["CNN", "Swin", "Ambiguous", "NeitherUseful"] },
+        "pix_ap_b1": { "type": "number" },
+        "pix_ap_fixed0010": { "type": "number" },
+        "pix_ap_control": { "type": "number" },
+        "pix_ap_reliability_s2": { "type": "number" }
+      }
+    },
+    "unknown_without_gt_mask": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "deterministic_summary": { "type": "string" }
+  }
+}
+

@@ -1,0 +1,41 @@
+phase: 6I
+title: Direct Branch-Reliability Supervision for Scale-2 Adaptive Fusion (448x448, B_16384, Dev Only)
+status: controlled_objective_comparison_no_calib_test_or_ad2_access
+categories: [screw, cable, grid, capsule, wood]
+resolution: 448
+bank: B_16384 (reconstructed deterministically from Phase 6D A_4096 via expand_2x2_nested_indices)
+fixed_scales:
+  scale_0: alpha=0.0 (Swin-only, 112x112)
+  scale_1: alpha=0.0 (Swin-only, 56x56)
+  scale_3: alpha=0.0 (Swin-only, 14x14)
+arms:
+  - B1_SWIN_ONLY_NN (alpha_2=0.0)
+  - FIXED_0010_NN (alpha_2=1.0)
+  - STATIC_S2 (1 learned scalar alpha_2)
+  - CONTROL (Phase 6G objective: BCEWithLogitsLoss only)
+  - RELIABILITY_S2 (CONTROL + 0.5 * weighted branch-reliability BCE at 28x28)
+  - RELIABILITY_MEAN_S2 (global train_nominal mean alpha_2)
+  - RELIABILITY_SHUFFLED_S2 (within-product AND within-corruption-family source-disjoint derangement)
+  - RELIABILITY_SHUFFLED_6G_STYLE (within-product source-disjoint derangement across kinds, diagnostic)
+reliability_target:
+  standardization: (d_cor - d_cln) / (sigma_train_normal + 1e-4)
+  mask_grid: 28x28 fractional avg_pool2d(kernel=16, stride=16)
+  soft_target: sigmoid((z_cnn - z_swin) / 1.0)
+  weight: w_cov * clamp((max(relu(z_cnn), relu(z_swin)) - 0.5), 0, 1) * tanh(|z_cnn - z_swin| / 0.5)
+  lambda_rel: 0.5
+training_recipe:
+  source_split: train_nominal (self-match excluded)
+  epochs: 5
+  batch_size: 2
+  optimizer: AdamW
+  lr: 0.001
+  weight_decay: 0.0001
+  synthetic_corruption: 50% generate_cutpaste / 50% clean (seed=42)
+primary_endpoint: category_macro_pooled_clean_tiny_pixel_ap
+advancement_rule:
+  - exceed FIXED_0010_NN pooled clean+tiny pixel AP by >= +0.005
+  - exceed STATIC_S2 pooled clean+tiny pixel AP by >= +0.005
+  - beat RELIABILITY_MEAN_S2 and RELIABILITY_SHUFFLED_S2 on pooled clean+tiny pixel AP
+  - lose <= 0.005 all_aupro_0_05 vs FIXED_0010_NN
+gpu_cap_minutes: 30
+

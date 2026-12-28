@@ -1,0 +1,78 @@
+{
+  "total_runtime_sec": 5187.68,
+  "cpu_aupro_scoring_sec": 2389.9,
+  "gpu_and_io_sec": 2797.78,
+  "peak_vram_mb": 863.37,
+  "peak_rss_mb": 19455.88,
+  "train_log": [
+    {
+      "epoch": 1,
+      "static_loss": 0.32502,
+      "control_loss": 0.31214,
+      "rel_bce_loss": 0.32789,
+      "rel_aux_loss": 0.20105,
+      "static_alpha": 0.3613
+    },
+    {
+      "epoch": 2,
+      "static_loss": 0.19017,
+      "control_loss": 0.1876,
+      "rel_bce_loss": 0.19018,
+      "rel_aux_loss": 0.17363,
+      "static_alpha": 0.33084
+    },
+    {
+      "epoch": 3,
+      "static_loss": 0.16832,
+      "control_loss": 0.15764,
+      "rel_bce_loss": 0.16631,
+      "rel_aux_loss": 0.15796,
+      "static_alpha": 0.34902
+    },
+    {
+      "epoch": 4,
+      "static_loss": 0.15525,
+      "control_loss": 0.14481,
+      "rel_bce_loss": 0.15259,
+      "rel_aux_loss": 0.15291,
+      "static_alpha": 0.39387
+    },
+    {
+      "epoch": 5,
+      "static_loss": 0.15514,
+      "control_loss": 0.14584,
+      "rel_bce_loss": 0.15298,
+      "rel_aux_loss": 0.15494,
+      "static_alpha": 0.44887
+    }
+  ],
+  "train_only_product_const_pref": {
+    "screw": "CNN",
+    "cable": "CNN",
+    "grid": "CNN",
+    "capsule": "CNN",
+    "wood": "CNN"
+  },
+  "static_alpha_final": 0.448867,
+  "rel_mean_global_alpha": 0.814884,
+  "rel_mean_per_cat_alpha": {
+    "screw": 0.790432,
+    "cable": 0.842674,
+    "grid": 0.837275,
+    "capsule": 0.82227,
+    "wood": 0.790611
+  },
+  "advancement_screen_passed": false,
+  "map_hashes": {
+    "primary_2026/screw_maps.npz": "fe033a903f7fdbb59ef8785adb46289615c813194c219080d933d7e7688ce2ab",
+    "primary_2026/cable_maps.npz": "ddf834d36bd9068b6af892d2f7a1725d6b7be8d5baab8ac3923674a8b03071c6",
+    "primary_2026/grid_maps.npz": "8394e4e2445969340b034fdf58c83fa5df0b7f36749f623ec08c3e96befe577a",
+    "primary_2026/capsule_maps.npz": "af55897ad25592e50366c07dee0bce6fad1c26a1610dce6150bb8540616df2fd",
+    "primary_2026/wood_maps.npz": "aa6d1babc9ec3ba04fd5640aef32d7814601fb6d42456b233c647101404593d2",
+    "secondary_7777/screw_maps.npz": "0459c353225fe35e35108692007ba651e7cf826072269a1c100ad0393f2db285",
+    "secondary_7777/cable_maps.npz": "06b03149eb16b839e96bd5cea5ea85c9e6581ce4a34c1098134fd18286b98c9b",
+    "secondary_7777/grid_maps.npz": "85067d9fd0f1e390acc073f7d106341877e1b4e02c2d9b033f18df1a185e3ec9",
+    "secondary_7777/capsule_maps.npz": "c5150898506814c502ed686e03199dc219a6c52efef689fe85c4652bf2f724e7",
+    "secondary_7777/wood_maps.npz": "e825fbc7d8eeea61be873efda4a11ef0cd32da47367a883a99063fa7b2210601"
+  }
+}
