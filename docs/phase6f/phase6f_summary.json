@@ -1,0 +1,1302 @@
+{
+  "max_score_diff_6d_vs_6e_A4096": {
+    "B0_CNN_ONLY_NN": 0.0,
+    "B1_SWIN_ONLY_NN": 0.0,
+    "FIXED_0010_NN": 0.0
+  },
+  "missing_artifacts_note": "2D per-image prediction maps were freed per category in Phase 6E to bound host RAM; therefore pooled-pixel bootstrap CIs and new per-image disagreement map figures require GPU inference and are omitted.",
+  "b_minus_c_and_c_minus_a_auroc": {
+    "B0_CNN_ONLY_NN": {
+      "B_minus_C": {
+        "all": {
+          "point_macro_delta": 0.031019,
+          "ci95": [
+            0.018801,
+            0.045964
+          ],
+          "per_category_delta": {
+            "screw": 0.064209,
+            "cable": 0.021694,
+            "grid": 0.017751,
+            "capsule": 0.041839,
+            "wood": 0.0096
+          },
+          "loco": {
+            "screw": {
+              "point": 0.022721,
+              "ci95": [
+                0.009457,
+                0.039021
+              ]
+            },
+            "cable": {
+              "point": 0.03335,
+              "ci95": [
+                0.02238,
+                0.047938
+              ]
+            },
+            "grid": {
+              "point": 0.034336,
+              "ci95": [
+                0.020393,
+                0.051023
+              ]
+            },
+            "capsule": {
+              "point": 0.028314,
+              "ci95": [
+                0.014585,
+                0.044934
+              ]
+            },
+            "wood": {
+              "point": 0.036373,
+              "ci95": [
+                0.02235,
+                0.054307
+              ]
+            }
+          }
+        },
+        "clean_tiny": {
+          "point_macro_delta": 0.021617,
+          "ci95": [
+            0.009914,
+            0.036202
+          ],
+          "per_category_delta": {
+            "screw": 0.075684,
+            "cable": 0.0,
+            "grid": 0.00074,
+            "capsule": 0.02686,
+            "wood": 0.0048
+          },
+          "loco": {
+            "screw": {
+              "point": 0.0081,
+              "ci95": [
+                -0.004382,
+                0.020698
+              ]
+            },
+            "cable": {
+              "point": 0.027021,
+              "ci95": [
+                0.01523,
+                0.04224
+              ]
+            },
+            "grid": {
+              "point": 0.026836,
+              "ci95": [
+                0.012142,
+                0.044518
+              ]
+            },
+            "capsule": {
+              "point": 0.020306,
+              "ci95": [
+                0.007152,
+                0.037073
+              ]
+            },
+            "wood": {
+              "point": 0.025821,
+              "ci95": [
+                0.011854,
+                0.043085
+              ]
+            }
+          }
+        },
+        "clean_medium": {
+          "point_macro_delta": 0.040421,
+          "ci95": [
+            0.020459,
+            0.063009
+          ],
+          "per_category_delta": {
+            "screw": 0.052734,
+            "cable": 0.043388,
+            "grid": 0.034763,
+            "capsule": 0.056818,
+            "wood": 0.0144
+          },
+          "loco": {
+            "screw": {
+              "point": 0.037342,
+              "ci95": [
+                0.015928,
+                0.063555
+              ]
+            },
+            "cable": {
+              "point": 0.039679,
+              "ci95": [
+                0.019869,
+                0.063561
+              ]
+            },
+            "grid": {
+              "point": 0.041835,
+              "ci95": [
+                0.018381,
+                0.068574
+              ]
+            },
+            "capsule": {
+              "point": 0.036322,
+              "ci95": [
+                0.012532,
+                0.062756
+              ]
+            },
+            "wood": {
+              "point": 0.046926,
+              "ci95": [
+                0.022766,
+                0.075224
+              ]
+            }
+          }
+        }
+      },
+      "C_minus_A": {
+        "all": {
+          "point_macro_delta": 0.117656,
+          "ci95": [
+            0.092467,
+            0.144653
+          ],
+          "per_category_delta": {
+            "screw": 0.108398,
+            "cable": -0.023244,
+            "grid": 0.005547,
+            "capsule": 0.389979,
+            "wood": 0.1076
+          },
+          "loco": {
+            "screw": {
+              "point": 0.119971,
+              "ci95": [
+                0.091477,
+                0.150692
+              ]
+            },
+            "cable": {
+              "point": 0.152881,
+              "ci95": [
+                0.122639,
+                0.185913
+              ]
+            },
+            "grid": {
+              "point": 0.145683,
+              "ci95": [
+                0.113588,
+                0.179329
+              ]
+            },
+            "capsule": {
+              "point": 0.049575,
+              "ci95": [
+                0.026029,
+                0.073468
+              ]
+            },
+            "wood": {
+              "point": 0.12017,
+              "ci95": [
+                0.091359,
+                0.148594
+              ]
+            }
+          }
+        },
+        "clean_tiny": {
+          "point_macro_delta": 0.105243,
+          "ci95": [
+            0.078472,
+            0.132745
+          ],
+          "per_category_delta": {
+            "screw": 0.03125,
+            "cable": -0.007231,
+            "grid": 0.00074,
+            "capsule": 0.414256,
+            "wood": 0.0872
+          },
+          "loco": {
+            "screw": {
+              "point": 0.123741,
+              "ci95": [
+                0.09278,
+                0.154889
+              ]
+            },
+            "cable": {
+              "point": 0.133361,
+              "ci95": [
+                0.102774,
+                0.167132
+              ]
+            },
+            "grid": {
+              "point": 0.131369,
+              "ci95": [
+                0.097984,
+                0.165444
+              ]
+            },
+            "capsule": {
+              "point": 0.02799,
+              "ci95": [
+                0.001716,
+                0.053842
+              ]
+            },
+            "wood": {
+              "point": 0.109754,
+              "ci95": [
+                0.079793,
+                0.136707
+              ]
+            }
+          }
+        },
+        "clean_medium": {
+          "point_macro_delta": 0.13007,
+          "ci95": [
+            0.09724,
+            0.166477
+          ],
+          "per_category_delta": {
+            "screw": 0.185547,
+            "cable": -0.039256,
+            "grid": 0.010355,
+            "capsule": 0.365702,
+            "wood": 0.128
+          },
+          "loco": {
+            "screw": {
+              "point": 0.1162,
+              "ci95": [
+                0.081632,
+                0.155071
+              ]
+            },
+            "cable": {
+              "point": 0.172401,
+              "ci95": [
+                0.134011,
+                0.215199
+              ]
+            },
+            "grid": {
+              "point": 0.159998,
+              "ci95": [
+                0.119298,
+                0.203073
+              ]
+            },
+            "capsule": {
+              "point": 0.071161,
+              "ci95": [
+                0.037131,
+                0.105679
+              ]
+            },
+            "wood": {
+              "point": 0.130587,
+              "ci95": [
+                0.091803,
+                0.171658
+              ]
+            }
+          }
+        }
+      }
+    },
+    "B1_SWIN_ONLY_NN": {
+      "B_minus_C": {
+        "all": {
+          "point_macro_delta": 0.035586,
+          "ci95": [
+            0.017372,
+            0.052005
+          ],
+          "per_category_delta": {
+            "screw": 0.011719,
+            "cable": 0.053719,
+            "grid": 0.032544,
+            "capsule": 0.067149,
+            "wood": 0.0128
+          },
+          "loco": {
+            "screw": {
+              "point": 0.041553,
+              "ci95": [
+                0.022543,
+                0.058573
+              ]
+            },
+            "cable": {
+              "point": 0.031053,
+              "ci95": [
+                0.013907,
+                0.046476
+              ]
+            },
+            "grid": {
+              "point": 0.036347,
+              "ci95": [
+                0.014523,
+                0.055612
+              ]
+            },
+            "capsule": {
+              "point": 0.027696,
+              "ci95": [
+                0.008594,
+                0.046932
+              ]
+            },
+            "wood": {
+              "point": 0.041283,
+              "ci95": [
+                0.019704,
+                0.06106
+              ]
+            }
+          }
+        },
+        "clean_tiny": {
+          "point_macro_delta": 0.005687,
+          "ci95": [
+            -0.01444,
+            0.026946
+          ],
+          "per_category_delta": {
+            "screw": -0.041992,
+            "cable": 0.022727,
+            "grid": 0.035503,
+            "capsule": 0.018595,
+            "wood": -0.0064
+          },
+          "loco": {
+            "screw": {
+              "point": 0.017606,
+              "ci95": [
+                -0.005063,
+                0.04129
+              ]
+            },
+            "cable": {
+              "point": 0.001426,
+              "ci95": [
+                -0.013927,
+                0.016706
+              ]
+            },
+            "grid": {
+              "point": -0.001767,
+              "ci95": [
+                -0.023887,
+                0.023065
+              ]
+            },
+            "capsule": {
+              "point": 0.00246,
+              "ci95": [
+                -0.022057,
+                0.028218
+              ]
+            },
+            "wood": {
+              "point": 0.008708,
+              "ci95": [
+                -0.016609,
+                0.03487
+              ]
+            }
+          }
+        },
+        "clean_medium": {
+          "point_macro_delta": 0.065486,
+          "ci95": [
+            0.033149,
+            0.093125
+          ],
+          "per_category_delta": {
+            "screw": 0.06543,
+            "cable": 0.084711,
+            "grid": 0.029586,
+            "capsule": 0.115702,
+            "wood": 0.032
+          },
+          "loco": {
+            "screw": {
+              "point": 0.0655,
+              "ci95": [
+                0.029473,
+                0.094888
+              ]
+            },
+            "cable": {
+              "point": 0.060679,
+              "ci95": [
+                0.032652,
+                0.088292
+              ]
+            },
+            "grid": {
+              "point": 0.074461,
+              "ci95": [
+                0.035494,
+                0.107376
+              ]
+            },
+            "capsule": {
+              "point": 0.052932,
+              "ci95": [
+                0.019436,
+                0.085092
+              ]
+            },
+            "wood": {
+              "point": 0.073857,
+              "ci95": [
+                0.035663,
+                0.106988
+              ]
+            }
+          }
+        }
+      },
+      "C_minus_A": {
+        "all": {
+          "point_macro_delta": 0.005572,
+          "ci95": [
+            -0.009276,
+            0.020772
+          ],
+          "per_category_delta": {
+            "screw": 0.001953,
+            "cable": 0.038223,
+            "grid": 0.005178,
+            "capsule": -0.015496,
+            "wood": -0.002
+          },
+          "loco": {
+            "screw": {
+              "point": 0.006476,
+              "ci95": [
+                -0.009126,
+                0.023059
+              ]
+            },
+            "cable": {
+              "point": -0.002591,
+              "ci95": [
+                -0.016545,
+                0.012491
+              ]
+            },
+            "grid": {
+              "point": 0.00567,
+              "ci95": [
+                -0.011223,
+                0.024018
+              ]
+            },
+            "capsule": {
+              "point": 0.010838,
+              "ci95": [
+                -0.006992,
+                0.027447
+              ]
+            },
+            "wood": {
+              "point": 0.007464,
+              "ci95": [
+                -0.010559,
+                0.025393
+              ]
+            }
+          }
+        },
+        "clean_tiny": {
+          "point_macro_delta": 0.014114,
+          "ci95": [
+            -0.005975,
+            0.033717
+          ],
+          "per_category_delta": {
+            "screw": 0.024414,
+            "cable": 0.047521,
+            "grid": 0.011834,
+            "capsule": -0.012397,
+            "wood": -0.0008
+          },
+          "loco": {
+            "screw": {
+              "point": 0.01154,
+              "ci95": [
+                -0.007445,
+                0.031331
+              ]
+            },
+            "cable": {
+              "point": 0.005763,
+              "ci95": [
+                -0.012812,
+                0.024215
+              ]
+            },
+            "grid": {
+              "point": 0.014685,
+              "ci95": [
+                -0.008221,
+                0.038709
+              ]
+            },
+            "capsule": {
+              "point": 0.020742,
+              "ci95": [
+                -0.003537,
+                0.044451
+              ]
+            },
+            "wood": {
+              "point": 0.017843,
+              "ci95": [
+                -0.006229,
+                0.042589
+              ]
+            }
+          }
+        },
+        "clean_medium": {
+          "point_macro_delta": -0.002971,
+          "ci95": [
+            -0.02375,
+            0.019757
+          ],
+          "per_category_delta": {
+            "screw": -0.020508,
+            "cable": 0.028926,
+            "grid": -0.001479,
+            "capsule": -0.018595,
+            "wood": -0.0032
+          },
+          "loco": {
+            "screw": {
+              "point": 0.001413,
+              "ci95": [
+                -0.020788,
+                0.028507
+              ]
+            },
+            "cable": {
+              "point": -0.010946,
+              "ci95": [
+                -0.029724,
+                0.011304
+              ]
+            },
+            "grid": {
+              "point": -0.003344,
+              "ci95": [
+                -0.027011,
+                0.024621
+              ]
+            },
+            "capsule": {
+              "point": 0.000935,
+              "ci95": [
+                -0.022845,
+                0.024819
+              ]
+            },
+            "wood": {
+              "point": -0.002914,
+              "ci95": [
+                -0.028923,
+                0.023703
+              ]
+            }
+          }
+        }
+      }
+    },
+    "FIXED_0010_NN": {
+      "B_minus_C": {
+        "all": {
+          "point_macro_delta": 0.033266,
+          "ci95": [
+            0.017033,
+            0.049336
+          ],
+          "per_category_delta": {
+            "screw": 0.01123,
+            "cable": 0.052686,
+            "grid": 0.030325,
+            "capsule": 0.046488,
+            "wood": 0.0256
+          },
+          "loco": {
+            "screw": {
+              "point": 0.038775,
+              "ci95": [
+                0.021144,
+                0.057338
+              ]
+            },
+            "cable": {
+              "point": 0.028411,
+              "ci95": [
+                0.012047,
+                0.042043
+              ]
+            },
+            "grid": {
+              "point": 0.034001,
+              "ci95": [
+                0.015319,
+                0.05357
+              ]
+            },
+            "capsule": {
+              "point": 0.02996,
+              "ci95": [
+                0.012071,
+                0.048826
+              ]
+            },
+            "wood": {
+              "point": 0.035182,
+              "ci95": [
+                0.016501,
+                0.054398
+              ]
+            }
+          }
+        },
+        "clean_tiny": {
+          "point_macro_delta": 0.016938,
+          "ci95": [
+            -0.005447,
+            0.03952
+          ],
+          "per_category_delta": {
+            "screw": -0.02832,
+            "cable": 0.033058,
+            "grid": 0.057692,
+            "capsule": 0.020661,
+            "wood": 0.0016
+          },
+          "loco": {
+            "screw": {
+              "point": 0.028253,
+              "ci95": [
+                0.002786,
+                0.051245
+              ]
+            },
+            "cable": {
+              "point": 0.012908,
+              "ci95": [
+                -0.007302,
+                0.032444
+              ]
+            },
+            "grid": {
+              "point": 0.00675,
+              "ci95": [
+                -0.01787,
+                0.032976
+              ]
+            },
+            "capsule": {
+              "point": 0.016007,
+              "ci95": [
+                -0.011557,
+                0.043254
+              ]
+            },
+            "wood": {
+              "point": 0.020773,
+              "ci95": [
+                -0.006646,
+                0.046956
+              ]
+            }
+          }
+        },
+        "clean_medium": {
+          "point_macro_delta": 0.049594,
+          "ci95": [
+            0.023693,
+            0.076272
+          ],
+          "per_category_delta": {
+            "screw": 0.050781,
+            "cable": 0.072314,
+            "grid": 0.002959,
+            "capsule": 0.072314,
+            "wood": 0.0496
+          },
+          "loco": {
+            "screw": {
+              "point": 0.049297,
+              "ci95": [
+                0.021623,
+                0.076887
+              ]
+            },
+            "cable": {
+              "point": 0.043913,
+              "ci95": [
+                0.018528,
+                0.066458
+              ]
+            },
+            "grid": {
+              "point": 0.061252,
+              "ci95": [
+                0.028885,
+                0.094547
+              ]
+            },
+            "capsule": {
+              "point": 0.043913,
+              "ci95": [
+                0.014843,
+                0.073694
+              ]
+            },
+            "wood": {
+              "point": 0.049592,
+              "ci95": [
+                0.019954,
+                0.081517
+              ]
+            }
+          }
+        }
+      },
+      "C_minus_A": {
+        "all": {
+          "point_macro_delta": 0.008007,
+          "ci95": [
+            -0.005479,
+            0.02467
+          ],
+          "per_category_delta": {
+            "screw": -0.004883,
+            "cable": 0.052686,
+            "grid": 0.018491,
+            "capsule": -0.020661,
+            "wood": -0.0056
+          },
+          "loco": {
+            "screw": {
+              "point": 0.011229,
+              "ci95": [
+                -0.003327,
+                0.029518
+              ]
+            },
+            "cable": {
+              "point": -0.003163,
+              "ci95": [
+                -0.016523,
+                0.013008
+              ]
+            },
+            "grid": {
+              "point": 0.005385,
+              "ci95": [
+                -0.010697,
+                0.023984
+              ]
+            },
+            "capsule": {
+              "point": 0.015174,
+              "ci95": [
+                -0.001425,
+                0.033611
+              ]
+            },
+            "wood": {
+              "point": 0.011408,
+              "ci95": [
+                -0.005683,
+                0.030596
+              ]
+            }
+          }
+        },
+        "clean_tiny": {
+          "point_macro_delta": 0.023347,
+          "ci95": [
+            0.002547,
+            0.04801
+          ],
+          "per_category_delta": {
+            "screw": 0.015625,
+            "cable": 0.10124,
+            "grid": 0.031065,
+            "capsule": -0.024793,
+            "wood": -0.0064
+          },
+          "loco": {
+            "screw": {
+              "point": 0.025278,
+              "ci95": [
+                0.001337,
+                0.052578
+              ]
+            },
+            "cable": {
+              "point": 0.003874,
+              "ci95": [
+                -0.016733,
+                0.025032
+              ]
+            },
+            "grid": {
+              "point": 0.021418,
+              "ci95": [
+                -0.000957,
+                0.047546
+              ]
+            },
+            "capsule": {
+              "point": 0.035382,
+              "ci95": [
+                0.009557,
+                0.065551
+              ]
+            },
+            "wood": {
+              "point": 0.030784,
+              "ci95": [
+                0.004785,
+                0.061191
+              ]
+            }
+          }
+        },
+        "clean_medium": {
+          "point_macro_delta": -0.007334,
+          "ci95": [
+            -0.02734,
+            0.016545
+          ],
+          "per_category_delta": {
+            "screw": -0.025391,
+            "cable": 0.004132,
+            "grid": 0.005917,
+            "capsule": -0.016529,
+            "wood": -0.0048
+          },
+          "loco": {
+            "screw": {
+              "point": -0.00282,
+              "ci95": [
+                -0.024436,
+                0.022505
+              ]
+            },
+            "cable": {
+              "point": -0.010201,
+              "ci95": [
+                -0.029496,
+                0.01404
+              ]
+            },
+            "grid": {
+              "point": -0.010647,
+              "ci95": [
+                -0.035658,
+                0.019595
+              ]
+            },
+            "capsule": {
+              "point": -0.005035,
+              "ci95": [
+                -0.028017,
+                0.020784
+              ]
+            },
+            "wood": {
+              "point": -0.007968,
+              "ci95": [
+                -0.032409,
+                0.018681
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "fixed0010_vs_b1": {
+    "B_16384": {
+      "category_macro_pooled_tiny_ap_delta": 0.0413,
+      "category_macro_pooled_med_ap_delta": 0.043998,
+      "category_macro_aupro05_delta": 0.01448,
+      "image_auroc_delta_boot": {
+        "point_macro_delta": -0.037886,
+        "ci95": [
+          -0.058075,
+          -0.015258
+        ],
+        "per_category_delta": {
+          "screw": -0.027344,
+          "cable": -0.123967,
+          "grid": 0.033284,
+          "capsule": 0.006198,
+          "wood": -0.0776
+        },
+        "loco": {
+          "screw": {
+            "point": -0.040521,
+            "ci95": [
+              -0.064416,
+              -0.013059
+            ]
+          },
+          "cable": {
+            "point": -0.016365,
+            "ci95": [
+              -0.03666,
+              0.006343
+            ]
+          },
+          "grid": {
+            "point": -0.055678,
+            "ci95": [
+              -0.076913,
+              -0.029982
+            ]
+          },
+          "capsule": {
+            "point": -0.048907,
+            "ci95": [
+              -0.073199,
+              -0.021596
+            ]
+          },
+          "wood": {
+            "point": -0.027957,
+            "ci95": [
+              -0.051342,
+              -0.002656
+            ]
+          }
+        }
+      },
+      "per_source_tiny_ap_delta_boot": {
+        "mean": 0.04417,
+        "ci95": [
+          0.022026,
+          0.067357
+        ]
+      },
+      "per_source_med_ap_delta_boot": {
+        "mean": 0.037642,
+        "ci95": [
+          0.014281,
+          0.060403
+        ]
+      }
+    },
+    "C_4096_rand": {
+      "category_macro_pooled_tiny_ap_delta": 0.036862,
+      "category_macro_pooled_med_ap_delta": 0.060813,
+      "category_macro_aupro05_delta": 0.012186,
+      "image_auroc_delta_boot": {
+        "point_macro_delta": -0.035565,
+        "ci95": [
+          -0.060756,
+          -0.010838
+        ],
+        "per_category_delta": {
+          "screw": -0.026855,
+          "cable": -0.122934,
+          "grid": 0.035503,
+          "capsule": 0.02686,
+          "wood": -0.0904
+        },
+        "loco": {
+          "screw": {
+            "point": -0.037743,
+            "ci95": [
+              -0.066588,
+              -0.008187
+            ]
+          },
+          "cable": {
+            "point": -0.013723,
+            "ci95": [
+              -0.039037,
+              0.013017
+            ]
+          },
+          "grid": {
+            "point": -0.053332,
+            "ci95": [
+              -0.079549,
+              -0.028373
+            ]
+          },
+          "capsule": {
+            "point": -0.051172,
+            "ci95": [
+              -0.079043,
+              -0.022945
+            ]
+          },
+          "wood": {
+            "point": -0.021857,
+            "ci95": [
+              -0.050584,
+              0.0055
+            ]
+          }
+        }
+      },
+      "per_source_tiny_ap_delta_boot": {
+        "mean": 0.036326,
+        "ci95": [
+          0.013168,
+          0.059914
+        ]
+      },
+      "per_source_med_ap_delta_boot": {
+        "mean": 0.040534,
+        "ci95": [
+          0.01614,
+          0.06459
+        ]
+      }
+    }
+  },
+  "wins_losses_ties_B16384": [
+    {
+      "kind": "tiny_scar",
+      "category": "screw",
+      "n": 32,
+      "fixed0010_wins": 21,
+      "b1_wins": 11,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.494358,
+      "mean_b1_ap": 0.450585,
+      "mean_oracle_ap": 0.50861
+    },
+    {
+      "kind": "tiny_scar",
+      "category": "cable",
+      "n": 22,
+      "fixed0010_wins": 12,
+      "b1_wins": 9,
+      "ties": 1,
+      "mean_fixed0010_ap": 0.28959,
+      "mean_b1_ap": 0.305058,
+      "mean_oracle_ap": 0.347094
+    },
+    {
+      "kind": "tiny_scar",
+      "category": "grid",
+      "n": 26,
+      "fixed0010_wins": 16,
+      "b1_wins": 10,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.382279,
+      "mean_b1_ap": 0.335174,
+      "mean_oracle_ap": 0.421158
+    },
+    {
+      "kind": "tiny_scar",
+      "category": "capsule",
+      "n": 22,
+      "fixed0010_wins": 14,
+      "b1_wins": 8,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.558579,
+      "mean_b1_ap": 0.504776,
+      "mean_oracle_ap": 0.579325
+    },
+    {
+      "kind": "tiny_scar",
+      "category": "wood",
+      "n": 25,
+      "fixed0010_wins": 19,
+      "b1_wins": 6,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.494037,
+      "mean_b1_ap": 0.401847,
+      "mean_oracle_ap": 0.49922
+    },
+    {
+      "kind": "medium_patch",
+      "category": "screw",
+      "n": 32,
+      "fixed0010_wins": 19,
+      "b1_wins": 13,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.687821,
+      "mean_b1_ap": 0.664564,
+      "mean_oracle_ap": 0.728986
+    },
+    {
+      "kind": "medium_patch",
+      "category": "cable",
+      "n": 22,
+      "fixed0010_wins": 16,
+      "b1_wins": 6,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.364563,
+      "mean_b1_ap": 0.363932,
+      "mean_oracle_ap": 0.415135
+    },
+    {
+      "kind": "medium_patch",
+      "category": "grid",
+      "n": 26,
+      "fixed0010_wins": 24,
+      "b1_wins": 2,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.878784,
+      "mean_b1_ap": 0.785943,
+      "mean_oracle_ap": 0.881895
+    },
+    {
+      "kind": "medium_patch",
+      "category": "capsule",
+      "n": 22,
+      "fixed0010_wins": 19,
+      "b1_wins": 3,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.848961,
+      "mean_b1_ap": 0.783304,
+      "mean_oracle_ap": 0.858805
+    },
+    {
+      "kind": "medium_patch",
+      "category": "wood",
+      "n": 25,
+      "fixed0010_wins": 12,
+      "b1_wins": 13,
+      "ties": 0,
+      "mean_fixed0010_ap": 0.604674,
+      "mean_b1_ap": 0.595976,
+      "mean_oracle_ap": 0.659406
+    }
+  ],
+  "oracle_choice_diagnostic_B16384": {
+    "tiny_scar": {
+      "mean_fixed0010_per_source_ap": 0.447003,
+      "mean_b1_per_source_ap": 0.401541,
+      "best_single_arm_mean_ap": 0.447003,
+      "oracle_per_image_better_arm_mean_ap": 0.473129,
+      "oracle_gain_over_best_single_arm": 0.026126
+    },
+    "medium_patch": {
+      "mean_fixed0010_per_source_ap": 0.682465,
+      "mean_b1_per_source_ap": 0.644403,
+      "best_single_arm_mean_ap": 0.682465,
+      "oracle_per_image_better_arm_mean_ap": 0.714714,
+      "oracle_gain_over_best_single_arm": 0.032249
+    }
+  },
+  "two_output_baseline_disagreements": {
+    "top5_clean_b1_scores": [
+      {
+        "category": "capsule",
+        "sample_id": "mvtec_ad1:capsule:train/good/174.png",
+        "score_B_16384_B1_SWIN_ONLY_NN": 10.589484214782717,
+        "score_B_16384_FIXED_0010_NN": 8.548306465148926
+      },
+      {
+        "category": "capsule",
+        "sample_id": "mvtec_ad1:capsule:train/good/000.png",
+        "score_B_16384_B1_SWIN_ONLY_NN": 10.01968765258789,
+        "score_B_16384_FIXED_0010_NN": 9.279138565063477
+      },
+      {
+        "category": "capsule",
+        "sample_id": "mvtec_ad1:capsule:train/good/139.png",
+        "score_B_16384_B1_SWIN_ONLY_NN": 8.845564842224121,
+        "score_B_16384_FIXED_0010_NN": 6.772510528564453
+      },
+      {
+        "category": "capsule",
+        "sample_id": "mvtec_ad1:capsule:train/good/162.png",
+        "score_B_16384_B1_SWIN_ONLY_NN": 8.115265846252441,
+        "score_B_16384_FIXED_0010_NN": 7.085196018218994
+      },
+      {
+        "category": "capsule",
+        "sample_id": "mvtec_ad1:capsule:train/good/024.png",
+        "score_B_16384_B1_SWIN_ONLY_NN": 7.29232931137085,
+        "score_B_16384_FIXED_0010_NN": 5.109838485717773
+      }
+    ],
+    "top3_fixed0010_over_b1_ap": [
+      {
+        "category": "capsule",
+        "sample_id": "mvtec_ad1:capsule:train/good/101.png",
+        "kind": "tiny_scar",
+        "pix_ap_B_16384_FIXED_0010_NN": 0.8354997732165852,
+        "pix_ap_B_16384_B1_SWIN_ONLY_NN": 0.3754419792911198,
+        "ap_diff_f_minus_b1": 0.4600577939254654
+      },
+      {
+        "category": "wood",
+        "sample_id": "mvtec_ad1:wood:train/good/000.png",
+        "kind": "tiny_scar",
+        "pix_ap_B_16384_FIXED_0010_NN": 0.6398405138307655,
+        "pix_ap_B_16384_B1_SWIN_ONLY_NN": 0.1948478362188819,
+        "ap_diff_f_minus_b1": 0.44499267761188355
+      },
+      {
+        "category": "wood",
+        "sample_id": "mvtec_ad1:wood:train/good/142.png",
+        "kind": "tiny_scar",
+        "pix_ap_B_16384_FIXED_0010_NN": 0.6346811774230806,
+        "pix_ap_B_16384_B1_SWIN_ONLY_NN": 0.236557012804922,
+        "ap_diff_f_minus_b1": 0.3981241646181586
+      }
+    ],
+    "top3_b1_over_fixed0010_ap": [
+      {
+        "category": "cable",
+        "sample_id": "mvtec_ad1:cable:train/good/117.png",
+        "kind": "medium_patch",
+        "pix_ap_B_16384_FIXED_0010_NN": 0.2020401946188198,
+        "pix_ap_B_16384_B1_SWIN_ONLY_NN": 0.6918706341471677,
+        "ap_diff_f_minus_b1": -0.4898304395283478
+      },
+      {
+        "category": "cable",
+        "sample_id": "mvtec_ad1:cable:train/good/041.png",
+        "kind": "medium_patch",
+        "pix_ap_B_16384_FIXED_0010_NN": 0.3194089915299392,
+        "pix_ap_B_16384_B1_SWIN_ONLY_NN": 0.7340439970631177,
+        "ap_diff_f_minus_b1": -0.41463500553317856
+      },
+      {
+        "category": "wood",
+        "sample_id": "mvtec_ad1:wood:train/good/102.png",
+        "kind": "medium_patch",
+        "pix_ap_B_16384_FIXED_0010_NN": 0.4529474506371135,
+        "pix_ap_B_16384_B1_SWIN_ONLY_NN": 0.7925045188387885,
+        "ap_diff_f_minus_b1": -0.33955706820167497
+      }
+    ]
+  }
+}

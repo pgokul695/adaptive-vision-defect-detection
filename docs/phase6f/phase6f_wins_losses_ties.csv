@@ -1,0 +1,11 @@
+kind,category,n,fixed0010_wins,b1_wins,ties,mean_fixed0010_ap,mean_b1_ap,mean_oracle_ap
+tiny_scar,screw,32,21,11,0,0.494358,0.450585,0.50861
+tiny_scar,cable,22,12,9,1,0.28959,0.305058,0.347094
+tiny_scar,grid,26,16,10,0,0.382279,0.335174,0.421158
+tiny_scar,capsule,22,14,8,0,0.558579,0.504776,0.579325
+tiny_scar,wood,25,19,6,0,0.494037,0.401847,0.49922
+medium_patch,screw,32,19,13,0,0.687821,0.664564,0.728986
+medium_patch,cable,22,16,6,0,0.364563,0.363932,0.415135
+medium_patch,grid,26,24,2,0,0.878784,0.785943,0.881895
+medium_patch,capsule,22,19,3,0,0.848961,0.783304,0.858805
+medium_patch,wood,25,12,13,0,0.604674,0.595976,0.659406
