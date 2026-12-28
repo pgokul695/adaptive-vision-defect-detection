@@ -1,0 +1,236 @@
+{
+  "primary_2026": {
+    "ADAPTIVE_vs_FIXED0010": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.00236,
+        "ci95": [
+          -0.005107,
+          0.009905
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": -0.018078,
+        "ci95": [
+          -0.030708,
+          -0.004304
+        ]
+      },
+      "image_auroc_delta": {
+        "point": 0.005656,
+        "ci95": [
+          -0.006842,
+          0.018272
+        ]
+      }
+    },
+    "ADAPTIVE_vs_STATIC": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.015799,
+        "ci95": [
+          -0.001241,
+          0.032658
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": -0.017153,
+        "ci95": [
+          -0.028048,
+          -0.006076
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.021818,
+        "ci95": [
+          -0.0371,
+          -0.00667
+        ]
+      }
+    },
+    "ADAPTIVE_vs_MEAN": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.041117,
+        "ci95": [
+          0.020013,
+          0.063292
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": 0.013441,
+        "ci95": [
+          -0.001296,
+          0.028087
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.031093,
+        "ci95": [
+          -0.049821,
+          -0.011525
+        ]
+      }
+    },
+    "ADAPTIVE_vs_SHUFFLED": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.04288,
+        "ci95": [
+          0.021356,
+          0.065084
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": 0.006515,
+        "ci95": [
+          -0.007262,
+          0.020042
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.035949,
+        "ci95": [
+          -0.054871,
+          -0.01603
+        ]
+      }
+    },
+    "ADAPTIVE_vs_B1": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.046641,
+        "ci95": [
+          0.024765,
+          0.069635
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": 0.020138,
+        "ci95": [
+          0.004369,
+          0.035753
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.032229,
+        "ci95": [
+          -0.051886,
+          -0.011223
+        ]
+      }
+    }
+  },
+  "secondary_7777": {
+    "ADAPTIVE_vs_FIXED0010": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.002377,
+        "ci95": [
+          -0.004744,
+          0.009706
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": -0.021173,
+        "ci95": [
+          -0.036431,
+          -0.006184
+        ]
+      },
+      "image_auroc_delta": {
+        "point": 0.003473,
+        "ci95": [
+          -0.007852,
+          0.017746
+        ]
+      }
+    },
+    "ADAPTIVE_vs_STATIC": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.003914,
+        "ci95": [
+          -0.01985,
+          0.025838
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": -0.014234,
+        "ci95": [
+          -0.026486,
+          -0.002577
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.023522,
+        "ci95": [
+          -0.040812,
+          -0.00911
+        ]
+      }
+    },
+    "ADAPTIVE_vs_MEAN": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.02869,
+        "ci95": [
+          0.00105,
+          0.055288
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": 0.013455,
+        "ci95": [
+          -0.000964,
+          0.028243
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.021943,
+        "ci95": [
+          -0.043489,
+          -0.00197
+        ]
+      }
+    },
+    "ADAPTIVE_vs_SHUFFLED": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.029803,
+        "ci95": [
+          0.00313,
+          0.056077
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": 0.012359,
+        "ci95": [
+          -0.001914,
+          0.026525
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.025748,
+        "ci95": [
+          -0.04724,
+          -0.005815
+        ]
+      }
+    },
+    "ADAPTIVE_vs_B1": {
+      "per_source_tiny_ap_delta": {
+        "point": 0.032913,
+        "ci95": [
+          0.004734,
+          0.060112
+        ]
+      },
+      "per_source_med_ap_delta": {
+        "point": 0.018802,
+        "ci95": [
+          0.003734,
+          0.034341
+        ]
+      },
+      "image_auroc_delta": {
+        "point": -0.023176,
+        "ci95": [
+          -0.044564,
+          -0.002687
+        ]
+      }
+    }
+  }
+}

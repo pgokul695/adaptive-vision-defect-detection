@@ -1,0 +1,38 @@
+phase: 6G
+title: Controlled Scale-2 Adaptive Fusion at 448x448 with B_16384 Paired Banks (Dev Only)
+status: exploratory_mechanism_study_no_calib_test_or_ad2_access
+categories: [screw, cable, grid, capsule, wood]
+resolution: 448
+bank: B_16384 (reconstructed deterministically from Phase 6D A_4096 via expand_2x2_nested_indices)
+fixed_scales:
+  scale_0: alpha=0.0 (Swin-only, 112x112)
+  scale_1: alpha=0.0 (Swin-only, 56x56)
+  scale_3: alpha=0.0 (Swin-only, 14x14)
+scale_2_arms:
+  - B1_SWIN_ONLY_NN (alpha_2=0.0)
+  - FIXED_0010_NN (alpha_2=1.0)
+  - STATIC_S2 (1 learned scalar alpha_2 in (0,1))
+  - ADAPTIVE_S2 (PerPatchAdaptiveGate hidden=32 at 28x28)
+  - MEAN_S2 (ADAPTIVE_S2 replaced by train_nominal global mean alpha_2; per-cat also logged)
+  - SHUFFLED_S2 (ADAPTIVE_S2 28x28 gate maps permuted within category across distinct source_ids)
+training_recipe:
+  source_split: train_nominal (self-match and same-source excluded via source_img_idx)
+  epochs: 5
+  batch_size: 2
+  optimizer: AdamW
+  lr: 0.001
+  weight_decay: 0.0001
+  loss: BCEWithLogitsLoss on logit_scale * (anomaly_map - margin)
+  synthetic_corruption: 50% generate_cutpaste / 50% clean (seed=42)
+evaluation_fixtures:
+  primary_set: 381 images (127 val_nominal sources x [clean, tiny_scar, medium_patch], seed=2026)
+  secondary_set: 381 images (same 127 val_nominal sources, new corruption seed=7777; not independent)
+primary_endpoint: category_macro_pooled_clean_tiny_pixel_ap
+separate_detection_baseline: B1_SWIN_ONLY_NN image_auroc (reported once; not credited to ADAPTIVE_S2)
+advancement_rule:
+  - exceed FIXED_0010_NN pooled clean+tiny pixel AP by >= +0.005
+  - exceed STATIC_S2 pooled clean+tiny pixel AP by >= +0.005
+  - beat MEAN_S2 and SHUFFLED_S2 on pooled clean+tiny pixel AP
+  - lose <= 0.005 all_aupro_0_05 vs FIXED_0010_NN
+gpu_cap_minutes: 30
+

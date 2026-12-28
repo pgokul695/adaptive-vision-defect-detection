@@ -1,0 +1,226 @@
+{
+  "total_runtime_sec": 4284.67,
+  "peak_vram_mb": 918.08,
+  "peak_rss_mb": 18358.55,
+  "train_log": [
+    {
+      "epoch": 1,
+      "static_loss": 0.32502,
+      "adaptive_loss": 0.31214,
+      "static_alpha": 0.3613
+    },
+    {
+      "epoch": 2,
+      "static_loss": 0.19017,
+      "adaptive_loss": 0.1876,
+      "static_alpha": 0.33084
+    },
+    {
+      "epoch": 3,
+      "static_loss": 0.16832,
+      "adaptive_loss": 0.15764,
+      "static_alpha": 0.34902
+    },
+    {
+      "epoch": 4,
+      "static_loss": 0.15525,
+      "adaptive_loss": 0.14481,
+      "static_alpha": 0.39387
+    },
+    {
+      "epoch": 5,
+      "static_loss": 0.15514,
+      "adaptive_loss": 0.14584,
+      "static_alpha": 0.44887
+    }
+  ],
+  "static_alpha_final": 0.448867,
+  "mean_s2_global_alpha": 0.064974,
+  "mean_s2_per_cat_alpha": {
+    "screw": 0.045339,
+    "cable": 0.031469,
+    "grid": 0.154015,
+    "capsule": 0.061896,
+    "wood": 0.028015
+  },
+  "advancement_screen_passed": false,
+  "map_hashes": {
+    "primary_2026/screw_maps.npz": "5704c5162df18d5833b3dc5ad50dfdcea7e64839fe09946ffaf775b965c54340",
+    "primary_2026/cable_maps.npz": "073368a404b07b5aee2d8b45d785083b1d69df5fd602fc273ddf2d0a2a98458c",
+    "primary_2026/grid_maps.npz": "f8619429a0057e173cf2d6035874a21498dccc1c77b6014da2c8ccee5b11ed46",
+    "primary_2026/capsule_maps.npz": "652e89c532461f76b543cebc1f8c5e8eb78bb7616ea381e6b5c272c1ddd1d9bf",
+    "primary_2026/wood_maps.npz": "9c4c8165544e3aaf86a93ede805aadc20eed0aaebde5dcbb1c55b709c8fb8c3c",
+    "secondary_7777/screw_maps.npz": "d83f40312f624950a63be441c2806cb6282f6e7a9546155682678043c89f6a86",
+    "secondary_7777/cable_maps.npz": "0fddfcf4aef7d133d0651d5eb691d13895bdadaea0bf56d2d5006cf9a9ea2468",
+    "secondary_7777/grid_maps.npz": "f835ca19a821c8ee0dbfeffe956532f423a81c819d7272631f92fca9bfad1ecb",
+    "secondary_7777/capsule_maps.npz": "38e4ce16a0657d3c4bf6300859740370f0760d7506bfe230deff6265f4d6db9f",
+    "secondary_7777/wood_maps.npz": "6851640f0aebebfe24f08d197493d6122f611700dd6a3cd4fa7862d36689aa13"
+  },
+  "evidence_examples": [
+    {
+      "category": "screw",
+      "tag": "hurt",
+      "sample_id": "mvtec_ad1:screw:train/good/311.png",
+      "kind": "tiny_scar",
+      "ap_FIXED_0010": 0.516624,
+      "ap_STATIC_S2": 0.533845,
+      "ap_ADAPTIVE_S2": 0.280366,
+      "ap_MEAN_S2": 0.363142,
+      "ap_SHUFFLED_S2": 0.334196
+    },
+    {
+      "category": "screw",
+      "tag": "unchanged",
+      "sample_id": "mvtec_ad1:screw:train/good/113.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.984555,
+      "ap_STATIC_S2": 0.977431,
+      "ap_ADAPTIVE_S2": 0.981609,
+      "ap_MEAN_S2": 0.969931,
+      "ap_SHUFFLED_S2": 0.968434
+    },
+    {
+      "category": "screw",
+      "tag": "helped",
+      "sample_id": "mvtec_ad1:screw:train/good/286.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.669995,
+      "ap_STATIC_S2": 0.905085,
+      "ap_ADAPTIVE_S2": 0.94606,
+      "ap_MEAN_S2": 0.935432,
+      "ap_SHUFFLED_S2": 0.938583
+    },
+    {
+      "category": "cable",
+      "tag": "hurt",
+      "sample_id": "mvtec_ad1:cable:train/good/138.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.328794,
+      "ap_STATIC_S2": 0.199613,
+      "ap_ADAPTIVE_S2": 0.14019,
+      "ap_MEAN_S2": 0.142672,
+      "ap_SHUFFLED_S2": 0.164699
+    },
+    {
+      "category": "cable",
+      "tag": "unchanged",
+      "sample_id": "mvtec_ad1:cable:train/good/117.png",
+      "kind": "tiny_scar",
+      "ap_FIXED_0010": 0.008651,
+      "ap_STATIC_S2": 0.009016,
+      "ap_ADAPTIVE_S2": 0.007239,
+      "ap_MEAN_S2": 0.006691,
+      "ap_SHUFFLED_S2": 0.006787
+    },
+    {
+      "category": "cable",
+      "tag": "helped",
+      "sample_id": "mvtec_ad1:cable:train/good/117.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.20204,
+      "ap_STATIC_S2": 0.526655,
+      "ap_ADAPTIVE_S2": 0.503175,
+      "ap_MEAN_S2": 0.677954,
+      "ap_SHUFFLED_S2": 0.689841
+    },
+    {
+      "category": "grid",
+      "tag": "hurt",
+      "sample_id": "mvtec_ad1:grid:train/good/105.png",
+      "kind": "tiny_scar",
+      "ap_FIXED_0010": 0.488991,
+      "ap_STATIC_S2": 0.219941,
+      "ap_ADAPTIVE_S2": 0.441937,
+      "ap_MEAN_S2": 0.196649,
+      "ap_SHUFFLED_S2": 0.197684
+    },
+    {
+      "category": "grid",
+      "tag": "unchanged",
+      "sample_id": "mvtec_ad1:grid:train/good/076.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.936983,
+      "ap_STATIC_S2": 0.916706,
+      "ap_ADAPTIVE_S2": 0.937061,
+      "ap_MEAN_S2": 0.889368,
+      "ap_SHUFFLED_S2": 0.891653
+    },
+    {
+      "category": "grid",
+      "tag": "helped",
+      "sample_id": "mvtec_ad1:grid:train/good/205.png",
+      "kind": "tiny_scar",
+      "ap_FIXED_0010": 0.402065,
+      "ap_STATIC_S2": 0.663089,
+      "ap_ADAPTIVE_S2": 0.689434,
+      "ap_MEAN_S2": 0.704097,
+      "ap_SHUFFLED_S2": 0.56072
+    },
+    {
+      "category": "capsule",
+      "tag": "hurt",
+      "sample_id": "mvtec_ad1:capsule:train/good/101.png",
+      "kind": "tiny_scar",
+      "ap_FIXED_0010": 0.8355,
+      "ap_STATIC_S2": 0.508158,
+      "ap_ADAPTIVE_S2": 0.695214,
+      "ap_MEAN_S2": 0.390607,
+      "ap_SHUFFLED_S2": 0.374866
+    },
+    {
+      "category": "capsule",
+      "tag": "unchanged",
+      "sample_id": "mvtec_ad1:capsule:train/good/036.png",
+      "kind": "tiny_scar",
+      "ap_FIXED_0010": 0.350908,
+      "ap_STATIC_S2": 0.328933,
+      "ap_ADAPTIVE_S2": 0.344122,
+      "ap_MEAN_S2": 0.313532,
+      "ap_SHUFFLED_S2": 0.310015
+    },
+    {
+      "category": "capsule",
+      "tag": "helped",
+      "sample_id": "mvtec_ad1:capsule:train/good/036.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.816993,
+      "ap_STATIC_S2": 0.854043,
+      "ap_ADAPTIVE_S2": 0.86845,
+      "ap_MEAN_S2": 0.869217,
+      "ap_SHUFFLED_S2": 0.860878
+    },
+    {
+      "category": "wood",
+      "tag": "hurt",
+      "sample_id": "mvtec_ad1:wood:train/good/232.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.476056,
+      "ap_STATIC_S2": 0.289737,
+      "ap_ADAPTIVE_S2": 0.192144,
+      "ap_MEAN_S2": 0.195468,
+      "ap_SHUFFLED_S2": 0.184843
+    },
+    {
+      "category": "wood",
+      "tag": "unchanged",
+      "sample_id": "mvtec_ad1:wood:train/good/082.png",
+      "kind": "tiny_scar",
+      "ap_FIXED_0010": 0.377938,
+      "ap_STATIC_S2": 0.36587,
+      "ap_ADAPTIVE_S2": 0.368552,
+      "ap_MEAN_S2": 0.373756,
+      "ap_SHUFFLED_S2": 0.384266
+    },
+    {
+      "category": "wood",
+      "tag": "helped",
+      "sample_id": "mvtec_ad1:wood:train/good/102.png",
+      "kind": "medium_patch",
+      "ap_FIXED_0010": 0.452948,
+      "ap_STATIC_S2": 0.817881,
+      "ap_ADAPTIVE_S2": 0.637506,
+      "ap_MEAN_S2": 0.795012,
+      "ap_SHUFFLED_S2": 0.792917
+    }
+  ]
+}
