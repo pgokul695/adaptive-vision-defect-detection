@@ -1,0 +1,562 @@
+[
+  {
+    "source_id": "mvtec_ad1:screw:train/good/310.png",
+    "product": "screw",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "clean",
+    "selection_role": "clean_reference",
+    "anomaly_score": 4.506934,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        722,
+        759,
+        759,
+        799
+      ],
+      "peak_xy": [
+        735,
+        782
+      ],
+      "area_frac_above_85pct": 0.00263,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 5.2058,
+      "d_swin_s2_peak": 7.688642,
+      "d_cnn_s2_mean": 0.979674,
+      "d_swin_s2_mean": 0.996494
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.990293,
+      "alpha_rest_of_image_mean": 0.70276,
+      "alpha_global_mean": 0.703189
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": 0.165933,
+      "direction_mean": "increased",
+      "score_delta_shuffled_minus_model": 0.172531,
+      "direction_shuffled": "increased",
+      "score_delta_b1_swin_minus_model": 0.327878,
+      "score_delta_fixed0010_cnn_minus_model": -0.003389,
+      "m_attn_case_study_score": 4.507401,
+      "m_attn_delta_uniform_minus_attn": 1e-06,
+      "m_attn_delta_transferred_minus_attn": 1.2e-05
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": null,
+      "pix_ap_b1_swin": null,
+      "pix_ap_fixed0010_cnn": null,
+      "pix_ap_m_attn": null
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on screw (mvtec_ad1:screw:train/good/310.png) produced raw anomaly score 4.5069 (no frozen operating threshold applied). The strongest response is located at box [722, 759, 759, 799] (peak at (735, 782)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=5.2058 and Swin=7.6886; the scale-2 gate assigned mean CNN weight 0.9903 inside the predicted region versus 0.7028 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by +0.1659 (increased), while shuffling gate maps across sources changed the score by +0.1725 (increased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  },
+  {
+    "source_id": "mvtec_ad1:screw:train/good/066.png",
+    "product": "screw",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "selection_role": "adaptation_helps_medium",
+    "anomaly_score": 9.572716,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        666,
+        920,
+        685,
+        941
+      ],
+      "peak_xy": [
+        675,
+        933
+      ],
+      "area_frac_above_85pct": 0.00025,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 6.507385,
+      "d_swin_s2_peak": 26.690552,
+      "d_cnn_s2_mean": 1.142535,
+      "d_swin_s2_mean": 1.072064
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.282736,
+      "alpha_rest_of_image_mean": 0.699078,
+      "alpha_global_mean": 0.698905
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": -2.988922,
+      "direction_mean": "decreased",
+      "score_delta_shuffled_minus_model": -1.211965,
+      "direction_shuffled": "decreased",
+      "score_delta_b1_swin_minus_model": 0.061782,
+      "score_delta_fixed0010_cnn_minus_model": -3.849936,
+      "m_attn_case_study_score": 9.594341,
+      "m_attn_delta_uniform_minus_attn": 9e-06,
+      "m_attn_delta_transferred_minus_attn": 1.3e-05
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": 0.831283,
+      "pix_ap_b1_swin": 0.717469,
+      "pix_ap_fixed0010_cnn": 0.634795,
+      "pix_ap_m_attn": 0.830841
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on screw (mvtec_ad1:screw:train/good/066.png) produced raw anomaly score 9.5727 (no frozen operating threshold applied). The strongest response is located at box [666, 920, 685, 941] (peak at (675, 933)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=6.5074 and Swin=26.6906; the scale-2 gate assigned mean CNN weight 0.2827 inside the predicted region versus 0.6991 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by -2.9889 (decreased), while shuffling gate maps across sources changed the score by -1.2120 (decreased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  },
+  {
+    "source_id": "mvtec_ad1:cable:train/good/073.png",
+    "product": "cable",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "tiny_scar",
+    "selection_role": "tiny_scar_case",
+    "anomaly_score": 8.908291,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        410,
+        302,
+        428,
+        316
+      ],
+      "peak_xy": [
+        419,
+        309
+      ],
+      "area_frac_above_85pct": 0.00017,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 3.742456,
+      "d_swin_s2_peak": 28.828775,
+      "d_cnn_s2_mean": 1.028677,
+      "d_swin_s2_mean": 1.021913
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.140868,
+      "alpha_rest_of_image_mean": 0.713245,
+      "alpha_global_mean": 0.713092
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": -3.839483,
+      "direction_mean": "decreased",
+      "score_delta_shuffled_minus_model": -4.714384,
+      "direction_shuffled": "decreased",
+      "score_delta_b1_swin_minus_model": 0.004379,
+      "score_delta_fixed0010_cnn_minus_model": -5.577492,
+      "m_attn_case_study_score": 8.907972,
+      "m_attn_delta_uniform_minus_attn": -5.7e-05,
+      "m_attn_delta_transferred_minus_attn": -5e-05
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": 0.333162,
+      "pix_ap_b1_swin": 0.332869,
+      "pix_ap_fixed0010_cnn": 0.344635,
+      "pix_ap_m_attn": 0.333138
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on cable (mvtec_ad1:cable:train/good/073.png) produced raw anomaly score 8.9083 (no frozen operating threshold applied). The strongest response is located at box [410, 302, 428, 316] (peak at (419, 309)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=3.7425 and Swin=28.8288; the scale-2 gate assigned mean CNN weight 0.1409 inside the predicted region versus 0.7132 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by -3.8395 (decreased), while shuffling gate maps across sources changed the score by -4.7144 (decreased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  },
+  {
+    "source_id": "mvtec_ad1:grid:train/good/082.png",
+    "product": "grid",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "selection_role": "adaptation_neutral",
+    "anomaly_score": 4.171316,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        183,
+        368,
+        229,
+        391
+      ],
+      "peak_xy": [
+        204,
+        373
+      ],
+      "area_frac_above_85pct": 0.00076,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 4.308445,
+      "d_swin_s2_peak": 3.643071,
+      "d_cnn_s2_mean": 1.062297,
+      "d_swin_s2_mean": 1.024787
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.733229,
+      "alpha_rest_of_image_mean": 0.622348,
+      "alpha_global_mean": 0.62247
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": 0.000908,
+      "direction_mean": "increased",
+      "score_delta_shuffled_minus_model": -0.002258,
+      "direction_shuffled": "decreased",
+      "score_delta_b1_swin_minus_model": -0.078038,
+      "score_delta_fixed0010_cnn_minus_model": -0.029995,
+      "m_attn_case_study_score": 4.167586,
+      "m_attn_delta_uniform_minus_attn": -2e-05,
+      "m_attn_delta_transferred_minus_attn": -3.6e-05
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": 0.835344,
+      "pix_ap_b1_swin": 0.78373,
+      "pix_ap_fixed0010_cnn": 0.826663,
+      "pix_ap_m_attn": 0.834399
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on grid (mvtec_ad1:grid:train/good/082.png) produced raw anomaly score 4.1713 (no frozen operating threshold applied). The strongest response is located at box [183, 368, 229, 391] (peak at (204, 373)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=4.3084 and Swin=3.6431; the scale-2 gate assigned mean CNN weight 0.7332 inside the predicted region versus 0.6223 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by +0.0009 (increased), while shuffling gate maps across sources changed the score by -0.0023 (decreased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  },
+  {
+    "source_id": "mvtec_ad1:capsule:train/good/174.png",
+    "product": "capsule",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "tiny_scar",
+    "selection_role": "tiny_scar_capsule",
+    "anomaly_score": 16.810696,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        579,
+        400,
+        596,
+        412
+      ],
+      "peak_xy": [
+        589,
+        407
+      ],
+      "area_frac_above_85pct": 0.00018,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 14.806078,
+      "d_swin_s2_peak": 43.57605,
+      "d_cnn_s2_mean": 1.101273,
+      "d_swin_s2_mean": 1.199588
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.172555,
+      "alpha_rest_of_image_mean": 0.739385,
+      "alpha_global_mean": 0.739251
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": -3.739021,
+      "direction_mean": "decreased",
+      "score_delta_shuffled_minus_model": -3.375182,
+      "direction_shuffled": "decreased",
+      "score_delta_b1_swin_minus_model": -0.025143,
+      "score_delta_fixed0010_cnn_minus_model": -6.695451,
+      "m_attn_case_study_score": 16.816538,
+      "m_attn_delta_uniform_minus_attn": 0.000143,
+      "m_attn_delta_transferred_minus_attn": 0.000128
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": 0.224718,
+      "pix_ap_b1_swin": 0.22326,
+      "pix_ap_fixed0010_cnn": 0.46858,
+      "pix_ap_m_attn": 0.224545
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on capsule (mvtec_ad1:capsule:train/good/174.png) produced raw anomaly score 16.8107 (no frozen operating threshold applied). The strongest response is located at box [579, 400, 596, 412] (peak at (589, 407)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=14.8061 and Swin=43.5761; the scale-2 gate assigned mean CNN weight 0.1726 inside the predicted region versus 0.7394 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by -3.7390 (decreased), while shuffling gate maps across sources changed the score by -3.3752 (decreased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  },
+  {
+    "source_id": "mvtec_ad1:capsule:train/good/069.png",
+    "product": "capsule",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "selection_role": "adaptation_helps_capsule",
+    "anomaly_score": 8.018319,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        575,
+        221,
+        602,
+        275
+      ],
+      "peak_xy": [
+        590,
+        235
+      ],
+      "area_frac_above_85pct": 0.00109,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 8.356276,
+      "d_swin_s2_peak": 23.607918,
+      "d_cnn_s2_mean": 1.269504,
+      "d_swin_s2_mean": 1.222342
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.164227,
+      "alpha_rest_of_image_mean": 0.751262,
+      "alpha_global_mean": 0.750357
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": -2.716958,
+      "direction_mean": "decreased",
+      "score_delta_shuffled_minus_model": -1.168203,
+      "direction_shuffled": "decreased",
+      "score_delta_b1_swin_minus_model": 0.035468,
+      "score_delta_fixed0010_cnn_minus_model": -3.136425,
+      "m_attn_case_study_score": 8.00901,
+      "m_attn_delta_uniform_minus_attn": -0.000832,
+      "m_attn_delta_transferred_minus_attn": -0.00072
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": 0.905459,
+      "pix_ap_b1_swin": 0.784273,
+      "pix_ap_fixed0010_cnn": 0.684117,
+      "pix_ap_m_attn": 0.90509
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on capsule (mvtec_ad1:capsule:train/good/069.png) produced raw anomaly score 8.0183 (no frozen operating threshold applied). The strongest response is located at box [575, 221, 602, 275] (peak at (590, 235)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=8.3563 and Swin=23.6079; the scale-2 gate assigned mean CNN weight 0.1642 inside the predicted region versus 0.7513 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by -2.7170 (decreased), while shuffling gate maps across sources changed the score by -1.1682 (decreased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  },
+  {
+    "source_id": "mvtec_ad1:screw:train/good/089.png",
+    "product": "screw",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "selection_role": "adaptation_hurts_screw",
+    "anomaly_score": 5.87773,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        0,
+        119,
+        75,
+        204
+      ],
+      "peak_xy": [
+        54,
+        150
+      ],
+      "area_frac_above_85pct": 0.00433,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 4.913062,
+      "d_swin_s2_peak": 8.777575,
+      "d_cnn_s2_mean": 1.033723,
+      "d_swin_s2_mean": 1.056449
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.419796,
+      "alpha_rest_of_image_mean": 0.702021,
+      "alpha_global_mean": 0.700264
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": 0.490152,
+      "direction_mean": "increased",
+      "score_delta_shuffled_minus_model": -0.293507,
+      "direction_shuffled": "decreased",
+      "score_delta_b1_swin_minus_model": 0.181889,
+      "score_delta_fixed0010_cnn_minus_model": -0.382035,
+      "m_attn_case_study_score": 5.871257,
+      "m_attn_delta_uniform_minus_attn": 9e-05,
+      "m_attn_delta_transferred_minus_attn": 7.8e-05
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": 0.827393,
+      "pix_ap_b1_swin": 0.745014,
+      "pix_ap_fixed0010_cnn": 0.60494,
+      "pix_ap_m_attn": 0.826892
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on screw (mvtec_ad1:screw:train/good/089.png) produced raw anomaly score 5.8777 (no frozen operating threshold applied). The strongest response is located at box [0, 119, 75, 204] (peak at (54, 150)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=4.9131 and Swin=8.7776; the scale-2 gate assigned mean CNN weight 0.4198 inside the predicted region versus 0.7020 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by +0.4902 (increased), while shuffling gate maps across sources changed the score by -0.2935 (decreased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  },
+  {
+    "source_id": "mvtec_ad1:wood:train/good/179.png",
+    "product": "wood",
+    "model_id": "D_RELIABILITY_BALANCED",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "clean",
+    "selection_role": "diffuse_clean_candidate",
+    "anomaly_score": 7.052739,
+    "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+    "strongest_region_orig_coords": {
+      "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+      "bbox_xyxy": [
+        169,
+        1007,
+        188,
+        1023
+      ],
+      "peak_xy": [
+        179,
+        1021
+      ],
+      "area_frac_above_85pct": 0.00025,
+      "is_diffuse": false
+    },
+    "scale2_branch_evidence": {
+      "d_cnn_s2_peak": 4.619615,
+      "d_swin_s2_peak": 8.806594,
+      "d_cnn_s2_mean": 0.982883,
+      "d_swin_s2_mean": 1.030258
+    },
+    "gate_weights_summary": {
+      "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+      "alpha_in_predicted_region_mean": 0.276612,
+      "alpha_rest_of_image_mean": 0.542607,
+      "alpha_global_mean": 0.542524
+    },
+    "intervention_effects": {
+      "score_delta_mean_minus_model": -0.447184,
+      "direction_mean": "decreased",
+      "score_delta_shuffled_minus_model": -0.549664,
+      "direction_shuffled": "decreased",
+      "score_delta_b1_swin_minus_model": 0.14424,
+      "score_delta_fixed0010_cnn_minus_model": -0.986775,
+      "m_attn_case_study_score": 7.067374,
+      "m_attn_delta_uniform_minus_attn": 2.4e-05,
+      "m_attn_delta_transferred_minus_attn": 1.8e-05
+    },
+    "provenance_tiers": {
+      "available_at_inference": [
+        "anomaly_score",
+        "strongest_region_orig_coords",
+        "scale2_branch_evidence",
+        "gate_weights_summary"
+      ],
+      "requires_additional_model_pass": [
+        "intervention_effects"
+      ],
+      "requires_ground_truth_mask": [
+        "retrospective_research_only"
+      ]
+    },
+    "retrospective_research_only": {
+      "pix_ap_d_reliability": null,
+      "pix_ap_b1_swin": null,
+      "pix_ap_fixed0010_cnn": null,
+      "pix_ap_m_attn": null
+    },
+    "deterministic_explanation": "Model D_RELIABILITY_BALANCED on wood (mvtec_ad1:wood:train/good/179.png) produced raw anomaly score 7.0527 (no frozen operating threshold applied). The strongest response is located at box [169, 1007, 188, 1023] (peak at (179, 1021)) in original image coordinates. At scale 2, peak normalized branch distances are CNN=4.6196 and Swin=8.8066; the scale-2 gate assigned mean CNN weight 0.2766 inside the predicted region versus 0.5426 elsewhere (1.0=CNN, 0.0=Swin). Replacing the adaptive gate with its training-normal mean changed the image score by -0.4472 (decreased), while shuffling gate maps across sources changed the score by -0.5497 (decreased). True defect type, physical root cause, and ground-truth localization accuracy are unavailable without a ground-truth mask."
+  }
+]

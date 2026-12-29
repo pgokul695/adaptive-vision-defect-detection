@@ -1,0 +1,54 @@
+{
+  "adaptive_research_primary": {
+    "model_id": "D_RELIABILITY_BALANCED",
+    "role": "Primary adaptive scale-2 model (Phase 6J)",
+    "checkpoint_path": "runs/phase6j/d_reliability_balanced.pt",
+    "sha256": "a928c3cd958413a9c813c970b587c61ab7feb83db162472236db81214efaf1c1",
+    "available_artifacts": [
+      "image_score",
+      "map448",
+      "scale2_alpha_28x28",
+      "scale2_branch_dists_28x28",
+      "reference_patch_idx_28x28",
+      "interventions"
+    ]
+  },
+  "attention_case_study": {
+    "model_id": "M_ATTN",
+    "role": "Local 4x4 cross-attention case study (Phase 6M)",
+    "checkpoint_path": "runs/phase6m/m_attn.pt",
+    "sha256": "b46e83f39637d55e89045569d2bc04419f102442d7cfb2dd0992f999111732e5",
+    "available_artifacts": [
+      "image_score",
+      "map448",
+      "scale2_alpha_28x28",
+      "scale2_branch_dists_28x28",
+      "reference_patch_idx_28x28",
+      "interventions"
+    ]
+  },
+  "fixed_references": [
+    {
+      "model_id": "B1_SWIN_ONLY_NN",
+      "role": "Fixed Swin-only 4-scale B_16384 baseline (alpha_2=0)",
+      "checkpoint_path": "non_parametric_B_16384",
+      "available_artifacts": [
+        "image_score",
+        "map448"
+      ]
+    },
+    {
+      "model_id": "FIXED_0010_NN",
+      "role": "Fixed CNN@S2 + Swin@S0,1,3 B_16384 baseline (alpha_2=1)",
+      "checkpoint_path": "non_parametric_B_16384",
+      "available_artifacts": [
+        "image_score",
+        "map448"
+      ]
+    }
+  ],
+  "live_production_demo_separate": {
+    "model_id": "P0_15CAT_RESNET50_NN",
+    "note": "SEPARATE live AD1 demo model; CNN-Swin gate explanations must NEVER be attached to P0 inspections."
+  }
+}

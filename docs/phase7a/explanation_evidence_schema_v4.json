@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "phase7a_inspection_evidence_v4",
+  "type": "object",
+  "required": [
+    "source_id",
+    "product",
+    "model_id",
+    "checkpoint_path",
+    "fixture_set",
+    "synthetic_kind",
+    "anomaly_score",
+    "score_rule",
+    "strongest_region_orig_coords",
+    "scale2_branch_evidence",
+    "gate_weights_summary",
+    "intervention_effects",
+    "provenance_tiers",
+    "retrospective_research_only",
+    "deterministic_explanation"
+  ]
+}
