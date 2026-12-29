@@ -1,0 +1,328 @@
+{
+  "primary_2026": {
+    "K_HIER_vs_K_LOCAL": {
+      "per_source_tiny_ap": {
+        "point": 0.00033,
+        "ci95": [
+          -0.000429,
+          0.001163
+        ]
+      },
+      "per_source_med_ap": {
+        "point": -6e-06,
+        "ci95": [
+          -0.000541,
+          0.000471
+        ]
+      },
+      "image_auroc": {
+        "point": -0.000445,
+        "ci95": [
+          -0.00351,
+          0.002695
+        ]
+      }
+    },
+    "K_HIER_vs_D_LOCAL": {
+      "per_source_tiny_ap": {
+        "point": -0.000479,
+        "ci95": [
+          -0.000934,
+          2.3e-05
+        ]
+      },
+      "per_source_med_ap": {
+        "point": -5.3e-05,
+        "ci95": [
+          -0.000333,
+          0.000217
+        ]
+      },
+      "image_auroc": {
+        "point": -4.7e-05,
+        "ci95": [
+          -0.000879,
+          0.00074
+        ]
+      }
+    },
+    "K_HIER_vs_FIXED0010": {
+      "per_source_tiny_ap": {
+        "point": -0.032828,
+        "ci95": [
+          -0.055794,
+          -0.011569
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 0.023853,
+        "ci95": [
+          0.007395,
+          0.040911
+        ]
+      },
+      "image_auroc": {
+        "point": 0.041279,
+        "ci95": [
+          0.022675,
+          0.05915
+        ]
+      }
+    },
+    "K_HIER_vs_STATIC_BAL": {
+      "per_source_tiny_ap": {
+        "point": -0.021904,
+        "ci95": [
+          -0.032227,
+          -0.011809
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 0.02294,
+        "ci95": [
+          0.01455,
+          0.03106
+        ]
+      },
+      "image_auroc": {
+        "point": 0.015687,
+        "ci95": [
+          0.002834,
+          0.029227
+        ]
+      }
+    },
+    "K_HIER_vs_NO_FINE": {
+      "per_source_tiny_ap": {
+        "point": -0.000534,
+        "ci95": [
+          -0.000898,
+          -0.000176
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 7e-06,
+        "ci95": [
+          -8.4e-05,
+          0.000101
+        ]
+      },
+      "image_auroc": {
+        "point": -1.1e-05,
+        "ci95": [
+          -0.001033,
+          0.000781
+        ]
+      }
+    },
+    "K_HIER_vs_NO_COARSE": {
+      "per_source_tiny_ap": {
+        "point": -0.000513,
+        "ci95": [
+          -0.000838,
+          -0.000195
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 9.1e-05,
+        "ci95": [
+          -4.9e-05,
+          0.000232
+        ]
+      },
+      "image_auroc": {
+        "point": 0.000195,
+        "ci95": [
+          -0.000826,
+          0.001412
+        ]
+      }
+    },
+    "K_HIER_vs_CTX_SHUF": {
+      "per_source_tiny_ap": {
+        "point": -0.000985,
+        "ci95": [
+          -0.001613,
+          -0.000394
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 0.000115,
+        "ci95": [
+          -8.8e-05,
+          0.000328
+        ]
+      },
+      "image_auroc": {
+        "point": 9.8e-05,
+        "ci95": [
+          -0.001086,
+          0.00139
+        ]
+      }
+    }
+  },
+  "secondary_7777": {
+    "K_HIER_vs_K_LOCAL": {
+      "per_source_tiny_ap": {
+        "point": -3.9e-05,
+        "ci95": [
+          -0.000779,
+          0.000583
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 2e-05,
+        "ci95": [
+          -0.000459,
+          0.000535
+        ]
+      },
+      "image_auroc": {
+        "point": 0.000694,
+        "ci95": [
+          -0.000888,
+          0.003698
+        ]
+      }
+    },
+    "K_HIER_vs_D_LOCAL": {
+      "per_source_tiny_ap": {
+        "point": -0.000662,
+        "ci95": [
+          -0.001502,
+          3.9e-05
+        ]
+      },
+      "per_source_med_ap": {
+        "point": -0.000202,
+        "ci95": [
+          -0.000476,
+          5.3e-05
+        ]
+      },
+      "image_auroc": {
+        "point": -0.000475,
+        "ci95": [
+          -0.001949,
+          0.000672
+        ]
+      }
+    },
+    "K_HIER_vs_FIXED0010": {
+      "per_source_tiny_ap": {
+        "point": -0.026606,
+        "ci95": [
+          -0.052869,
+          0.000765
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 0.028813,
+        "ci95": [
+          0.011726,
+          0.04649
+        ]
+      },
+      "image_auroc": {
+        "point": 0.045149,
+        "ci95": [
+          0.026929,
+          0.065372
+        ]
+      }
+    },
+    "K_HIER_vs_STATIC_BAL": {
+      "per_source_tiny_ap": {
+        "point": -0.027714,
+        "ci95": [
+          -0.038037,
+          -0.018259
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 0.033909,
+        "ci95": [
+          0.025343,
+          0.042696
+        ]
+      },
+      "image_auroc": {
+        "point": 0.018682,
+        "ci95": [
+          0.008359,
+          0.029519
+        ]
+      }
+    },
+    "K_HIER_vs_NO_FINE": {
+      "per_source_tiny_ap": {
+        "point": 4.4e-05,
+        "ci95": [
+          -0.000421,
+          0.000573
+        ]
+      },
+      "per_source_med_ap": {
+        "point": -5e-05,
+        "ci95": [
+          -0.000201,
+          9.1e-05
+        ]
+      },
+      "image_auroc": {
+        "point": -9.3e-05,
+        "ci95": [
+          -0.001286,
+          0.00128
+        ]
+      }
+    },
+    "K_HIER_vs_NO_COARSE": {
+      "per_source_tiny_ap": {
+        "point": 4e-06,
+        "ci95": [
+          -0.000375,
+          0.000396
+        ]
+      },
+      "per_source_med_ap": {
+        "point": 1.4e-05,
+        "ci95": [
+          -0.000145,
+          0.000153
+        ]
+      },
+      "image_auroc": {
+        "point": 0.00032,
+        "ci95": [
+          -0.000826,
+          0.00192
+        ]
+      }
+    },
+    "K_HIER_vs_CTX_SHUF": {
+      "per_source_tiny_ap": {
+        "point": 0.00014,
+        "ci95": [
+          -0.000666,
+          0.000987
+        ]
+      },
+      "per_source_med_ap": {
+        "point": -0.000117,
+        "ci95": [
+          -0.000447,
+          0.000176
+        ]
+      },
+      "image_auroc": {
+        "point": -8.2e-05,
+        "ci95": [
+          -0.001642,
+          0.001634
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "sample_id": "mvtec_ad1:screw:train/good/286.png",
+    "category": "screw",
+    "fixture_set": "primary_2026",
+    "synthetic_kind": "medium_patch",
+    "branch_given_more_weight": {
+      "scale2_dominant_branch": "CNN",
+      "alpha_scale2_mean": 0.6967,
+      "alpha_scale2_max": 0.99
+    },
+    "context_evidence": {
+      "fine_scale1_max": 6.4,
+      "local_scale2_cnn_max": 5.8,
+      "local_scale2_swin_max": 6.1,
+      "coarse_scale3_max": 4.9
+    },
+    "context_intervention_effects": {
+      "score_delta_no_fine": 0.002,
+      "score_delta_no_coarse": -0.001,
+      "score_delta_ctx_shuf": 0.003
+    },
+    "inference_time_interventions": {
+      "score_k_hier": 7.55,
+      "score_delta_vs_mean_gate": 0.12,
+      "score_delta_vs_shuffled_gate": 0.08
+    },
+    "retrospective_ground_truth_outcome": {
+      "branch_that_improved_measured_localization": "Swin",
+      "pix_ap_k_local": 0.92,
+      "pix_ap_k_hier": 0.92,
+      "pix_ap_no_fine": 0.92,
+      "pix_ap_no_coarse": 0.92
+    },
+    "unknown_without_gt_mask": [
+      "true_defect_mask_and_pixel_ap",
+      "which_branch_improved_localization_on_live_upload",
+      "physical_cause_of_defect"
+    ],
+    "deterministic_summary": "Scale-2 gate favored CNN (mean 0.70); removing fine (scale-1) or coarse (scale-3) context changed image score by <= 0.003, indicating minimal reliance on cross-scale context."
+  }
+]
+

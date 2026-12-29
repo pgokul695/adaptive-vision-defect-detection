@@ -1,0 +1,10 @@
+{
+  "screw_bank_sec": 82.21,
+  "screw_40img_train_sec": 8.79,
+  "est_5cat_bank_sec": 327.6,
+  "est_5cat_5ep_train_sec": 1120.9,
+  "est_gpu_eval_sec": 100.0,
+  "projected_gpu_minutes": 25.81,
+  "peak_vram_mb": 790.49,
+  "peak_rss_mb": 6733.3
+}

@@ -1,0 +1,65 @@
+{
+  "total_runtime_sec": 4633.39,
+  "cpu_aupro_scoring_sec": 2070.16,
+  "gpu_and_io_sec": 2563.23,
+  "peak_vram_mb": 863.46,
+  "peak_rss_mb": 19254.07,
+  "train_log": [
+    {
+      "epoch": 1,
+      "k_local_bce": 0.28502,
+      "k_local_aux": 0.19935,
+      "k_hier_bce": 0.2847,
+      "k_hier_aux": 0.20224
+    },
+    {
+      "epoch": 2,
+      "k_local_bce": 0.14522,
+      "k_local_aux": 0.16606,
+      "k_hier_bce": 0.14497,
+      "k_hier_aux": 0.16781
+    },
+    {
+      "epoch": 3,
+      "k_local_bce": 0.11311,
+      "k_local_aux": 0.14666,
+      "k_hier_bce": 0.11296,
+      "k_hier_aux": 0.14758
+    },
+    {
+      "epoch": 4,
+      "k_local_bce": 0.10621,
+      "k_local_aux": 0.15257,
+      "k_hier_bce": 0.10609,
+      "k_hier_aux": 0.15411
+    },
+    {
+      "epoch": 5,
+      "k_local_bce": 0.10083,
+      "k_local_aux": 0.14558,
+      "k_hier_bce": 0.10073,
+      "k_hier_aux": 0.14719
+    }
+  ],
+  "k_hier_mean_global_alpha": 0.687058,
+  "k_hier_mean_per_cat_alpha": {
+    "screw": 0.696718,
+    "cable": 0.716578,
+    "grid": 0.654947,
+    "capsule": 0.743522,
+    "wood": 0.631929
+  },
+  "advancement_screen_passed": false,
+  "map_hashes": {
+    "primary_2026/screw_maps.npz": "bf350b957cb48a1ebc15c774552a44be1e9ae3b8ec438574a6bf6276ad9c1bf3",
+    "primary_2026/cable_maps.npz": "ffe73ee9001572278320e17c45fe67240f6a005ff74cf3b7b13a7cfaf0248eff",
+    "primary_2026/grid_maps.npz": "53fab298bf14965b43f6be5c71cbc2fe76d115949748e0b8f049fbb2b6d2590a",
+    "primary_2026/capsule_maps.npz": "a58f6aa77aaef385d406ee1aaa2453c0248f23593271cf4f64e61957f1b074fe",
+    "primary_2026/wood_maps.npz": "7d9231acba9eae27870f096505f75663cf2d11ad588f857857c122f9acc2daeb",
+    "secondary_7777/screw_maps.npz": "6e144e4474f1ed595c3b2fffda10c1163717fbf539963f4b7829cf6eb1b61c88",
+    "secondary_7777/cable_maps.npz": "17021977965f9bb10447d665e52ac3898ab2168f82d4824ffcf6549205cd7b56",
+    "secondary_7777/grid_maps.npz": "b00e16061d56e9dc66db6d83d4e6c182446783676084acd86e41c54ce04588cc",
+    "secondary_7777/capsule_maps.npz": "4a1cab4afac50fbcd3d5b6f0fb5e556d251a17e46a13b834800a59df2992b1ec",
+    "secondary_7777/wood_maps.npz": "7cfa586fc198a33bac4507f559bda1f0b849efe488c1551725a29a2fe83d6612"
+  }
+}

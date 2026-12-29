@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "phase6k_explanation_evidence_v3",
+  "type": "object",
+  "required": [
+    "sample_id",
+    "category",
+    "fixture_set",
+    "synthetic_kind",
+    "branch_given_more_weight",
+    "context_evidence",
+    "context_intervention_effects",
+    "inference_time_interventions",
+    "retrospective_ground_truth_outcome",
+    "unknown_without_gt_mask",
+    "deterministic_summary"
+  ],
+  "properties": {
+    "sample_id": { "type": "string" },
+    "category": { "type": "string" },
+    "fixture_set": { "type": "string" },
+    "synthetic_kind": { "type": "string" },
+    "branch_given_more_weight": {
+      "type": "object",
+      "required": ["scale2_dominant_branch", "alpha_scale2_mean", "alpha_scale2_max"],
+      "properties": {
+        "scale2_dominant_branch": { "enum": ["CNN", "Swin", "Balanced"] },
+        "alpha_scale2_mean": { "type": "number" },
+        "alpha_scale2_max": { "type": "number" }
+      }
+    },
+    "context_evidence": {
+      "type": "object",
+      "required": ["fine_scale1_max", "local_scale2_cnn_max", "local_scale2_swin_max", "coarse_scale3_max"],
+      "properties": {
+        "fine_scale1_max": { "type": "number" },
+        "local_scale2_cnn_max": { "type": "number" },
+        "local_scale2_swin_max": { "type": "number" },
+        "coarse_scale3_max": { "type": "number" }
+      }
+    },
+    "context_intervention_effects": {
+      "type": "object",
+      "required": ["score_delta_no_fine", "score_delta_no_coarse", "score_delta_ctx_shuf"],
+      "properties": {
+        "score_delta_no_fine": { "type": "number" },
+        "score_delta_no_coarse": { "type": "number" },
+        "score_delta_ctx_shuf": { "type": "number" }
+      }
+    },
+    "inference_time_interventions": {
+      "type": "object",
+      "required": ["score_k_hier", "score_delta_vs_mean_gate", "score_delta_vs_shuffled_gate"],
+      "properties": {
+        "score_k_hier": { "type": "number" },
+        "score_delta_vs_mean_gate": { "type": "number" },
+        "score_delta_vs_shuffled_gate": { "type": "number" }
+      }
+    },
+    "retrospective_ground_truth_outcome": {
+      "type": ["object", "null"],
+      "properties": {
+        "branch_that_improved_measured_localization": { "enum": ["CNN", "Swin", "Ambiguous", "NeitherUseful"] },
+        "pix_ap_k_local": { "type": "number" },
+        "pix_ap_k_hier": { "type": "number" },
+        "pix_ap_no_fine": { "type": "number" },
+        "pix_ap_no_coarse": { "type": "number" }
+      }
+    },
+    "unknown_without_gt_mask": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "deterministic_summary": { "type": "string" }
+  }
+}
+

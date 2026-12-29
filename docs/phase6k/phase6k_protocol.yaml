@@ -1,0 +1,35 @@
+phase: 6K
+title: Aligned Cross-Scale Information for Scale-2 Adaptive Branch Selection (448x448, B_16384, Dev Only)
+status: controlled_hierarchy_experiment_no_calib_test_or_ad2_access
+categories: [screw, cable, grid, capsule, wood]
+resolution: 448
+bank: B_16384 (reconstructed deterministically from Phase 6D A_4096 via expand_2x2_nested_indices)
+arms:
+  - D_LOCAL (archived Phase 6J D_RELIABILITY_BALANCED, 1410 inputs)
+  - K_LOCAL (1414 inputs: 1410 + 4 strictly scale-2 local context channels)
+  - K_HIER (1414 inputs: 1410 + 2 aligned scale-1 fine channels + 2 aligned scale-3 coarse channels)
+interventions_on_K_HIER:
+  - K_HIER_NO_FINE (replace fine_ctx with train_nominal mean)
+  - K_HIER_NO_COARSE (replace coarse_ctx with train_nominal mean)
+  - K_HIER_CTX_SHUF (exchange fine+coarse context within product and corruption family across distinct sources)
+  - K_HIER_MEAN_S2 (replace output alpha_2 with train_nominal global mean)
+  - K_HIER_SHUFFLED_S2 (exchange output alpha_2 within product and corruption family across distinct sources)
+training_recipe:
+  source_split: train_nominal (self-match excluded)
+  stream: size-balanced CutPaste (50% 0.03..0.18, 50% 0.0015..0.01, anomaly_prob=0.5, seed=42)
+  epochs: 5
+  batch_size: 2
+  optimizer: AdamW
+  lr: 0.001
+  weight_decay: 0.0001
+  objective: BCEWithLogitsLoss + 0.5 * L_rel
+primary_endpoint: category_macro_pooled_clean_tiny_pixel_ap_on_primary_2026
+advancement_screen:
+  tiny_ap_vs_fixed0010_min_delta: 0.005 # >= 0.245984
+  tiny_ap_vs_static_balanced_min_delta: 0.005
+  tiny_ap_vs_k_local_min_delta: 0.005
+  must_beat_mean_and_shuffled: true
+  medium_ap_safeguard_cutoff: 0.594113
+  aupro05_vs_fixed0010_min_delta: -0.005
+gpu_cap_minutes: 30
+
