@@ -1,0 +1,38 @@
+phase: 6J
+title: Size-Balanced CutPaste Training for Scale-2 Adaptive Fusion (2x2 Matched Objective x Size Study)
+status: controlled_2x2_development_study_no_calib_test_or_ad2_access
+categories: [screw, cable, grid, capsule, wood]
+resolution: 448
+bank: B_16384 (reconstructed deterministically from Phase 6D A_4096 via expand_2x2_nested_indices)
+design_2x2:
+  A_CONTROL_ORIG: reused from Phase 6I CONTROL (BCEWithLogitsLoss + orig CutPaste 0.03..0.18)
+  B_RELIABILITY_ORIG: reused from Phase 6I RELIABILITY_S2 (BCE + 0.5*L_rel + orig CutPaste 0.03..0.18)
+  C_CONTROL_BALANCED: BCEWithLogitsLoss + size-balanced CutPaste (50% 0.03..0.18, 50% 0.0015..0.01)
+  D_RELIABILITY_BALANCED: BCE + 0.5*L_rel + size-balanced CutPaste (50% 0.03..0.18, 50% 0.0015..0.01)
+controls:
+  archived_refs: [B1_SWIN_ONLY_NN, FIXED_0010_NN, STATIC_S2]
+  matched_static: STATIC_BALANCED (trained on size-balanced CutPaste)
+  D_MEAN_S2: global train_nominal mean alpha_2 of D
+  D_SHUFFLED_S2: within-product AND within-kind source-disjoint derangement of D
+training_recipe:
+  source_split: train_nominal (self-match excluded)
+  epochs: 5
+  batch_size: 2
+  optimizer: AdamW
+  lr: 0.001
+  weight_decay: 0.0001
+  seed: 42
+  anomaly_prob: 0.5
+  corrupted_size_bands:
+    original: [0.03, 0.18]
+    small: [0.0015, 0.01]
+  lambda_rel: 0.5
+primary_endpoint: category_macro_pooled_clean_tiny_pixel_ap
+advancement_screen:
+  tiny_ap_vs_fixed0010_min_delta: 0.005
+  tiny_ap_vs_static_balanced_min_delta: 0.005
+  must_beat_mean_and_shuffled: true
+  aupro05_vs_fixed0010_min_delta: -0.005
+  medium_ap_safeguard_cutoff: 0.594113 # unrounded 0.578693 + 0.5 * (0.609532 - 0.578693)
+gpu_cap_minutes: 30
+
