@@ -1,0 +1,209 @@
+{
+  "eval_resume_runtime_sec": 3280.67,
+  "cpu_aupro_scoring_sec": 1750.68,
+  "n_params_pool": 62691,
+  "n_params_attn": 91427,
+  "peak_vram_mb": 930.52,
+  "peak_rss_mb": 17835.3,
+  "train_log": [
+    {
+      "epoch": 1,
+      "m_pool_bce": 0.28358,
+      "m_pool_aux": 0.19851,
+      "m_attn_bce": 0.28357,
+      "m_attn_aux": 0.19856
+    },
+    {
+      "epoch": 2,
+      "m_pool_bce": 0.1448,
+      "m_pool_aux": 0.16632,
+      "m_attn_bce": 0.14479,
+      "m_attn_aux": 0.16634
+    },
+    {
+      "epoch": 3,
+      "m_pool_bce": 0.11294,
+      "m_pool_aux": 0.14593,
+      "m_attn_bce": 0.11294,
+      "m_attn_aux": 0.14591
+    },
+    {
+      "epoch": 4,
+      "m_pool_bce": 0.10608,
+      "m_pool_aux": 0.15289,
+      "m_attn_bce": 0.10609,
+      "m_attn_aux": 0.15281
+    },
+    {
+      "epoch": 5,
+      "m_pool_bce": 0.10071,
+      "m_pool_aux": 0.14566,
+      "m_attn_bce": 0.1007,
+      "m_attn_aux": 0.14577
+    }
+  ],
+  "m_attn_mean_global_alpha": 0.65929,
+  "pooled_detection_stats": {
+    "primary_2026": {
+      "M_POOL": {
+        "pooled_image_auroc": 0.790471,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 124,
+          "recall": 0.48819
+        }
+      },
+      "M_ATTN": {
+        "pooled_image_auroc": 0.790471,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 124,
+          "recall": 0.48819
+        }
+      },
+      "M_ATTN_UNIFORM": {
+        "pooled_image_auroc": 0.790471,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 124,
+          "recall": 0.48819
+        }
+      },
+      "M_ATTN_TRANSFERRED": {
+        "pooled_image_auroc": 0.790471,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 124,
+          "recall": 0.48819
+        }
+      },
+      "M_ATTN_MEAN_S2": {
+        "pooled_image_auroc": 0.757363,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 119,
+          "recall": 0.4685
+        }
+      },
+      "M_ATTN_SHUFFLED_S2": {
+        "pooled_image_auroc": 0.761238,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 121,
+          "recall": 0.47638
+        }
+      }
+    },
+    "secondary_7777": {
+      "M_POOL": {
+        "pooled_image_auroc": 0.810404,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 125,
+          "recall": 0.49213
+        }
+      },
+      "M_ATTN": {
+        "pooled_image_auroc": 0.810559,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 125,
+          "recall": 0.49213
+        }
+      },
+      "M_ATTN_UNIFORM": {
+        "pooled_image_auroc": 0.810559,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 125,
+          "recall": 0.49213
+        }
+      },
+      "M_ATTN_TRANSFERRED": {
+        "pooled_image_auroc": 0.810559,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 125,
+          "recall": 0.49213
+        }
+      },
+      "M_ATTN_MEAN_S2": {
+        "pooled_image_auroc": 0.758479,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 122,
+          "recall": 0.48031
+        }
+      },
+      "M_ATTN_SHUFFLED_S2": {
+        "pooled_image_auroc": 0.769515,
+        "desc_recall_at_le_5pct_fpr": {
+          "n_clean": 127,
+          "n_defect": 254,
+          "max_fa_allowed": 6,
+          "actual_fa": 6,
+          "actual_fpr": 0.04724,
+          "detections": 124,
+          "recall": 0.48819
+        }
+      }
+    }
+  },
+  "advancement_screen_passed": false,
+  "map_hashes": {
+    "primary_2026/screw_maps.npz": "ddda2c36cf4119aa49f383eb035422b030257ce87fca9637223285fdb281ddd0",
+    "primary_2026/cable_maps.npz": "91aadd953f69d4fb97bfd76dd7c056ea8772e343f400e891a92fadc4d2e1a745",
+    "primary_2026/grid_maps.npz": "ed9cdeed45fcc895569143dab121d548383e963f1413a30246249ae95cb1d9ba",
+    "primary_2026/capsule_maps.npz": "3722d7358e517fbc325f8080f69a821f3cbf58fecf7d29074c37db9be030e3d2",
+    "primary_2026/wood_maps.npz": "3226851ba07f297673df82e4eb1fc0a3eda314d794dbaba9752ebfb3ddcda0e1",
+    "secondary_7777/screw_maps.npz": "2e4b8ebff1ed9160fbbb46269969b1982a82cc83337783d728f9e20869dfc2c7",
+    "secondary_7777/cable_maps.npz": "809c571e4676138c831163335307768f0b7ca3e61c179401a68ef87c0189f2e0",
+    "secondary_7777/grid_maps.npz": "52c9605f2b4b1ecd11511fbb94a4c65bcf2e22af816629ad7b1a6c40d4332075",
+    "secondary_7777/capsule_maps.npz": "513c8041ad18f3448f9a5becee247f57d778611d41c6522f17ccb6501c21a2fb",
+    "secondary_7777/wood_maps.npz": "e42649bd43a61ceee3d6cdde382114d6abdd1c15750603af952fd7612a2ccb55"
+  }
+}

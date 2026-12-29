@@ -1,0 +1,40 @@
+phase: 6M
+title: Local CNN-Swin Cross-Attention at Scale 2 (448x448, B_16384, Dev Only)
+status: final_architecture_pilot_no_calib_test_or_ad2_access
+categories: [screw, cable, grid, capsule, wood]
+resolution: 448
+bank: B_16384 (reconstructed deterministically from Phase 6D A_4096 via expand_2x2_nested_indices)
+attention_spec:
+  query: projected scale-2 Swin descriptor (384 -> 32)
+  keys_values: projected scale-1 CNN descriptors (512 -> 32) from 4x4 local window
+  window_mapping: F.unfold(kernel_size=4, stride=2, padding=1) on 56x56 -> 28x28
+  heads: 1
+  d_proj: 32
+  coarse_context: preserved 2-ch scale-3 Swin context
+arms:
+  - M_POOL (62,627 params: uniform valid-token average + shared v_proj & final gate)
+  - M_ATTN (91,363 params: +28,736 q_proj/k_proj params; identical shared-param init)
+interventions_on_M_ATTN:
+  - M_ATTN_UNIFORM (uniform valid-token weights applied to M_ATTN values)
+  - M_ATTN_TRANSFERRED (attention weights from within-product, within-kind source-disjoint derangement)
+  - M_ATTN_MEAN_S2 (global train_nominal mean alpha_2)
+  - M_ATTN_SHUFFLED_S2 (within-product, within-kind source-disjoint derangement of alpha_2)
+training_recipe:
+  source_split: train_nominal (self-match excluded)
+  stream: size-balanced CutPaste (50% 0.03..0.18, 50% 0.0015..0.01, anomaly_prob=0.5, seed=42)
+  epochs: 5
+  batch_size: 2
+  optimizer: AdamW
+  lr: 0.001
+  weight_decay: 0.0001
+  objective: BCEWithLogitsLoss + 0.5 * L_rel
+primary_endpoint: category_macro_pooled_clean_tiny_pixel_ap_on_primary_2026
+advancement_screen:
+  tiny_ap_vs_fixed0010_min_delta: 0.005 # >= 0.245984
+  tiny_ap_vs_static_balanced_min_delta: 0.005
+  tiny_ap_vs_m_pool_min_delta: 0.005
+  must_beat_uniform_transferred_mean_shuffled: true
+  medium_ap_safeguard_cutoff: 0.594113
+  aupro05_vs_fixed0010_min_delta: -0.005
+gpu_cap_minutes: 30
+
