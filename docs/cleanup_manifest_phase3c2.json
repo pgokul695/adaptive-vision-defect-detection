@@ -1,0 +1,218 @@
+[
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed123/checkpoints/step_1365.pt",
+    "size_bytes": 142191972,
+    "sha256": "036b7c16b7501bffbd02bb22f004f7bd1bd548b53d920c7dc2975df4fe6ab9c8",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed123/checkpoints/step_2730.pt",
+    "size_bytes": 142191972,
+    "sha256": "c3573cc48698e9b6cea489a6aaf2246e19b59c01c3d60dab3d7ac0b3153f734d",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed123/checkpoints/step_4095.pt",
+    "size_bytes": 142191972,
+    "sha256": "404c08a6f34252a2a8c451cfc7ce981bddf1f91ab8e6c309cf3ccd43f17352d2",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed42/checkpoints/step_1365.pt",
+    "size_bytes": 142191908,
+    "sha256": "c64be7b04887760143b4ea2122e57efb08da1617dc4ec222f9c89d2e4a02e327",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed42/checkpoints/step_2730.pt",
+    "size_bytes": 142191908,
+    "sha256": "6f3db022dc24518e7b5c53ba7b23b9f1c9f6de834f783d62a8c041308e16ddc7",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed42/checkpoints/step_4095.pt",
+    "size_bytes": 142191908,
+    "sha256": "794d6474174d3aac47df7943c185e214c749c5de6941a2771f556466ce2338ab",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed456/checkpoints/step_1365.pt",
+    "size_bytes": 142191908,
+    "sha256": "b94755987b2d166edeae496268c7aa34ac45effba64974b2f7a175011a67b4ff",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed456/checkpoints/step_2730.pt",
+    "size_bytes": 142191908,
+    "sha256": "c0845f29c60b4873f2600f967ea6f3565de8a0903b766896981cd180da8e10e8",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A0_CNN_ONLY_seed456/checkpoints/step_4095.pt",
+    "size_bytes": 142191908,
+    "sha256": "a2c5cf26bfcced44584c77f077eed402f72e4b4d36d693414e83193bb25d2771",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed123/checkpoints/step_1365.pt",
+    "size_bytes": 256813075,
+    "sha256": "f58597d6087b54b2d02a4606b860c959ff8f081d9c50c7b156d3386ce27e21c7",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed123/checkpoints/step_2730.pt",
+    "size_bytes": 256813075,
+    "sha256": "766b1290c00646ae5be3bbe0d2490e02b00713553ba4b4248fa43da596300c98",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed123/checkpoints/step_4095.pt",
+    "size_bytes": 256813075,
+    "sha256": "b5b4e8fcb04aa6e134b8ee9fc7aae65f8ebdee0959b77cfb91b839ab3d5a253d",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed42/checkpoints/step_1365.pt",
+    "size_bytes": 256813011,
+    "sha256": "843c00f875aaebb9566e52019dc9eb15a5e0df87c06527563ce858dbebd2268d",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed42/checkpoints/step_2730.pt",
+    "size_bytes": 256813011,
+    "sha256": "cd0de0bc2957c6692caef86de5a206071d22eb58b591a5878a9dd41787a04341",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed42/checkpoints/step_4095.pt",
+    "size_bytes": 256813011,
+    "sha256": "387b0d0249fc3f2bfca1c100d1d11f6f6b06c94d39aa86df480c414587c1cb5a",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed456/checkpoints/step_1365.pt",
+    "size_bytes": 256813011,
+    "sha256": "d0557cefa8982e65e1a76aa76432e6ee75a91eef038d9233e9fa1c508d7feedd",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed456/checkpoints/step_2730.pt",
+    "size_bytes": 256813011,
+    "sha256": "f9124f5680face2f6fd410a90f0cebc4d60602bb19b749e268cd10f16fcadd50",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A3_FIXED_FUSION_seed456/checkpoints/step_4095.pt",
+    "size_bytes": 256813011,
+    "sha256": "8dd8ddf150014b376dd9b6dd8b69050f32bad44fe0125d4f5061a1d7d30a6fe2",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed123/checkpoints/step_1365.pt",
+    "size_bytes": 261569683,
+    "sha256": "5b6874176ced8ede975f6df9ced8439ba1c8ca40c5622fa55b0a3ca03d00033b",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed123/checkpoints/step_2730.pt",
+    "size_bytes": 261569683,
+    "sha256": "77add381fb8df9de67eeba19aa81c48e66c6434fb46ae3afe19e8e5b2142b7a1",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed123/checkpoints/step_4095.pt",
+    "size_bytes": 261569683,
+    "sha256": "ecf4ea63b56e080db88dc61538d522c5435d5aea8974eb2831bf67027c305c58",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed42/checkpoints/step_1365.pt",
+    "size_bytes": 261569619,
+    "sha256": "922be913453c797b8f692c9d2bdc8e7f1e215f3694c43627a015858a7f69231f",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed42/checkpoints/step_2730.pt",
+    "size_bytes": 261569619,
+    "sha256": "cd9cc05b37b4b04b1ebc7876808312bf0dd35218e7093329cb4c70f71539018a",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed42/checkpoints/step_4095.pt",
+    "size_bytes": 261569619,
+    "sha256": "634b618d27fcc57727f18b6899f44969bd1f0ab3dbfd7e8f2b85a59d060c667a",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed456/checkpoints/step_1365.pt",
+    "size_bytes": 261569619,
+    "sha256": "0aa5a0ff7ed092765ea540e92680f51c50e2fb3638002707ce8c74f4d6fdfd62",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed456/checkpoints/step_2730.pt",
+    "size_bytes": 261569619,
+    "sha256": "ec80ea5f53d25efc8232097fd61312f7cfc2c98df7fbcaf63aec749a78eebbf9",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A4_ADAPTIVE_FUSION_seed456/checkpoints/step_4095.pt",
+    "size_bytes": 261569619,
+    "sha256": "106bbfa4cfb30750f55e0c3a9c5220b54ed6ece6a2d75eed4d1775cc6a31eded",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed123/checkpoints/step_1365.pt",
+    "size_bytes": 262407522,
+    "sha256": "159725a5e474a02ac754c7cf31995d76198977418382823c498edf2a0458b544",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed123/checkpoints/step_2730.pt",
+    "size_bytes": 262407522,
+    "sha256": "c43a6c11b73957579f0a1d4371eac3e9caec46d605e06590ea5989f18667290e",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed123/checkpoints/step_4095.pt",
+    "size_bytes": 262407522,
+    "sha256": "de02eda96118797d6ce1b27c92af199bf7c90df91667df99b9e3c1ce06ac0af9",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed42/checkpoints/step_1365.pt",
+    "size_bytes": 262407522,
+    "sha256": "66fdd893c70503239b37ff64486fbc40124082d4ee5a5ab81b723fd3ddf92b42",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed42/checkpoints/step_2730.pt",
+    "size_bytes": 262407522,
+    "sha256": "2cc01f18dcb7e0a5b691729cfbaf4e589bc37a0251cbd00172641ca5158beec0",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed42/checkpoints/step_4095.pt",
+    "size_bytes": 262407458,
+    "sha256": "c48b5889f9625fe6c6ac7b6f2d909726e2deffb8ba456b075c6d2e605e8c03cd",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed456/checkpoints/step_1365.pt",
+    "size_bytes": 262407458,
+    "sha256": "94909cc9a396e9a8e4ec6ef025093827bccc7808349dd6f9855427a473195b88",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed456/checkpoints/step_2730.pt",
+    "size_bytes": 262407458,
+    "sha256": "10850f74ffc31e4556123b9a6b32f9566008c1fe24a0f393599dfa84942bc22f",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  },
+  {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase3c2/matrix/A6_FILM_seed456/checkpoints/step_4095.pt",
+    "size_bytes": 262407458,
+    "sha256": "9ff78c99c76533cadfad8fb2f22e7109402d06346a510444f2ebe76497ce06c7",
+    "reason": "Completed Phase 3C.2 intermediate snapshot; last.pt verified in Phase 3D final_checkpoint_inventory.json; step_0000.pt and step_5460.pt preserved."
+  }
+]
