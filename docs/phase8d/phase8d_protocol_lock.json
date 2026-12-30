@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "ef6341a30f03cac6549c4f83a4fc5bdacc021487b1b801ae7112ddfd5d4cb116",
+  "locked_inputs": {
+    "docs/phase8d/phase8d_protocol.yaml": "ef6341a30f03cac6549c4f83a4fc5bdacc021487b1b801ae7112ddfd5d4cb116",
+    "docs/phase8b/calibration_lock.json": "33446d8b38944744fd80145e5cafdad6a4c6585b88631aa1b666c272b3046ef8",
+    "docs/phase8b2/phase8b2_protocol_lock.json": "229c225368b0e33af3867bd96f0fe6f66cdeed0ef98000558ea59eea3fa81f34",
+    "model/stage2/phase8b2_bounded_metrics.py": "be145be889b1d21e8237b56c5868189162d6e0b0fbfb6e2615b88514f0fba23c",
+    "model/stage2/aupro_bounded.py": "f38a1a9569398f7537fa732f602d2ef9658a9c2d2c5d86a979f3535e21517f84"
+  }
+}

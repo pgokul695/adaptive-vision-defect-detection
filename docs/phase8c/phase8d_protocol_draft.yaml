@@ -1,0 +1,42 @@
+phase: "Phase 8D (Draft Protocol)"
+title: "Controlled Normal-Reference Normalization & Score-Aggregation Ablation (Option A, Preceding Option D)"
+rationale: "Isolates H2 (branch distance tail normalization) and H5 (top-1% / p99.9 score aggregation) on the existing cached/frozen ResNet-50 + Swin-Tiny branches BEFORE introducing new DINOv2 backbones, avoiding confounding representation changes with scoring/normalization defects."
+dataset_scope:
+  dataset: "MVTec AD1 (5-product exploratory development/validation slice; no AD2 private or VisA)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  splits:
+    bank_and_norm_fit: "train_nominal only (leave-one-image-out self-match exclusion)"
+    threshold_calibration: "calib_nominal only (frozen 92.5th percentile rule, no test tuning)"
+    evaluation: "test_final (599 images; exploratory post-exposure comparison)"
+frozen_backbone_policy:
+  cnn: "timm resnet50.a1_in1k (frozen eval, 448x448)"
+  transformer: "timm swin_tiny_patch4_window7_224.ms_in1k (frozen eval, 448x448)"
+  banks: "B_16384 paired normal-patch banks (identical spatial indices)"
+experimental_arms:
+  - "B0_CNN_ONLY_NN (reference)"
+  - "B1_SWIN_ONLY_NN (reference)"
+  - "FIXED_0010_NN (corrected baseline)"
+  - "STATIC_BALANCED (equal/static control)"
+  - "D_RELIABILITY_BALANCED (adaptive gate)"
+  - "D_MEAN_S2 (matched mean-gate control)"
+  - "D_SHUFFLED_S2_LABEL_FREE (label-free shuffled-gate negative control)"
+  - "P0_PATCH_NN (archived engineering reference)"
+normalization_variants:
+  - "scalar_mean (Phase 8B baseline)"
+  - "train_normal_median_mad (category + scale + branch robust z-score)"
+  - "train_normal_tail_rank_logp (category + scale + branch empirical -log p)"
+image_score_variants:
+  - "frozen_max (baseline)"
+  - "top_1pct_mean (predeclared robust tail mean)"
+  - "p99_9 (predeclared quantile)"
+primary_comparison: "D_MEAN_S2 and D_RELIABILITY_BALANCED under Median/MAD + top_1pct_mean vs scalar_mean + frozen_max"
+advancement_and_stopping_criteria:
+  - "If Option A reaches >=0.92 macro image AUROC with stable calibration FPR <=0.07, proceed to Option C/D fusion."
+  - "If Option A plateaus <=0.90 macro image AUROC (expected from 25.4% both-poor defects), immediately advance to Option D (ResNet-50 + DINOv2 ViT-S/14)."
+multi_seed_confirmation: "3 seeds for any learned gate or coreset selection once Option A/D representation is selected."
+resource_budget:
+  cpu_ram_limit_gib: 6.0
+  vram_limit_gb: 4.0
+  est_runtime_min: 15
+  est_disk_gb: 0.5
+

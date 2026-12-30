@@ -1,0 +1,16 @@
+category,population,n_images,cnn_sat_frac,swin_sat_frac
+screw,normal,41,3.1e-05,0.0
+screw,all_defects,119,0.0003,2.1e-05
+screw,tiny_defects,100,0.000332,1.3e-05
+cable,normal,58,0.0,0.0
+cable,all_defects,92,0.000208,0.0
+cable,tiny_defects,2,0.0,0.0
+grid,normal,21,0.0,0.0
+grid,all_defects,57,0.000269,0.000112
+grid,tiny_defects,23,0.000222,0.000111
+capsule,normal,23,0.0,0.0
+capsule,all_defects,109,3.5e-05,0.0
+capsule,tiny_defects,61,6.3e-05,0.0
+wood,normal,19,0.0,6.7e-05
+wood,all_defects,60,0.008312,0.000255
+wood,tiny_defects,2,0.005102,0.0

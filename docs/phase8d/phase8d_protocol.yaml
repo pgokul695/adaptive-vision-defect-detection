@@ -1,0 +1,32 @@
+phase: "Phase 8D"
+title: "Matched Branch Normalization and Image-Score Aggregation Experiment"
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  splits:
+    bank_and_norm_fit: "train_nominal only (strict leave-one-image-out self-match exclusion via source_img_idx != i)"
+    calibration: "calib_nominal only (numpy.quantile(0.95, method='linear'), comparison >=)"
+    evaluation: "test_final (599 images; exploratory post-exposure comparison)"
+factors:
+  branch_evidence:
+    N0: "Original Phase 8B scalar-mean normalization (archived)"
+    N1: "train_nominal Median/MAD robust z-score: max(0, (d - med) / max(1.4826 * mad, 1e-6)), scaled by train_nominal mean to 1.0"
+    N2: "train_nominal empirical upper-tail evidence: e_b = -log((1 + count(d_train >= d)) / (N_normal + 1)), scaled by train_nominal mean to 1.0"
+  scale2_weighting:
+    G0: "D_MEAN_S2 using archived full-precision d_global_mean_full_precision"
+    G1: "D_RELIABILITY_BALANCED using archived alpha_28 from frozen PerPatchScale2Gate"
+  image_scoring:
+    S0: "Original frozen max(map448)"
+    S1: "Mean of highest ceil(0.01 * 448 * 448) = 2008 pixels (np.sort(flat)[-2008:].mean())"
+primary_comparison: "G1 minus G0 under N2/S1"
+reproduction_control: "N0/S0 vs archived Phase 8B (map max_abs_diff <= 1e-5, score max_abs_diff <= 1e-5, decision_mismatches == 0)"
+localization_evaluator: "Phase 8B.2 native-resolution exact bounded evaluator (phase8b2_bounded_metrics + aupro_bounded)"
+resource_limits:
+  max_rss_target_gib: 6.0
+  max_rss_ceiling_gib: 8.0
+  min_host_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 5.0
+  max_gpu_minutes: 30
+  max_wall_minutes: 90
+

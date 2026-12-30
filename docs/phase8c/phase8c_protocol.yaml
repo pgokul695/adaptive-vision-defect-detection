@@ -1,0 +1,29 @@
+phase: "Phase 8C"
+title: "Representation Bottleneck Analysis, Contemporary Literature Review & Next-Generation Adaptive Fusion Design"
+mode: "offline_cpu_analysis_and_experimental_design"
+constraints:
+  cpu_only: true
+  no_new_vision_inference: true
+  no_gpu_execution: true
+  no_backbone_downloads: true
+  no_training: true
+  no_independent_dataset_access: true
+  preferred_peak_rss_gib: 4.0
+  hard_ceiling_rss_gib: 8.0
+  max_additional_disk_mb: 500
+  max_cpu_wall_minutes: 30
+predeclared_score_aggregations:
+  - name: "frozen_max"
+    definition: "max(map448)"
+  - name: "top_0_1pct_mean"
+    definition: "mean of top ceil(0.001 * 448 * 448) = 201 pixels"
+  - name: "top_1pct_mean"
+    definition: "mean of top ceil(0.01 * 448 * 448) = 2008 pixels"
+  - name: "p99_9"
+    definition: "99.9th percentile of map448 (np.percentile)"
+  - name: "p99_0"
+    definition: "99.0th percentile of map448 (np.percentile)"
+references:
+  phase8b2_corrected_report: "docs/phase8b2/phase8b2_report.md"
+  phase8b2_lock: "docs/phase8b2/phase8b2_protocol_lock.json"
+

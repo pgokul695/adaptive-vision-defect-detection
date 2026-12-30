@@ -1,0 +1,8 @@
+option,description,info_gain,adaptive_fusion_relevance,complexity,est_local_runtime_min,est_peak_rss_gib,est_vram_gb,est_disk_gb,leakage_risk,interpretability,rank
+A,"Existing branches + improved normal-reference normalization (Median/MAD & tail-rank) + top-1% score aggregation",High (isolates H2+H5 cleanly with zero new training),High (fixes distance comparability before gating),Low,15,3.5,1.8,0.5,Low (train_nominal only),High,1
+D,"Existing CNN (ResNet-50) + stronger frozen self-supervised Transformer (DINOv2 ViT-S/14) with 28x28/32x32 alignment",Very High (tests H1 directly),Very High (true CNN fine-scale + ViT semantic complementarity),Medium,45,5.0,2.5,2.0,Low,High,2
+B,"Existing branches with separate detection (top-1% / p99.9) and localization outputs",Medium (isolates H5 only),Medium,Very Low,2,1.5,0.0,0.05,Low,High,3
+E,"Improved normal-bank coverage and greedy coreset selection on existing branches",Medium (isolates bank coverage),Medium,Medium,35,4.5,2.0,1.5,Low,High,4
+C,"Existing branches with train-normal-only multiscale reliability fusion (no synthetic CutPaste)",Medium (isolates H3+H4),High,High,60,4.5,2.5,1.0,Low,High,5
+F,"Stronger representation (DINOv2 + CNN) + new adaptive gate trained on train-normal-only reliability",High (combines H1+H3),Very High,High (violates single-change isolation if run first),90,5.5,3.0,3.0,Medium,High,6
+

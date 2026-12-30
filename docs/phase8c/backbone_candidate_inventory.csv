@@ -1,0 +1,9 @@
+candidate,family,pretraining,model_params_m,native_patch_or_stride,descriptor_dims,multiscale_nature,pos_interp_at_448,fine_detail_retention,bank_16384_fp32_mb_per_scale,local_cache_status,license,gtx1650_4gb_feasible
+resnet50.a1_in1k,CNN (Current),ImageNet-1k,25.6,"Strides 4,8,16,32","256, 512, 1024, 2048",True spatial pyramid,Native conv,High (112x112 s0),"16..128 MB",Cached (huggingface/timm),Apache-2.0,Yes (verified)
+wide_resnet50_2.tv2_in1k,CNN,ImageNet-1k,68.9,"Strides 4,8,16,32","256, 512, 1024, 2048",True spatial pyramid,Native conv,High (112x112 s0),"16..128 MB",Not cached (requires download),BSD-3-Clause,Yes (tighter VRAM)
+convnext_tiny.fb_in22k_ft_in1k,Modern CNN,ImageNet-22k->1k,28.6,"Strides 4,8,16,32","96, 192, 384, 768",True spatial pyramid,Native conv,High (112x112 s0),"6..48 MB",Not cached (requires download),MIT,Yes
+swin_tiny_patch4_window7_224.ms_in1k,Hierarchical ViT (Current),ImageNet-1k,28.3,"Strides 4,8,16,32 (4x4 patch)","96, 192, 384, 768",True spatial pyramid (windowed),Window/pos interp,High (112x112 s0),"6..48 MB",Cached (huggingface/timm),MIT,Yes (verified)
+dinov2_vits14,Self-Sup ViT,LVD-142M,22.1,14x14 patch (32x32 grid @448),384 (per block),Depth-only (fixed 32x32 spatial grid),Bicubic pos_embed interp,Medium (stride 14 vs 4/8),24 MB per block,Not cached (requires download),Apache-2.0,Yes
+dinov2_vitb14,Self-Sup ViT,LVD-142M,86.6,14x14 patch (32x32 grid @448),768 (per block),Depth-only (fixed 32x32 spatial grid),Bicubic pos_embed interp,Medium (stride 14 vs 4/8),48 MB per block,Not cached (requires download),Apache-2.0,Yes (FP32 ~0.35GB weights)
+dinov3_vits16,Self-Sup ViT (2025),LVD-1689M,21.6,16x16 patch (28x28 grid @448),384 (per block),Depth-only (fixed 28x28 spatial grid),RoPE (native resolution scaling),Medium (stride 16 = 28x28),24 MB per block,Not cached (requires download / gated check),DINOv3 License (custom),Yes (verify license)
+

@@ -1,0 +1,167 @@
+[
+  {
+    "category": "screw",
+    "elapsed_s": 54.16,
+    "peak_vram_mb": 658.95,
+    "peak_rss_mb": 2108.98,
+    "calib_b1_max_diff": 0.0,
+    "norm_stats": {
+      "category": "screw",
+      "n_train_images": 256,
+      "n_train_patches_per_branch": 200704,
+      "bank_patches_scale2": 16384,
+      "min_excluded_ref_patches": 4,
+      "max_excluded_ref_patches": 108,
+      "cnn": {
+        "median": 0.7696882486343384,
+        "mad": 0.19698894023895264,
+        "mad_denom": 0.29205580279827115,
+        "n1_train_mean_scale": 1.0853488445281982,
+        "n2_train_mean_scale": 0.9999081941586473,
+        "n2_max_evidence_unscaled": 12.209591447279292,
+        "n2_max_evidence_scaled": 12.210712462010383
+      },
+      "swin": {
+        "median": 0.7324579954147339,
+        "mad": 0.26632219552993774,
+        "mad_denom": 0.3948492870926857,
+        "n1_train_mean_scale": 0.9759711623191833,
+        "n2_train_mean_scale": 0.9999075781360304,
+        "n2_max_evidence_unscaled": 12.209591447279292,
+        "n2_max_evidence_scaled": 12.210719984780697
+      }
+    }
+  },
+  {
+    "category": "cable",
+    "elapsed_s": 42.5,
+    "peak_vram_mb": 659.78,
+    "peak_rss_mb": 2109.04,
+    "calib_b1_max_diff": 0.0,
+    "norm_stats": {
+      "category": "cable",
+      "n_train_images": 180,
+      "n_train_patches_per_branch": 141120,
+      "bank_patches_scale2": 16384,
+      "min_excluded_ref_patches": 40,
+      "max_excluded_ref_patches": 140,
+      "cnn": {
+        "median": 0.9102687835693359,
+        "mad": 0.18008986115455627,
+        "mad_denom": 0.26700122814774513,
+        "n1_train_mean_scale": 0.6436423659324646,
+        "n2_train_mean_scale": 0.9998736734012965,
+        "n2_max_evidence_unscaled": 11.857372957383312,
+        "n2_max_evidence_scaled": 11.858871048227298
+      },
+      "swin": {
+        "median": 0.9407464265823364,
+        "mad": 0.3080763816833496,
+        "mad_denom": 0.4567540434837341,
+        "n1_train_mean_scale": 0.4678066074848175,
+        "n2_train_mean_scale": 0.99987338338242,
+        "n2_max_evidence_unscaled": 11.857372957383312,
+        "n2_max_evidence_scaled": 11.858874487959282
+      }
+    }
+  },
+  {
+    "category": "grid",
+    "elapsed_s": 45.56,
+    "peak_vram_mb": 659.78,
+    "peak_rss_mb": 2128.05,
+    "calib_b1_max_diff": 0.0,
+    "norm_stats": {
+      "category": "grid",
+      "n_train_images": 212,
+      "n_train_patches_per_branch": 166208,
+      "bank_patches_scale2": 16384,
+      "min_excluded_ref_patches": 32,
+      "max_excluded_ref_patches": 132,
+      "cnn": {
+        "median": 0.7992676496505737,
+        "mad": 0.23759227991104126,
+        "mad_denom": 0.35225431419610975,
+        "n1_train_mean_scale": 0.8444513082504272,
+        "n2_train_mean_scale": 0.9998906477216423,
+        "n2_max_evidence_unscaled": 12.021001311561887,
+        "n2_max_evidence_scaled": 12.02231597920535
+      },
+      "swin": {
+        "median": 0.9021906852722168,
+        "mad": 0.19105571508407593,
+        "mad_denom": 0.28325920318365094,
+        "n1_train_mean_scale": 0.6836841702461243,
+        "n2_train_mean_scale": 0.9998894448703304,
+        "n2_max_evidence_unscaled": 12.021001311561887,
+        "n2_max_evidence_scaled": 12.022330441862819
+      }
+    }
+  },
+  {
+    "category": "capsule",
+    "elapsed_s": 41.48,
+    "peak_vram_mb": 659.78,
+    "peak_rss_mb": 2128.05,
+    "calib_b1_max_diff": 0.0,
+    "norm_stats": {
+      "category": "capsule",
+      "n_train_images": 175,
+      "n_train_patches_per_branch": 137200,
+      "bank_patches_scale2": 16384,
+      "min_excluded_ref_patches": 52,
+      "max_excluded_ref_patches": 140,
+      "cnn": {
+        "median": 0.8396827578544617,
+        "mad": 0.23086005449295044,
+        "mad_denom": 0.3422731167912483,
+        "n1_train_mean_scale": 0.7678954601287842,
+        "n2_train_mean_scale": 0.9998694379093997,
+        "n2_max_evidence_unscaled": 11.829202282877098,
+        "n2_max_evidence_scaled": 11.830746929929632
+      },
+      "swin": {
+        "median": 0.781810998916626,
+        "mad": 0.27857255935668945,
+        "mad_denom": 0.41301167650222775,
+        "n1_train_mean_scale": 0.8307347893714905,
+        "n2_train_mean_scale": 0.9998691004024777,
+        "n2_max_evidence_unscaled": 11.829202282877098,
+        "n2_max_evidence_scaled": 11.83075092341136
+      }
+    }
+  },
+  {
+    "category": "wood",
+    "elapsed_s": 46.55,
+    "peak_vram_mb": 659.78,
+    "peak_rss_mb": 2128.05,
+    "calib_b1_max_diff": 0.0,
+    "norm_stats": {
+      "category": "wood",
+      "n_train_images": 197,
+      "n_train_patches_per_branch": 154448,
+      "bank_patches_scale2": 16384,
+      "min_excluded_ref_patches": 44,
+      "max_excluded_ref_patches": 136,
+      "cnn": {
+        "median": 0.9309855103492737,
+        "mad": 0.1828184425830841,
+        "mad_denom": 0.2710466229736805,
+        "n1_train_mean_scale": 0.577146589756012,
+        "n2_train_mean_scale": 0.999883387325183,
+        "n2_max_evidence_unscaled": 11.947619223738522,
+        "n2_max_evidence_scaled": 11.949012630062736
+      },
+      "swin": {
+        "median": 0.9230397939682007,
+        "mad": 0.24879014492034912,
+        "mad_denom": 0.3688562688589096,
+        "n1_train_mean_scale": 0.5345675945281982,
+        "n2_train_mean_scale": 0.9998827931381556,
+        "n2_max_evidence_unscaled": 11.947619223738522,
+        "n2_max_evidence_scaled": 11.949019730843291
+      }
+    }
+  }
+]

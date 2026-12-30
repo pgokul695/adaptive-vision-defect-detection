@@ -1,0 +1,20 @@
+{
+  "protocol_sha256": "2a9366fbc13e5ed4cc0069bd52ee39ee7388d4c1cf6258d8c884745ef039b0f2",
+  "deliverables_sha256": {
+    "backbone_candidate_inventory.csv": "535f897ef4e77273f722b2058c771276552317064409077de2dda853ce050f03",
+    "branch_norm_tail_stats.csv": "e0844f03d6e0578abf172c65698cd07c5183c74911db98449a3553b8799aca5e",
+    "branch_normalization_audit.md": "151cf7c0cfbe16dd3b20bc63b7044c4b183ce369db845fd150af31d8bacedcbd",
+    "continuous_branch_complementarity.csv": "dd0fa216eedfb4b1bd5aa289d80d08f37b5a032882c7db0a3a9bbbf2bfdec90b",
+    "current_fusion_mathematics.md": "54947ab5bb47bcdb67865fdbecc5f4065f976faf0e5d7e3827574cd5d53fadaa",
+    "literature_comparison.csv": "a243a65ec2824b6e3bdfb1fc889eb895127417e96dbdaa36cb2aa17c578e7382",
+    "literature_review.md": "5e42426a561811506ac191fafbde6f30621f202767bedfc335997a2d23f41d56",
+    "next_experiment_decision_matrix.csv": "e119cff8b744e3aaab855b53ad9d757f074e8ab1078043e72d36001b3ca1545b",
+    "phase8b2_reconciliation.md": "82bc1bf3067d84e28be371ffe9f58225e45c0fcbf042f3ea62f8cad7ec6059db",
+    "phase8c_protocol.yaml": "2a9366fbc13e5ed4cc0069bd52ee39ee7388d4c1cf6258d8c884745ef039b0f2",
+    "phase8c_report.md": "112f007fc1af3ff67160fa7633d0b29096ab5c5ccb7f9a8a96b6b6d94c07d9da",
+    "phase8d_protocol_draft.yaml": "c0b1b99eae07638f9dcef8fe4f233ae16402056f3ea07f08b0e3e296d62efda8",
+    "reproduction.md": "abf7f320c6d8db4d1b7ab05b1e244b7fefa4bb1d7658223a81c83e2d90350e1c",
+    "research_gap_analysis.md": "944392a3a7ce76ca453f3e10754babd31cee5b7c9f554e10a221962efcdfb2e4",
+    "score_aggregation_diagnostics.csv": "7683b0726724cea4d18a7672dda551eca5dd69ab0f1adf2de9fc9c031e09a4bf"
+  }
+}

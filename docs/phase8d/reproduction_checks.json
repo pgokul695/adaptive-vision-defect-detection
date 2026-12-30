@@ -1,0 +1,142 @@
+[
+  {
+    "split": "calib_nominal",
+    "category": "screw",
+    "config": "N0_G0_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "screw",
+    "config": "N0_G1_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "cable",
+    "config": "N0_G0_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "cable",
+    "config": "N0_G1_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "grid",
+    "config": "N0_G0_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "grid",
+    "config": "N0_G1_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "capsule",
+    "config": "N0_G0_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "capsule",
+    "config": "N0_G1_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "wood",
+    "config": "N0_G0_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "calib_nominal",
+    "category": "wood",
+    "config": "N0_G1_S0",
+    "max_score_diff": 0.0,
+    "threshold_diff": 0.0
+  },
+  {
+    "split": "test_final",
+    "category": "screw",
+    "config": "N0_G0_S0",
+    "max_map_diff": 9.5367431640625e-07,
+    "max_score_diff": 9.5367431640625e-07
+  },
+  {
+    "split": "test_final",
+    "category": "screw",
+    "config": "N0_G1_S0",
+    "max_map_diff": 9.5367431640625e-07,
+    "max_score_diff": 9.5367431640625e-07
+  },
+  {
+    "split": "test_final",
+    "category": "cable",
+    "config": "N0_G0_S0",
+    "max_map_diff": 4.76837158203125e-07,
+    "max_score_diff": 4.76837158203125e-07
+  },
+  {
+    "split": "test_final",
+    "category": "cable",
+    "config": "N0_G1_S0",
+    "max_map_diff": 4.76837158203125e-07,
+    "max_score_diff": 4.76837158203125e-07
+  },
+  {
+    "split": "test_final",
+    "category": "grid",
+    "config": "N0_G0_S0",
+    "max_map_diff": 9.5367431640625e-07,
+    "max_score_diff": 9.5367431640625e-07
+  },
+  {
+    "split": "test_final",
+    "category": "grid",
+    "config": "N0_G1_S0",
+    "max_map_diff": 9.5367431640625e-07,
+    "max_score_diff": 9.5367431640625e-07
+  },
+  {
+    "split": "test_final",
+    "category": "capsule",
+    "config": "N0_G0_S0",
+    "max_map_diff": 1.9073486328125e-06,
+    "max_score_diff": 9.5367431640625e-07
+  },
+  {
+    "split": "test_final",
+    "category": "capsule",
+    "config": "N0_G1_S0",
+    "max_map_diff": 1.9073486328125e-06,
+    "max_score_diff": 9.5367431640625e-07
+  },
+  {
+    "split": "test_final",
+    "category": "wood",
+    "config": "N0_G0_S0",
+    "max_map_diff": 9.5367431640625e-07,
+    "max_score_diff": 9.5367431640625e-07
+  },
+  {
+    "split": "test_final",
+    "category": "wood",
+    "config": "N0_G1_S0",
+    "max_map_diff": 1.9073486328125e-06,
+    "max_score_diff": 9.5367431640625e-07
+  }
+]
