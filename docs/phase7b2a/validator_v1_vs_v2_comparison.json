@@ -1,0 +1,84 @@
+{
+  "post_hoc": true,
+  "rows": [
+    {
+      "arm": "T1_GEMINI_FLASH_LITE",
+      "case_id": "case_9b7c55a9",
+      "v1_valid": false,
+      "v1_errors": [
+        "Layer2: Ungrounded number: 85.0",
+        "Layer3: Treated raw metric as confidence/probability: 'confidence'",
+        "Layer3: Treated raw metric as confidence/probability: 'probability'"
+      ],
+      "v2_valid": false,
+      "v2_errors": [
+        "Layer2: Boundary mismatch ('above/> 85%' used instead of '>=' / 'at least 85%' for ge_0.85_max rule)",
+        "Layer2: Ungrounded number: 85.0"
+      ]
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_9b7c55a9",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_88307939",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_5eedd3d6",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_43b7f1d1",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_88af295e",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_d34e4ba4",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_a11c68c3",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    },
+    {
+      "arm": "T0_DETERMINISTIC",
+      "case_id": "case_1467d4f0",
+      "v1_valid": true,
+      "v1_errors": [],
+      "v2_valid": true,
+      "v2_errors": []
+    }
+  ]
+}
