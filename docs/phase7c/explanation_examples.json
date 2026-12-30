@@ -1,0 +1,552 @@
+[
+  {
+    "case_id": "dev_8ff631113e",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 5.44, so no automatic pass or fail decision is available. The strongest response lies near (137, 82) inside region [132, 80, 139, 86], covering 0.056% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_8ff631113e) yielded a raw anomaly score of 5.4387 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [132, 80, 139, 86] around peak (137, 82), while 0.056% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 6.0095 (mean 1.0508) and Swin peak 6.6203 (mean 1.0470). The scale-2 gate assigned mean CNN weight 0.9644 inside the predicted region versus 0.7047 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by +0.1409 (increased), and shuffling changed it by +0.0379 (increased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_8ff631113e",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 5.438731,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            132,
+            80,
+            139,
+            86
+          ],
+          "peak_xy": [
+            137,
+            82
+          ],
+          "area_frac_above_85pct": 0.00056,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 6.009531,
+          "d_swin_s2_peak": 6.620337,
+          "d_cnn_s2_mean": 1.050774,
+          "d_swin_s2_mean": 1.047044
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.964372,
+          "alpha_rest_of_image_mean": 0.704741,
+          "alpha_global_mean": 0.704814
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": 0.140922,
+        "direction_mean": "increased",
+        "score_delta_shuffled_minus_model": 0.037947,
+        "direction_shuffled": "increased",
+        "score_delta_b1_swin_minus_model": 0.353955,
+        "score_delta_fixed0010_cnn_minus_model": -0.018978,
+        "m_attn_case_study_score": 5.437449
+      }
+    }
+  },
+  {
+    "case_id": "dev_e30b1df5d1",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 5.44, so no automatic pass or fail decision is available. The strongest response lies near (137, 82) inside region [132, 80, 139, 86], covering 0.058% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_e30b1df5d1) yielded a raw anomaly score of 5.4385 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [132, 80, 139, 86] around peak (137, 82), while 0.058% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 6.0095 (mean 1.0532) and Swin peak 6.6697 (mean 1.0536). The scale-2 gate assigned mean CNN weight 0.9644 inside the predicted region versus 0.7045 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by +0.1409 (increased), and shuffling changed it by +0.0380 (increased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_e30b1df5d1",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 5.438533,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            132,
+            80,
+            139,
+            86
+          ],
+          "peak_xy": [
+            137,
+            82
+          ],
+          "area_frac_above_85pct": 0.00058,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 6.009531,
+          "d_swin_s2_peak": 6.669683,
+          "d_cnn_s2_mean": 1.053179,
+          "d_swin_s2_mean": 1.053592
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.96438,
+          "alpha_rest_of_image_mean": 0.704455,
+          "alpha_global_mean": 0.704528
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": 0.140903,
+        "direction_mean": "increased",
+        "score_delta_shuffled_minus_model": 0.03796,
+        "direction_shuffled": "increased",
+        "score_delta_b1_swin_minus_model": 0.353912,
+        "score_delta_fixed0010_cnn_minus_model": -0.018975,
+        "m_attn_case_study_score": 5.437251
+      }
+    }
+  },
+  {
+    "case_id": "dev_36ec60ff9e",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 7.83, so no automatic pass or fail decision is available. The strongest response lies near (246, 258) inside region [243, 256, 252, 285], covering 0.059% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_36ec60ff9e) yielded a raw anomaly score of 7.8275 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [243, 256, 252, 285] around peak (246, 258), while 0.059% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 8.9391 (mean 1.2675) and Swin peak 6.9934 (mean 1.1012). The scale-2 gate assigned mean CNN weight 0.9679 inside the predicted region versus 0.7085 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by -0.1591 (decreased), and shuffling changed it by -0.0657 (decreased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_36ec60ff9e",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 7.827509,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            243,
+            256,
+            252,
+            285
+          ],
+          "peak_xy": [
+            246,
+            258
+          ],
+          "area_frac_above_85pct": 0.00059,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 8.939058,
+          "d_swin_s2_peak": 6.993355,
+          "d_cnn_s2_mean": 1.267469,
+          "d_swin_s2_mean": 1.101209
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.967913,
+          "alpha_rest_of_image_mean": 0.708517,
+          "alpha_global_mean": 0.708905
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": -0.159113,
+        "direction_mean": "decreased",
+        "score_delta_shuffled_minus_model": -0.065734,
+        "direction_shuffled": "decreased",
+        "score_delta_b1_swin_minus_model": -0.747782,
+        "score_delta_fixed0010_cnn_minus_model": -0.004408,
+        "m_attn_case_study_score": 7.827667
+      }
+    }
+  },
+  {
+    "case_id": "dev_8f87d49393",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 5.31, so no automatic pass or fail decision is available. The strongest response lies near (36, 314) inside region [33, 312, 40, 317], covering 0.156% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_8f87d49393) yielded a raw anomaly score of 5.3110 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [33, 312, 40, 317] around peak (36, 314), while 0.156% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 5.5329 (mean 1.1123) and Swin peak 7.3342 (mean 1.0597). The scale-2 gate assigned mean CNN weight 0.9342 inside the predicted region versus 0.6972 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by +0.2001 (increased), and shuffling changed it by +0.0132 (increased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_8f87d49393",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 5.310972,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            33,
+            312,
+            40,
+            317
+          ],
+          "peak_xy": [
+            36,
+            314
+          ],
+          "area_frac_above_85pct": 0.00156,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 5.532946,
+          "d_swin_s2_peak": 7.334191,
+          "d_cnn_s2_mean": 1.1123,
+          "d_swin_s2_mean": 1.059744
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.934191,
+          "alpha_rest_of_image_mean": 0.697228,
+          "alpha_global_mean": 0.697285
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": 0.200133,
+        "direction_mean": "increased",
+        "score_delta_shuffled_minus_model": 0.013178,
+        "direction_shuffled": "increased",
+        "score_delta_b1_swin_minus_model": -0.03084,
+        "score_delta_fixed0010_cnn_minus_model": -0.011922,
+        "m_attn_case_study_score": 5.31248
+      }
+    }
+  },
+  {
+    "case_id": "dev_49844704f6",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 5.51, so no automatic pass or fail decision is available. The strongest response lies near (195, 262) inside region [191, 260, 201, 266], covering 0.131% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_49844704f6) yielded a raw anomaly score of 5.5057 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [191, 260, 201, 266] around peak (195, 262), while 0.131% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 5.5329 (mean 1.1159) and Swin peak 7.3269 (mean 1.0708). The scale-2 gate assigned mean CNN weight 0.7644 inside the predicted region versus 0.6964 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by +0.0101 (increased), and shuffling changed it by -0.1066 (decreased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_49844704f6",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 5.505653,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            191,
+            260,
+            201,
+            266
+          ],
+          "peak_xy": [
+            195,
+            262
+          ],
+          "area_frac_above_85pct": 0.00131,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 5.532946,
+          "d_swin_s2_peak": 7.326901,
+          "d_cnn_s2_mean": 1.115926,
+          "d_swin_s2_mean": 1.070811
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.764411,
+          "alpha_rest_of_image_mean": 0.696423,
+          "alpha_global_mean": 0.696449
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": 0.010075,
+        "direction_mean": "increased",
+        "score_delta_shuffled_minus_model": -0.106571,
+        "direction_shuffled": "decreased",
+        "score_delta_b1_swin_minus_model": 0.147193,
+        "score_delta_fixed0010_cnn_minus_model": -0.201889,
+        "m_attn_case_study_score": 5.47389
+      }
+    }
+  },
+  {
+    "case_id": "dev_56ddc6ee17",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 5.69, so no automatic pass or fail decision is available. The strongest response lies near (10, 214) inside region [4, 206, 23, 223], covering 0.173% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_56ddc6ee17) yielded a raw anomaly score of 5.6914 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [4, 206, 23, 223] around peak (10, 214), while 0.173% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 5.9396 (mean 1.1709) and Swin peak 13.2392 (mean 1.1378). The scale-2 gate assigned mean CNN weight 0.1386 inside the predicted region versus 0.7011 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by -0.1802 (decreased), and shuffling changed it by -0.3660 (decreased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_56ddc6ee17",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 5.691381,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            4,
+            206,
+            23,
+            223
+          ],
+          "peak_xy": [
+            10,
+            214
+          ],
+          "area_frac_above_85pct": 0.00173,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 5.939626,
+          "d_swin_s2_peak": 13.239237,
+          "d_cnn_s2_mean": 1.170921,
+          "d_swin_s2_mean": 1.137845
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.138632,
+          "alpha_rest_of_image_mean": 0.701134,
+          "alpha_global_mean": 0.700125
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": -0.180181,
+        "direction_mean": "decreased",
+        "score_delta_shuffled_minus_model": -0.366011,
+        "direction_shuffled": "decreased",
+        "score_delta_b1_swin_minus_model": 0.024096,
+        "score_delta_fixed0010_cnn_minus_model": -0.392237,
+        "m_attn_case_study_score": 5.686843
+      }
+    }
+  },
+  {
+    "case_id": "dev_16329fb9ec",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 5.64, so no automatic pass or fail decision is available. The strongest response lies near (342, 113) inside region [337, 104, 350, 118], covering 0.070% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_16329fb9ec) yielded a raw anomaly score of 5.6391 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [337, 104, 350, 118] around peak (342, 113), while 0.070% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 5.4446 (mean 1.0173) and Swin peak 6.8491 (mean 1.0508). The scale-2 gate assigned mean CNN weight 0.9637 inside the predicted region versus 0.6955 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by +0.2875 (increased), and shuffling changed it by +0.3791 (increased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_16329fb9ec",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 5.639066,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            337,
+            104,
+            350,
+            118
+          ],
+          "peak_xy": [
+            342,
+            113
+          ],
+          "area_frac_above_85pct": 0.0007,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 5.444574,
+          "d_swin_s2_peak": 6.849068,
+          "d_cnn_s2_mean": 1.017336,
+          "d_swin_s2_mean": 1.05083
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.963746,
+          "alpha_rest_of_image_mean": 0.695532,
+          "alpha_global_mean": 0.695812
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": 0.287515,
+        "direction_mean": "increased",
+        "score_delta_shuffled_minus_model": 0.379148,
+        "direction_shuffled": "increased",
+        "score_delta_b1_swin_minus_model": 0.377962,
+        "score_delta_fixed0010_cnn_minus_model": -0.038352,
+        "m_attn_case_study_score": 5.629828
+      }
+    }
+  },
+  {
+    "case_id": "dev_960e3daf6d",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 13.19, so no automatic pass or fail decision is available. The strongest response lies near (162, 209) inside region [160, 205, 167, 223], covering 0.052% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_960e3daf6d) yielded a raw anomaly score of 13.1881 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [160, 205, 167, 223] around peak (162, 209), while 0.052% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 12.2666 (mean 1.0800) and Swin peak 26.6003 (mean 1.1563). The scale-2 gate assigned mean CNN weight 0.5598 inside the predicted region versus 0.6942 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by -0.7387 (decreased), and shuffling changed it by -0.7543 (decreased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_960e3daf6d",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 13.188095,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            160,
+            205,
+            167,
+            223
+          ],
+          "peak_xy": [
+            162,
+            209
+          ],
+          "area_frac_above_85pct": 0.00052,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 12.266622,
+          "d_swin_s2_peak": 26.600288,
+          "d_cnn_s2_mean": 1.079985,
+          "d_swin_s2_mean": 1.15635
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.559843,
+          "alpha_rest_of_image_mean": 0.694216,
+          "alpha_global_mean": 0.694115
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": -0.738716,
+        "direction_mean": "decreased",
+        "score_delta_shuffled_minus_model": -0.754328,
+        "direction_shuffled": "decreased",
+        "score_delta_b1_swin_minus_model": 0.999086,
+        "score_delta_fixed0010_cnn_minus_model": -1.882848,
+        "m_attn_case_study_score": 13.203417
+      }
+    }
+  },
+  {
+    "case_id": "dev_b77a0ec623",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 7.01, so no automatic pass or fail decision is available. The strongest response lies near (40, 327) inside region [36, 320, 47, 333], covering 0.087% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_b77a0ec623) yielded a raw anomaly score of 7.0077 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [36, 320, 47, 333] around peak (40, 327), while 0.087% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 6.7311 (mean 1.1249) and Swin peak 16.5482 (mean 1.1525). The scale-2 gate assigned mean CNN weight 0.2745 inside the predicted region versus 0.6972 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by -0.0923 (decreased), and shuffling changed it by -0.1424 (decreased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_b77a0ec623",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 7.007684,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            36,
+            320,
+            47,
+            333
+          ],
+          "peak_xy": [
+            40,
+            327
+          ],
+          "area_frac_above_85pct": 0.00087,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 6.731109,
+          "d_swin_s2_peak": 16.548185,
+          "d_cnn_s2_mean": 1.124923,
+          "d_swin_s2_mean": 1.152511
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.274511,
+          "alpha_rest_of_image_mean": 0.697231,
+          "alpha_global_mean": 0.696877
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": -0.092299,
+        "direction_mean": "decreased",
+        "score_delta_shuffled_minus_model": -0.142407,
+        "direction_shuffled": "decreased",
+        "score_delta_b1_swin_minus_model": 0.048111,
+        "score_delta_fixed0010_cnn_minus_model": -0.200419,
+        "m_attn_case_study_score": 7.023624
+      }
+    }
+  },
+  {
+    "case_id": "dev_53966bc405",
+    "product": "screw",
+    "fixture_set": "primary_2026",
+    "level1_inspector_summary": "Inspection of this screw produced an unthresholded anomaly score of 5.29, so no automatic pass or fail decision is available. The strongest response lies near (41, 202) inside region [40, 196, 46, 207], covering 0.058% of the image at or above 85% of peak intensity. Please review this area visually; defect type and root cause remain unknown.",
+    "level1_word_count": 57,
+    "level2_technical_explanation": "Experimental model D_RELIABILITY_BALANCED on screw (dev_53966bc405) yielded a raw anomaly score of 5.2914 with no frozen operating threshold applied (pass/fail unavailable). The peak-containing connected component (pixels at least 85% of peak intensity) spans box [40, 196, 46, 207] around peak (41, 202), while 0.058% of all image pixels meet that localization cutoff. At scale 2, normalized nearest-neighbor distances are CNN peak 4.7293 (mean 1.0352) and Swin peak 12.0532 (mean 1.0903). The scale-2 gate assigned mean CNN weight 0.9481 inside the predicted region versus 0.6956 elsewhere (1.0=CNN, 0.0=Swin); higher weight does not prove branch accuracy. In separate additional-pass checks (not available in single-pass inference), replacing the gate with its training-normal mean changed score by +0.0988 (increased), and shuffling changed it by +0.1970 (increased). Separate from deployed P0.",
+    "level2_word_count": 126,
+    "level3_research_evidence": {
+      "case_id": "dev_53966bc405",
+      "product": "screw",
+      "model_id": "D_RELIABILITY_BALANCED",
+      "fixture_set": "primary_2026",
+      "inference_evidence": {
+        "anomaly_score": 5.291364,
+        "score_rule": "max_over_448x448_4scale_fused_map_no_threshold_pass_fail",
+        "strongest_region_orig_coords": {
+          "rule": "connected_component_of_pixels_ge_0.85_max_containing_peak",
+          "bbox_xyxy": [
+            40,
+            196,
+            46,
+            207
+          ],
+          "peak_xy": [
+            41,
+            202
+          ],
+          "area_frac_above_85pct": 0.00058,
+          "is_diffuse": false
+        },
+        "scale2_branch_evidence": {
+          "d_cnn_s2_peak": 4.729256,
+          "d_swin_s2_peak": 12.053206,
+          "d_cnn_s2_mean": 1.035154,
+          "d_swin_s2_mean": 1.090316
+        },
+        "gate_weights_summary": {
+          "alpha_convention": "1.0=CNN_at_scale2, 0.0=Swin_at_scale2",
+          "alpha_in_predicted_region_mean": 0.94809,
+          "alpha_rest_of_image_mean": 0.69562,
+          "alpha_global_mean": 0.695725
+        }
+      },
+      "additional_pass_interventions": {
+        "score_delta_mean_minus_model": 0.098773,
+        "direction_mean": "increased",
+        "score_delta_shuffled_minus_model": 0.196993,
+        "direction_shuffled": "increased",
+        "score_delta_b1_swin_minus_model": 0.272632,
+        "score_delta_fixed0010_cnn_minus_model": -0.023762,
+        "m_attn_case_study_score": 5.289368
+      }
+    }
+  }
+]

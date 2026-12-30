@@ -1,0 +1,8 @@
+{
+  "eligible_cases": 762,
+  "rendered_cases": 762,
+  "cross_checked_against_npz": 762,
+  "level1_in_target_word_range": 762,
+  "level2_in_target_word_range": 762,
+  "failures": 0
+}

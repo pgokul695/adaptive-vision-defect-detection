@@ -1,0 +1,11 @@
+fixture_set,comparison,n,mean_diff,max_abs_diff,nonzero_changes
+primary_2026,M_ATTN_vs_M_POOL_score,381,2.9e-05,0.021436,380
+primary_2026,M_ATTN_vs_UNIFORM_score,381,-7e-05,0.004827,360
+primary_2026,M_ATTN_vs_TRANSFERRED_score,381,-7.1e-05,0.0048,371
+primary_2026,M_ATTN_vs_M_POOL_pix_ap_def,254,5.1e-05,0.002305,248
+primary_2026,M_ATTN_vs_UNIFORM_pix_ap_def,254,4e-06,0.000502,208
+secondary_7777,M_ATTN_vs_M_POOL_score,381,-6.6e-05,0.02797,381
+secondary_7777,M_ATTN_vs_UNIFORM_score,381,-6.5e-05,0.004827,360
+secondary_7777,M_ATTN_vs_TRANSFERRED_score,381,-6.2e-05,0.0048,371
+secondary_7777,M_ATTN_vs_M_POOL_pix_ap_def,254,4.2e-05,0.003943,248
+secondary_7777,M_ATTN_vs_UNIFORM_pix_ap_def,254,5e-06,0.000397,205

@@ -1,0 +1,55 @@
+phase: phase7c
+study_status: development_stage_retrospective_explainability_investigation_not_untouched_final_benchmark
+compute_policy:
+  cpu_only: true
+  max_additional_disk_mb: 500
+  target_peak_rss_gb: 8
+  one_category_at_a_time: true
+model_inventory:
+  primary_arms:
+  - B1_SWIN_ONLY_NN
+  - FIXED_0010_NN
+  - STATIC_BALANCED
+  - D_RELIABILITY_BALANCED
+  - D_MEAN_S2
+  - D_SHUFFLED_S2
+  attention_sensitivity_arms:
+  - M_POOL
+  - M_ATTN
+  - M_ATTN_UNIFORM
+  - M_ATTN_TRANSFERRED
+  - M_ATTN_MEAN_S2
+  - M_ATTN_SHUFFLED_S2
+fixtures:
+- primary_2026
+- secondary_7777
+statistical_unit: unique_source_image_n127_source_grouped_variants
+bootstrap:
+  replicates: 2000
+  seed: 202607
+  conditions_on: observed_training_and_bank_seed_42
+primary_outcomes:
+- 5A_spatial_gate_inside_vs_outside_shift
+- 5B_paired_intervention_score_and_ap_deltas
+- 5C_branch_choice_balanced_acc_and_regret
+- 5D_attention_vs_uniform_score_and_rank_sensitivity
+- 7_full_762_case_deterministic_validation_coverage
+human_study:
+  arms:
+  - X0_NUMERICAL_REPORT
+  - X1_DETERMINISTIC_BASELINE
+  - X2_HYBRID_GROUNDED
+  n_cases: 24
+  sampling_seed: 700724
+  reviewers:
+  - Gokul P
+  - Keerthana Vinod
+  - Raniya Nazrine
+  convenience_sample_disclosure: true
+input_hashes:
+  runs/phase6i/phase6i_per_image_results.csv: 8591160828795cf42641a95a5d2318894d6861eb740ce9d65204eb47be6b7bd4
+  runs/phase6j/phase6j_per_image_results.csv: 9e8a76aced5da2c79192c7fdef6eb1e1f9e4ab9dbf466c2405ea3b446efef1ce
+  runs/phase6m/phase6m_per_image_results.csv: 10701ba861426270518b14ae6ff97803c04eb8d056441212ab5b307d356455c7
+  docs/phase6j/phase6j_branch_choice_metrics.csv: 084e3b169423c3414dc58887f760f5197209e91c1cbb794a0a14fdec834e47de
+  docs/phase6m/phase6m_macro_summary.csv: 10a5cd2f45cbc7c537fb72bd2c35bcb934da10b864f37d3939ac131c3017a524
+  docs/phase7b2/sanitized_inputs.json: b2e3f6cc238c453bf4d61e867235c6f9396be04977cff30fa9b0a71449257d42

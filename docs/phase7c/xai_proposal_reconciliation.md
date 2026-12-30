@@ -1,0 +1,13 @@
+# Original Proposal XAI Reconciliation (Phase 7C)
+
+| Proposed XAI Component | Classification | Scientific Reason |
+| :--- | :--- | :--- |
+| **CNN Grad-CAM** ([gradcam.py](file:///home/gokul-p/Project/Main%20Project/model/explainability/gradcam.py)) | **Incompatible with the current architecture** | Built for legacy end-to-end `Stage2Model` (`anomaly_score` scalar backprop); current paired-patch k-NN distance scoring (`D_RELIABILITY_BALANCED` / `B1`) does not backpropagate through the reference bank. Proposed future validation: differentiable soft-kNN gradient check (not executed). |
+| **Transformer Attention Visualization** ([phase6m_models.py](file:///home/gokul-p/Project/Main%20Project/model/stage2/phase6m_models.py)) | **Implemented and experimentally validated (negative)** | `M_ATTN` local 4×4 cross-attention (`attn_weights_784x16`) was archived and intervened upon (`M_ATTN_UNIFORM`, `M_ATTN_TRANSFERRED`), showing negligible effect (`max|score_diff| = 0.0048`). |
+| **Attention Rollout** ([attention_rollout.py](file:///home/gokul-p/Project/Main%20Project/model/explainability/attention_rollout.py)) | **Incompatible with the current architecture** | Hooks legacy `Stage2Model.fusion.vit_backbone` `WindowAttention.softmax`; not validated on paired-patch k-NN Swin features and defaults to `final_block` due to Swin corner attention-sink compounding. |
+| **Fusion-Weight Heatmaps** (`d_alpha_28x28`) | **Implemented and experimentally validated** | Spatial 28×28 scale-2 gate maps (`alpha_2`) archived across all 762 fixtures and audited in Section 5A–5C (shows clean spatial priors + `tiny_scar` weakness). |
+| **Anomaly Heatmaps** (`map448`) | **Implemented and experimentally validated** | 4-scale fused 448×448 maps archived and cross-checked against all 762 CSV scores. |
+| **Branch-Specific Evidence** (`d_cnn_s2_28x28`, `d_swin_s2_28x28`) | **Implemented and experimentally validated** | Native scale-2 CNN & Swin nearest-neighbor distance maps archived and audited against branch-choice balanced accuracy. |
+| **Counterfactual / Intervention Explanations** | **Implemented and experimentally validated** | `D_MEAN_S2`, `D_SHUFFLED_S2`, `STATIC_BALANCED`, `B1`, `FIXED_0010` interventions archived across all 762 fixtures (`additional_pass_interventions`). |
+| **Natural-Language Explanations** (`phase7b2c_hybrid.py` + `phase7c_analysis.py`) | **Implemented and experimentally validated (deterministic); LLM optional/unnecessary** | 762/762 deterministic 3-level explanations validated offline (`0` failures); Gemini Flash-Lite/Helium pilots showed LLM generation is unnecessary and less reliable than deterministic rendering. |
+

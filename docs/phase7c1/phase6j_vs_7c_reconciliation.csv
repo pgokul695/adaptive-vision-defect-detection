@@ -1,0 +1,11 @@
+fixture_set,metric_basis,includes_clean,d_rel_macro,d_mean_macro,n_sources,pooled_source_mean,pooled_ci_low,pooled_ci_high,macro_mean,macro_ci_low,macro_ci_high
+primary_2026,tiny_only_def_per_image,False,0.411419,0.443711,127,-0.032589,-0.049107,-0.015989,-0.032292,-0.048,-0.016054
+primary_2026,medium_only_def_per_image,False,0.700866,0.683939,127,0.019712,0.00702,0.032808,0.016927,0.007461,0.026896
+primary_2026,all_def_combined_per_image,False,0.556143,0.563825,127,-0.006438,-0.017889,0.004674,-0.007683,-0.01692,0.00174
+primary_2026,phase6j_archived_pooled_clean_plus_tiny,True,0.204988,0.243787,127,,,,-0.038799,,
+primary_2026,phase6j_archived_pooled_clean_plus_medium,True,0.607755,0.580813,127,,,,0.026942,,
+secondary_7777,tiny_only_def_per_image,False,0.430508,0.471159,127,-0.040123,-0.05496,-0.025338,-0.040651,-0.055203,-0.026395
+secondary_7777,medium_only_def_per_image,False,0.702651,0.676897,127,0.027428,0.015669,0.039404,0.025754,0.01645,0.035144
+secondary_7777,all_def_combined_per_image,False,0.566579,0.574028,127,-0.006348,-0.016978,0.003974,-0.007449,-0.015755,0.000883
+secondary_7777,phase6j_archived_pooled_clean_plus_tiny,True,0.203554,0.248322,127,,,,-0.044768,,
+secondary_7777,phase6j_archived_pooled_clean_plus_medium,True,0.621477,0.585845,127,,,,0.035632,,
