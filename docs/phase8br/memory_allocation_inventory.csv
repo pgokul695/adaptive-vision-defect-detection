@@ -1,0 +1,6 @@
+stage,component,original_behavior,recovered_behavior,measured_peak_rss_mb
+STAGE_B_INFERENCE,train_bank_builder,All 4 scales retained simultaneously in RAM (~16.2 GB RSS),Per-scale extraction with del/gc.collect,1153.07 VRAM / <4000 RSS
+STAGE_C_SCALARS,per_image_ap_and_scalars,Single long-lived process across all 5 categories,Fresh isolated subprocess per category,1471.55
+STAGE_DE_LOCALIZATION,pooled_ap_auroc_aupro,In-memory sklearn 32M-pixel float64 + argsort (29.4 GB OOM),Disk-backed external sort in fresh subprocess per cat+arm,2173.95
+STAGE_FGHI_AGGREGATION,tables_bootstrap_figures,Loaded full category maps during aggregation,Compact scalar JSONs + lazy single-image gallery cards,1889.10
+

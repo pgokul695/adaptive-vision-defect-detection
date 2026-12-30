@@ -1,0 +1,52 @@
+phase: phase8b
+study_status: frozen_exploratory_real_defect_transfer_study_not_independent_confirmatory
+categories:
+- screw
+- cable
+- grid
+- capsule
+- wood
+arms:
+- B0_CNN_ONLY_NN
+- B1_SWIN_ONLY_NN
+- FIXED_0010_NN
+- STATIC_BALANCED
+- D_RELIABILITY_BALANCED
+- D_MEAN_S2
+- D_SHUFFLED_S2_LABEL_FREE
+- P0_PATCH_NN
+primary_comparison: D_RELIABILITY_BALANCED - D_MEAN_S2
+secondary_comparisons:
+- D_RELIABILITY_BALANCED - D_SHUFFLED_S2_LABEL_FREE
+- D_RELIABILITY_BALANCED - STATIC_BALANCED
+- D_RELIABILITY_BALANCED - FIXED_0010_NN
+- D_RELIABILITY_BALANCED - B1_SWIN_ONLY_NN
+- D_RELIABILITY_BALANCED - B0_CNN_ONLY_NN
+engineering_reference: P0_PATCH_NN (archived 224x224 baseline)
+resolution: 448
+bank: B_16384_paired_train_nominal_seed_42
+shuffle_intervention:
+  type: label_free_within_product_derangement
+  seed: 8080
+calibration:
+  split: calib_nominal
+  quantile: 0.95
+  method: linear
+  operator: '>='
+size_tiers_orig_area_frac:
+  tiny_max: 0.005
+  small_max: 0.02
+  medium_max: 0.1
+resource_limits:
+  max_gpu_min: 45
+  max_wall_min: 90
+  max_rss_gb: 8
+  max_disk_gb: 12
+bootstrap_replicates: 2000
+artifact_hashes:
+  D_RELIABILITY_BALANCED: a928c3cd958413a9c813c970b587c61ab7feb83db162472236db81214efaf1c1
+  STATIC_BALANCED: 145806694216e9b8694ed1826f8aedff4438dd735a699b21fb999ff8b5f0d1c7
+  P0_ARCHIVE_NPZ: 55db28db69054c8f05320e1960828113e3cd6121b0ae59e8a36a8c37a9c30c92
+  P0_CALIB_LOCK: c561b760dd0736e9ca916c9cf337f10a696be7780205d465eedfe9089a0668f9
+  P1_MANIFEST: 30bedbfbea6f65cee01f5ee09c8e65d591bbb2d88ec6b3fe7019d9543d7045cd
+  AUPRO_BOUNDED: f38a1a9569398f7537fa732f602d2ef9658a9c2d2c5d86a979f3535e21517f84

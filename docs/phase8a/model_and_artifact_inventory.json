@@ -1,0 +1,50 @@
+{
+  "input_geometry": "448x448",
+  "backbones": "frozen_resnet50_and_swin_tiny_4scales",
+  "paired_bank": {
+    "name": "B_16384",
+    "status": "NOT_PERSISTED_AS_FILE_RECONSTRUCTIBLE_FROM_TRAIN_NOMINAL",
+    "train_nominal_counts": {
+      "screw": 256,
+      "cable": 180,
+      "grid": 212,
+      "capsule": 175,
+      "wood": 197
+    }
+  },
+  "checkpoints": {
+    "D_RELIABILITY_BALANCED": {
+      "path": "runs/phase6j/d_reliability_balanced.pt",
+      "sha256_prefix": "a928c3cd958413a9",
+      "size_bytes": 184137
+    },
+    "STATIC_BALANCED": {
+      "path": "runs/phase6j/static_balanced.pt",
+      "sha256_prefix": "145806694216e9b8",
+      "size_bytes": 2217
+    },
+    "B0_CNN_ONLY_NN": {
+      "path": "non_parametric_B_16384",
+      "note": "alpha_s = 1.0 across all 4 scales"
+    },
+    "B1_SWIN_ONLY_NN": {
+      "path": "non_parametric_B_16384",
+      "note": "alpha_s = 0.0 across all 4 scales"
+    },
+    "FIXED_0010_NN": {
+      "path": "non_parametric_B_16384",
+      "note": "Swin at scales 0,1,3; CNN at scale 2"
+    },
+    "D_MEAN_S2": {
+      "constant_source": "train_nominal_only_leave_one_source_out",
+      "global_mean": 0.6755
+    },
+    "D_SHUFFLED_S2_LABEL_FREE": {
+      "note": "Replacement for archived within-kind shuffle; fixed seeded derangement across all test_final images within each product category (zero defect/mask labels used)."
+    }
+  },
+  "engineering_reference_separate": {
+    "P0_PATCH_NN": "Deployed 15-category ResNet-50 layer2+3 224x224 baseline (kept strictly separate)"
+  }
+}
+

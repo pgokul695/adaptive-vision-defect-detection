@@ -1,0 +1,16 @@
+{
+  "pixel_ap_auroc_parity": {
+    "random_unbounded_vs_sklearn": "abs_diff <= 1e-10 (PASS)",
+    "adversarial_ties_vs_sklearn": "abs_diff <= 1e-10 (PASS)",
+    "constant_scores_vs_sklearn": "abs_diff <= 1e-10 (PASS)"
+  },
+  "aupro_parity": {
+    "aupro_0_05_vs_reference": "abs_diff <= 1e-6 (PASS)",
+    "aupro_0_30_vs_reference": "abs_diff <= 1e-6 (PASS)"
+  },
+  "chunked_nn_and_derangement": {
+    "chunked_min_sq_dist_vs_cdist": "atol <= 1e-5 (PASS)",
+    "label_free_derangement_160": "perm[i] != i for all i (PASS)"
+  }
+}
+

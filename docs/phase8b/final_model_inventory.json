@@ -1,0 +1,32 @@
+{
+  "arms": [
+    "B0_CNN_ONLY_NN",
+    "B1_SWIN_ONLY_NN",
+    "FIXED_0010_NN",
+    "STATIC_BALANCED",
+    "D_RELIABILITY_BALANCED",
+    "D_MEAN_S2",
+    "D_SHUFFLED_S2_LABEL_FREE",
+    "P0_PATCH_NN"
+  ],
+  "artifact_hashes": {
+    "D_RELIABILITY_BALANCED": "a928c3cd958413a9c813c970b587c61ab7feb83db162472236db81214efaf1c1",
+    "STATIC_BALANCED": "145806694216e9b8694ed1826f8aedff4438dd735a699b21fb999ff8b5f0d1c7",
+    "P0_ARCHIVE_NPZ": "55db28db69054c8f05320e1960828113e3cd6121b0ae59e8a36a8c37a9c30c92",
+    "P0_CALIB_LOCK": "c561b760dd0736e9ca916c9cf337f10a696be7780205d465eedfe9089a0668f9",
+    "P1_MANIFEST": "30bedbfbea6f65cee01f5ee09c8e65d591bbb2d88ec6b3fe7019d9543d7045cd",
+    "AUPRO_BOUNDED": "f38a1a9569398f7537fa732f602d2ef9658a9c2d2c5d86a979f3535e21517f84"
+  },
+  "categories": [
+    "screw",
+    "cable",
+    "grid",
+    "capsule",
+    "wood"
+  ],
+  "expected_test_final": {
+    "total": 599,
+    "normal": 162,
+    "defective": 437
+  }
+}

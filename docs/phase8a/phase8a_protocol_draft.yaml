@@ -1,0 +1,35 @@
+phase: phase8a_draft
+status: DRAFT_STOPPED_FOR_REVIEW_DO_NOT_EXECUTE
+dataset:
+  name: mvtec_ad1
+  manifest: model/data/manifests/v1/p1_one_class_mvtec_ad1.json
+  exposure_classification: previously_exposed_exploratory_comparison
+  categories: [screw, cable, grid, capsule, wood]
+  splits:
+    bank_fit: train_nominal (1020 images)
+    threshold_calibration: calib_nominal (127 images)
+    evaluation: test_final (599 images: 162 normal, 437 defective)
+models:
+  - B0_CNN_ONLY_NN
+  - B1_SWIN_ONLY_NN
+  - FIXED_0010_NN
+  - STATIC_BALANCED
+  - D_RELIABILITY_BALANCED
+  - D_MEAN_S2
+  - D_SHUFFLED_S2_LABEL_FREE
+engineering_reference_separate: P0_PATCH_NN
+operational_target:
+  pooled_recall_min: 0.90
+  pooled_fpr_max: 0.05
+  macro_recall_min: 0.90
+  macro_fpr_max: 0.05
+localization_estimands:
+  - category_macro_pooled_pixel_ap_with_clean
+  - per_image_pixel_ap_defective_only
+  - exact_aupro_0_05_bounded_evaluator
+  - size_stratified_mask_area_tiers: {tiny_max_frac: 0.005, small_max_frac: 0.02}
+human_review_packages:
+  R1: runs/phase8a/reviewer_packages/R1/review_interface_R1.html
+  R2: runs/phase8a/reviewer_packages/R2/review_interface_R2.html
+  R3: runs/phase8a/reviewer_packages/R3/review_interface_R3.html
+

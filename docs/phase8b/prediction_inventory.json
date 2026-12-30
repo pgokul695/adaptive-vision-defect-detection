@@ -1,0 +1,27 @@
+{
+  "screw": {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase8b/predictions/screw_predictions.npz",
+    "sha256": "760f43583e03e721575ca6c8e4fedb9b469a4b5708612b3e7db8b2ace7e90d03",
+    "size_bytes": 901217478
+  },
+  "cable": {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase8b/predictions/cable_predictions.npz",
+    "sha256": "a8dc17a7ae1a5ae3d1ddccaad3f1eae12886324ae037a890b8c8eb813e7e3699",
+    "size_bytes": 844895358
+  },
+  "grid": {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase8b/predictions/grid_predictions.npz",
+    "sha256": "a523b0d4cd33a431ffe7c0cee034498bf4ab5526ad1190389d1aeed9c84ca313",
+    "size_bytes": 439347510
+  },
+  "capsule": {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase8b/predictions/capsule_predictions.npz",
+    "sha256": "6092277739d408e47ebe634befd6b952d5233836d400ca69e3fab9cdad77754f",
+    "size_bytes": 743503350
+  },
+  "wood": {
+    "path": "/home/gokul-p/Project/Main Project/runs/phase8b/predictions/wood_predictions.npz",
+    "sha256": "45e0c13725f2ee5b62b50fbf1ee0afe6a0a5413d40ddc270fe9626db063dd0f0",
+    "size_bytes": 444973142
+  }
+}

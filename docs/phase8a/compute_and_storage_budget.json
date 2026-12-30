@@ -1,0 +1,29 @@
+{
+  "measured_system_resources": {
+    "disk_free_bytes": 87781974016,
+    "disk_free_gib": 81.75,
+    "host_ram_total_mb": 32034,
+    "host_ram_available_mb": 20875,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "gpu_vram_total_mb": 4096,
+    "gpu_vram_free_mb": 2587
+  },
+  "estimated_phase8b_requirements_one_category_at_a_time": {
+    "categories": ["screw", "cable", "grid", "capsule", "wood"],
+    "total_train_normal_for_bank_rebuild": 1020,
+    "total_calib_normal": 127,
+    "total_test_final": 599,
+    "estimated_bank_ram_per_cat_mb": 240,
+    "estimated_gpu_time_5cat_minutes": "18-28 GPU minutes on GTX 1650 (448x448 frozen extraction + chunked NN)",
+    "estimated_cpu_aupro_time_5cat_minutes": "10-15 CPU minutes (bounded-memory Phase 3E.1/3F.2C-R evaluator)",
+    "estimated_disk_fp32_maps_gb": 1.4,
+    "peak_host_rss_target_gb": 8.0
+  },
+  "execution_safeguards": [
+    "Process one category at a time",
+    "Reuse deterministic B_16384 bank construction in RAM without persisting 448x448 duplicate banks",
+    "Separate raw float32 distance maps from display-normalized heatmaps",
+    "Use bounded-memory AUPRO evaluator (never allocate full-category native masks simultaneously)"
+  ]
+}
+

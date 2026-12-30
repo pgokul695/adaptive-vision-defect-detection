@@ -1,0 +1,61 @@
+{
+  "calibration_lock": {
+    "exists": true,
+    "sha256": "33446d8b38944744fd80145e5cafdad6a4c6585b88631aa1b666c272b3046ef8"
+  },
+  "predictions": {
+    "screw": {
+      "path": "runs/phase8b/predictions/screw_predictions.npz",
+      "sha256": "760f43583e03e721575ca6c8e4fedb9b469a4b5708612b3e7db8b2ace7e90d03",
+      "size_bytes": 901217478,
+      "n": 160,
+      "n_norm": 41,
+      "n_def": 119,
+      "d_score_min": 3.883574962615967,
+      "d_score_max": 8.509260177612305
+    },
+    "cable": {
+      "path": "runs/phase8b/predictions/cable_predictions.npz",
+      "sha256": "a8dc17a7ae1a5ae3d1ddccaad3f1eae12886324ae037a890b8c8eb813e7e3699",
+      "size_bytes": 844895358,
+      "n": 150,
+      "n_norm": 58,
+      "n_def": 92,
+      "d_score_min": 2.8175837993621826,
+      "d_score_max": 6.280309677124023
+    },
+    "grid": {
+      "path": "runs/phase8b/predictions/grid_predictions.npz",
+      "sha256": "a523b0d4cd33a431ffe7c0cee034498bf4ab5526ad1190389d1aeed9c84ca313",
+      "size_bytes": 439347510,
+      "n": 78,
+      "n_norm": 21,
+      "n_def": 57,
+      "d_score_min": 2.0263726711273193,
+      "d_score_max": 12.025164604187012
+    },
+    "capsule": {
+      "path": "runs/phase8b/predictions/capsule_predictions.npz",
+      "sha256": "6092277739d408e47ebe634befd6b952d5233836d400ca69e3fab9cdad77754f",
+      "size_bytes": 743503350,
+      "n": 132,
+      "n_norm": 23,
+      "n_def": 109,
+      "d_score_min": 3.973702907562256,
+      "d_score_max": 17.63676643371582
+    },
+    "wood": {
+      "path": "runs/phase8b/predictions/wood_predictions.npz",
+      "sha256": "45e0c13725f2ee5b62b50fbf1ee0afe6a0a5413d40ddc270fe9626db063dd0f0",
+      "size_bytes": 444973142,
+      "n": 79,
+      "n_norm": 19,
+      "n_def": 60,
+      "d_score_min": 2.159623861312866,
+      "d_score_max": 12.195649147033691
+    }
+  },
+  "total_images": 599,
+  "total_norm": 162,
+  "total_def": 437
+}

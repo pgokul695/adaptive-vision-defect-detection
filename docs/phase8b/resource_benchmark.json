@@ -1,0 +1,10 @@
+{
+  "category": "screw",
+  "train_n": 256,
+  "calib_n": 32,
+  "screw_train_plus_calib_s": 264.49,
+  "screw_train_mean_alpha": 0.6886122561991215,
+  "peak_vram_mb": 1153.07,
+  "peak_rss_mb": 16267.18,
+  "projected_5cat_gpu_min": 24.24
+}
