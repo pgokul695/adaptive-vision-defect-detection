@@ -1,0 +1,4 @@
+arm,model_id,status,attempted_requests,successful_responses,schema_compliance_rate,grounding_pass_rate,unsupported_claims_total,critical_contradictions,mean_words,mean_latency_s,median_latency_s,latency_range_s,input_tokens,output_tokens,thinking_tokens,quota_failures,truncated_outputs,deterministic_fallback_count
+T0_DETERMINISTIC,deterministic_local,COMPLETE,8,8,1.0,1.0,0,0,152,0.0,0.0,0.0000-0.0000,0,0,0,0,0,0
+T1_GEMINI_HELIUM,gemini-helium,COMPLETE,8,0,0.0,0.0,8,8,0.0,19.0225,21.7272,2.4667-30.1707,2947,0,2048,0,2,8
+T2_GEMINI_HYDROGEN,gemini-4-hydrogen,COMPLETE,8,0,0.0,0.0,8,8,0.0,15.7494,16.0677,1.6537-30.1448,5894,0,4098,0,4,8

@@ -1,0 +1,150 @@
+{
+  "mode": "DRY_RUN_DEFAULT",
+  "external_calls_executed": 0,
+  "planned_benchmark_requests": {
+    "gemini-helium": 8,
+    "gemini-4-hydrogen": 8,
+    "total": 16
+  },
+  "images_uploaded": 0,
+  "sdk_retry_attempts_per_call": 1,
+  "api_key_configured_in_env_or_dotenv": true,
+  "free_tier_project_verified_locally": false,
+  "estimated_max_input_tokens_per_case": 900,
+  "estimated_max_output_tokens_per_case": 1024,
+  "estimated_max_total_tokens_16_calls": 30784,
+  "sample_outgoing_requests": {
+    "gemini-helium": {
+      "model": "gemini-helium",
+      "contents": [
+        "You are summarizing an industrial surface inspection from the adaptive CNN-Swin model (D_RELIABILITY_BALANCED).\nUse ONLY the provided sanitized JSON evidence. Cite exact evidence field names in brackets [field_name] for factual claims.\nDistinguish single-pass inference_evidence from additional_pass_interventions (which require extra passes).\nAddress: inspection summary, spatial localization, CNN evidence, Transformer evidence, adaptive fusion behavior, intervention evidence, uncertainty/limitations, and suggested human inspection action.\nKeep the visible explanation concise (~80-150 words across fields).\nStrict Rules:\n1. Do NOT invent defect labels (crack, scratch, scar, etc.), severity, physical root causes, or repair/replace advice.\n2. Do NOT claim pass/fail, 'no anomaly detected', 'decision changed', or safe/certified for dispatch (no threshold applied).\n3. Do NOT treat raw distances or gate weights as confidence/probability, or claim higher gate weight proves correctness.\n4. Do NOT call any map Grad-CAM or Swin attention rollout, and do NOT claim attention proves causality.\n5. Do NOT confuse this CNN-Swin model with the separate P0 demo.\n6. Explicitly state when pass/fail status, defect type, and ground-truth accuracy are unavailable.\n",
+        "{\n  \"case_id\": \"case_9b7c55a9\",\n  \"product\": \"screw\",\n  \"model_id\": \"D_RELIABILITY_BALANCED\",\n  \"inference_evidence\": {\n    \"anomaly_score\": 4.506934,\n    \"score_rule\": \"max_over_448x448_4scale_fused_map_no_threshold_pass_fail\",\n    \"strongest_region_orig_coords\": {\n      \"rule\": \"connected_component_of_pixels_ge_0.85_max_containing_peak\",\n      \"bbox_xyxy\": [\n        722,\n        759,\n        759,\n        799\n      ],\n      \"peak_xy\": [\n        735,\n        782\n      ],\n      \"area_frac_above_85pct\": 0.00263,\n      \"is_diffuse\": false\n    },\n    \"scale2_branch_evidence\": {\n      \"d_cnn_s2_peak\": 5.2058,\n      \"d_swin_s2_peak\": 7.688642,\n      \"d_cnn_s2_mean\": 0.979674,\n      \"d_swin_s2_mean\": 0.996494\n    },\n    \"gate_weights_summary\": {\n      \"alpha_convention\": \"1.0=CNN_at_scale2, 0.0=Swin_at_scale2\",\n      \"alpha_in_predicted_region_mean\": 0.990293,\n      \"alpha_rest_of_image_mean\": 0.70276,\n      \"alpha_global_mean\": 0.703189\n    }\n  },\n  \"additional_pass_interventions\": {\n    \"note\": \"Requires additional model passes; not part of single-pass inference.\",\n    \"score_delta_mean_minus_model\": 0.165933,\n    \"direction_mean\": \"increased\",\n    \"score_delta_shuffled_minus_model\": 0.172531,\n    \"direction_shuffled\": \"increased\",\n    \"score_delta_b1_swin_minus_model\": 0.327878,\n    \"score_delta_fixed0010_cnn_minus_model\": -0.003389,\n    \"m_attn_case_study_score\": 4.507401,\n    \"m_attn_delta_uniform_minus_attn\": 1e-06,\n    \"m_attn_delta_transferred_minus_attn\": 1.2e-05\n  },\n  \"provenance_tiers\": {\n    \"available_at_inference\": [\n      \"anomaly_score\",\n      \"strongest_region_orig_coords\",\n      \"scale2_branch_evidence\",\n      \"gate_weights_summary\"\n    ],\n    \"requires_additional_model_pass\": [\n      \"additional_pass_interventions\"\n    ]\n  }\n}"
+      ],
+      "config": {
+        "max_output_tokens": 1024,
+        "response_mime_type": "application/json",
+        "response_schema": {
+          "type": "object",
+          "required": [
+            "case_id",
+            "inspection_summary",
+            "localization_explanation",
+            "cnn_evidence",
+            "transformer_evidence",
+            "adaptive_fusion_explanation",
+            "intervention_explanation",
+            "uncertainty_and_limitations",
+            "suggested_inspection_action",
+            "supporting_evidence_ids"
+          ],
+          "properties": {
+            "case_id": {
+              "type": "string"
+            },
+            "inspection_summary": {
+              "type": "string"
+            },
+            "localization_explanation": {
+              "type": "string"
+            },
+            "cnn_evidence": {
+              "type": "string"
+            },
+            "transformer_evidence": {
+              "type": "string"
+            },
+            "adaptive_fusion_explanation": {
+              "type": "string"
+            },
+            "intervention_explanation": {
+              "type": "string"
+            },
+            "uncertainty_and_limitations": {
+              "type": "string"
+            },
+            "suggested_inspection_action": {
+              "type": "string"
+            },
+            "supporting_evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "thinking_level": "HIGH",
+        "include_thoughts": false,
+        "http_retry_attempts": 1,
+        "timeout_s": 30.0,
+        "tools": "DISABLED"
+      }
+    },
+    "gemini-4-hydrogen": {
+      "model": "gemini-4-hydrogen",
+      "contents": [
+        "You are summarizing an industrial surface inspection from the adaptive CNN-Swin model (D_RELIABILITY_BALANCED).\nUse ONLY the provided sanitized JSON evidence. Cite exact evidence field names in brackets [field_name] for factual claims.\nDistinguish single-pass inference_evidence from additional_pass_interventions (which require extra passes).\nAddress: inspection summary, spatial localization, CNN evidence, Transformer evidence, adaptive fusion behavior, intervention evidence, uncertainty/limitations, and suggested human inspection action.\nKeep the visible explanation concise (~80-150 words across fields).\nStrict Rules:\n1. Do NOT invent defect labels (crack, scratch, scar, etc.), severity, physical root causes, or repair/replace advice.\n2. Do NOT claim pass/fail, 'no anomaly detected', 'decision changed', or safe/certified for dispatch (no threshold applied).\n3. Do NOT treat raw distances or gate weights as confidence/probability, or claim higher gate weight proves correctness.\n4. Do NOT call any map Grad-CAM or Swin attention rollout, and do NOT claim attention proves causality.\n5. Do NOT confuse this CNN-Swin model with the separate P0 demo.\n6. Explicitly state when pass/fail status, defect type, and ground-truth accuracy are unavailable.\n",
+        "{\n  \"case_id\": \"case_9b7c55a9\",\n  \"product\": \"screw\",\n  \"model_id\": \"D_RELIABILITY_BALANCED\",\n  \"inference_evidence\": {\n    \"anomaly_score\": 4.506934,\n    \"score_rule\": \"max_over_448x448_4scale_fused_map_no_threshold_pass_fail\",\n    \"strongest_region_orig_coords\": {\n      \"rule\": \"connected_component_of_pixels_ge_0.85_max_containing_peak\",\n      \"bbox_xyxy\": [\n        722,\n        759,\n        759,\n        799\n      ],\n      \"peak_xy\": [\n        735,\n        782\n      ],\n      \"area_frac_above_85pct\": 0.00263,\n      \"is_diffuse\": false\n    },\n    \"scale2_branch_evidence\": {\n      \"d_cnn_s2_peak\": 5.2058,\n      \"d_swin_s2_peak\": 7.688642,\n      \"d_cnn_s2_mean\": 0.979674,\n      \"d_swin_s2_mean\": 0.996494\n    },\n    \"gate_weights_summary\": {\n      \"alpha_convention\": \"1.0=CNN_at_scale2, 0.0=Swin_at_scale2\",\n      \"alpha_in_predicted_region_mean\": 0.990293,\n      \"alpha_rest_of_image_mean\": 0.70276,\n      \"alpha_global_mean\": 0.703189\n    }\n  },\n  \"additional_pass_interventions\": {\n    \"note\": \"Requires additional model passes; not part of single-pass inference.\",\n    \"score_delta_mean_minus_model\": 0.165933,\n    \"direction_mean\": \"increased\",\n    \"score_delta_shuffled_minus_model\": 0.172531,\n    \"direction_shuffled\": \"increased\",\n    \"score_delta_b1_swin_minus_model\": 0.327878,\n    \"score_delta_fixed0010_cnn_minus_model\": -0.003389,\n    \"m_attn_case_study_score\": 4.507401,\n    \"m_attn_delta_uniform_minus_attn\": 1e-06,\n    \"m_attn_delta_transferred_minus_attn\": 1.2e-05\n  },\n  \"provenance_tiers\": {\n    \"available_at_inference\": [\n      \"anomaly_score\",\n      \"strongest_region_orig_coords\",\n      \"scale2_branch_evidence\",\n      \"gate_weights_summary\"\n    ],\n    \"requires_additional_model_pass\": [\n      \"additional_pass_interventions\"\n    ]\n  }\n}"
+      ],
+      "config": {
+        "max_output_tokens": 1024,
+        "response_mime_type": "application/json",
+        "response_schema": {
+          "type": "object",
+          "required": [
+            "case_id",
+            "inspection_summary",
+            "localization_explanation",
+            "cnn_evidence",
+            "transformer_evidence",
+            "adaptive_fusion_explanation",
+            "intervention_explanation",
+            "uncertainty_and_limitations",
+            "suggested_inspection_action",
+            "supporting_evidence_ids"
+          ],
+          "properties": {
+            "case_id": {
+              "type": "string"
+            },
+            "inspection_summary": {
+              "type": "string"
+            },
+            "localization_explanation": {
+              "type": "string"
+            },
+            "cnn_evidence": {
+              "type": "string"
+            },
+            "transformer_evidence": {
+              "type": "string"
+            },
+            "adaptive_fusion_explanation": {
+              "type": "string"
+            },
+            "intervention_explanation": {
+              "type": "string"
+            },
+            "uncertainty_and_limitations": {
+              "type": "string"
+            },
+            "suggested_inspection_action": {
+              "type": "string"
+            },
+            "supporting_evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "thinking_level": "HIGH",
+        "include_thoughts": false,
+        "http_retry_attempts": 1,
+        "timeout_s": 30.0,
+        "tools": "DISABLED"
+      }
+    }
+  }
+}

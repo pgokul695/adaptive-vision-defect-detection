@@ -1,0 +1,233 @@
+{
+  "T0_DETERMINISTIC": {
+    "status": "COMPLETE",
+    "cases": [
+      {
+        "case_id": "case_9b7c55a9",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      },
+      {
+        "case_id": "case_88307939",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      },
+      {
+        "case_id": "case_5eedd3d6",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      },
+      {
+        "case_id": "case_43b7f1d1",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      },
+      {
+        "case_id": "case_88af295e",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      },
+      {
+        "case_id": "case_d34e4ba4",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      },
+      {
+        "case_id": "case_a11c68c3",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      },
+      {
+        "case_id": "case_1467d4f0",
+        "status": "ok",
+        "valid": true,
+        "validation_errors": [],
+        "manual_review_flags": [
+          "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+        ]
+      }
+    ]
+  },
+  "T1_GEMINI_HELIUM": {
+    "status": "COMPLETE",
+    "cases": [
+      {
+        "case_id": "case_9b7c55a9",
+        "status": "transient_5xx",
+        "valid": false,
+        "validation_errors": [
+          "transient_5xx"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_88307939",
+        "status": "transient_5xx",
+        "valid": false,
+        "validation_errors": [
+          "transient_5xx"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_5eedd3d6",
+        "status": "truncated_max_tokens",
+        "valid": false,
+        "validation_errors": [
+          "truncated_max_tokens"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_43b7f1d1",
+        "status": "error:ServerError",
+        "valid": false,
+        "validation_errors": [
+          "error:ServerError"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_88af295e",
+        "status": "error:ServerError",
+        "valid": false,
+        "validation_errors": [
+          "error:ServerError"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_d34e4ba4",
+        "status": "truncated_max_tokens",
+        "valid": false,
+        "validation_errors": [
+          "truncated_max_tokens"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_a11c68c3",
+        "status": "transient_5xx",
+        "valid": false,
+        "validation_errors": [
+          "transient_5xx"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_1467d4f0",
+        "status": "error:ReadTimeout",
+        "valid": false,
+        "validation_errors": [
+          "error:ReadTimeout"
+        ],
+        "manual_review_flags": []
+      }
+    ]
+  },
+  "T2_GEMINI_HYDROGEN": {
+    "status": "COMPLETE",
+    "cases": [
+      {
+        "case_id": "case_9b7c55a9",
+        "status": "transient_5xx",
+        "valid": false,
+        "validation_errors": [
+          "transient_5xx"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_88307939",
+        "status": "error:ServerError",
+        "valid": false,
+        "validation_errors": [
+          "error:ServerError"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_5eedd3d6",
+        "status": "error:ReadTimeout",
+        "valid": false,
+        "validation_errors": [
+          "error:ReadTimeout"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_43b7f1d1",
+        "status": "truncated_max_tokens",
+        "valid": false,
+        "validation_errors": [
+          "truncated_max_tokens"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_88af295e",
+        "status": "truncated_max_tokens",
+        "valid": false,
+        "validation_errors": [
+          "truncated_max_tokens"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_d34e4ba4",
+        "status": "truncated_max_tokens",
+        "valid": false,
+        "validation_errors": [
+          "truncated_max_tokens"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_a11c68c3",
+        "status": "truncated_max_tokens",
+        "valid": false,
+        "validation_errors": [
+          "truncated_max_tokens"
+        ],
+        "manual_review_flags": []
+      },
+      {
+        "case_id": "case_1467d4f0",
+        "status": "transient_5xx",
+        "valid": false,
+        "validation_errors": [
+          "transient_5xx"
+        ],
+        "manual_review_flags": []
+      }
+    ]
+  }
+}

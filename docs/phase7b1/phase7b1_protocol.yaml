@@ -1,0 +1,31 @@
+phase: phase7b1
+mode_a_arms:
+  T0_DETERMINISTIC: deterministic_local
+  T1_GEMINI_HELIUM: gemini-helium
+  T2_GEMINI_HYDROGEN: gemini-4-hydrogen
+mode_b_fallback_chain:
+- gemini-helium
+- gemini-4-hydrogen
+- gemini-3.5-flash-lite
+- deterministic_local
+sdk: google-genai==2.11.0
+thinking_level: HIGH
+max_output_tokens: 1024
+omit_temperature: true
+max_attempts_total: 16
+sdk_retry_attempts: 1
+case_ids:
+- case_9b7c55a9
+- case_88307939
+- case_5eedd3d6
+- case_43b7f1d1
+- case_88af295e
+- case_d34e4ba4
+- case_a11c68c3
+- case_1467d4f0
+free_tier_only: true
+images_uploaded: false
+prompt_sha256: 4dca3577a8f0b7484d4dd0af70677a18e233ba763b68612c1fe7079630e80223
+response_schema_sha256: 3a1ced1178429ed3c5391d2153eca8c7de0f554bd8a5268d0d0a9f568c0e62fd
+sanitized_inputs_sha256: b2e3f6cc238c453bf4d61e867235c6f9396be04977cff30fa9b0a71449257d42
+blinded_kit_sha256: 52d4130fdeb7558d6f1a2b7af725c79faa650afafd0b6d1425097be05141dbba
