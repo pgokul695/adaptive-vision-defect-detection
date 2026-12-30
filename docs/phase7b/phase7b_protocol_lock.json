@@ -1,0 +1,25 @@
+{
+  "phase": "phase7b",
+  "model_id": "gemini-3.5-flash-lite",
+  "generation_params": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_output_tokens": 512,
+    "response_mime_type": "application/json"
+  },
+  "num_cases": 8,
+  "case_ids": [
+    "case_9b7c55a9",
+    "case_88307939",
+    "case_5eedd3d6",
+    "case_43b7f1d1",
+    "case_88af295e",
+    "case_d34e4ba4",
+    "case_a11c68c3",
+    "case_1467d4f0"
+  ],
+  "sanitized_inputs_sha256": "b2e3f6cc238c453bf4d61e867235c6f9396be04977cff30fa9b0a71449257d42",
+  "prompt_sha256": "fa91ecf1372c88e420f9511fb817bbf9acfd49201c61f90a6580f7acb89c2e5d",
+  "response_schema_sha256": "710de5cf554e3007c52d3622a51483f5accb7c31a47eaf36e64cda4843c940c9",
+  "blinded_kit_sha256": "c4ea0868d751b5abe93425e0a173bea4b9c79bb918ca702d5ae6f946ad898dde"
+}

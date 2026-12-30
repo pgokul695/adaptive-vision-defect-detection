@@ -1,0 +1,59 @@
+{
+  "mode": "DRY_RUN_DEFAULT",
+  "external_calls_executed": 0,
+  "total_planned_requests": 8,
+  "request_type": "text_only_structured_json",
+  "images_uploaded": 0,
+  "model_id": "gemini-3.5-flash-lite",
+  "fallback_models_if_unavailable": [
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash"
+  ],
+  "api_key_env_present": false,
+  "billing_note": "Standard Gemini API per-token charges may apply depending on the user's API tier (free tier vs paid billing). Zero calls sent in dry-run.",
+  "sanitized_outgoing_payload_sample": {
+    "model": "gemini-3.5-flash-lite",
+    "config": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_output_tokens": 512,
+      "response_mime_type": "application/json",
+      "response_schema": {
+        "type": "object",
+        "required": [
+          "summary",
+          "observed_evidence_claims",
+          "intervention_claims",
+          "unknowns"
+        ],
+        "properties": {
+          "summary": {
+            "type": "string"
+          },
+          "observed_evidence_claims": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "intervention_claims": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "unknowns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "contents": [
+      "You are summarizing an industrial surface inspection produced by the adaptive CNN-Swin model (D_RELIABILITY_BALANCED).\nUse ONLY the provided JSON evidence fields. Cite the exact field name in brackets [field_name] after each factual claim.\nDo NOT confuse single-pass inference_evidence with additional_pass_interventions.\nStrict Rules:\n1. Do NOT invent defect types (e.g., crack, scratch, scar), severity levels, physical root causes, or repair/replace advice.\n2. Do NOT claim pass/fail status, 'no anomaly detected', or 'decision changed' (no frozen threshold is applied).\n3. Do NOT convert raw anomaly scores or gate weights into probabilities or confidence.\n4. Do NOT call any map Grad-CAM or Swin attention rollout.\n5. Do NOT confuse this CNN-Swin model with the separate P0 demo.\n6. State uncertainty explicitly when ground-truth masks and operating thresholds are absent.\n",
+      "{\n  \"case_id\": \"case_9b7c55a9\",\n  \"product\": \"screw\",\n  \"model_id\": \"D_RELIABILITY_BALANCED\",\n  \"inference_evidence\": {\n    \"anomaly_score\": 4.506934,\n    \"score_rule\": \"max_over_448x448_4scale_fused_map_no_threshold_pass_fail\",\n    \"strongest_region_orig_coords\": {\n      \"rule\": \"connected_component_of_pixels_ge_0.85_max_containing_peak\",\n      \"bbox_xyxy\": [\n        722,\n        759,\n        759,\n        799\n      ],\n      \"peak_xy\": [\n        735,\n        782\n      ],\n      \"area_frac_above_85pct\": 0.00263,\n      \"is_diffuse\": false\n    },\n    \"scale2_branch_evidence\": {\n      \"d_cnn_s2_peak\": 5.2058,\n      \"d_swin_s2_peak\": 7.688642,\n      \"d_cnn_s2_mean\": 0.979674,\n      \"d_swin_s2_mean\": 0.996494\n    },\n    \"gate_weights_summary\": {\n      \"alpha_convention\": \"1.0=CNN_at_scale2, 0.0=Swin_at_scale2\",\n      \"alpha_in_predicted_region_mean\": 0.990293,\n      \"alpha_rest_of_image_mean\": 0.70276,\n      \"alpha_global_mean\": 0.703189\n    }\n  },\n  \"additional_pass_interventions\": {\n    \"note\": \"Requires additional model passes; not part of single-pass inference.\",\n    \"score_delta_mean_minus_model\": 0.165933,\n    \"direction_mean\": \"increased\",\n    \"score_delta_shuffled_minus_model\": 0.172531,\n    \"direction_shuffled\": \"increased\",\n    \"score_delta_b1_swin_minus_model\": 0.327878,\n    \"score_delta_fixed0010_cnn_minus_model\": -0.003389,\n    \"m_attn_case_study_score\": 4.507401,\n    \"m_attn_delta_uniform_minus_attn\": 1e-06,\n    \"m_attn_delta_transferred_minus_attn\": 1.2e-05\n  },\n  \"provenance_tiers\": {\n    \"available_at_inference\": [\n      \"anomaly_score\",\n      \"strongest_region_orig_coords\",\n      \"scale2_branch_evidence\",\n      \"gate_weights_summary\"\n    ],\n    \"requires_additional_model_pass\": [\n      \"additional_pass_interventions\"\n    ]\n  }\n}"
+    ]
+  }
+}

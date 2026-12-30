@@ -91,3 +91,6 @@ Thumbs.db
 *.sublime-workspace
 *.swp
 *.swo
+
+# Private blinded review keys
+docs/phase7b/*_private.json

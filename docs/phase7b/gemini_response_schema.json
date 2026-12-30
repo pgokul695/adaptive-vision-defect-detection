@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "summary",
+    "observed_evidence_claims",
+    "intervention_claims",
+    "unknowns"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "observed_evidence_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "intervention_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
