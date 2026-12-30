@@ -1,0 +1,17 @@
+model_id,case_id,status,http_code_or_exc,finish_reason,model_version,latency_s,input_tokens,output_tokens,thinking_tokens,total_tokens,usage_missing,error_summary
+gemini-helium,case_9b7c55a9,transient_5xx,503,,,9.7874,,,,,True,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand "
+gemini-helium,case_88307939,transient_5xx,503,,,2.4667,,,,,True,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand "
+gemini-helium,case_5eedd3d6,truncated_max_tokens,200,FinishReason.MAX_TOKENS,gemini-helium,18.9845,1472,,1024,2496,False,Expecting value: line 1 column 1 (char 0)
+gemini-helium,case_43b7f1d1,error:ServerError,unknown,,,29.979,,,,,True,"504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+gemini-helium,case_88af295e,error:ServerError,unknown,,,30.0908,,,,,True,"504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+gemini-helium,case_d34e4ba4,truncated_max_tokens,200,FinishReason.MAX_TOKENS,gemini-helium,24.4699,1475,,1024,2499,False,Expecting value: line 1 column 1 (char 0)
+gemini-helium,case_a11c68c3,transient_5xx,503,,,6.2312,,,,,True,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand "
+gemini-helium,case_1467d4f0,error:ReadTimeout,timeout,,,30.1707,,,,,True,The read operation timed out
+gemini-4-hydrogen,case_9b7c55a9,transient_5xx,503,,,1.6537,,,,,True,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand "
+gemini-4-hydrogen,case_88307939,error:ServerError,unknown,,,30.0675,,,,,True,"504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status':"
+gemini-4-hydrogen,case_5eedd3d6,error:ReadTimeout,timeout,,,30.1448,,,,,True,The read operation timed out
+gemini-4-hydrogen,case_43b7f1d1,truncated_max_tokens,200,FinishReason.MAX_TOKENS,gemini-4-hydrogen,7.2871,1472,,1024,2496,False,Expecting value: line 1 column 1 (char 0)
+gemini-4-hydrogen,case_88af295e,truncated_max_tokens,200,FinishReason.MAX_TOKENS,gemini-4-hydrogen,25.2254,1479,,1024,2503,False,Expecting value: line 1 column 1 (char 0)
+gemini-4-hydrogen,case_d34e4ba4,truncated_max_tokens,200,FinishReason.MAX_TOKENS,gemini-4-hydrogen,4.1096,1475,,1024,2499,False,Expecting value: line 1 column 1 (char 0)
+gemini-4-hydrogen,case_a11c68c3,truncated_max_tokens,200,FinishReason.MAX_TOKENS,gemini-4-hydrogen,24.8482,1468,,1026,2494,False,Expecting value: line 1 column 1 (char 0)
+gemini-4-hydrogen,case_1467d4f0,transient_5xx,503,,,2.6586,,,,,True,"503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand "

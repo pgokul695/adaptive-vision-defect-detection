@@ -1,0 +1,83 @@
+{
+  "T0_DETERMINISTIC": {
+    "status": "COMPLETE",
+    "cases": [
+      {
+        "case_id": "case_9b7c55a9",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      },
+      {
+        "case_id": "case_88307939",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      },
+      {
+        "case_id": "case_5eedd3d6",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      },
+      {
+        "case_id": "case_43b7f1d1",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      },
+      {
+        "case_id": "case_88af295e",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      },
+      {
+        "case_id": "case_d34e4ba4",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      },
+      {
+        "case_id": "case_a11c68c3",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      },
+      {
+        "case_id": "case_1467d4f0",
+        "status": "ok",
+        "valid": true,
+        "errors": []
+      }
+    ]
+  },
+  "T1_GEMINI_FLASH_LITE": {
+    "status": "INCOMPLETE",
+    "cases": [
+      {
+        "case_id": "case_9b7c55a9",
+        "status": "ok",
+        "valid": false,
+        "errors": [
+          "Layer2: Ungrounded number: 85.0",
+          "Layer3: Treated raw metric as confidence/probability: 'confidence'",
+          "Layer3: Treated raw metric as confidence/probability: 'probability'"
+        ]
+      }
+    ]
+  },
+  "T2_GEMINI_HELIUM_MINIMAL": {
+    "status": "INCOMPLETE",
+    "cases": [
+      {
+        "case_id": "case_9b7c55a9",
+        "status": "transient_5xx",
+        "valid": false,
+        "errors": [
+          "transient_5xx"
+        ]
+      }
+    ]
+  }
+}

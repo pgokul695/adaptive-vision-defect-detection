@@ -1,0 +1,9 @@
+case_id,reviewer_id,A_factual_1to5,A_faithfulness_1to5,A_localization_1to5,A_fusion_1to5,A_clarity_1to5,A_usefulness_1to5,A_uncertainty_1to5,A_unsupported_claims_count,B_factual_1to5,B_faithfulness_1to5,B_localization_1to5,B_fusion_1to5,B_clarity_1to5,B_usefulness_1to5,B_uncertainty_1to5,B_unsupported_claims_count,C_factual_1to5,C_faithfulness_1to5,C_localization_1to5,C_fusion_1to5,C_clarity_1to5,C_usefulness_1to5,C_uncertainty_1to5,C_unsupported_claims_count,preferred_A_B_C_tie,reviewer_comments
+case_9b7c55a9,,,,,,,,,,,,,,,,,,,,,,,,,,,
+case_88307939,,,,,,,,,,,,,,,,,,,,,,,,,,,
+case_5eedd3d6,,,,,,,,,,,,,,,,,,,,,,,,,,,
+case_43b7f1d1,,,,,,,,,,,,,,,,,,,,,,,,,,,
+case_88af295e,,,,,,,,,,,,,,,,,,,,,,,,,,,
+case_d34e4ba4,,,,,,,,,,,,,,,,,,,,,,,,,,,
+case_a11c68c3,,,,,,,,,,,,,,,,,,,,,,,,,,,
+case_1467d4f0,,,,,,,,,,,,,,,,,,,,,,,,,,,

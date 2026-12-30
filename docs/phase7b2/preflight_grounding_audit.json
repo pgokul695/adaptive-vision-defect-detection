@@ -1,0 +1,28 @@
+{
+  "case_id": "case_9b7c55a9",
+  "deterministic_local": {
+    "valid": true,
+    "errors": []
+  },
+  "gemini-3.5-flash-lite": {
+    "status": "ok",
+    "finish_reason": "FinishReason.STOP",
+    "json_parsed": true,
+    "schema_valid": true,
+    "validator_passed": false,
+    "validation_errors": [
+      "Layer2: Ungrounded number: 85.0",
+      "Layer3: Treated raw metric as confidence/probability: 'confidence'",
+      "Layer3: Treated raw metric as confidence/probability: 'probability'"
+    ],
+    "technical_assessment": {
+      "85.0_flag": "False-positive numeric flag: 85% corresponds to 0.85 threshold in strongest_region_orig_coords.rule (connected_component_of_pixels_ge_0.85_max_containing_peak).",
+      "confidence_probability_flags": "False-positive semantic flags: model explicitly negated them (\"Scores and distances do not represent confidence, probability, or proof of correctness\").",
+      "actual_unsupported_claims": 0
+    },
+    "deterministic_fallback_required_under_strict_validator": true
+  },
+  "gemini-helium": {
+    "status": "NOT_ATTEMPTED_PREFLIGHT_STOPPED"
+  }
+}

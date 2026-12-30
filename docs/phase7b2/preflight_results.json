@@ -1,0 +1,65 @@
+{
+  "preflight_case_id": "case_9b7c55a9",
+  "preflight_passed": false,
+  "stop_triggered_by": "gemini-3.5-flash-lite",
+  "stop_reason": "Validator returned valid=False (3 regex/substring flags: 85.0 from ge_0.85_max string, plus negated disclaimer containing confidence/probability)",
+  "ledger_after": {
+    "attempts": {
+      "gemini-3.5-flash-lite::case_9b7c55a9": {
+        "model_id": "gemini-3.5-flash-lite",
+        "case_id": "case_9b7c55a9",
+        "state": "ok"
+      }
+    },
+    "total_reserved": 1
+  },
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "status": "ok",
+      "finish_reason": "FinishReason.STOP",
+      "model_id": "gemini-3.5-flash-lite",
+      "model_version": "gemini-3.5-flash-lite",
+      "raw_text": "{\n  \"case_id\": \"case_9b7c55a9\",\n  \"inspection_summary\": \"The system evaluated a screw sample using model D_RELIABILITY_BALANCED, yielding an anomaly score of 4.506934 [anomaly_score] via max_over_448x448_4scale_fused_map_no_threshold_pass_fail [score_rule]. Pass/fail status, defect type, and ground-truth accuracy are unavailable.\",\n  \"localization_explanation\": \"The strongest region was located using connected_component_of_pixels_ge_0.85_max_containing_peak [strongest_region_orig_coords] with a bounding box at [722, 759, 759, 799], a peak coordinate at [735, 782], and an area fraction above 85 percent of 0.00263 [strongest_region_orig_coords].\",\n  \"cnn_evidence\": \"Scale 2 branch CNN evidence shows a peak of 5.2058 and a mean of 0.979674 [scale2_branch_evidence].\",\n  \"transformer_evidence\": \"Scale 2 branch Transformer evidence shows a peak of 7.688642 and a mean of 0.996494 [scale2_branch_evidence].\",\n  \"adaptive_fusion_explanation\": \"Gate weights summary indicates alpha_in_predicted_region_mean is 0.990293, alpha_rest_of_image_mean is 0.70276, and alpha_global_mean is 0.703189, where alpha convention is 1.0=CNN_at_scale2, 0.0=Swin_at_scale2 [gate_weights_summary].\",\n  \"intervention_explanation\": \"Additional pass interventions (requiring extra passes) show score deltas such as score_delta_mean_minus_model of 0.165933, score_delta_shuffled_minus_model of 0.172531, score_delta_b1_swin_minus_model of 0.327878, and score_delta_fixed0010_cnn_minus_model of -0.003389 [additional_pass_interventions].\",\n  \"uncertainty_and_limitations\": \"Scores and distances do not represent confidence, probability, or proof of correctness, and no threshold has been applied.\",\n  \"suggested_inspection_action\": \"Conduct a manual review of the specified bounding box region.\",\n  \"supporting_evidence_ids\": [\n    \"anomaly_score\",\n    \"score_rule\",\n    \"strongest_region_orig_coords\",\n    \"scale2_branch_evidence\",\n    \"gate_weights_summary\",\n    \"additional_pass_interventions\"\n  ]\n}",
+      "parsed": {
+        "case_id": "case_9b7c55a9",
+        "inspection_summary": "The system evaluated a screw sample using model D_RELIABILITY_BALANCED, yielding an anomaly score of 4.506934 [anomaly_score] via max_over_448x448_4scale_fused_map_no_threshold_pass_fail [score_rule]. Pass/fail status, defect type, and ground-truth accuracy are unavailable.",
+        "localization_explanation": "The strongest region was located using connected_component_of_pixels_ge_0.85_max_containing_peak [strongest_region_orig_coords] with a bounding box at [722, 759, 759, 799], a peak coordinate at [735, 782], and an area fraction above 85 percent of 0.00263 [strongest_region_orig_coords].",
+        "cnn_evidence": "Scale 2 branch CNN evidence shows a peak of 5.2058 and a mean of 0.979674 [scale2_branch_evidence].",
+        "transformer_evidence": "Scale 2 branch Transformer evidence shows a peak of 7.688642 and a mean of 0.996494 [scale2_branch_evidence].",
+        "adaptive_fusion_explanation": "Gate weights summary indicates alpha_in_predicted_region_mean is 0.990293, alpha_rest_of_image_mean is 0.70276, and alpha_global_mean is 0.703189, where alpha convention is 1.0=CNN_at_scale2, 0.0=Swin_at_scale2 [gate_weights_summary].",
+        "intervention_explanation": "Additional pass interventions (requiring extra passes) show score deltas such as score_delta_mean_minus_model of 0.165933, score_delta_shuffled_minus_model of 0.172531, score_delta_b1_swin_minus_model of 0.327878, and score_delta_fixed0010_cnn_minus_model of -0.003389 [additional_pass_interventions].",
+        "uncertainty_and_limitations": "Scores and distances do not represent confidence, probability, or proof of correctness, and no threshold has been applied.",
+        "suggested_inspection_action": "Conduct a manual review of the specified bounding box region.",
+        "supporting_evidence_ids": [
+          "anomaly_score",
+          "score_rule",
+          "strongest_region_orig_coords",
+          "scale2_branch_evidence",
+          "gate_weights_summary",
+          "additional_pass_interventions"
+        ]
+      },
+      "latency_s": 4.0543,
+      "usage": {
+        "input_tokens": 1043,
+        "output_tokens": 676,
+        "thinking_tokens": null,
+        "total_tokens": 1719
+      },
+      "valid": false,
+      "validation_errors": [
+        "Layer2: Ungrounded number: 85.0",
+        "Layer3: Treated raw metric as confidence/probability: 'confidence'",
+        "Layer3: Treated raw metric as confidence/probability: 'probability'"
+      ],
+      "manual_review_flags": [
+        "Manual review required for subtle paraphrased causal claims, clarity, and spatial readability."
+      ],
+      "case_id": "case_9b7c55a9"
+    },
+    "gemini-helium": {
+      "status": "NOT_ATTEMPTED_PREFLIGHT_STOPPED",
+      "reason": "Locked stop rule triggered after first model failed validator"
+    }
+  }
+}

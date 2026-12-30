@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "required": [
+    "case_id",
+    "inspection_summary",
+    "localization_explanation",
+    "cnn_evidence",
+    "transformer_evidence",
+    "adaptive_fusion_explanation",
+    "intervention_explanation",
+    "uncertainty_and_limitations",
+    "suggested_inspection_action",
+    "supporting_evidence_ids"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "inspection_summary": {
+      "type": "string"
+    },
+    "localization_explanation": {
+      "type": "string"
+    },
+    "cnn_evidence": {
+      "type": "string"
+    },
+    "transformer_evidence": {
+      "type": "string"
+    },
+    "adaptive_fusion_explanation": {
+      "type": "string"
+    },
+    "intervention_explanation": {
+      "type": "string"
+    },
+    "uncertainty_and_limitations": {
+      "type": "string"
+    },
+    "suggested_inspection_action": {
+      "type": "string"
+    },
+    "supporting_evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

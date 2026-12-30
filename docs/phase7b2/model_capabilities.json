@@ -1,0 +1,46 @@
+{
+  "deterministic_local": {
+    "model_id": "deterministic_local",
+    "provider": "deterministic",
+    "status": "local_offline",
+    "free_tier_allowed": true,
+    "thinking_level": null,
+    "max_output_tokens": 0,
+    "omit_temperature": true,
+    "timeout_s": 90.0,
+    "sdk_retry_attempts": 1
+  },
+  "gemini-3.5-flash-lite": {
+    "model_id": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "status": "ga_verified",
+    "free_tier_allowed": true,
+    "thinking_level": "MINIMAL",
+    "max_output_tokens": 2048,
+    "omit_temperature": true,
+    "timeout_s": 90.0,
+    "sdk_retry_attempts": 1
+  },
+  "gemini-helium": {
+    "model_id": "gemini-helium",
+    "provider": "gemini",
+    "status": "documented_candidate",
+    "free_tier_allowed": true,
+    "thinking_level": "MINIMAL",
+    "max_output_tokens": 2048,
+    "omit_temperature": true,
+    "timeout_s": 90.0,
+    "sdk_retry_attempts": 1
+  },
+  "gemini-3.6-flash": {
+    "model_id": "gemini-3.6-flash",
+    "provider": "gemini",
+    "status": "operational_fallback_candidate",
+    "free_tier_allowed": true,
+    "thinking_level": "MINIMAL",
+    "max_output_tokens": 2048,
+    "omit_temperature": true,
+    "timeout_s": 90.0,
+    "sdk_retry_attempts": 1
+  }
+}

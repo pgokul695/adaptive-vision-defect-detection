@@ -1,0 +1,4 @@
+arm,model_id,status,attempted_requests,completed_generations,service_failures,timeouts,truncated_responses,parseable_json,schema_valid,grounding_valid,unassessable,mean_words,mean_latency_s,median_latency_s,input_tokens,thinking_tokens,output_tokens,total_tokens,missing_usage_count,fallback_required
+T0_DETERMINISTIC,deterministic_local,COMPLETE,8,8,0,0,0,8,8,8,0,152,0.0,0.0,0,0,0,0,0,0
+T1_GEMINI_FLASH_LITE,gemini-3.5-flash-lite,INCOMPLETE,1,1,0,0,0,1,1,0,0,167,4.0543,4.0543,1043,0,676,1719,0,1
+T2_GEMINI_HELIUM_MINIMAL,gemini-helium,PENDING_EXTERNAL_EXECUTION,0,0,0,0,0,0,0,0,0,,,,0,0,0,0,0,0
