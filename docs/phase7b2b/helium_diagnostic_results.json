@@ -1,0 +1,41 @@
+{
+  "case_id": "case_9b7c55a9",
+  "ledger_after": {
+    "total_reserved": 2,
+    "attempts": {
+      "gemini-3.5-flash-lite::case_9b7c55a9": {
+        "model_id": "gemini-3.5-flash-lite",
+        "case_id": "case_9b7c55a9",
+        "state": "ok"
+      },
+      "gemini-helium::case_9b7c55a9": {
+        "model_id": "gemini-helium",
+        "case_id": "case_9b7c55a9",
+        "state": "transient_5xx"
+      }
+    }
+  },
+  "stage2_preflight_passed": {
+    "passed": false,
+    "reasons": [
+      "gemini-3.5-flash-lite: grounding validation failed (['Layer2: Ungrounded number: 85.0', \"Layer3: Treated raw metric as confidence/probability: 'confidence'\", \"Layer3: Treated raw metric as confidence/probability: 'probability'\"])",
+      "gemini-helium: status=transient_5xx"
+    ]
+  },
+  "helium_result": {
+    "status": "transient_5xx",
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "model_id": "gemini-helium",
+    "latency_s": 3.6268,
+    "usage": {},
+    "case_id": "case_9b7c55a9",
+    "valid": false,
+    "validation_errors": [
+      "transient_5xx"
+    ],
+    "v2_valid": false,
+    "v2_errors": [
+      "transient_5xx"
+    ]
+  }
+}
