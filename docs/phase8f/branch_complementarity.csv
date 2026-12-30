@@ -1,0 +1,2 @@
+n_defects,mean_cnn_s2_ap,mean_swin_s2_ap,mean_dino_s2_ap,frac_cnn_gt_dino_0_05,frac_dino_gt_cnn_0_05,frac_both_poor_lt_0_25_cnn_dino,frac_both_poor_lt_0_25_cnn_swin,frac_vm_beats_both_s2_branches,frac_sm_beats_both_s2_branches
+437,0.45787,0.480752,0.568954,0.2311,0.5812,0.1121,0.2014,0.4691,0.4943

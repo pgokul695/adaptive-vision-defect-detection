@@ -1,0 +1,30 @@
+{
+  "architecture_note": "V-T and V-M retain Swin-Tiny features at scales 0, 1, 3 (75% weight); V-M uses all 3 extractors (ResNet-50, Swin-Tiny, DINOv2 ViT-S/14).",
+  "d_global_mean_full_precision": 0.675528290400318,
+  "d_global_mean_source": "docs/phase8b/calibration_lock.json (computed on train_nominal from runs/phase6j/d_reliability_balanced.pt)",
+  "sm_vs_phase8d_n2_g0_s1_max_diffs": {
+    "threshold": 0.0,
+    "tp": 0.0,
+    "fp": 0.0,
+    "tn": 0.0,
+    "fn": 0.0,
+    "image_auroc": 0.0,
+    "image_ap": 0.0,
+    "native_pooled_pixel_ap": 0.0,
+    "native_per_image_pixel_ap": 0.0,
+    "native_tiny_pixel_ap": 0.0,
+    "native_aupro_0_05": 0.0
+  },
+  "all_sm_parity_exact": true,
+  "code_hashes": {
+    "model/stage2/phase8e_dinov2.py": "9ce0df69934d33b487da27c4823354e942f3c4b9a78f994dfd57c2ccdf597dc3",
+    "model/stage2/phase8e_evaluate.py": "70737ffa44e82bf93e81078ca4be21d25e474848a881ca5c4521ad70ebde01ed",
+    "model/stage2/phase8d_profile_and_fit.py": "0494e5e3f98c72d63551ab308b3f179d01b173d4bfbfafbc01aadc4ae18046b1",
+    "model/stage2/phase8d_evaluate.py": "360de8db77a75c76ab8e48a8c1db601adce9a437c35b43da25f99538054ea57a"
+  },
+  "checkpoint_hashes": {
+    "runs/phase6j/d_reliability_balanced.pt": "a928c3cd958413a9c813c970b587c61ab7feb83db162472236db81214efaf1c1",
+    "runs/phase6j/static_balanced.pt": "145806694216e9b8694ed1826f8aedff4438dd735a699b21fb999ff8b5f0d1c7"
+  },
+  "git_untracked_count": 44
+}

@@ -1,0 +1,12 @@
+{
+  "category": "screw",
+  "n_train": 256,
+  "elapsed_s": 29.31,
+  "peak_vram_mb": 171.83,
+  "peak_rss_mb": 1924.69,
+  "min_excluded": 4,
+  "max_excluded": 108,
+  "norm_dino": 0.08899290276861191,
+  "n2_scale": 0.9999074970775448,
+  "projected_5cat_gpu_min": 2.84
+}

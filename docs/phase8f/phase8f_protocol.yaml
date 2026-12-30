@@ -1,0 +1,35 @@
+phase: "Phase 8F"
+title: "DINOv2-CNN Fusion Headroom, Operating-Point Feasibility and Adaptive Fusion Design Audit"
+mode: "offline_cpu_diagnostic_and_design"
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  n_test_images: 599
+  n_defective: 437
+  n_normal: 162
+operational_target:
+  pooled_recall_min: 0.90
+  pooled_fpr_max: 0.05
+  required_counts:
+    tp_min: 394
+    fn_max: 43
+    fp_max: 8
+    tn_min: 154
+predeclared_fixed_weight_sweep:
+  alphas: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+  include_historical_d_global_mean: true
+  formulation: "M2(alpha) = alpha * CNN_N2 + (1 - alpha) * DINO_N2 (scales 0,1,3 Swin-only unchanged)"
+  purpose: "POST-HOC DIAGNOSTIC ONLY; do not select or promote a deployment alpha from test results"
+bootstrap:
+  replicates: 2000
+  seed: 2026
+  stratification: "product-stratified source-grouped"
+resource_limits:
+  cpu_only: true
+  max_rss_target_gib: 6.0
+  max_rss_ceiling_gib: 8.0
+  min_host_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 3.0
+  max_wall_minutes: 60
+

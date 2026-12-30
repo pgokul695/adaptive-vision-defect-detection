@@ -1,0 +1,4 @@
+comparison,macro_native_per_image_ap_diff,per_image_ap_ci95_low,per_image_ap_ci95_high,macro_native_pooled_ap_diff,macro_native_aupro_0_05_diff,macro_image_auroc_diff,pooled_recall_diff,pooled_fpr_diff
+PRIMARY: V-M - S-M,0.044814,0.037771,0.05225,0.046093,0.048058,0.035375,0.077803,-0.012346
+V-T - S-T,0.112681,0.096586,0.128512,0.122572,0.104346,0.066238,0.146453,0.018519
+V-M - V-T,-0.042403,-0.052775,-0.03262,-0.059331,-0.044274,-0.018289,-0.073227,-0.08642

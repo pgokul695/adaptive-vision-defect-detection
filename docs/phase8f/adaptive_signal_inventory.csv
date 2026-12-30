@@ -1,0 +1,6 @@
+signal,available_in_archive,leak_free,note
+"N2 tail evidence (CNN_N2, DINO_N2)",True,True,Direct scale-2 branch surprise on train_nominal
+Branch disagreement |CNN_N2 - DINO_N2|,True,True,28x28 spatial divergence
+"Cross-scale consistency corr(m013, branch_s2)",True,True,"Swin scales 0,1,3 vs scale-2 agreement"
+Local map contrast (max - median in 28x28),True,True,Peak sharpness vs diffuse background
+DINOv2 multi-layer intermediate tokens,False,True,Requires future extraction (final layer only cached)

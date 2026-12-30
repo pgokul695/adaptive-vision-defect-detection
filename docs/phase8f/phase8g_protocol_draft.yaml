@@ -1,0 +1,22 @@
+phase: "Phase 8G (Draft Protocol)"
+title: "Multi-Scale DINOv2 Intermediate-Block Extraction & CNN-DINOv2 Hierarchy Study"
+rationale: "Phase 8F established that replacing only scale 2 (25% weight) with DINOv2 leaves 75% of the map (scales 0,1,3) on weak ImageNet-1k Swin-Tiny, capping screw and cable retrospective recall at 68.1% and 78.3% at 5% FPR, while per-image scale-2 oracle headroom over V-T is only +0.0224. Phase 8G isolates replacing Swin scales 0,1,3 with intermediate DINOv2 ViT-S/14 blocks while preserving ResNet-50 fine scales."
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  splits:
+    bank_and_n2_fit: "train_nominal only (source_img_idx != i)"
+    calibration: "calib_nominal only (numpy.quantile(0.95, linear), >=)"
+    evaluation: "test_final (599 images, exploratory)"
+required_comparison_arms:
+  - "V-T (Phase 8E scale-2-only DINOv2 + Swin 0,1,3 baseline)"
+  - "V-M (Phase 8E scale-2 CNN+DINOv2 + Swin 0,1,3)"
+  - "DINO_MULTI_T (4-block DINOv2 ViT-S/14, e.g. blocks 2,5,8,11, N2/S1)"
+  - "CNN_MULTI_B0 (4-scale ResNet-50, N2/S1)"
+  - "EQUAL_STATIC_CD (0.5 * CNN + 0.5 * DINO_MULTI across aligned scales, N2/S1)"
+  - "TRAINED_STATIC_CD (train_nominal-fitted static weights)"
+  - "ADAPTIVE_CD (train-normal-only reliability gate, paired with MEAN_GATE and SHUFFLED_GATE controls)"
+primary_comparison: "DINO_MULTI_T and EQUAL_STATIC_CD vs V-T on macro image AUROC, pooled recall@5%FPR, and native Pixel AP"
+practical_effect_threshold: ">= +0.030 pooled recall at <= 5% retro FPR without losing > 0.010 native AUPRO@0.05"
+stop_rule: "Profile screw train_nominal first; stop if projected VRAM > 3.2 GB or wall time > 90 min."
+

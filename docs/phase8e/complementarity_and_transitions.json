@@ -1,0 +1,20 @@
+{
+  "vm_vs_sm_transitions": {
+    "defects_recovered_by_vm": 36,
+    "defects_missed_by_vm_only": 2,
+    "fp_removed_by_vm": 2,
+    "fp_introduced_by_vm": 0
+  },
+  "cnn_vs_dino_scale2_branch": {
+    "n_defects": 437,
+    "mean_cnn_s2_ap": 0.45787,
+    "mean_swin_s2_ap": 0.480752,
+    "mean_dino_s2_ap": 0.568954,
+    "frac_cnn_gt_dino_0_05": 0.2311,
+    "frac_dino_gt_cnn_0_05": 0.5812,
+    "frac_both_poor_lt_0_25_cnn_dino": 0.1121,
+    "frac_both_poor_lt_0_25_cnn_swin": 0.2014,
+    "frac_vm_beats_both_s2_branches": 0.4691,
+    "frac_sm_beats_both_s2_branches": 0.4943
+  }
+}

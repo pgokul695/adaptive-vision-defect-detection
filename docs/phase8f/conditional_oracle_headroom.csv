@@ -1,0 +1,4 @@
+slice,n,pooled_ap_vt_alpha0,pooled_ap_cnn_alpha1,pooled_ap_vm_hist,best_global_alpha,pooled_ap_best_global_alpha,pooled_ap_per_prod_const_oracle,pooled_ap_per_img_alpha_oracle,within_prod_headroom_over_prod_const,both_poor_lt_0_25_4scale
+ALL_437,437,0.626406,0.534778,0.580745,0.0,0.626406,0.628233,0.648841,0.020608,0.103
+TINY_188,188,0.555847,0.501325,0.538372,0.0,0.555847,0.557802,0.588289,0.030488,0.1915
+NON_TINY_249,249,0.67968,0.560035,0.612738,0.0,0.67968,0.68141,0.694558,0.013148,0.0361

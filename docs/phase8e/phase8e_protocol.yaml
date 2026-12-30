@@ -1,0 +1,38 @@
+phase: "Phase 8E"
+title: "Controlled Scale-2 Representation Experiment (DINOv2 ViT-S/14 vs Swin-Tiny under N2/S1)"
+scope:
+  dataset: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  unchanged_components:
+    - "CNN 4-scale features (ResNet-50) and Swin scales 0, 1, 3 (112x112, 56x56, 14x14)"
+    - "448x448 PairedTransform(profile='test') preprocessing"
+    - "16,384 paired spatial patch coordinates sel_b on 28x28 scale-2 grid"
+    - "N2 empirical upper-tail evidence (train_nominal only, source_img_idx != i)"
+    - "S1 top-1% (2008 pixels) image scoring"
+    - "d_global_mean_full_precision = 0.720949... for S-M and V-M"
+  candidate_backbone:
+    model_name: "vit_small_patch14_dinov2.lvd142m"
+    publisher: "timm / Meta Research (Apache-2.0)"
+    mode: "frozen eval(), final-layer normalized patch tokens excluding CLS token"
+    spatial_alignment: "reshape (B, 32, 32, 384) -> (B, 384, 32, 32) -> F.interpolate(size=(28, 28), mode='bilinear', align_corners=False) -> F.normalize(p=2, dim=1)"
+experimental_matrix:
+  S-T: "Scale-2 Swin-only (N2/S1) + Swin scales 0,1,3"
+  S-M: "Scale-2 mean(d_global_mean)*CNN + (1-d_global_mean)*Swin (N2/S1) [reproduces Phase 8D N2_G0_S1]"
+  V-T: "Scale-2 DINOv2-only (N2/S1) + Swin scales 0,1,3"
+  V-M: "Scale-2 mean(d_global_mean)*CNN + (1-d_global_mean)*DINOv2 (N2/S1)"
+comparisons:
+  primary: "V-M minus S-M"
+  secondary: ["V-T minus S-T", "V-M minus V-T"]
+calibration:
+  split: "calib_nominal only"
+  rule: "numpy.quantile(0.95, method='linear'), operator >="
+localization_evaluator: "Phase 8B.2 native-resolution exact bounded evaluator"
+resource_limits:
+  max_rss_target_gib: 6.0
+  max_rss_ceiling_gib: 8.0
+  min_host_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 8.0
+  max_gpu_minutes: 60
+  max_wall_minutes: 120
+

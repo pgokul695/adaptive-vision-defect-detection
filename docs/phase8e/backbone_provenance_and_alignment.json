@@ -1,0 +1,29 @@
+{
+  "model_name": "vit_small_patch14_dinov2.lvd142m",
+  "timm_version": "1.0.28",
+  "license": "Apache-2.0",
+  "patch_grid_at_448": [
+    32,
+    32
+  ],
+  "aligned_grid": [
+    28,
+    28
+  ],
+  "descriptor_dim": 384,
+  "cls_excluded": true,
+  "l2_normalized": true,
+  "alignment_test": {
+    "top_left_diff": 0.7751,
+    "bottom_right_diff": 0.8138,
+    "center_diff": 0.4077,
+    "passed": true
+  },
+  "weight_files": [
+    {
+      "path": "/home/gokul-p/.cache/huggingface/hub/models--timm--vit_small_patch14_dinov2.lvd142m/snapshots/4610ca143709d58a633b6397a74412c2c3842454/model.safetensors",
+      "size_bytes": 88240510,
+      "sha256": "04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081"
+    }
+  ]
+}
