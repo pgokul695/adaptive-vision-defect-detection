@@ -1,0 +1,16 @@
+{
+  "dp_vs_bruteforce_verified": true,
+  "max_sm_thresh_diff": 0.0,
+  "V-T": {
+    "max_tp_at_fp_le_8": 394,
+    "used_fp": 8,
+    "reaches_394": true,
+    "gap_to_394": 0
+  },
+  "V-M": {
+    "max_tp_at_fp_le_8": 365,
+    "used_fp": 8,
+    "reaches_394": false,
+    "gap_to_394": 29
+  }
+}

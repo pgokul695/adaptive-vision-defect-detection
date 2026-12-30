@@ -1,0 +1,31 @@
+phase: "Phase 8H (Draft Protocol)"
+title: "Hierarchical Adaptive CNN-DINOv2 Multi-Depth Fusion Study"
+rationale: "Phase 8G demonstrated that combining native ResNet-50 scale 0 (112x112) with DINOv2 multi-depth blocks (6, 11, 9) in G3 outperforms DINO-only G2 (+0.0318 macro retro recall @ 5% FPR, +0.0208 native per-image AP, 0 new FPs). Phase 8H isolates the contribution of input-dependent adaptive gating on this verified CNN-DINOv2 representation."
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  splits:
+    bank_and_gate_train: "train_nominal only (source-disjoint self-match exclusion)"
+    calibration: "calib_nominal only (numpy.quantile(0.95, linear), >=)"
+    evaluation: "test_final (599 images, exploratory)"
+shared_frozen_features:
+  scale_0: "ResNet-50 CNN (112x112) + DINOv2 Block 3 (aligned 112x112)"
+  scale_1: "ResNet-50 CNN (56x56) + DINOv2 Block 6 (aligned 56x56)"
+  scale_2: "ResNet-50 CNN (28x28) + DINOv2 Block 11 (aligned 28x28)"
+  scale_3: "ResNet-50 CNN (14x14) + DINOv2 Block 9 (aligned 14x14)"
+  normalization: "N2 empirical upper-tail evidence (train_nominal only)"
+  image_scoring: "S1 top-1% (2008 pixels)"
+required_arms:
+  - "DINO_ONLY (G2: DINO blocks 3, 6, 11, 9)"
+  - "CNN_ONLY (B0_N2_S1: ResNet-50 scales 0, 1, 2, 3)"
+  - "FIXED_G3 (G3: static CNN s0 + DINO s1,2,3)"
+  - "EQUAL_STATIC (0.5 * CNN + 0.5 * DINO at all 4 scales)"
+  - "LEARNED_STATIC (per-scale/per-product static weights fit on train_nominal)"
+  - "ADAPTIVE_SPATIAL (train-normal-only spatial reliability gate)"
+  - "ADAPTIVE_MEAN_GATE (matched training-normal mean gate control)"
+  - "ADAPTIVE_SHUFFLED_GATE (label-free shuffled gate negative control)"
+separation_of_effects:
+  product_level_vs_spatial: "Compare LEARNED_STATIC (product/scale constant) vs ADAPTIVE_SPATIAL (within-image) and ADAPTIVE_MEAN_GATE."
+primary_comparison: "ADAPTIVE_SPATIAL minus ADAPTIVE_MEAN_GATE and ADAPTIVE_SPATIAL minus FIXED_G3"
+multi_seed_policy: "3 random seeds (42, 123, 456) for any learned gate"
+
