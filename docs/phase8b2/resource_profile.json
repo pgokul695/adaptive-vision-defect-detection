@@ -1,0 +1,12 @@
+{
+  "profile_unit": "screw + FIXED_0010_NN (448x448 fixed-merge + 1024x1024 native AP/AUROC/AUPRO@0.05/0.30)",
+  "measured_elapsed_s": 86.06,
+  "measured_peak_rss_mb": 3001.56,
+  "measured_peak_rss_gib": 2.931,
+  "projected_total_minutes": 44.19,
+  "wall_clock_cap_minutes": 120,
+  "rss_target_gib": 6.0,
+  "rss_ceiling_gib": 8.0,
+  "host_mem_available_gib_at_start": 23.24,
+  "disk_free_gib_at_start": 76.89
+}

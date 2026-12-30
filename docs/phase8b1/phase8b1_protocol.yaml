@@ -1,0 +1,14 @@
+phase: phase8b1
+cpu_only: true
+audit_targets:
+- phase8b
+- phase8br
+- phase3f1_p0
+- phase7c
+locked_inputs:
+  docs/phase8b/phase8b_protocol_lock.json: 6281120d8ec8ab4a509ffc1c0f25678c25be93684697a1096be2294c09746e69
+  docs/phase8b/calibration_lock.json: 33446d8b38944744fd80145e5cafdad6a4c6585b88631aa1b666c272b3046ef8
+  docs/phase8br/resource_stress_test.json: eb13bd09463496292eed0e63b9ace23c74b2380281f3e6c4ab4f725b95a55102
+  runs/phase8br/stage_outputs/stage_c_screw.json: f82ddea74eed130cdf8434a42d2350568ffaed46df290d81e9a884e5f6830eb1
+  runs/phase8br/stage_outputs/stage_de_wood_P0_PATCH_NN.json: 98ad224ce73c2e99d1dec018b94cb23966b56c9586e3f2b68631dc84be96dfae
+  docs/phase8b/model_comparison.csv: e234b2f696accbd0b55b740c60f990e4fca8168db5437004ef22c5678cc0a657

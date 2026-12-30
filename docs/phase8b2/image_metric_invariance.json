@@ -1,0 +1,7 @@
+{
+  "total_model_image_outcomes_checked": 4792,
+  "expected_outcomes": 4792,
+  "max_image_score_diff": 0.0,
+  "decision_mismatches": 0,
+  "image_metrics_strictly_invariant": true
+}

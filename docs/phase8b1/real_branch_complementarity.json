@@ -1,0 +1,15 @@
+{
+  "n_def": 437,
+  "n_norm": 162,
+  "both_b0_b1_correct": 137,
+  "b0_cnn_alone_correct": 31,
+  "b1_swin_alone_correct": 132,
+  "neither_b0_b1_correct": 137,
+  "d_recovered_cnn_only": 7,
+  "d_recovered_swin_only": 112,
+  "d_detected_missed_by_both": 8,
+  "d_lost_detected_by_both": 8,
+  "d_new_fp_vs_b0_and_b1_union": 1,
+  "union_b0_b1_recall": 0.686499,
+  "union_b0_b1_fpr": 0.302469
+}

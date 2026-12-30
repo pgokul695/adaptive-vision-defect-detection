@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "9508235e5ca58c7d5b8c593a1f1297f8024c8d54e7ab6a5bafce9659d707009a",
+  "locked_inputs": {
+    "docs/phase8b2/phase8b2_protocol.yaml": "9508235e5ca58c7d5b8c593a1f1297f8024c8d54e7ab6a5bafce9659d707009a",
+    "model/stage2/phase8b2_bounded_metrics.py": "be145be889b1d21e8237b56c5868189162d6e0b0fbfb6e2615b88514f0fba23c",
+    "model/stage2/phase8br_bounded_metrics.py": "6adc5c2fdbfac44024c886669cad67def0909f5caa7eb1393e8e0a0668104afd",
+    "model/stage2/aupro_bounded.py": "f38a1a9569398f7537fa732f602d2ef9658a9c2d2c5d86a979f3535e21517f84",
+    "docs/phase8b/calibration_lock.json": "33446d8b38944744fd80145e5cafdad6a4c6585b88631aa1b666c272b3046ef8",
+    "docs/phase3f1/calibration_lock.json": "c561b760dd0736e9ca916c9cf337f10a696be7780205d465eedfe9089a0668f9",
+    "docs/phase8b/model_comparison.csv": "e234b2f696accbd0b55b740c60f990e4fca8168db5437004ef22c5678cc0a657",
+    "runs/phase3f1/p0_patch_nn_test_final.npz": "55db28db69054c8f05320e1960828113e3cd6121b0ae59e8a36a8c37a9c30c92",
+    "runs/phase8b/predictions/screw_predictions.npz": "760f43583e03e721575ca6c8e4fedb9b469a4b5708612b3e7db8b2ace7e90d03",
+    "runs/phase8b/predictions/cable_predictions.npz": "a8dc17a7ae1a5ae3d1ddccaad3f1eae12886324ae037a890b8c8eb813e7e3699",
+    "runs/phase8b/predictions/grid_predictions.npz": "a523b0d4cd33a431ffe7c0cee034498bf4ab5526ad1190389d1aeed9c84ca313",
+    "runs/phase8b/predictions/capsule_predictions.npz": "6092277739d408e47ebe634befd6b952d5233836d400ca69e3fab9cdad77754f",
+    "runs/phase8b/predictions/wood_predictions.npz": "45e0c13725f2ee5b62b50fbf1ee0afe6a0a5413d40ddc270fe9626db063dd0f0"
+  }
+}

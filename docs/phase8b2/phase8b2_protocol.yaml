@@ -1,0 +1,26 @@
+phase: Phase 8B.2
+title: Versioned CPU-Only Localization Rescoring (448x448 Fixed Merge vs Native Resolution)
+constraints:
+  cpu_only: true
+  max_rss_target_gib: 6.0
+  max_rss_ceiling_gib: 8.0
+  min_host_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 12.0
+  wall_clock_cap_minutes: 120
+  no_dev_shm_scratch: true
+geometry:
+  preprocessing: PairedTransform(profile='test') direct BILINEAR resize (no crop or
+    padding)
+  restoration_448_to_native: cv2.resize(..., (orig_w, orig_h), interpolation=cv2.INTER_LINEAR)
+  restoration_p0_224_to_native: cv2.resize(..., (orig_w, orig_h), interpolation=cv2.INTER_LINEAR)
+  mask_native: uint8 binary > 0 at original mask dimensions, never resized down
+  preserve_raw_distances: true
+metrics:
+  pooled_pixel_ap: Exact stepwise AP via phase8b2_bounded_metrics.compute_exact_bounded_pixel_ap_auroc
+  pooled_pixel_auroc: Exact trapezoidal AUROC via phase8b2_bounded_metrics.compute_exact_bounded_pixel_ap_auroc
+  per_image_pixel_ap: Mean exact stepwise AP over defective images only
+  aupro_0_05: aupro_bounded.compute_bounded_aupro(max_fpr=0.05)
+  aupro_0_30: aupro_bounded.compute_bounded_aupro(max_fpr=0.30)
+git_history_note: Original pre-8B.1 phase8br_bounded_metrics.py was untracked in git;
+  exact historical binary cannot be recovered from git.

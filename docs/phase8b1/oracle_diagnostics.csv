@@ -1,0 +1,4 @@
+diagnostic,value,union_fpr,adaptive_regret
+Union_B0_or_B1_frozen_recall,0.686499,0.302469,
+Per_image_B0_vs_B1_Pixel_AP_oracle,0.507632,,0.013167
+Best_category_static_arm_Pixel_AP_oracle,0.536076,,0.019809

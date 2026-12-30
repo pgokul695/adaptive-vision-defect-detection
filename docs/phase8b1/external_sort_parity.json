@@ -1,0 +1,7 @@
+{
+  "forced_multi_run_cap": 400,
+  "ap_diff": 0.0,
+  "auroc_diff": 0.0,
+  "aupro_diff": 0.0,
+  "all_passed": true
+}
