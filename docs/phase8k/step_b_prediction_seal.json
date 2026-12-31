@@ -1,0 +1,356 @@
+{
+  "sealed_at": "2026-12-31T15:59:07+0530",
+  "unique_ids_per_arm": 2162,
+  "total_arm_image_outcomes": 8648,
+  "step_a_integrity": {
+    "v2_protocol_sha256": "98dd373fdea206726f698a1c8053a9fd2ca79d0e770fbac90c64c533756042f0",
+    "head_ckpt_sha256": "eab279de95a6cb12dfc15348fdfa878ea3c6e5217b08c337f8fd53c7f7dd4872",
+    "step_a_thresholds_lock_sha256": "bf2871bd64d6296c5d28a49adf1ecc697b6d0d922fa4955b49b9da8521a8011a"
+  },
+  "shards": {
+    "G3_J3": {
+      "pcb1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb1_maps.npz",
+        "npz_sha256": "fb2f36c6266bb57f9377073f5b43de2c714979abf3b398832241aae747a52d62",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb1_meta.json",
+        "meta_sha256": "426544fd9ed3f4075698f0708f76d75bd8090a2edeb42dd0923021ea28508b8b",
+        "n_images": 200
+      },
+      "pcb2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb2_maps.npz",
+        "npz_sha256": "b200b8f78092eca0eafc3c2df6b2d9923d15bbcc588ed47e2db5df89215dfae3",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb2_meta.json",
+        "meta_sha256": "fbc97d82f393eab938aadb7ff6f42047f722a8c0d0ff465e1affe0c96d3abfdf",
+        "n_images": 200
+      },
+      "pcb3": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb3_maps.npz",
+        "npz_sha256": "31e69696d67b030e85f33ce4258beeee1701106034270a3f330d434b854f910a",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb3_meta.json",
+        "meta_sha256": "d6c0ee4d02fedc1ec85573e92292fc728ef88205d4780fd09fa8277ebefa9d69",
+        "n_images": 201
+      },
+      "pcb4": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb4_maps.npz",
+        "npz_sha256": "7d7ca8b52f7b751ce7546f23b98f036deb6b21ff7f4ff96f0eff24ba26fc09f7",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pcb4_meta.json",
+        "meta_sha256": "e3382d4016c1d587855d68ac628d81c0aab1981c9644a4147617345ea8588cb3",
+        "n_images": 201
+      },
+      "capsules": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/capsules_maps.npz",
+        "npz_sha256": "7793ec1d0e4e8aea5169add97ef191833c9c910447550acaf20e0cc2aa7943d6",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/capsules_meta.json",
+        "meta_sha256": "2313a630bda9320aa6b1253a50b6e0e4b751762433884a46134e6a81d9e4d612",
+        "n_images": 160
+      },
+      "candle": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/candle_maps.npz",
+        "npz_sha256": "e8c6be986a16a7bc835bf1b56b02e316e287e44a9ec9e5f95a8719ff8d7d5e23",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/candle_meta.json",
+        "meta_sha256": "6731c47feaef8145d15addbc789c0e730143ddbeefe25f3621a32fc54f959151",
+        "n_images": 200
+      },
+      "macaroni1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/macaroni1_maps.npz",
+        "npz_sha256": "4ef6539fb2749d040b6d6a2632502839c596f665ae5485d0f3146d9c07b508d1",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/macaroni1_meta.json",
+        "meta_sha256": "553dba4c71f7e2f1b4ed840f093fdfd93a08e30ac7d73446a8ab6071cae396d7",
+        "n_images": 200
+      },
+      "macaroni2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/macaroni2_maps.npz",
+        "npz_sha256": "2a4c30acf295f524a6ee00878de9ce29667f97bdb57ae31accaa6c418a40641a",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/macaroni2_meta.json",
+        "meta_sha256": "8f8526c982fa9260d21815d8c9e5e72d7f2ef2a84ac442809dbdbc63744a8c9f",
+        "n_images": 200
+      },
+      "cashew": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/cashew_maps.npz",
+        "npz_sha256": "922bb16c26cf51524cdb4ee7fc78bccebe01d967b4e743f593c0d5596c86658c",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/cashew_meta.json",
+        "meta_sha256": "b7b05ff4aab659c64a0dcb08b04f1c8f6642ddfdd9b9e7aa74f02fc230cb9e39",
+        "n_images": 150
+      },
+      "chewinggum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/chewinggum_maps.npz",
+        "npz_sha256": "d1983538aabbe32f34528daa21525bb24640687dc1a4981a0d02f7fdbef212ba",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/chewinggum_meta.json",
+        "meta_sha256": "e4c93958b0229dc509df8b07542c46a01995199e164e9f4a63c36f97b7311225",
+        "n_images": 150
+      },
+      "fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/fryum_maps.npz",
+        "npz_sha256": "d1d14126da1b56cde986b103aa4993eb89e8d84695d58668949a94bccd542212",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/fryum_meta.json",
+        "meta_sha256": "6be98bd786ebfa58a31a982603d7b141e4c8e5ecb7807f91bbbf2c63b5a70e0b",
+        "n_images": 150
+      },
+      "pipe_fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pipe_fryum_maps.npz",
+        "npz_sha256": "42f4a8989b24025f7c037bb1bc99402fcccc3bc38b03a6b47f6035ba8cf97265",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/G3_J3/pipe_fryum_meta.json",
+        "meta_sha256": "e7e5715e778ba372f4304374ad7ea42bfde8f4d335c7a136a2c2eb73ae99d169",
+        "n_images": 150
+      }
+    },
+    "LEARNED_PRODUCT": {
+      "pcb1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb1_maps.npz",
+        "npz_sha256": "69c3d98af01ed2211e4c197f1fdbf451a05a50f1626bc3baa7fa0079678a6332",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb1_meta.json",
+        "meta_sha256": "81ef33657b8425880434757e82f409f9402391502a0685c07cf327073ef2cac5",
+        "n_images": 200
+      },
+      "pcb2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb2_maps.npz",
+        "npz_sha256": "1c1741e6beffca2dd78940d5a345d783057d99115873baee306fce96e13a0ec7",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb2_meta.json",
+        "meta_sha256": "0607b5e0deb532eba4c332d2daf124a974034470e28e057e2bf4411767a794bd",
+        "n_images": 200
+      },
+      "pcb3": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb3_maps.npz",
+        "npz_sha256": "b0a9f21e87418f883e94f02af4f793bf0e6113164c3fa5aeb37be9443f9e0081",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb3_meta.json",
+        "meta_sha256": "b27bf2444ec35202c3d60cf5c230855d8444ae3f93b5cdbb27425962e1dae84e",
+        "n_images": 201
+      },
+      "pcb4": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb4_maps.npz",
+        "npz_sha256": "9decc2983c4467b05d7f795035ac4ddb4afac86758d3c0a13828cb0724665bb1",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pcb4_meta.json",
+        "meta_sha256": "e2bd657f9b9274fe317a0e74a286e2fccd4076880af5ba004038c595979590c0",
+        "n_images": 201
+      },
+      "capsules": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/capsules_maps.npz",
+        "npz_sha256": "fa539d440242a04d3494ed72f06bf604b968bc6bb7d783dadd9f96e5b559b520",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/capsules_meta.json",
+        "meta_sha256": "4c99abccdad9fdfdde256db7d6b72621369d024dfd8a417dc5a2e5f63ecd770e",
+        "n_images": 160
+      },
+      "candle": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/candle_maps.npz",
+        "npz_sha256": "747be6d713c81cf2d01ffee1c18dfcef55caa0c5d6df9478ffa631ee42103fc4",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/candle_meta.json",
+        "meta_sha256": "2b214cf5f948f5cf0244a85ef9d9a510a3a3eab1900203093b6539034c2e3233",
+        "n_images": 200
+      },
+      "macaroni1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/macaroni1_maps.npz",
+        "npz_sha256": "09f5434478c9bd1680b3437008ab3d4098cb198c6d873629e59b2ab9290476dd",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/macaroni1_meta.json",
+        "meta_sha256": "2e05a4a7bcf99ecd506dc97850a2bbb0ad6541aac70afc0eb633fe2c1d61408d",
+        "n_images": 200
+      },
+      "macaroni2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/macaroni2_maps.npz",
+        "npz_sha256": "1840ca6d0c8069c7d2fd9755f557c195a12b5a8ebdc75d734dbc701255dacbb9",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/macaroni2_meta.json",
+        "meta_sha256": "92a160058f6ae306a2936b26a608652fc3e1fe22c54709f4663b4e1e0d5488fc",
+        "n_images": 200
+      },
+      "cashew": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/cashew_maps.npz",
+        "npz_sha256": "911b66d53bba5cdefbb42535944c9d304e0f2bd9280a0e18aa33cb2029062d13",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/cashew_meta.json",
+        "meta_sha256": "4741f6d602d5c19bb6e1e5b1ba943107229ff414281bc67b59579f597231bb82",
+        "n_images": 150
+      },
+      "chewinggum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/chewinggum_maps.npz",
+        "npz_sha256": "4f0b213bae548fa4e42b8c2708ef43f25803c4b6c4154d2e25efaa17429ced2c",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/chewinggum_meta.json",
+        "meta_sha256": "bafc104c4c029860f69d65dd004086bd8b1e4811563ec7da061d5d02c147c3ee",
+        "n_images": 150
+      },
+      "fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/fryum_maps.npz",
+        "npz_sha256": "e3a498ea57943b23cf23df3702f6b441151d9c535730be8c5f40cf93a2ac155e",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/fryum_meta.json",
+        "meta_sha256": "8a837ea2e75ad842e46222a28f41965cee2d382f0fb9109f561d882b0b2fc568",
+        "n_images": 150
+      },
+      "pipe_fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pipe_fryum_maps.npz",
+        "npz_sha256": "df7bc181fc98e724431b61e34ea16497f03a7a9b60a3f676771351a7f7bf7c22",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/LEARNED_PRODUCT/pipe_fryum_meta.json",
+        "meta_sha256": "c41f1895b5048762f8c99c1a1aa1ea31ef73fafa17ad5a15f9491e08d8c788c5",
+        "n_images": 150
+      }
+    },
+    "ADAPTIVE_SPATIAL": {
+      "pcb1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb1_maps.npz",
+        "npz_sha256": "30be2c08f37a5233e7b46dab629f60111907ee80fc7280ef230856040f18edef",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb1_meta.json",
+        "meta_sha256": "91a1418e33086949764df403e88201959dcfdf8fcf4a3806c49e1a08156ab7ff",
+        "n_images": 200
+      },
+      "pcb2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb2_maps.npz",
+        "npz_sha256": "2d5fecb37c36748cc85f995ecafe40d1275abf7c776555644817082763cb7c9f",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb2_meta.json",
+        "meta_sha256": "30b62ee357946bf277a9520f479c08f1809cea5629c85bc32720ea8d7db252ec",
+        "n_images": 200
+      },
+      "pcb3": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb3_maps.npz",
+        "npz_sha256": "8b3eb4ef747367955ee19506cd65993ba9ae11b71cfb3b69cd1fe2fb0420fe12",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb3_meta.json",
+        "meta_sha256": "3449135aa7b1d401667ed03512fd3bfcf15373ffb475c54a306a9fdc65ec9e39",
+        "n_images": 201
+      },
+      "pcb4": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb4_maps.npz",
+        "npz_sha256": "394bfd21b1ac042dba02fe32114d8479397c4a7310d05d41a545deb0bd8a1092",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pcb4_meta.json",
+        "meta_sha256": "262525ee983c47f098e472107ee3003842d2d2df774afdd80edcdc66b912816f",
+        "n_images": 201
+      },
+      "capsules": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/capsules_maps.npz",
+        "npz_sha256": "3a8a4945dec1bb32c21d54fcd10136cc2abdfa6a1398e401df436f48fdf4f2c0",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/capsules_meta.json",
+        "meta_sha256": "caae06e54c804e3c6ae7b244bac924e9842128b60c94648933c53105daca4888",
+        "n_images": 160
+      },
+      "candle": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/candle_maps.npz",
+        "npz_sha256": "f11981b3354ef2e47f8c25f9377c72c85b0dd0427899fe8f58a8da0b90e5c0f7",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/candle_meta.json",
+        "meta_sha256": "0b2b65cf9d515f34beebd842df94e21e47591795f0510d3ea1eaa907d2c869b7",
+        "n_images": 200
+      },
+      "macaroni1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/macaroni1_maps.npz",
+        "npz_sha256": "887ea6af276753e7c9f60707204ffe598ae0d49409d3307e1170926bf2df2a15",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/macaroni1_meta.json",
+        "meta_sha256": "07447dfb70ffd10a12eb4a33d56b8c10726838d4abbbc777cbbd2c52b3c73ca5",
+        "n_images": 200
+      },
+      "macaroni2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/macaroni2_maps.npz",
+        "npz_sha256": "721325fbcc68bd5bfff51acb9ba003b4e28bd97ddc8fd745343c62650c5cf8fa",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/macaroni2_meta.json",
+        "meta_sha256": "6139e72551cb156296b556ab78e4635a6b3ec79f334412e9ea57bd599e51993f",
+        "n_images": 200
+      },
+      "cashew": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/cashew_maps.npz",
+        "npz_sha256": "c2af044a2426d43eb1037f0031d62289d4e62403497aedffc2833424135f0b84",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/cashew_meta.json",
+        "meta_sha256": "e25987a289711c2558966df1f5a46ac268f096bd1e25b9d0a55a8a55a6c9d65b",
+        "n_images": 150
+      },
+      "chewinggum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/chewinggum_maps.npz",
+        "npz_sha256": "352ec876d87b3be666a35706360827ba52d2f6d648ddbf62d61f066baa662002",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/chewinggum_meta.json",
+        "meta_sha256": "1bd99dd5e726456bda1ced29e38b001741279cf9b36b1f2a536748b2a046337f",
+        "n_images": 150
+      },
+      "fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/fryum_maps.npz",
+        "npz_sha256": "bc9f7f5fa9cc6ae9fc012f0cb57ea1c8f50d8fb90804a3f5628302c6ebcff4c4",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/fryum_meta.json",
+        "meta_sha256": "51a180245ce959b0e9934aa5328eacf60bdb24a6138a59d629920191d032795a",
+        "n_images": 150
+      },
+      "pipe_fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pipe_fryum_maps.npz",
+        "npz_sha256": "1121ba2c47ca61842043942720fa4d5be5fc697736a18a032995f03a06e92a07",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SPATIAL/pipe_fryum_meta.json",
+        "meta_sha256": "3fc493e1d7f72b6056c0cda45d61c0de9ef502ebef8fb6b9b5a2e5240d82923f",
+        "n_images": 150
+      }
+    },
+    "ADAPTIVE_SHUFFLED": {
+      "pcb1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb1_maps.npz",
+        "npz_sha256": "43e9f092db8d3b6eb9a930bf82b3e6baed954b0c2dc03bd0504e9a2afa57a252",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb1_meta.json",
+        "meta_sha256": "4e4df033e15ea608b0245d905c6d67485c7f4ab922235248ce0719469971deda",
+        "n_images": 200
+      },
+      "pcb2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb2_maps.npz",
+        "npz_sha256": "c3e9bc8aa53f489ce76c2e7fdd464c8d4ba3ee41bd89e28429b44c923534ce94",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb2_meta.json",
+        "meta_sha256": "67ab477d216f1077cf9c5981627f7a94098d0426f84e842edfd7cfabbd361890",
+        "n_images": 200
+      },
+      "pcb3": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb3_maps.npz",
+        "npz_sha256": "1ace9f415ecda270176f60898a13ea98949d9bb55a4cc7f0e30b41aae69bf503",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb3_meta.json",
+        "meta_sha256": "679767e44b764c87487ef45330b44b39ce0ae2822537e618163f0b5f5219013d",
+        "n_images": 201
+      },
+      "pcb4": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb4_maps.npz",
+        "npz_sha256": "531524cf828e1e0bddd3e92012992de6fc7d61e1b37cd2b5c90aa1182bb9f8da",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pcb4_meta.json",
+        "meta_sha256": "0d48fd18b7d3d0498c57453f955c0585a711af112cc181f1ac86fb67aa8bb2f4",
+        "n_images": 201
+      },
+      "capsules": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/capsules_maps.npz",
+        "npz_sha256": "c40787087713a0bfee16a693a44ae62346854396a7c3653e0e908dd4d69d5dbb",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/capsules_meta.json",
+        "meta_sha256": "37ae58fcc4b2618de77bd51f1893aae0579322fcc3301c234173e8bfffe06b3b",
+        "n_images": 160
+      },
+      "candle": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/candle_maps.npz",
+        "npz_sha256": "8baa0832a3c7f12c9a8a71082cb771dabb6ce9ef1950fea7150508c5b84d9e88",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/candle_meta.json",
+        "meta_sha256": "acc9c63b08a3da92f4afc43880a91200b16ae8808f61080868b435e7806e42a2",
+        "n_images": 200
+      },
+      "macaroni1": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/macaroni1_maps.npz",
+        "npz_sha256": "09df0c98134a487a3d0809456c30fe8270cfd35d22d2bcc44cb4be803a10b669",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/macaroni1_meta.json",
+        "meta_sha256": "17bd1ba5a107d26cf8dd909d4a6327b06892098b81ac2e977288f137669f8720",
+        "n_images": 200
+      },
+      "macaroni2": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/macaroni2_maps.npz",
+        "npz_sha256": "febea7d8d82f9ad2096542c763ddcca1d4cef3906207b73c265e5d4b2a5761dd",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/macaroni2_meta.json",
+        "meta_sha256": "db03523aba230aad309da8c2f734fe7ddd900171e5a67a764f86ee89395088f3",
+        "n_images": 200
+      },
+      "cashew": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/cashew_maps.npz",
+        "npz_sha256": "77f536e2a3298355d0e150d3cc2bfadb6a6a67d57ff77d835225d3d19ceca352",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/cashew_meta.json",
+        "meta_sha256": "d45157631e5069034293583b72038df18a716d86de488f2a0bde188870473439",
+        "n_images": 150
+      },
+      "chewinggum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/chewinggum_maps.npz",
+        "npz_sha256": "9bf7390078ceae096fe2acf84f70a283b2dffd1f2f481046cabc9d869f331fc6",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/chewinggum_meta.json",
+        "meta_sha256": "9403d3cd295a0dc74db0b25af55390b7a311f94f5005b788b3f6af8464c81de6",
+        "n_images": 150
+      },
+      "fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/fryum_maps.npz",
+        "npz_sha256": "a45ff8d7e5811f7315768fd7fb386517532cdf00e6f3edb5bdbe7cc87a733c55",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/fryum_meta.json",
+        "meta_sha256": "2d0c97e394697a2af6899ba3be163c5336a676fa5b58cf1d22415697d0f19531",
+        "n_images": 150
+      },
+      "pipe_fryum": {
+        "npz_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pipe_fryum_maps.npz",
+        "npz_sha256": "24ca262af3f730da3be39bb9d66387f1f1468dab7dabcc50b9f88bf96317bb5e",
+        "meta_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_b_predictions/ADAPTIVE_SHUFFLED/pipe_fryum_meta.json",
+        "meta_sha256": "57b9b64393d487b3c8ec8428f25ebe3cf047a32ebf5e314ef075420524808379",
+        "n_images": 150
+      }
+    }
+  }
+}

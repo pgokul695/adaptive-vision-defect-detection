@@ -1,0 +1,185 @@
+{
+  "seal_sha256": "5feedbbf04e51cf49be1bd5d00c9e8fe42517f9a5ca9421c6f922a1f66c71d5a",
+  "arms": {
+    "G3_J3": {
+      "tp": 773,
+      "fp": 47,
+      "tn": 915,
+      "fn": 427,
+      "meets_1080_tp_and_48_fp": false,
+      "pooled_recall": 0.6441666666666667,
+      "pooled_recall_wilson95": [
+        0.6166577871747542,
+        0.670755474318124
+      ],
+      "pooled_fpr": 0.04885654885654886,
+      "pooled_fpr_wilson95": [
+        0.036937976576900074,
+        0.06436380326195662
+      ],
+      "macro_recall": 0.6441666666666666,
+      "macro_fpr": 0.05044829482948295,
+      "pooled_image_auroc": 0.9193173943173942,
+      "macro_image_auroc": 0.928551100110011,
+      "macro_native_pixel_ap": 0.4410734060382049,
+      "macro_native_aupro_05": 0.7458621523794275,
+      "macro_per_def_img_ap": 0.48899395241972776,
+      "macro_tiny_def_img_ap": 0.43613886290232884
+    },
+    "LEARNED_PRODUCT": {
+      "tp": 746,
+      "fp": 49,
+      "tn": 913,
+      "fn": 454,
+      "meets_1080_tp_and_48_fp": false,
+      "pooled_recall": 0.6216666666666667,
+      "pooled_recall_wilson95": [
+        0.5938801581150972,
+        0.6486766984049039
+      ],
+      "pooled_fpr": 0.05093555093555094,
+      "pooled_fpr_wilson95": [
+        0.03874099107593902,
+        0.06670225521527318
+      ],
+      "macro_recall": 0.6216666666666667,
+      "macro_fpr": 0.05211496149614961,
+      "pooled_image_auroc": 0.9120200970200971,
+      "macro_image_auroc": 0.9232230473047304,
+      "macro_native_pixel_ap": 0.44790859366686625,
+      "macro_native_aupro_05": 0.7168809406610293,
+      "macro_per_def_img_ap": 0.46683271555891076,
+      "macro_tiny_def_img_ap": 0.40769316143414747
+    },
+    "ADAPTIVE_SPATIAL": {
+      "tp": 743,
+      "fp": 49,
+      "tn": 913,
+      "fn": 457,
+      "meets_1080_tp_and_48_fp": false,
+      "pooled_recall": 0.6191666666666666,
+      "pooled_recall_wilson95": [
+        0.5913532082718189,
+        0.6462196032511958
+      ],
+      "pooled_fpr": 0.05093555093555094,
+      "pooled_fpr_wilson95": [
+        0.03874099107593902,
+        0.06670225521527318
+      ],
+      "macro_recall": 0.6191666666666666,
+      "macro_fpr": 0.051281628162816284,
+      "pooled_image_auroc": 0.9161980249480248,
+      "macro_image_auroc": 0.9245116061606161,
+      "macro_native_pixel_ap": 0.44929162416229773,
+      "macro_native_aupro_05": 0.7247727362233171,
+      "macro_per_def_img_ap": 0.47224457581415585,
+      "macro_tiny_def_img_ap": 0.4147875571542889
+    },
+    "ADAPTIVE_SHUFFLED": {
+      "tp": 759,
+      "fp": 48,
+      "tn": 914,
+      "fn": 441,
+      "meets_1080_tp_and_48_fp": false,
+      "pooled_recall": 0.6325,
+      "pooled_recall_wilson95": [
+        0.604839224202931,
+        0.6593151606373442
+      ],
+      "pooled_fpr": 0.0498960498960499,
+      "pooled_fpr_wilson95": [
+        0.037838682255748816,
+        0.06553383080928564
+      ],
+      "macro_recall": 0.6325000000000001,
+      "macro_fpr": 0.051281628162816284,
+      "pooled_image_auroc": 0.9158134095634096,
+      "macro_image_auroc": 0.9239654290429042,
+      "macro_native_pixel_ap": 0.437673643023806,
+      "macro_native_aupro_05": 0.7231627004204403,
+      "macro_per_def_img_ap": 0.4611096961657551,
+      "macro_tiny_def_img_ap": 0.4022438749195571
+    }
+  },
+  "paired_comparisons": {
+    "ADAPTIVE_SPATIAL_minus_LEARNED_PRODUCT": {
+      "macro_per_def_img_ap_diff": 0.00541186025524511,
+      "bootstrap95_ci": [
+        0.002619150751180452,
+        0.008436359039653398
+      ],
+      "tiny_macro_img_ap_diff": 0.0070943957201413535,
+      "tiny_bootstrap95_ci": [
+        0.00347405908729958,
+        0.011137403883352088
+      ],
+      "per_category_mean_diff": {
+        "pcb1": -0.0013976837733871955,
+        "pcb2": -0.002115560594809197,
+        "pcb3": 9.487670316276085e-05,
+        "pcb4": 0.004061852661570207,
+        "capsules": 0.024606613008884972,
+        "candle": -0.008107214089052078,
+        "macaroni1": 0.023135798962179894,
+        "macaroni2": 0.010557282216781254,
+        "cashew": -0.013172118428542958,
+        "chewinggum": 0.0033407173382096296,
+        "fryum": 0.02337667873620488,
+        "pipe_fryum": 0.0005610803217391403
+      }
+    },
+    "ADAPTIVE_SPATIAL_minus_G3_J3": {
+      "macro_per_def_img_ap_diff": -0.01674937660557192,
+      "bootstrap95_ci": [
+        -0.022720069387055956,
+        -0.010893794934788275
+      ],
+      "tiny_macro_img_ap_diff": -0.021351305748040072,
+      "tiny_bootstrap95_ci": [
+        -0.0291567608871196,
+        -0.013511276618063062
+      ],
+      "per_category_mean_diff": {
+        "pcb1": 0.014777858621482495,
+        "pcb2": -0.0031454521720927437,
+        "pcb3": -0.017174055526970676,
+        "pcb4": 0.07614739173260571,
+        "capsules": -0.04256508906836814,
+        "candle": -0.04734431264823322,
+        "macaroni1": -0.06356150025955556,
+        "macaroni2": -0.04966528226873507,
+        "cashew": -0.06311431342589813,
+        "chewinggum": 0.04050515563485988,
+        "fryum": -0.013514107205930031,
+        "pipe_fryum": -0.032338812680027494
+      }
+    },
+    "ADAPTIVE_SPATIAL_minus_ADAPTIVE_SHUFFLED": {
+      "macro_per_def_img_ap_diff": 0.011134879648400818,
+      "bootstrap95_ci": [
+        0.007489485444328123,
+        0.014704490466641129
+      ],
+      "tiny_macro_img_ap_diff": 0.012543682234731771,
+      "tiny_bootstrap95_ci": [
+        0.007762558857198572,
+        0.017520994921551725
+      ],
+      "per_category_mean_diff": {
+        "pcb1": 0.010615392148215753,
+        "pcb2": 0.00042167306033289635,
+        "pcb3": -0.0017579305652074095,
+        "pcb4": 0.029581349639701594,
+        "capsules": 0.009963521720119576,
+        "candle": -0.00649708761210197,
+        "macaroni1": 0.01767806996557336,
+        "macaroni2": 0.01738699328731673,
+        "cashew": -0.009062545700424782,
+        "chewinggum": 0.04480573968403241,
+        "fryum": 0.010175858369805706,
+        "pipe_fryum": 0.010307521783445935
+      }
+    }
+  }
+}
