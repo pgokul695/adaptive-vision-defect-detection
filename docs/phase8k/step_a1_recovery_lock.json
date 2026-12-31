@@ -1,0 +1,11 @@
+{
+  "locked_at": "2026-12-31T14:43:11+0530",
+  "files": {
+    "docs/phase8k/step_a1_recovery_addendum.md": "e4b18ede34ea8e9739cd3d6a6a1d87e54c0902952aa0b6b585abaffba127da98",
+    "model/stage2/phase8k_recover_fp32_banks.py": "3ccabad2d227d7c67d8a3a2295f4074b54191d66ad022c5d05d2561dbd08ae26",
+    "model/stage2/phase8k_predict_step_b.py": "b8dd70ca9c378dc1246a07c9118d3c7367ef8dfe0387c756bb66220231a3ac99",
+    "tests/test_phase8k_step_a1.py": "044c85874e312b7295b69f269424959e1d9dfec0ec01e03ad62a3d72506aca1b",
+    "runs/phase8k/train_normals_manifest.json": "7fb16a526e2c670c502f610b64e5ffb614ed8955aaee52b1673ff9a25d7e1c6c",
+    "docs/phase8k/step_a_thresholds_lock.json": "bf2871bd64d6296c5d28a49adf1ecc697b6d0d922fa4955b49b9da8521a8011a"
+  }
+}

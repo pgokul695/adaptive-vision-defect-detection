@@ -1,0 +1,71 @@
+{
+  "categories": [
+    {
+      "category": "pcb1",
+      "n_fit": 845,
+      "fp32_bank_path": "/home/gokul-p/Project/Main Project/runs/phase8k/step_a1_fp32_banks/pcb1/banks_fp32.npz",
+      "fp32_bank_sha256": "c16357f9db9cd46f77e875a497c9e677bcab1a959a4400e1632ba811767f9c8a",
+      "fp32_bank_bytes": 105439894,
+      "fp16_roundtrip_exact": true,
+      "max_abs_map_diff": 0.0,
+      "worst_map_sample_id": "",
+      "elapsed_sec": 180.74,
+      "rss_bytes": 1882648576,
+      "mem_avail_bytes": 18860326912,
+      "arm_rows": [
+        {
+          "category": "pcb1",
+          "arm": "G3_J3",
+          "n_calib": 59,
+          "max_abs_score_diff": 0.0,
+          "worst_score_sample_id": "visa:pcb1:pcb1/Data/Images/Normal/0001.JPG",
+          "tau_step_a": 5.159913063049316,
+          "tau_replay": 5.159913063049316,
+          "tau_abs_diff": 0.0,
+          "k": 57,
+          "exceedances": 2,
+          "decision_mismatches": 0
+        },
+        {
+          "category": "pcb1",
+          "arm": "LEARNED_PRODUCT",
+          "n_calib": 59,
+          "max_abs_score_diff": 0.0,
+          "worst_score_sample_id": "visa:pcb1:pcb1/Data/Images/Normal/0001.JPG",
+          "tau_step_a": 6.132145404815674,
+          "tau_replay": 6.132145404815674,
+          "tau_abs_diff": 0.0,
+          "k": 57,
+          "exceedances": 2,
+          "decision_mismatches": 0
+        },
+        {
+          "category": "pcb1",
+          "arm": "ADAPTIVE_SPATIAL",
+          "n_calib": 59,
+          "max_abs_score_diff": 0.0,
+          "worst_score_sample_id": "visa:pcb1:pcb1/Data/Images/Normal/0001.JPG",
+          "tau_step_a": 6.2573065757751465,
+          "tau_replay": 6.2573065757751465,
+          "tau_abs_diff": 0.0,
+          "k": 57,
+          "exceedances": 2,
+          "decision_mismatches": 0
+        },
+        {
+          "category": "pcb1",
+          "arm": "ADAPTIVE_SHUFFLED",
+          "n_calib": 59,
+          "max_abs_score_diff": 0.0,
+          "worst_score_sample_id": "visa:pcb1:pcb1/Data/Images/Normal/0001.JPG",
+          "tau_step_a": 5.611687183380127,
+          "tau_replay": 5.611687183380127,
+          "tau_abs_diff": 0.0,
+          "k": 57,
+          "exceedances": 2,
+          "decision_mismatches": 0
+        }
+      ]
+    }
+  ]
+}
