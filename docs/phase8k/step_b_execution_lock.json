@@ -1,0 +1,10 @@
+{
+  "locked_at": "2026-12-31T14:34:19+0530",
+  "files": {
+    "docs/phase8k/step_b_execution_addendum.md": "490fd29d6abe30da2c0cfd5830986b873681adbe3a25293ee691da1ff9399aa6",
+    "model/stage2/phase8k_stage_test.py": "932c0d0c187cfd1509b1bff40f51e6d3bebbcaf63f199b477ec18039412abb58",
+    "model/stage2/phase8k_predict_step_b.py": "201ad67cef3336f949369e4a308de8c75f9582a66a843c6a82be6b1f5be63b6d",
+    "model/stage2/phase8k_score_step_b.py": "e573602c5d17f78b19435f40b0a9e04a6ec6539ced587c7ce50aaee6571a162e",
+    "tests/test_phase8k_step_b.py": "25d8843ac13bee32496a1adfc5b5013af57d0e09735de6515adcbc11ab554838"
+  }
+}
