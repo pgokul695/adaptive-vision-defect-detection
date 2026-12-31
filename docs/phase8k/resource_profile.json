@@ -1,0 +1,21 @@
+{
+  "profile_category": "cashew",
+  "measured": {
+    "category": "cashew",
+    "n_fit": 391,
+    "n_calib": 59,
+    "elapsed_sec": 520.47,
+    "rss_bytes": 2123137024,
+    "mem_avail_bytes": 21605154816,
+    "max_vram_mb": 1067.64,
+    "banks_sha256": "15a060d5a36aec70a59538230298c1e72b657ba67b78457f2b42041743437d5c",
+    "n2_sha256": "4452e5c3650d751032e16d376ede433802cb5b3093cc8432dc6454103ed89e20",
+    "calib_maps_sha256": "050f81f2cde5b5522bcc993180fcd7f78e6841a8e297549fb27829b43efd9f7f"
+  },
+  "total_rebuilt_fit_all_12": 7951,
+  "projected_step_a_minutes": 179.4,
+  "projected_step_b_minutes": 22.69,
+  "rss_gib": 1.977,
+  "mem_avail_gib": 20.121,
+  "within_budget": true
+}

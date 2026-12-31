@@ -1,0 +1,10 @@
+{
+  "locked_at": "2026-12-30T21:10:58+0530",
+  "files": {
+    "docs/phase8k/phase8k_visa_protocol_v2.yaml": "98dd373fdea206726f698a1c8053a9fd2ca79d0e770fbac90c64c533756042f0",
+    "docs/phase8k/visa_acquisition_audit.json": "784f3b3433e6d0934947d2b83d5fc559befc3753275ed77bb1954ca09260a718",
+    "runs/phase8k/train_normals_manifest.json": "7fb16a526e2c670c502f610b64e5ffb614ed8955aaee52b1673ff9a25d7e1c6c",
+    "model/stage2/phase8k_acquire.py": "9efd43f84dfd0fa987bdeacfb97dcb5bfd08f203cb622c232933a8a5ab43794f",
+    "model/stage2/phase8k_fit_step_a.py": "f26eb02f440a2bf572d59d48800beff311ea2c45dece0bbe512ccd652438e8b1"
+  }
+}

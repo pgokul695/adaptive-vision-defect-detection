@@ -1,0 +1,25 @@
+phase: "Phase 8K (Draft Protocol - Pending Local VisA Manifest)"
+title: "External Validation on VisA 1cls (G3 + J3 Primary Detector)"
+status: "DRAFT_PENDING_LOCAL_MANIFEST"
+dataset:
+  name: "VisA (amazon-science/spot-diff)"
+  split: "split_csv/1cls.csv"
+  categories: ["pcb1", "pcb2", "pcb3", "pcb4", "capsules", "candles", "macaroni1", "macaroni2", "cashew", "chewinggum", "fryum", "pipe_fryum"]
+  license: "CC BY-NC-SA 4.0"
+  manifest_sha256: "PENDING_LOCAL_MANIFEST"
+  exact_split_counts: "PENDING_LOCAL_MANIFEST"
+primary_detector:
+  name: "G3 + J3"
+  backbones: ["resnet50.a1_in1k (s0: 112x112)", "vit_small_patch14_dinov2.lvd142m (blocks 6,11,9)"]
+  input_size: 448
+  bank_budget: 16384
+  normalization: "N2 (rebuilt_fit only, source_img_idx != i)"
+  image_scoring: "S1 (top 2008 pixels)"
+  calibration: "C1 split-conformal on 59 distinct official train normals (sha256(sample_id) sorted), k=57, strict >"
+secondary_controls:
+  optional_budgeted_suite: ["LEARNED_PRODUCT", "ADAPTIVE_SPATIAL", "ADAPTIVE_SHUFFLED"]
+  note: "Requires separate ~160 min GPU authorization; recipe transfer only."
+execution_gate:
+  step_a: "Manifest verification, nominal-only bank/N2/threshold lock (no test access)"
+  step_b: "Sealed prediction -> hash predictions -> read-only label scoring"
+
