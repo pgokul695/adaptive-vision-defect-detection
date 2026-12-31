@@ -1,0 +1,52 @@
+[
+  {
+    "category": "screw",
+    "elapsed_s": 174.27,
+    "peak_vram_mb": 191.5,
+    "peak_rss_mb": 5572.23,
+    "n_fit": 229,
+    "n_small": 32,
+    "n_exp": 59,
+    "test_map_sha256": "85846597a461cfce78943462c99992687eda9da771fddf24f87aaa779099c68c"
+  },
+  {
+    "category": "cable",
+    "elapsed_s": 147.03,
+    "peak_vram_mb": 191.5,
+    "peak_rss_mb": 5572.23,
+    "n_fit": 143,
+    "n_small": 22,
+    "n_exp": 59,
+    "test_map_sha256": "eec4f698134ed615e379e98ed5ddea7e96329ee3f4bada983144c1798beb3512"
+  },
+  {
+    "category": "grid",
+    "elapsed_s": 120.79,
+    "peak_vram_mb": 191.5,
+    "peak_rss_mb": 5572.23,
+    "n_fit": 179,
+    "n_small": 26,
+    "n_exp": 59,
+    "test_map_sha256": "f70715c10680956bf96ff1d0bbcceb70a31da58f80d77346aefe1d42a36b7e06"
+  },
+  {
+    "category": "capsule",
+    "elapsed_s": 137.72,
+    "peak_vram_mb": 191.5,
+    "peak_rss_mb": 5572.23,
+    "n_fit": 138,
+    "n_small": 22,
+    "n_exp": 59,
+    "test_map_sha256": "071fbd3b9360dc1552496d0d4ffddc6f759a8d66d1d28e4dc157431680d9debf"
+  },
+  {
+    "category": "wood",
+    "elapsed_s": 120.94,
+    "peak_vram_mb": 191.5,
+    "peak_rss_mb": 5572.23,
+    "n_fit": 163,
+    "n_small": 25,
+    "n_exp": 59,
+    "test_map_sha256": "d45d9b55da8d1c35d8ecdb4185a99d01741298f62143290161a745f0a2d9234b"
+  }
+]

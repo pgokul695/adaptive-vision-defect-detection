@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "3452fd7250368006d186f5a085b3d275c156651ec74faca947d0964e1ba94ecb",
+  "locked_inputs": {
+    "docs/phase8j/phase8j_protocol.yaml": "3452fd7250368006d186f5a085b3d275c156651ec74faca947d0964e1ba94ecb",
+    "docs/phase8j/nominal_source_inventory.json": "289a77dbb882819090f73f2496242f609c02e73d9ca1a3988b04b4e998dd8143",
+    "docs/phase8j/thirty_two_combinations.csv": "983732f2f490dbac7ce13d00b3e5819f755244c3dc01ea4d6ed09b4ecd989e0e",
+    "docs/phase8i/phase8i_protocol_lock.json": "26aa40523cb1cc726635cad8739aa431da56f3faaf46af3c26921042ff50eb9f",
+    "model/stage2/phase8j_run.py": "a8753924f0472bccf925ef73ee15418ccfe261a462fb476249744b2fcee60404"
+  }
+}

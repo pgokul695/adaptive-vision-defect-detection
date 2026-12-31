@@ -1,0 +1,132 @@
+{
+  "screw": {
+    "J0_G3_C0": {
+      "threshold": 4.064662384986877,
+      "op": ">=",
+      "n_calib": 32,
+      "k": null
+    },
+    "J1_G3_C1": {
+      "threshold": 4.3532490730285645,
+      "op": ">",
+      "n_calib": 32,
+      "k": 32
+    },
+    "J2_REBUILT_C1_SMALL": {
+      "threshold": 4.252887725830078,
+      "op": ">",
+      "n_calib": 32,
+      "k": 32
+    },
+    "J3_REBUILT_C1_59": {
+      "threshold": 3.979991912841797,
+      "op": ">",
+      "n_calib": 59,
+      "k": 57
+    }
+  },
+  "cable": {
+    "J0_G3_C0": {
+      "threshold": 3.9750677108764645,
+      "op": ">=",
+      "n_calib": 22,
+      "k": null
+    },
+    "J1_G3_C1": {
+      "threshold": 4.1620354652404785,
+      "op": ">",
+      "n_calib": 22,
+      "k": 22
+    },
+    "J2_REBUILT_C1_SMALL": {
+      "threshold": 4.135040760040283,
+      "op": ">",
+      "n_calib": 22,
+      "k": 22
+    },
+    "J3_REBUILT_C1_59": {
+      "threshold": 4.135040760040283,
+      "op": ">",
+      "n_calib": 59,
+      "k": 57
+    }
+  },
+  "grid": {
+    "J0_G3_C0": {
+      "threshold": 3.667431890964508,
+      "op": ">=",
+      "n_calib": 26,
+      "k": null
+    },
+    "J1_G3_C1": {
+      "threshold": 4.17249870300293,
+      "op": ">",
+      "n_calib": 26,
+      "k": 26
+    },
+    "J2_REBUILT_C1_SMALL": {
+      "threshold": 4.149312973022461,
+      "op": ">",
+      "n_calib": 26,
+      "k": 26
+    },
+    "J3_REBUILT_C1_59": {
+      "threshold": 3.7666194438934326,
+      "op": ">",
+      "n_calib": 59,
+      "k": 57
+    }
+  },
+  "capsule": {
+    "J0_G3_C0": {
+      "threshold": 4.8016352415084835,
+      "op": ">=",
+      "n_calib": 22,
+      "k": null
+    },
+    "J1_G3_C1": {
+      "threshold": 5.697628021240234,
+      "op": ">",
+      "n_calib": 22,
+      "k": 22
+    },
+    "J2_REBUILT_C1_SMALL": {
+      "threshold": 5.441136837005615,
+      "op": ">",
+      "n_calib": 22,
+      "k": 22
+    },
+    "J3_REBUILT_C1_59": {
+      "threshold": 4.955400466918945,
+      "op": ">",
+      "n_calib": 59,
+      "k": 57
+    }
+  },
+  "wood": {
+    "J0_G3_C0": {
+      "threshold": 3.8245135784149156,
+      "op": ">=",
+      "n_calib": 25,
+      "k": null
+    },
+    "J1_G3_C1": {
+      "threshold": 6.008432865142822,
+      "op": ">",
+      "n_calib": 25,
+      "k": 25
+    },
+    "J2_REBUILT_C1_SMALL": {
+      "threshold": 6.448310375213623,
+      "op": ">",
+      "n_calib": 25,
+      "k": 25
+    },
+    "J3_REBUILT_C1_59": {
+      "threshold": 4.440485954284668,
+      "op": ">",
+      "n_calib": 59,
+      "k": 57
+    }
+  }
+}

@@ -1,0 +1,35 @@
+phase: "Phase 8J"
+title: "Matched-Bank Normal-Only Calibration Study on Frozen G3"
+revision_note: "Revises docs/phase8i/phase8j_protocol_draft.yaml (preserved untouched). Replaces 5-fold CV pooling with a single matched-bank repartition comparing n=calib_nominal vs n=59 under identical rebuilt banks and N2."
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  input_size: 448
+  preprocessing: "PairedTransform(profile='test', image_size=448)"
+rebuilt_bank_policy:
+  small_calib: "Original calib_nominal images (22..32 per product)"
+  expanded_calib: "small_calib + deterministic score-blind sha256(sample_id) selection from train_nominal to reach 59 independent normal sources per product"
+  rebuilt_fit: "Remaining train_nominal images (138..229 per product), strictly disjoint from expanded_calib"
+  bank_budget: "min(16384, n_fit * H * W) = 16,384 patches per scale via seeded uniform spatial sampling across rebuilt_fit"
+  scales: "G3 = ResNet-50 s0 (112x112) + DINOv2 ViT-S/14 blocks 6 (56x56), 11 (28x28), 9 (14x14)"
+  normalization: "N2 empirical upper-tail evidence fit on rebuilt_fit only (source_img_idx != i)"
+  image_scoring: "S1 top-1% (2008 pixels)"
+arms:
+  J0: "Archived original G3 + original C0"
+  J1: "Archived original G3 + original C1"
+  J2: "Matched-bank G3 + C1 on original small calibration set (k=n, strict >)"
+  J3: "Same matched-bank G3 + C1 on expanded 59-source calibration set (k=57, 3rd-highest, strict >)"
+comparisons:
+  primary: "J3 minus J2 (calibration support effect on identical scorer)"
+  secondary: "J2 minus J1 (bank rebuild effect)"
+  combined_engineering: "J3 minus J0"
+empirical_success_target: "TP >= 394/437 AND FP <= 8/162 simultaneously at the same frozen operating point"
+resource_limits:
+  max_rss_target_gib: 6.0
+  max_rss_ceiling_gib: 8.0
+  min_host_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 8.0
+  max_gpu_minutes: 60
+  max_wall_minutes: 120
+

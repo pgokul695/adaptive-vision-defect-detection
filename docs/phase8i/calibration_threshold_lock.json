@@ -1,0 +1,175 @@
+{
+  "thresholds": {
+    "screw": {
+      "G3": {
+        "C0_threshold": 4.064662384986877,
+        "C0_op": ">=",
+        "C1_threshold": 4.3532490730285645,
+        "C1_op": ">",
+        "C1_k": 32,
+        "n_calib": 32
+      },
+      "G2": {
+        "C0_threshold": 4.372081327438354,
+        "C0_op": ">=",
+        "C1_threshold": 5.027462482452393,
+        "C1_op": ">",
+        "C1_k": 32,
+        "n_calib": 32
+      },
+      "EQUAL_STATIC": {
+        "C0_threshold": 4.155886316299439,
+        "C0_op": ">=",
+        "C1_threshold": 4.662043571472168,
+        "C1_op": ">",
+        "C1_k": 32,
+        "n_calib": 32
+      },
+      "ADAPTIVE_SPATIAL": {
+        "C0_threshold": 4.288696527481079,
+        "C0_op": ">=",
+        "C1_threshold": 4.843777179718018,
+        "C1_op": ">",
+        "C1_k": 32,
+        "n_calib": 32
+      }
+    },
+    "cable": {
+      "G3": {
+        "C0_threshold": 3.9750677108764645,
+        "C0_op": ">=",
+        "C1_threshold": 4.1620354652404785,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      },
+      "G2": {
+        "C0_threshold": 4.399099659919739,
+        "C0_op": ">=",
+        "C1_threshold": 4.688495635986328,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      },
+      "EQUAL_STATIC": {
+        "C0_threshold": 4.175822973251343,
+        "C0_op": ">=",
+        "C1_threshold": 4.406669616699219,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      },
+      "ADAPTIVE_SPATIAL": {
+        "C0_threshold": 4.3038500308990475,
+        "C0_op": ">=",
+        "C1_threshold": 4.538876533508301,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      }
+    },
+    "grid": {
+      "G3": {
+        "C0_threshold": 3.667431890964508,
+        "C0_op": ">=",
+        "C1_threshold": 4.17249870300293,
+        "C1_op": ">",
+        "C1_k": 26,
+        "n_calib": 26
+      },
+      "G2": {
+        "C0_threshold": 4.012892961502075,
+        "C0_op": ">=",
+        "C1_threshold": 4.239126682281494,
+        "C1_op": ">",
+        "C1_k": 26,
+        "n_calib": 26
+      },
+      "EQUAL_STATIC": {
+        "C0_threshold": 3.7259610891342163,
+        "C0_op": ">=",
+        "C1_threshold": 4.177901744842529,
+        "C1_op": ">",
+        "C1_k": 26,
+        "n_calib": 26
+      },
+      "ADAPTIVE_SPATIAL": {
+        "C0_threshold": 3.763157546520233,
+        "C0_op": ">=",
+        "C1_threshold": 4.271410942077637,
+        "C1_op": ">",
+        "C1_k": 26,
+        "n_calib": 26
+      }
+    },
+    "capsule": {
+      "G3": {
+        "C0_threshold": 4.8016352415084835,
+        "C0_op": ">=",
+        "C1_threshold": 5.697628021240234,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      },
+      "G2": {
+        "C0_threshold": 5.106392216682434,
+        "C0_op": ">=",
+        "C1_threshold": 6.492403507232666,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      },
+      "EQUAL_STATIC": {
+        "C0_threshold": 4.933422636985779,
+        "C0_op": ">=",
+        "C1_threshold": 6.082490921020508,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      },
+      "ADAPTIVE_SPATIAL": {
+        "C0_threshold": 5.059054756164551,
+        "C0_op": ">=",
+        "C1_threshold": 6.424361228942871,
+        "C1_op": ">",
+        "C1_k": 22,
+        "n_calib": 22
+      }
+    },
+    "wood": {
+      "G3": {
+        "C0_threshold": 3.8245135784149156,
+        "C0_op": ">=",
+        "C1_threshold": 6.008432865142822,
+        "C1_op": ">",
+        "C1_k": 25,
+        "n_calib": 25
+      },
+      "G2": {
+        "C0_threshold": 4.0819057464599595,
+        "C0_op": ">=",
+        "C1_threshold": 7.153580188751221,
+        "C1_op": ">",
+        "C1_k": 25,
+        "n_calib": 25
+      },
+      "EQUAL_STATIC": {
+        "C0_threshold": 3.894511318206786,
+        "C0_op": ">=",
+        "C1_threshold": 6.548294544219971,
+        "C1_op": ">",
+        "C1_k": 25,
+        "n_calib": 25
+      },
+      "ADAPTIVE_SPATIAL": {
+        "C0_threshold": 4.00824418067932,
+        "C0_op": ">=",
+        "C1_threshold": 7.041751861572266,
+        "C1_op": ">",
+        "C1_k": 25,
+        "n_calib": 25
+      }
+    }
+  },
+  "sha256_note": "Frozen from calib_nominal only prior to test comparison evaluation."
+}

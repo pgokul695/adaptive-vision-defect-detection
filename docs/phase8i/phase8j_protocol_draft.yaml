@@ -1,0 +1,12 @@
+phase: "Phase 8J (Draft Protocol)"
+title: "Cross-Fitted Normal-Only Calibration (C3) on Frozen G3 Representation"
+rationale: "Phase 8I proved that G3 reaches 91.30% recall at 11.73% FPR under C0 and 83.07% recall at 4.32% FPR under C1 (solely because n_calib=22..32 forces C1 to max(calib)), while G3's DP oracle reaches 407/437 (93.1%) at 8/162 FP. Phase 8J tests whether K=5 cross-fitted normal-only calibration using train_nominal + calib_nominal (excluding test_final) recovers >=90% recall at <=5% FPR without touching test labels or changing G3."
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  normal_pool: "train_nominal + calib_nominal (strictly excluding test_final)"
+  k_folds: 5
+  protocol: "For each fold k, build B_16384 banks and fit N2 on the 4 training folds only, then score the held-out normal fold k to obtain out-of-fold exchangeable normal scores (n_eff = n_train + n_calib >= 197 per product, exceeding C2 requirement n >= 91)."
+evaluation: "Apply frozen C1/C2 threshold rule to full-bank test_final scores once; report TP/FP/TN/FN and 95% CIs."
+resource_budget: "CPU/GPU <= 30 min, RSS <= 6 GiB, no new weights."
+

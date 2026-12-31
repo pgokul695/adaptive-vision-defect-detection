@@ -1,0 +1,28 @@
+phase: "Phase 8I"
+title: "Normal-Only Calibration, Low-FPR Operating-Point Recovery and Adaptive Fusion Transfer Diagnosis"
+mode: "cpu_only_archived_artifact_audit"
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  n_test_defective: 437
+  n_test_normal: 162
+  operational_target:
+    tp_min: 394
+    fp_max: 8
+    simultaneous_nominal_only: true
+primary_model: "G3"
+secondary_controls: ["G2", "EQUAL_STATIC", "ADAPTIVE_SPATIAL"]
+calibration_methods:
+  C0: "Historical empirical 95th percentile (numpy.quantile(0.95, method='linear'), >=)"
+  C1: "Product-specific split-conformal upper threshold: p(x) = (1 + count(s_i >= s(x)))/(n+1) <= 0.05; k = ceil((n+1)*0.95) ascending score with > operator (or +inf if k > n)"
+  C2: "Distribution-free one-sided upper tolerance bound (95% content, 95% confidence): requires ceil(log(0.05)/log(0.95)) = 59 per product (and >= 91 with Bonferroni alpha=0.01 for 5 products); marked statistically unavailable on n=22..32"
+  C3: "Cross-fitted normal-reference calibration feasibility audit (archived leave-one-image-out train_nominal scores are not exchangeable with full-bank calib_nominal/test_final; requires future extraction)"
+resource_limits:
+  cpu_only: true
+  max_rss_target_gib: 4.0
+  max_rss_ceiling_gib: 6.0
+  min_host_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 2.0
+  max_wall_minutes: 45
+

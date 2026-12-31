@@ -1,0 +1,7 @@
+option,description,evidence_support,research_relevance,compute_cost,ad1_overfit_risk,rank
+B,"Expand independent nominal calibration support via K-fold cross-fitted normal-only split & matched bank rebuild (C3) on G3",High (C1 proves FPR drops 11.73%->4.32% at cost of -36 TP solely due to n=22..32),High (enables rigorous 90/5 calibration on G3),Medium (~25 min GPU, 0 new weights),Low (train_nominal only),1
+D,"High-resolution CNN fine-detail branch targeting screw & tiny real defects (29/29 G3 misses on screw are tiny)",High (29/100 tiny screw defects missed by G3),High (advances CNN-Transformer fine complementarity),Medium (~35 min GPU),Medium,2
+E,"Retain G3 as main engineering baseline and report negative adaptive-fusion result as primary finding",High (clean negative result across Phases 8B-8H),Medium (preserves negative finding),Zero,Zero,3
+A,"Retain G3 with C1 split-conformal calibration as-is (n=22..32)",High (4.32% FPR, 83.07% recall),Low (loses 36 TP),Zero,Zero,4
+C,"Nonparametric normal-reference adaptive branch reliability without synthetic supervision",Low (EQUAL_STATIC/G3 already near ceiling; spatial gate hurt),High,Medium,Medium,5
+

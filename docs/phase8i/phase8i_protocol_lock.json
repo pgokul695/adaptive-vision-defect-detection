@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "4faefb3cc7f2ef011ce9d4e01f09ee0b3b26e7fc31c1d93fe0d9efff812ea066",
+  "locked_inputs": {
+    "docs/phase8i/phase8i_protocol.yaml": "4faefb3cc7f2ef011ce9d4e01f09ee0b3b26e7fc31c1d93fe0d9efff812ea066",
+    "docs/phase8h/phase8h_protocol_lock.json": "a3e2c18b584baf89914c03450a9644fea0ce96624bbd13ab0b8e7066bf493f62",
+    "docs/phase8g/phase8g_protocol_lock.json": "a1e36ffcdd742d6a5068d0663c99124971cfd1ef145e5ccd7bf79f0b062f6a42",
+    "model/stage2/phase8b2_bounded_metrics.py": "be145be889b1d21e8237b56c5868189162d6e0b0fbfb6e2615b88514f0fba23c"
+  }
+}
