@@ -1,0 +1,47 @@
+phase: "Phase 8H"
+title: "Spatially Adaptive Scale-0 CNN-DINOv2 Fusion vs Matched Static Controls"
+dataset:
+  name: "MVTec AD1 (5 previously exposed pilot products)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  input_size: 448
+  normalization: "N2 empirical upper-tail evidence (train_nominal only)"
+  image_scoring: "S1 top-1% (2008 pixels)"
+  calibration: "calib_nominal only, numpy.quantile(0.95, linear), >="
+scale0_fusion:
+  formulation: "M0 = alpha * CNN0_N2 + (1 - alpha) * DINO_b3_N2"
+  unchanged_scales: "scales 1 (DINO b6), 2 (DINO b11), 3 (DINO b9) identical to G2/G3"
+  gate_inputs:
+    - "log1p(CNN0_N2), log1p(DINO_b3_N2), CNN0_N2 - DINO_b3_N2 (local 112x112)"
+    - "log1p(DINO_b6_N2), log1p(DINO_b11_N2), log1p(DINO_b9_N2) resized to 112x112 (fixed deeper context)"
+  gate_architecture: "Conv2d(6, 16, 3, padding=1) + ReLU + Conv2d(16, 1, 1) + Sigmoid"
+training:
+  split: "80% train_fit / 20% source-disjoint dev_val within train_nominal (seed 42)"
+  self_match_exclusion: "source_img_idx != i for all clean and synthetic queries"
+  synthetic_corruptions: "thin scars (width 2-4 px at 448) and medium patches (18-42 px at 448) + clean background"
+  objective: "BCEWithLogits/MSE reliability loss teaching alpha->1 when CNN0_N2 > DINO_b3_N2 in defect masks and alpha->0 when DINO_b3_N2 > CNN0_N2, plus clean-background regularization"
+  seed: 42
+arms:
+  - "G2 (alpha=0)"
+  - "G3 (alpha=1)"
+  - "EQUAL_STATIC (alpha=0.5)"
+  - "LEARNED_GLOBAL (1 global logit)"
+  - "LEARNED_PRODUCT (5 per-product logits)"
+  - "ADAPTIVE_SPATIAL (6-ch spatial gate)"
+  - "ADAPTIVE_PROD_MEAN (replaced by train_nominal product mean alpha)"
+  - "ADAPTIVE_IMG_MEAN (replaced by per-image spatial mean alpha)"
+  - "ADAPTIVE_SHUFFLED (spatially shuffled within-image, seed 8842)"
+primary_comparison: "ADAPTIVE_SPATIAL minus LEARNED_PRODUCT on native category-macro per-defective-image Pixel AP"
+advancement_criteria:
+  - ">= +0.010 absolute primary AP gain over LEARNED_PRODUCT with paired 95% CI excluding 0"
+  - "Positive AP gain over G3, ADAPTIVE_IMG_MEAN, and ADAPTIVE_SHUFFLED"
+  - "No > 0.010 absolute drop vs G3 in tiny AP, AUPRO@0.05, or macro retro recall@<=5% FPR"
+operational_target: "TP >= 394 and FP <= 8 simultaneously at frozen calib_nominal thresholds"
+resource_limits:
+  max_rss_target_gib: 6.0
+  max_rss_ceiling_gib: 8.0
+  min_host_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 8.0
+  max_gpu_minutes: 60
+  max_wall_minutes: 120
+

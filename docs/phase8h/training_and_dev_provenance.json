@@ -1,0 +1,25 @@
+{
+  "learned_global_alpha": 0.25795799493789673,
+  "learned_product_alphas": {
+    "screw": 0.3002176284790039,
+    "cable": 0.15922056138515472,
+    "grid": 0.38098224997520447,
+    "capsule": 0.17057311534881592,
+    "wood": 0.24600444734096527
+  },
+  "train_normal_prod_mean_alphas": {
+    "screw": 0.5006210207939148,
+    "cable": 0.4865769147872925,
+    "grid": 0.5129381418228149,
+    "capsule": 0.49384069442749023,
+    "wood": 0.5106369256973267
+  },
+  "dev_gate_mean": 0.4967184364795685,
+  "dev_gate_std_within_img": 0.26087337732315063,
+  "dev_gate_sat_frac": 0.04896531200465623,
+  "dev_scale0_ap_g2_alpha0": 0.46477729202240287,
+  "dev_scale0_ap_g3_alpha1": 0.284655632980696,
+  "dev_scale0_ap_prod_static": 0.5226364292644927,
+  "dev_scale0_ap_adaptive": 0.5745121316211809,
+  "dev_scale0_ap_shuffled": 0.4652989413589413
+}

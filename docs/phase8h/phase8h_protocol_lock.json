@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "b75dc0e0c4c136d47518b07d3083b512573edbda090c34be90b9af0006b7d86e",
+  "locked_inputs": {
+    "docs/phase8h/phase8h_protocol.yaml": "b75dc0e0c4c136d47518b07d3083b512573edbda090c34be90b9af0006b7d86e",
+    "docs/phase8h/phase8g_reconciliation.md": "25c28f528b8c3d5b33a61282aa2bfe738015cf8734e63dcb27c8c96c5e4e87cb",
+    "docs/phase8h/phase8g_dp_oracle.json": "a3bbc55111f9364ccf017ff6eaf9e5fe4f53472179a5f282c4682d4111a79216",
+    "docs/phase8g/phase8g_protocol_lock.json": "a1e36ffcdd742d6a5068d0663c99124971cfd1ef145e5ccd7bf79f0b062f6a42",
+    "model/stage2/phase8b2_bounded_metrics.py": "be145be889b1d21e8237b56c5868189162d6e0b0fbfb6e2615b88514f0fba23c",
+    "model/stage2/aupro_bounded.py": "f38a1a9569398f7537fa732f602d2ef9658a9c2d2c5d86a979f3535e21517f84"
+  }
+}

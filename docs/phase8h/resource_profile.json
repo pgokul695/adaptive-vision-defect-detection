@@ -1,0 +1,10 @@
+{
+  "category": "screw",
+  "n_train": 256,
+  "elapsed_s": 310.95,
+  "peak_vram_mb": 244.89,
+  "peak_rss_mb": 6789.47,
+  "scar_mean_112_px": 12.3203125,
+  "med_mean_112_px": 67.7421875,
+  "projected_5cat_gpu_min": 22.92
+}

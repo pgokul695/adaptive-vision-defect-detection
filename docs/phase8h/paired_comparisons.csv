@@ -1,0 +1,7 @@
+comparison,macro_per_img_ap_diff,macro_per_img_ap_ci95,no_screw_per_img_ap_diff,no_screw_ap_ci95,macro_tiny_ap_diff,macro_aupro_0_05_diff,macro_retro_rec_5pct_diff,macro_auroc_diff,macro_auroc_ci95,defects_recovered,new_misses,fp_removed,fp_introduced
+PRIMARY: ADAPTIVE_SPATIAL - LEARNED_PRODUCT,-0.0041,"[-0.0060, -0.0022]",-0.0045,"[-0.0065, -0.0025]",0.0022,0.0022,-0.0042,0.0019,"[0.0006, 0.0035]",2,0,1,2
+ADAPTIVE_SPATIAL - G3,-0.0111,"[-0.0159, -0.0061]",-0.0153,"[-0.0208, -0.0097]",0.0006,-0.0053,-0.0261,-0.0021,"[-0.0053, 0.0010]",7,4,0,4
+ADAPTIVE_SPATIAL - LEARNED_GLOBAL,-0.0023,"[-0.0041, -0.0004]",-0.0024,"[-0.0044, -0.0005]",0.0039,0.0028,-0.0079,0.0016,"[0.0002, 0.0031]",2,0,1,2
+ADAPTIVE_SPATIAL - ADAPTIVE_IMG_MEAN,-0.0105,"[-0.0126, -0.0086]",-0.0123,"[-0.0148, -0.0101]",-0.0069,-0.001,-0.0136,-0.0003,"[-0.0019, 0.0010]",0,2,0,2
+ADAPTIVE_SPATIAL - ADAPTIVE_SHUFFLED,-0.0067,"[-0.0090, -0.0045]",-0.0078,"[-0.0104, -0.0052]",-0.0007,-0.0003,-0.0136,-0.0002,"[-0.0018, 0.0012]",0,2,0,2
+ADAPTIVE_SPATIAL - ADAPTIVE_PROD_MEAN,-0.011,"[-0.0131, -0.0089]",-0.0129,"[-0.0154, -0.0105]",-0.0072,-0.0016,-0.0114,0.0001,"[-0.0013, 0.0012]",1,2,0,0

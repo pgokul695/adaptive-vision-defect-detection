@@ -1,0 +1,15 @@
+{
+  "g0_g3_parity_verified": true,
+  "G2": {
+    "max_tp_at_fp_le_8": 406,
+    "used_fp": 8,
+    "reaches_394": true,
+    "gap_to_394": 0
+  },
+  "G3": {
+    "max_tp_at_fp_le_8": 407,
+    "used_fp": 8,
+    "reaches_394": true,
+    "gap_to_394": 0
+  }
+}
