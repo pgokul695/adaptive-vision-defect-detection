@@ -1,0 +1,25 @@
+{
+  "phase": "Phase 8M",
+  "protocol_yaml": "docs/phase8m/phase8m_protocol.yaml",
+  "protocol_lock": "docs/phase8m/phase8m_protocol_lock.json",
+  "maps_dir": "runs/phase8m/maps",
+  "total_maps_storage_mb": 599,
+  "deliverables": [
+    "docs/phase8m/phase8m_protocol.yaml",
+    "docs/phase8m/phase8m_protocol_lock.json",
+    "docs/phase8m/baseline_reconciliation.json",
+    "docs/phase8m/artifact_inventory.json",
+    "docs/phase8m/calibration_threshold_lock.json",
+    "docs/phase8m/aggregation_comparison.csv",
+    "docs/phase8m/paired_transitions.csv",
+    "docs/phase8m/size_stratified_results.csv",
+    "docs/phase8m/localization_invariance.json",
+    "docs/phase8m/missed_defect_recovery.csv",
+    "docs/phase8m/normal_spike_analysis.csv",
+    "docs/phase8m/paired_bootstrap.json",
+    "docs/phase8m/resource_profile.json",
+    "docs/phase8m/phase8m_report.md",
+    "docs/phase8m/reproduction.md"
+  ]
+}
+

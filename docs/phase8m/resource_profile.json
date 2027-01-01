@@ -1,0 +1,74 @@
+{
+  "profiles": [
+    {
+      "category": "screw",
+      "n_fit": 229,
+      "n_calib": 59,
+      "n_test": 160,
+      "elapsed_sec": 187.01,
+      "peak_vram_mb": 191.5,
+      "rss_gib": 5.434,
+      "nominal_s1_max_diff": 0.0,
+      "test_s1_max_diff": 0.0,
+      "test_map_sha256": "85846597a461cfce78943462c99992687eda9da771fddf24f87aaa779099c68c",
+      "matches_8j_test_map_sha256": true,
+      "maps_npz_bytes": 153361314
+    },
+    {
+      "category": "cable",
+      "n_fit": 143,
+      "n_calib": 59,
+      "n_test": 150,
+      "elapsed_sec": 146.09,
+      "peak_vram_mb": 191.02,
+      "rss_gib": 4.619,
+      "nominal_s1_max_diff": 0.0,
+      "test_s1_max_diff": 0.0,
+      "test_map_sha256": "eec4f698134ed615e379e98ed5ddea7e96329ee3f4bada983144c1798beb3512",
+      "matches_8j_test_map_sha256": true,
+      "maps_npz_bytes": 147365346
+    },
+    {
+      "category": "grid",
+      "n_fit": 179,
+      "n_calib": 59,
+      "n_test": 78,
+      "elapsed_sec": 134.71,
+      "peak_vram_mb": 191.02,
+      "rss_gib": 4.619,
+      "nominal_s1_max_diff": 0.0,
+      "test_s1_max_diff": 0.0,
+      "test_map_sha256": "f70715c10680956bf96ff1d0bbcceb70a31da58f80d77346aefe1d42a36b7e06",
+      "matches_8j_test_map_sha256": true,
+      "maps_npz_bytes": 95119114
+    },
+    {
+      "category": "capsule",
+      "n_fit": 138,
+      "n_calib": 59,
+      "n_test": 132,
+      "elapsed_sec": 147.06,
+      "peak_vram_mb": 191.24,
+      "rss_gib": 4.619,
+      "nominal_s1_max_diff": 0.0,
+      "test_s1_max_diff": 0.0,
+      "test_map_sha256": "071fbd3b9360dc1552496d0d4ffddc6f759a8d66d1d28e4dc157431680d9debf",
+      "matches_8j_test_map_sha256": true,
+      "maps_npz_bytes": 133442423
+    },
+    {
+      "category": "wood",
+      "n_fit": 163,
+      "n_calib": 59,
+      "n_test": 79,
+      "elapsed_sec": 118.57,
+      "peak_vram_mb": 191.45,
+      "rss_gib": 4.619,
+      "nominal_s1_max_diff": 0.0,
+      "test_s1_max_diff": 0.0,
+      "test_map_sha256": "d45d9b55da8d1c35d8ecdb4185a99d01741298f62143290161a745f0a2d9234b",
+      "matches_8j_test_map_sha256": true,
+      "maps_npz_bytes": 96338321
+    }
+  ]
+}

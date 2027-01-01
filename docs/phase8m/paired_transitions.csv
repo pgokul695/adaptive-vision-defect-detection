@@ -1,0 +1,16 @@
+arm,category,newly_detected_tp,newly_missed_fn,retained_tp,retained_fn,removed_fp,introduced_fp
+S2,screw,2,7,88,22,3,0
+S2,cable,0,7,80,5,2,1
+S2,grid,0,0,57,0,3,0
+S2,capsule,1,5,99,4,1,1
+S2,wood,0,0,60,0,1,0
+S3,screw,1,11,84,23,3,2
+S3,cable,0,8,79,5,2,1
+S3,grid,0,0,57,0,2,2
+S3,capsule,0,12,92,5,1,1
+S3,wood,0,0,60,0,4,0
+S4,screw,1,17,78,23,2,4
+S4,cable,0,11,76,5,2,0
+S4,grid,0,0,57,0,3,2
+S4,capsule,1,12,92,4,1,2
+S4,wood,0,1,59,0,5,0

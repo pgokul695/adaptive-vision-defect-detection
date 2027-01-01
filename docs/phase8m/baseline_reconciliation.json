@@ -1,0 +1,8 @@
+{
+  "tp": 403,
+  "fp": 17,
+  "tn": 145,
+  "fn": 34,
+  "macro_image_auroc": 0.980307,
+  "matches_phase8j_403_17_34_145_0p9803": true
+}

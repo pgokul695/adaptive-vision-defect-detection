@@ -1,0 +1,10 @@
+{
+  "locked_at": "2026-12-31T21:01:54+0530",
+  "files": {
+    "docs/phase8m/phase8m_protocol.yaml": "0727a6091af6b153cdebae233d0812dc729631d93f6d9c63e7aecb579c876dd3",
+    "model/stage2/phase8m_run.py": "4aa320beb64210f435459d18593b1e3f9863214721aac96a3ba2e2af15c15330",
+    "tests/test_phase8m_aggregation.py": "27660cb738a5698e23072c5c3bda76e831eb8f99b01af84d8a9fc0cbddf9062e",
+    "docs/phase8j/nominal_source_inventory.json": "289a77dbb882819090f73f2496242f609c02e73d9ca1a3988b04b4e998dd8143",
+    "docs/phase8j/rebuilt_bank_metadata.json": "5b0118cb3ee9469a33d0feb24fb6bee8a9ad7b8cabb60db8ef7d4c0270d8f1d5"
+  }
+}

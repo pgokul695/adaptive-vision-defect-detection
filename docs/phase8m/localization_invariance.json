@@ -1,0 +1,11 @@
+{
+  "identical_spatial_maps_across_arms": true,
+  "test_map_sha256_by_cat": {
+    "screw": "85846597a461cfce78943462c99992687eda9da771fddf24f87aaa779099c68c",
+    "cable": "eec4f698134ed615e379e98ed5ddea7e96329ee3f4bada983144c1798beb3512",
+    "grid": "f70715c10680956bf96ff1d0bbcceb70a31da58f80d77346aefe1d42a36b7e06",
+    "capsule": "071fbd3b9360dc1552496d0d4ffddc6f759a8d66d1d28e4dc157431680d9debf",
+    "wood": "d45d9b55da8d1c35d8ecdb4185a99d01741298f62143290161a745f0a2d9234b"
+  },
+  "note": "S1, S2, S3, S4 operate solely on identical raw float32 448x448 maps; native Pixel AP, Pixel AUROC, and AUPRO@0.05 are mathematically invariant."
+}

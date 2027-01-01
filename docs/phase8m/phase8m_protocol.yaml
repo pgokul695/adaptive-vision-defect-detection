@@ -1,0 +1,85 @@
+phase: "Phase 8M"
+title: "Controlled Small-Defect Image-Score Aggregation and Localization-to-Detection Transfer Study"
+status: "FROZEN_BEFORE_NEW_AD1_OUTCOMES"
+
+motivation:
+  source: "Phase 8L post-hoc VisA audit (docs/phase8l/phase8l_report.md)"
+  note: "Phase 8L VisA findings motivate Phase 8M but do not constitute confirmatory evidence for any new aggregation rule. VisA predictions/masks are not reopened."
+  reconciled_8l_counts:
+    tp: 773
+    fn: 427
+    fp: 47
+    tn: 915
+    tiny_missed: "420/920"
+    nontiny_missed: "7/280"
+    misses_ap_ge_050: "156/427"
+    misses_near_threshold: "254/427"
+  lopo_range_note: "Phase 8L report LOPO ranges ([+0.00367, +0.00710] and [+0.00807, +0.01297]) are point-estimate ranges across the 12 excluded products; full 95% CI endpoint ranges are [+0.000777, +0.010461] and [+0.004221, +0.016827]."
+
+population_and_baseline:
+  dataset: "MVTec AD1 (5 exposed categories, 599 test images: 437 defect, 162 normal)"
+  categories: ["screw", "cable", "grid", "capsule", "wood"]
+  manifest: "model/data/manifests/v1/p1_one_class_mvtec_ad1.json"
+  nominal_inventory: "docs/phase8j/nominal_source_inventory.json"
+  baseline_model: "Phase 8J rebuilt G3 + J3 (resnet50.a1_in1k s0 + DINOv2 b6/b11/b9, 448x448, 16,384 bank, N2)"
+  baseline_verification:
+    tp: 403
+    fp: 17
+    fn: 34
+    tn: 145
+    macro_image_auroc: 0.9803
+  map_extraction_policy: "Archived Phase 8J scores exist without saved 448x448 maps; regenerate exact Phase 8J G3 maps losslessly as FP32 under runs/phase8m/maps/ and verify nominal replay parity + test_map_sha256."
+
+aggregation_arms:
+  S1:
+    description: "Historical top-1% mean (verified in phase8j_run.py _s1_score: np.sort(m448.ravel())[-2008:].mean())"
+    k: 2008
+    formula: "ceil(0.01 * 448 * 448)"
+  S2:
+    description: "Top-0.25% mean (primary comparison: S2 vs S1)"
+    k: 502
+    formula: "ceil(0.0025 * 448 * 448)"
+  S3:
+    description: "Top-0.125% mean (secondary diagnostic)"
+    k: 251
+    formula: "ceil(0.00125 * 448 * 448)"
+  S4:
+    description: "Maximum-pixel reference (secondary diagnostic)"
+    k: 1
+    formula: "1"
+  precision_and_ties: "Raw finite float32 448x448 anomaly maps, cast to float64 for np.sort(m448.ravel())[-k:].mean(); top-k selection takes the largest k elements deterministically."
+
+calibration:
+  method: "Phase 8J C1 split-conformal on 59 calibration normals per product"
+  p_value: "p = (1 + count(calib_score >= query_score)) / 60"
+  decision_rule: "anomaly iff p <= 0.05 (equivalent to strict score > ascending rank 57 of 59)"
+  isolation: "Each arm (S1, S2, S3, S4) calibrates its own thresholds independently before scoring test data."
+
+metrics_and_bootstrap:
+  operational_target: "TP >= 394/437 AND FP <= 8/162 simultaneously"
+  partial_auroc_fpr_range: "[0.0, 0.05], McClish-standardized to [0.5, 1.0] via sklearn.metrics.roc_auc_score(..., max_fpr=0.05)"
+  defect_size_tiers:
+    tiny: "<= 0.005"
+    small: "(0.005, 0.02]"
+    medium: "(0.02, 0.10]"
+    large: "> 0.10"
+  bootstrap:
+    replicates: 2000
+    seed: 42
+    rng: "PCG64"
+    unit: "product- and class-stratified, source-grouped"
+  advancement_screen_s2_vs_s1:
+    min_tiny_recall_gain: 0.03
+    max_overall_recall_loss: 0.01
+    max_pooled_fpr_increase: 0.01
+
+resource_limits:
+  gpu: "GTX 1650 4 GB"
+  max_gpu_minutes: 30
+  max_wall_minutes: 90
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  min_mem_available_gib: 6.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 4.0
+

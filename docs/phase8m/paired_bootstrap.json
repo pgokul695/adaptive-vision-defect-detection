@@ -1,0 +1,106 @@
+{
+  "S2_minus_S1": {
+    "overall_recall_diff": -0.036613,
+    "overall_recall_ci95": [
+      -0.057208,
+      -0.016018
+    ],
+    "tiny_recall_diff": -0.037234,
+    "tiny_recall_ci95": [
+      -0.075279,
+      0.0
+    ],
+    "pooled_fpr_diff": -0.049382,
+    "pooled_fpr_ci95": [
+      -0.092593,
+      -0.012346
+    ],
+    "macro_auroc_diff": -0.002342,
+    "macro_auroc_ci95": [
+      -0.007183,
+      0.001696
+    ],
+    "macro_partial_auroc_0_05_diff": -0.007355,
+    "macro_partial_auroc_0_05_ci95": [
+      -0.022374,
+      0.007531
+    ]
+  },
+  "S3_minus_S1": {
+    "overall_recall_diff": -0.06865,
+    "overall_recall_ci95": [
+      -0.093822,
+      -0.045767
+    ],
+    "tiny_recall_diff": -0.101064,
+    "tiny_recall_ci95": [
+      -0.145,
+      -0.055549
+    ],
+    "pooled_fpr_diff": -0.037037,
+    "pooled_fpr_ci95": [
+      -0.08642,
+      0.012346
+    ],
+    "macro_auroc_diff": -0.005989,
+    "macro_auroc_ci95": [
+      -0.013367,
+      -0.000124
+    ],
+    "macro_partial_auroc_0_05_diff": -0.019032,
+    "macro_partial_auroc_0_05_ci95": [
+      -0.040662,
+      0.007877
+    ]
+  },
+  "S4_minus_S1": {
+    "overall_recall_diff": -0.089245,
+    "overall_recall_ci95": [
+      -0.116705,
+      -0.061785
+    ],
+    "tiny_recall_diff": -0.12234,
+    "tiny_recall_ci95": [
+      -0.173469,
+      -0.072616
+    ],
+    "pooled_fpr_diff": -0.030864,
+    "pooled_fpr_ci95": [
+      -0.08642,
+      0.024691
+    ],
+    "macro_auroc_diff": -0.015231,
+    "macro_auroc_ci95": [
+      -0.025946,
+      -0.006381
+    ],
+    "macro_partial_auroc_0_05_diff": -0.037316,
+    "macro_partial_auroc_0_05_ci95": [
+      -0.066308,
+      -0.006108
+    ]
+  },
+  "S2_minus_S1_lopo": {
+    "excl_screw": {
+      "overall_recall_diff": -0.034591,
+      "pooled_fpr_diff": -0.041322
+    },
+    "excl_cable": {
+      "overall_recall_diff": -0.026087,
+      "pooled_fpr_diff": -0.067308
+    },
+    "excl_grid": {
+      "overall_recall_diff": -0.042105,
+      "pooled_fpr_diff": -0.035461
+    },
+    "excl_capsule": {
+      "overall_recall_diff": -0.036585,
+      "pooled_fpr_diff": -0.057554
+    },
+    "excl_wood": {
+      "overall_recall_diff": -0.04244,
+      "pooled_fpr_diff": -0.048951
+    }
+  },
+  "s2_advancement_screen_passed": false
+}
