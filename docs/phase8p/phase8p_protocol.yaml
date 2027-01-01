@@ -1,0 +1,39 @@
+phase: "Phase 8P"
+title: "Two-Output P1 (A_448 Decision + C_OVERLAP_896 Localization Map) Paired Audit on MVTec AD1"
+status: "FROZEN_BEFORE_NEW_OUTCOMES"
+
+scope:
+  dataset: "MVTec AD1 (5 exposed categories: screw, cable, grid, capsule, wood; 599 test images: 437 defect, 162 normal, 188 tiny defects)"
+  study_type: "Exploratory CPU-only paired audit of archived Phase 8M/8N/8O maps (NOT independent validation)"
+  restrictions: "No new extraction, training, model selection, threshold tuning, VisA, AD2, Gemini, or dashboard changes"
+
+pipelines:
+  P0:
+    decision_source: "A_448 (archived Phase 8M/8N)"
+    localization_map: "A_448"
+  P1:
+    decision_source: "A_448 (archived Phase 8M/8N)"
+    localization_map: "C_OVERLAP_896 (archived Phase 8O)"
+    note: "Two-output pipeline: A alone controls the alarm; C cannot introduce, suppress, or revise any decision"
+  P2:
+    decision_source: "C_OVERLAP_896"
+    localization_map: "C_OVERLAP_896"
+
+comparisons_and_metrics:
+  primary_comparison: "P1 vs P0 native per-image Pixel AP on the exact 403 A-detected defective images (product-macro and pooled means, paired 95% CI, W/L/T)"
+  subgroups: ["tiny (<=0.5%)", "non-tiny (>0.5%)", "seam-touching (|y-448|<8 or |x-448|<8)", "interior-only", "per-product", "leave-screw-out"]
+  supplementary_utility: "Custom detection-weighted localization utility on all 437 defects: native per-image AP if pipeline raises an alarm, else 0 (kept separate from standard Pixel AP)"
+  bootstrap: "2,000 paired product- and class-stratified source-image replicates (PCG64(42))"
+
+advancement_screen_p1_vs_p0:
+  min_macro_ap_gain_on_a_detected: 0.010
+  ci_lower_bound_gt_zero: true
+  max_tiny_macro_ap_loss_on_a_detected: 0.005
+  operational_90_5_note: "P1 inherits A's 403 TP and 17 FP by construction and cannot meet <=8 FP"
+
+resource_limits:
+  mode: "CPU-only, 1 product at a time"
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+

@@ -1,0 +1,9 @@
+{
+  "c_mean_sec_per_image_from_8o": 2.9464,
+  "benchmark_alarm_rate": 0.7012,
+  "benchmark_alarms": 420,
+  "benchmark_extra_c_sec_mean_per_img": 2.0659,
+  "normal_only_alarm_rate": 0.1049,
+  "normal_only_extra_c_sec_mean_per_img": 0.3092,
+  "note": "Estimates combine observed Phase 8O/8P alarm rates with archived Phase 8O per-image C latency."
+}

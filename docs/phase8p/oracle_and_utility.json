@@ -1,0 +1,28 @@
+{
+  "detection_weighted_utility": {
+    "P0": {
+      "macro_utility_437": 0.6916510024931488,
+      "pooled_utility_437": 0.6622839441411296
+    },
+    "P1": {
+      "macro_utility_437": 0.720974650240585,
+      "pooled_utility_437": 0.6893900360529241
+    },
+    "P2": {
+      "macro_utility_437": 0.696116021328511,
+      "pooled_utility_437": 0.6608085075423705
+    }
+  },
+  "oracle_all_437": {
+    "macro_a": 0.7167194231053926,
+    "macro_c": 0.7443569527974077,
+    "macro_better_fixed_per_product": 0.7629062813839333,
+    "macro_per_image_oracle": 0.782488029306003
+  },
+  "oracle_a_detected_403": {
+    "macro_a": 0.7294063457930545,
+    "macro_c": 0.7607506822361937,
+    "macro_better_fixed_per_product": 0.7786041877197938,
+    "macro_per_image_oracle": 0.7969187849709812
+  }
+}
