@@ -1,0 +1,98 @@
+{
+  "A_448": {
+    "screw": {
+      "tau": 3.9799916713361245,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "cable": {
+      "tau": 4.1350408761624795,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "grid": {
+      "tau": 3.7666194474554633,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "capsule": {
+      "tau": 4.955400423699641,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "wood": {
+      "tau": 4.440486048441009,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    }
+  },
+  "A_UPSAMPLED_896": {
+    "screw": {
+      "tau": 3.9762428492207444,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "cable": {
+      "tau": 4.131988329376048,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "grid": {
+      "tau": 3.760099234089844,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "capsule": {
+      "tau": 4.951045936836759,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "wood": {
+      "tau": 4.435813961624134,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    }
+  },
+  "B_TILED_896": {
+    "screw": {
+      "tau": 4.367574365932747,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "cable": {
+      "tau": 4.234675750056571,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "grid": {
+      "tau": 4.069535822808364,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "capsule": {
+      "tau": 4.822572218345845,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    },
+    "wood": {
+      "tau": 4.161844066938675,
+      "k": 57,
+      "n_calib": 59,
+      "calib_self_fp": 2
+    }
+  }
+}

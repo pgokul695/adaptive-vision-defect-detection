@@ -1,0 +1,79 @@
+{
+  "profiles": [
+    {
+      "category": "screw",
+      "n_fit": 229,
+      "n_calib": 59,
+      "n_test": 160,
+      "elapsed_sec": 729.38,
+      "test_inference_sec": 192.49,
+      "ms_per_test_image": 1203.07,
+      "peak_vram_mb": 459.59,
+      "rss_gib": 2.437,
+      "replay_max_diff": 0.0,
+      "tau_b": 4.367574365932747,
+      "maps_npz_bytes": 617205931,
+      "banks_fp32_bytes": 82330549
+    },
+    {
+      "category": "cable",
+      "n_fit": 143,
+      "n_calib": 59,
+      "n_test": 150,
+      "elapsed_sec": 587.63,
+      "test_inference_sec": 184.49,
+      "ms_per_test_image": 1229.91,
+      "peak_vram_mb": 459.94,
+      "rss_gib": 2.437,
+      "replay_max_diff": 0.0,
+      "tau_b": 4.234675750056571,
+      "maps_npz_bytes": 589268487,
+      "banks_fp32_bytes": 82142915
+    },
+    {
+      "category": "grid",
+      "n_fit": 179,
+      "n_calib": 59,
+      "n_test": 78,
+      "elapsed_sec": 554.68,
+      "test_inference_sec": 102.42,
+      "ms_per_test_image": 1313.02,
+      "peak_vram_mb": 459.98,
+      "rss_gib": 2.437,
+      "replay_max_diff": 0.0,
+      "tau_b": 4.069535822808364,
+      "maps_npz_bytes": 381846794,
+      "banks_fp32_bytes": 81929735
+    },
+    {
+      "category": "capsule",
+      "n_fit": 138,
+      "n_calib": 59,
+      "n_test": 132,
+      "elapsed_sec": 560.84,
+      "test_inference_sec": 161.16,
+      "ms_per_test_image": 1220.92,
+      "peak_vram_mb": 459.98,
+      "rss_gib": 2.437,
+      "replay_max_diff": 0.0,
+      "tau_b": 4.822572218345845,
+      "maps_npz_bytes": 534323634,
+      "banks_fp32_bytes": 82357303
+    },
+    {
+      "category": "wood",
+      "n_fit": 163,
+      "n_calib": 59,
+      "n_test": 79,
+      "elapsed_sec": 555.81,
+      "test_inference_sec": 102.29,
+      "ms_per_test_image": 1294.82,
+      "peak_vram_mb": 459.98,
+      "rss_gib": 2.437,
+      "replay_max_diff": 0.0,
+      "tau_b": 4.161844066938675,
+      "maps_npz_bytes": 387291993,
+      "banks_fp32_bytes": 81930722
+    }
+  ]
+}

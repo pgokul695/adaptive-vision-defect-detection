@@ -1,0 +1,64 @@
+phase: "Phase 8N"
+title: "Higher-Resolution 2x2 Tiled G3_J3 Inference vs 448x448 Baseline on MVTec AD1"
+status: "FROZEN_BEFORE_EXECUTION"
+
+scope:
+  dataset: "MVTec AD1 (5 exposed categories: screw, cable, grid, capsule, wood; 599 test images: 437 defect, 162 normal)"
+  study_type: "Exploratory development (NOT independent validation; VisA, AD2, Gemini, and production untouched)"
+  manifest: "model/data/manifests/v1/p1_one_class_mvtec_ad1.json"
+  nominal_inventory: "docs/phase8j/nominal_source_inventory.json"
+  baseline_reference: "docs/phase8m/phase8m_report.md (S1: 403/437 TP, 17/162 FP, 161/188 tiny TP, 0.980307 macro AUROC)"
+
+arms:
+  A_448:
+    description: "Archived Phase 8J G3_J3 at 448x448 with S1 (k=2008)"
+    input_size: 448
+    k: 2008
+  A_UPSAMPLED_896:
+    description: "Cheap scoring control: archived A maps bilinearly upsampled to 896x896, scored with S1_896 (k=8029) and C1"
+    input_size: 448
+    reconstructed_grid: 896
+    k: 8029
+  B_TILED_896:
+    description: "Frozen G3_J3 on 2x2 non-overlapping 448x448 tiles of 896x896 bilinear-resized image"
+    effective_resolution: 896
+    tile_size: 448
+    tiles:
+      TL: [0, 448, 0, 448]
+      TR: [0, 448, 448, 896]
+      BL: [448, 896, 0, 448]
+      BR: [448, 896, 448, 896]
+    bank_capacity_per_scale: 16384
+    bank_seed: 42
+    n2_exclusion: "Exclude all 4 tiles sharing the same source_id during leave-one-source-out N2 fitting"
+    k: 8029
+    s1_896_rule: "ceil(0.01 * 896 * 896) = 8029 on reconstructed 896x896 FP32 map (one score per source image)"
+
+calibration:
+  method: "C1 split-conformal on 59 calibration normals per product"
+  k_order_stat: 57
+  operator: "strict_gt"
+  fp32_bank_replay: "Save FP32 banks, reload via prediction path, require <= 1e-6 score diff and 0 decision mismatches before test evaluation"
+
+seam_diagnostic:
+  seam_band_px_halfwidth: 8
+  definition: "|y - 448| < 8 or |x - 448| < 8 on 896x896 grid"
+
+evaluation_and_advancement:
+  primary_endpoint: "Paired change in tiny-defect image recall (gt_area_frac <= 0.005)"
+  bootstrap: "2,000 paired product- and class-stratified source-image replicates (PCG64(42))"
+  advancement_screen_b_vs_a:
+    min_tiny_recall_gain: 0.03
+    min_overall_recall_gain: 0.0
+    max_pooled_fp_increase: 0
+    max_macro_def_img_ap_loss: 0.005
+  operational_target: "TP >= 394/437 AND FP <= 8/162 simultaneously"
+
+resource_limits:
+  gpu: "GTX 1650 4 GB"
+  max_gpu_minutes: 90
+  max_wall_minutes: 180
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+
