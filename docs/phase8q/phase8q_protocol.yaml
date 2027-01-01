@@ -1,0 +1,67 @@
+phase: "Phase 8Q"
+title: "Controlled Adaptive Multi-Resolution CNN-DINOv2 Anomaly-Map Fusion"
+status: "FROZEN_BEFORE_EXECUTION"
+
+scope:
+  dataset: "MVTec AD1 (5 exposed categories: screw, cable, grid, capsule, wood; 599 test images: 437 defect, 162 normal)"
+  study_type: "Exploratory development (VisA, AD2, Gemini, backbone fine-tuning, and production edits prohibited)"
+  detection_invariance: "All primary arms preserve A_448 image scores, thresholds, and decisions (403 TP, 34 FN, 17 FP, 145 TN)"
+
+representation:
+  common_grid: "896x896 (A_448 bilinearly upsampled to 896x896; C_OVERLAP_896 native 896x896)"
+  gate_grid: "224x224 (4x4 avg_pool of 896x896 maps -> gate -> bilinear upsample alpha to 896x896)"
+  fusion_formula: "M_fused = (1 - alpha) * M_A + alpha * M_C"
+  endpoints: "alpha=0 reproduces M_A; alpha=1 reproduces M_C"
+  native_scoring: "M_fused resized bilinearly to native (H, W) for Pixel AP and AUPRO@0.05"
+
+arms:
+  - "Q0_GLOBAL"
+  - "Q1_FINE"
+  - "Q2_EQUAL_STATIC"
+  - "Q3_LEARNED_GLOBAL"
+  - "Q4_LEARNED_PRODUCT"
+  - "Q5_ADAPTIVE_IMAGE"
+  - "Q6_ADAPTIVE_SPATIAL"
+  - "Q6_PRODUCT_MEAN"
+  - "Q6_IMAGE_MEAN"
+  - "Q6_SHUFFLED"
+  - "Q6_SPATIAL_PERMUTATION"
+
+gate_architecture:
+  channels: ["log1p(M_A)", "log1p(M_C)", "M_C - M_A", "|M_C - M_A|", "M_A - avg5(M_A)", "M_C - avg5(M_C)", "std3(M_A)", "std3(M_C)"]
+  spatial_gate: "ResolutionSpatialGate (8->24->16->1, GroupNorm+GELU, clamp[-6,6]+Sigmoid, ~3,617 params)"
+  image_gate: "ResolutionImageGate (8->24->16->AdaptiveAvgPool2d(1)->Linear(16,1), clamp[-6,6]+Sigmoid, ~3,617 params)"
+  seed: 42
+  epochs: 20
+  optimizer: "AdamW(lr=1e-3, weight_decay=1e-4)"
+
+training_and_dev:
+  source_pool: "rebuilt_fit only (80% train_fit / 20% source-disjoint dev_val via sha256(sample_id))"
+  self_match_exclusion: "All tiles/patches of query source_id excluded from both A and C banks during N2"
+  synthetic_families: ["thin_scratch", "small_surface", "compact_local", "medium_irregular", "large_structural"]
+  dev_advancement_screen:
+    - "0.10 <= dev_gate_mean <= 0.90"
+    - "dev_within_img_std >= 0.03"
+    - "dev_saturation_frac <= 0.50"
+    - "Q6_ADAPTIVE_SPATIAL dev AP > Q6_SHUFFLED dev AP and > Q6_IMAGE_MEAN dev AP"
+
+evaluation_and_advancement:
+  primary_population: "403 A-detected defective images"
+  primary_metric: "Product-macro native per-defective-image Pixel AP"
+  bootstrap: "2,000 paired product- and class-stratified source-image replicates (PCG64(42))"
+  advancement_screen_q6:
+    min_gain_vs_q1_fine: 0.010
+    min_gain_vs_q4_learned_product: 0.005
+    beats_strongest_matched_static: true
+    beats_image_mean_and_shuffled: true
+    max_tiny_ap_loss_vs_q1: 0.005
+    positive_leave_screw_out: true
+
+resource_limits:
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  max_vram_gib: 3.5
+  min_disk_free_gib: 15.0
+  max_gpu_minutes: 120
+  max_wall_minutes: 240
+

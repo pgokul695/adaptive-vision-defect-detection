@@ -1,0 +1,9 @@
+{
+  "locked_at": "2027-01-01T16:05:03+0530",
+  "files": {
+    "docs/phase8q/phase8q_protocol.yaml": "980f1aab605db946d4b1c658763848a7f9f7faf4a508372fa8947250921e222c",
+    "model/stage2/phase8q_run.py": "bf56e09bf32cf601f99bf93647320233a3f154c4e137196f0f0322b65418f07e",
+    "tests/test_phase8q_fusion.py": "aa6ba89255dd32c7c73f883a47a69eb70c73a2eb65265e6ca6b3bae58162804a",
+    "docs/phase8j/nominal_source_inventory.json": "289a77dbb882819090f73f2496242f609c02e73d9ca1a3988b04b4e998dd8143"
+  }
+}

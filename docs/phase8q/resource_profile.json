@@ -1,0 +1,54 @@
+{
+  "profiles": [
+    {
+      "category": "screw",
+      "n_fit": 229,
+      "n_train": 184,
+      "n_dev": 45,
+      "elapsed_sec": 1542.84,
+      "rss_gib": 3.48,
+      "clean_a_mean": 1.0,
+      "clean_c_mean": 0.8603515625
+    },
+    {
+      "category": "cable",
+      "n_fit": 143,
+      "n_train": 115,
+      "n_dev": 28,
+      "elapsed_sec": 978.47,
+      "rss_gib": 2.749,
+      "clean_a_mean": 1.0,
+      "clean_c_mean": 0.8408203125
+    },
+    {
+      "category": "grid",
+      "n_fit": 179,
+      "n_train": 144,
+      "n_dev": 35,
+      "elapsed_sec": 1293.11,
+      "rss_gib": 3.183,
+      "clean_a_mean": 1.0,
+      "clean_c_mean": 0.9541015625
+    },
+    {
+      "category": "capsule",
+      "n_fit": 138,
+      "n_train": 111,
+      "n_dev": 27,
+      "elapsed_sec": 1008.54,
+      "rss_gib": 3.183,
+      "clean_a_mean": 1.0,
+      "clean_c_mean": 0.92236328125
+    },
+    {
+      "category": "wood",
+      "n_fit": 163,
+      "n_train": 131,
+      "n_dev": 32,
+      "elapsed_sec": 1146.99,
+      "rss_gib": 3.183,
+      "clean_a_mean": 1.0,
+      "clean_c_mean": 1.05078125
+    }
+  ]
+}
