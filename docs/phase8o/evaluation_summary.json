@@ -1,0 +1,97 @@
+{
+  "paired_bootstrap": {
+    "C_minus_A_448": {
+      "tiny_recall_diff": -0.058511,
+      "tiny_recall_ci95": [
+        -0.110499,
+        -0.005713
+      ],
+      "overall_recall_diff": -0.057208,
+      "overall_recall_ci95": [
+        -0.084668,
+        -0.029748
+      ],
+      "pooled_fp_diff": 1,
+      "pooled_fpr_diff": 0.006173,
+      "pooled_fpr_ci95": [
+        -0.04321,
+        0.055556
+      ],
+      "macro_auroc_diff": -0.006329,
+      "macro_auroc_ci95": [
+        -0.015213,
+        0.002597
+      ],
+      "macro_def_img_ap_diff": 0.027638,
+      "macro_def_img_ap_ci95": [
+        0.015326,
+        0.040144
+      ]
+    },
+    "C_minus_B_TILED_896": {
+      "tiny_recall_diff": -0.042554,
+      "tiny_recall_ci95": [
+        -0.086299,
+        0.0
+      ],
+      "overall_recall_diff": -0.029748,
+      "overall_recall_ci95": [
+        -0.05492,
+        -0.004577
+      ],
+      "pooled_fp_diff": -4,
+      "pooled_fpr_diff": -0.024691,
+      "pooled_fpr_ci95": [
+        -0.061728,
+        0.018519
+      ],
+      "macro_auroc_diff": 0.005536,
+      "macro_auroc_ci95": [
+        -0.003365,
+        0.015115
+      ],
+      "macro_def_img_ap_diff": 0.012955,
+      "macro_def_img_ap_ci95": [
+        0.004882,
+        0.021446
+      ]
+    }
+  },
+  "seam_comparison": {
+    "B_TILED_896": {
+      "norm_mean_in_448": 1.4761996177243597,
+      "norm_mean_out_448": 1.0564139444886902,
+      "norm_mean_in_all": 1.2536821600831585,
+      "norm_mean_out_all": 1.0500378215018613,
+      "fp_in_448": 9,
+      "fp_in_all": 10,
+      "fp_tot": 22,
+      "seam_defects_tp": 253,
+      "seam_defects_tot": 271,
+      "seam_defects_mean_ap": 0.7410083378044829,
+      "interior_defects_tp": 138,
+      "interior_defects_tot": 166,
+      "interior_defects_mean_ap": 0.6438282869814457
+    },
+    "C_OVERLAP_896": {
+      "norm_mean_in_448": 1.2706919367666598,
+      "norm_mean_out_448": 0.9558939223672137,
+      "norm_mean_in_all": 1.1180604092868758,
+      "norm_mean_out_all": 0.9494553760245994,
+      "fp_in_448": 1,
+      "fp_in_all": 4,
+      "fp_tot": 18,
+      "seam_defects_tp": 241,
+      "seam_defects_tot": 271,
+      "seam_defects_mean_ap": 0.7659963772579841,
+      "interior_defects_tp": 137,
+      "interior_defects_tot": 166,
+      "interior_defects_mean_ap": 0.642886690563353
+    },
+    "b_seam_448_fps_total": 9,
+    "b_seam_448_fps_recovered_by_c": 7
+  },
+  "mechanism_success": true,
+  "research_advancement_vs_a": false,
+  "operational_90_5_met_c": false
+}

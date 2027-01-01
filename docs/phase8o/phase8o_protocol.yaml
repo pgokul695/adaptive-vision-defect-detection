@@ -1,0 +1,50 @@
+phase: "Phase 8O"
+title: "Controlled Overlapping Tiled Inference and Seam Artifact Mitigation for G3_J3"
+status: "FROZEN_BEFORE_EXECUTION"
+
+scope:
+  dataset: "MVTec AD1 (5 exposed categories: screw, cable, grid, capsule, wood; 599 test images: 437 defect, 162 normal)"
+  study_type: "Exploratory development (VisA, AD2, Gemini, and production untouched)"
+  manifest: "model/data/manifests/v1/p1_one_class_mvtec_ad1.json"
+  nominal_inventory: "docs/phase8j/nominal_source_inventory.json"
+
+arms:
+  A_448:
+    description: "Archived Phase 8M/8N G3_J3 baseline (448x448, S1 k=2008)"
+  B_TILED_896:
+    description: "Archived Phase 8N non-overlapping 2x2 tiled inference (896x896, S1_896 k=8029)"
+  C_OVERLAP_896:
+    description: "9-tile 50%-overlap G3_J3 (effective 896x896, tile 448x448, stride 224, origins [0, 224, 448])"
+    tile_origins_per_axis: [0, 224, 448]
+    total_tiles: 9
+    window_function: "Separable raised-cosine taper: 1.0 on genuine outer boundaries [0:224) and [672:896); 0.5*(1 - cos(pi*(i+0.5)/224)) on internal left/top overlaps and 0.5*(1 + cos(pi*(i+0.5)/224)) on internal right/bottom overlaps; sum of weights == 1.0 everywhere"
+    bank_capacity_per_scale: 16384
+    bank_sampling: "Inverse-multiplicity weighted (p ~ 1/coverage_2d where coverage_2d in {1,2,4}) with PCG64(42)"
+    n2_exclusion: "Exclude all 9 tiles sharing source_id during leave-one-source-out N2 fitting"
+    k: 8029
+
+calibration:
+  method: "C1 split-conformal on 59 calibration normals per product (k=57, strict >, one score per source)"
+  fp32_bank_replay: "Save FP32 banks, reload via prediction path, require <= 1e-6 score diff and 0 decision mismatches before test evaluation"
+
+advancement_criteria:
+  mechanism_success:
+    - "Reduced seam-associated normal-score elevation vs B_TILED_896"
+    - "Improved seam-touching localization vs B_TILED_896"
+  research_advancement_vs_a:
+    min_tiny_recall_gain: 0.03
+    min_overall_recall_gain: 0.0
+    max_pooled_fp_increase: 0
+    max_macro_def_img_ap_loss: 0.005
+  operational_success: "TP >= 394/437 AND FP <= 8/162"
+
+resource_limits:
+  gpu: "GTX 1650 4 GB"
+  max_vram_gib: 3.5
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+  max_additional_storage_gib: 10.0
+  max_gpu_minutes: 120
+  max_wall_minutes: 240
+

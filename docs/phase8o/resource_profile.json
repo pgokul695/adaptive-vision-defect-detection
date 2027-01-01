@@ -1,0 +1,79 @@
+{
+  "profiles": [
+    {
+      "category": "screw",
+      "n_fit": 229,
+      "n_calib": 59,
+      "n_test": 160,
+      "elapsed_sec": 1673.86,
+      "test_inference_sec": 465.75,
+      "ms_per_test_image": 2910.92,
+      "peak_vram_mb": 767.12,
+      "rss_gib": 2.622,
+      "replay_max_diff": 0.0,
+      "tau_c": 3.6962817234600416,
+      "maps_npz_bytes": 620251210,
+      "banks_fp32_bytes": 82322416
+    },
+    {
+      "category": "cable",
+      "n_fit": 143,
+      "n_calib": 59,
+      "n_test": 150,
+      "elapsed_sec": 1330.97,
+      "test_inference_sec": 432.13,
+      "ms_per_test_image": 2880.86,
+      "peak_vram_mb": 767.12,
+      "rss_gib": 2.622,
+      "replay_max_diff": 0.0,
+      "tau_c": 3.8040895012755636,
+      "maps_npz_bytes": 591965009,
+      "banks_fp32_bytes": 82135699
+    },
+    {
+      "category": "grid",
+      "n_fit": 179,
+      "n_calib": 59,
+      "n_test": 78,
+      "elapsed_sec": 1252.47,
+      "test_inference_sec": 236.48,
+      "ms_per_test_image": 3031.83,
+      "peak_vram_mb": 767.12,
+      "rss_gib": 2.622,
+      "replay_max_diff": 0.0,
+      "tau_c": 3.8161305264705647,
+      "maps_npz_bytes": 382848218,
+      "banks_fp32_bytes": 81928553
+    },
+    {
+      "category": "capsule",
+      "n_fit": 138,
+      "n_calib": 59,
+      "n_test": 132,
+      "elapsed_sec": 1287.86,
+      "test_inference_sec": 401.53,
+      "ms_per_test_image": 3041.91,
+      "peak_vram_mb": 767.12,
+      "rss_gib": 2.622,
+      "replay_max_diff": 0.0,
+      "tau_c": 4.851339875723805,
+      "maps_npz_bytes": 535241575,
+      "banks_fp32_bytes": 82347220
+    },
+    {
+      "category": "wood",
+      "n_fit": 163,
+      "n_calib": 59,
+      "n_test": 79,
+      "elapsed_sec": 1193.28,
+      "test_inference_sec": 226.43,
+      "ms_per_test_image": 2866.25,
+      "peak_vram_mb": 767.12,
+      "rss_gib": 2.622,
+      "replay_max_diff": 0.0,
+      "tau_c": 4.136852468050407,
+      "maps_npz_bytes": 388153220,
+      "banks_fp32_bytes": 81923820
+    }
+  ]
+}

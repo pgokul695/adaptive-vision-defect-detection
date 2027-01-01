@@ -1,0 +1,9 @@
+{
+  "locked_at": "2027-01-01T09:28:12+0530",
+  "files": {
+    "docs/phase8o/phase8o_protocol.yaml": "c9f9c0143db0e7f1affc800f97157fb69072b5f75802883dae1d2123810a4925",
+    "model/stage2/phase8o_run.py": "acd00c8bb61bfe5c142be76893eb0e56b6179ec4cd4c51c50b537429569df7b5",
+    "tests/test_phase8o_overlap.py": "1a21ef6eb62318a19ec588087de0260841704aeddb1643d554bd8fc4dc65ce28",
+    "docs/phase8j/nominal_source_inventory.json": "289a77dbb882819090f73f2496242f609c02e73d9ca1a3988b04b4e998dd8143"
+  }
+}
