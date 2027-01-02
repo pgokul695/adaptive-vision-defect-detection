@@ -1,0 +1,35 @@
+{
+  "phase8t_lock_discrepancy": {
+    "docs/phase8t/phase8t_protocol.yaml": {
+      "locked_sha256": "63e04873cf16ec34ee33b469af0b09714b790ac242b0a76ff2d0424914b59bbf",
+      "current_sha256": "5ebf353ca8cf42bda3ddbb2834dd7a90d9ce2762277a8781e76ca7d8fa4fcd8b",
+      "recoverable_historical_bytes": false
+    },
+    "model/stage2/phase8t_eval.py": {
+      "locked_sha256": "0e528e1be9df717f0b0692e79dbd144f4b2cd965b1ed2f3b22eb5a0bb543a400",
+      "current_sha256": "29855c4ccb597a85eba3d0647c1a1c80aa053f5773b080607b5914180880b661",
+      "recoverable_historical_bytes": false
+    },
+    "tests/test_phase8t_eval.py": {
+      "locked_sha256": "cc1560dcc4fe34a145a2afc2c8044588628732f1ce9b8acbe777e81a8320c3bd",
+      "current_sha256": "7405aca2be773171d9a99bf212293e40105da9b54fbd12e9bd5aa8bd426aa3ee",
+      "recoverable_historical_bytes": false
+    }
+  },
+  "backbones": {
+    "cnn": {
+      "timm_arg": "resnet50",
+      "resolved_id": "resnet50.a1_in1k",
+      "hf_snapshot": "767268603ca0cb0bfe326fa87277f19c419566ef",
+      "safetensors_sha256": "773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb",
+      "matches_step_a": true
+    },
+    "vit": {
+      "timm_arg": "vit_small_patch14_dinov2.lvd142m",
+      "hf_snapshot": "4610ca143709d58a633b6397a74412c2c3842454",
+      "safetensors_sha256": "04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081",
+      "matches_step_a": true
+    }
+  }
+}
+

@@ -1,0 +1,41 @@
+{
+  "categories": {
+    "bottle": {
+      "n_test": 83,
+      "sha256": "745c42b6bacfc0e39c60f6ace1cfabcfd9d2d86d91eaa59788e394bb38ba64a1"
+    },
+    "carpet": {
+      "n_test": 117,
+      "sha256": "9adabd880bf2d902e883ba65e81c71b574ab5f9bf2454d895f07af4ed4bb26bb"
+    },
+    "hazelnut": {
+      "n_test": 110,
+      "sha256": "27aaec558adeaeeb28abf09f53770aee398dcc36883e3d0c3f8171e53d38ae33"
+    },
+    "leather": {
+      "n_test": 124,
+      "sha256": "f8d88a76178ea89803e381580cd44927bd889014380f2d719ea60ad9890860f0"
+    },
+    "metal_nut": {
+      "n_test": 115,
+      "sha256": "03e1e6948e965b279fe3525af08ef1ecb15212d311617e4f625b137695d023c6"
+    },
+    "pill": {
+      "n_test": 167,
+      "sha256": "990fb24928f6baa96e8401e39ce9a18c35c125ac4dd0e01a9fb489e981e745b2"
+    },
+    "tile": {
+      "n_test": 117,
+      "sha256": "6aa961905952188c085bf6768f449c8a8138b2d52e399b00440b6127826093ff"
+    },
+    "transistor": {
+      "n_test": 100,
+      "sha256": "a1a25edf3dbda7dac871bd12affb5d736830aee0b0cd37c144a639149b3daa19"
+    },
+    "zipper": {
+      "n_test": 151,
+      "sha256": "d0b4c27e0c2dd3aefb99ba07d8ea1535fcf81ef6c69b556c2c0f5177d0b54fa2"
+    }
+  },
+  "total_predicted": 1084
+}

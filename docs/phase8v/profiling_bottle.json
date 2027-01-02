@@ -1,0 +1,12 @@
+{
+  "category": "bottle",
+  "elapsed_s": 99.88,
+  "n_fit": 129,
+  "n_cal": 59,
+  "replay_max_abs_diff": 0.0,
+  "peak_vram_mb": 191.5,
+  "peak_rss_gib": 2.718,
+  "bank_sha256": "7aa770f15cc4a7a4ad919b01f115be9d1892b99d5917f8e7092cbc09d852d672",
+  "projected_9cat_gpu_min": 14.98,
+  "free_disk_gib": 46.19
+}

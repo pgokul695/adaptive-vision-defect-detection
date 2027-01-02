@@ -1,0 +1,111 @@
+{
+  "remaining_9": {
+    "population": "remaining_9",
+    "n_categories": 9,
+    "tp": 779,
+    "fn": 12,
+    "fp": 9,
+    "tn": 284,
+    "pooled_recall": 0.984829,
+    "pooled_recall_wilson95": [
+      0.973672,
+      0.991301
+    ],
+    "pooled_fpr": 0.030717,
+    "pooled_fpr_wilson95": [
+      0.016243,
+      0.057337
+    ],
+    "macro_recall": 0.987609,
+    "macro_fpr": 0.031085,
+    "macro_auroc": 0.998761,
+    "macro_pauroc_0_05": 0.991341,
+    "products_meeting_90_5": 7,
+    "tiny_tp": 113,
+    "tiny_n": 120,
+    "nontiny_tp": 666,
+    "nontiny_n": 671,
+    "meets_target": true,
+    "target_rule": "TP >= 712 and FP <= 14"
+  },
+  "dev_5": {
+    "population": "dev_5",
+    "n_categories": 5,
+    "tp": 394,
+    "fn": 43,
+    "fp": 7,
+    "tn": 155,
+    "pooled_recall": 0.901602,
+    "pooled_recall_wilson95": [
+      0.870079,
+      0.926126
+    ],
+    "pooled_fpr": 0.04321,
+    "pooled_fpr_wilson95": [
+      0.021086,
+      0.086495
+    ],
+    "macro_recall": 0.92434,
+    "macro_fpr": 0.059554,
+    "macro_auroc": 0.980307,
+    "macro_pauroc_0_05": 0.942853,
+    "products_meeting_90_5": 3,
+    "tiny_tp": 152,
+    "tiny_n": 188,
+    "nontiny_tp": 242,
+    "nontiny_n": 249,
+    "meets_target": true,
+    "target_rule": "TP >= 394 and FP <= 8"
+  },
+  "eligible_14": {
+    "population": "eligible_14",
+    "n_categories": 14,
+    "tp": 1173,
+    "fn": 55,
+    "fp": 16,
+    "tn": 439,
+    "pooled_recall": 0.955212,
+    "pooled_recall_wilson95": [
+      0.942155,
+      0.96543
+    ],
+    "pooled_fpr": 0.035165,
+    "pooled_fpr_wilson95": [
+      0.021759,
+      0.056354
+    ],
+    "macro_recall": 0.965013,
+    "macro_fpr": 0.041252,
+    "macro_auroc": 0.99217,
+    "macro_pauroc_0_05": 0.974024,
+    "products_meeting_90_5": 10,
+    "tiny_tp": 265,
+    "tiny_n": 308,
+    "nontiny_tp": 908,
+    "nontiny_n": 920,
+    "meets_target": true,
+    "target_rule": "TP >= 1106 and FP <= 22"
+  },
+  "bootstrap_remaining_9": {
+    "pooled_recall_ci95": [
+      0.97598,
+      0.992415
+    ],
+    "macro_recall_ci95": [
+      0.979013,
+      0.995126
+    ],
+    "pooled_fpr_ci95": [
+      0.013652,
+      0.051195
+    ],
+    "macro_fpr_ci95": [
+      0.012269,
+      0.053646
+    ],
+    "macro_auroc_ci95": [
+      0.997294,
+      0.999722
+    ]
+  }
+}

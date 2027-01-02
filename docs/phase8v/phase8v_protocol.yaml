@@ -1,0 +1,39 @@
+phase: "Phase 8V"
+title: "Frozen S0_58 Transfer to the Nine Additional Eligible MVTec AD1 Products"
+status: "FROZEN_BEFORE_OUTCOMES"
+
+scope:
+  authorized_remaining_9: ["bottle", "carpet", "hazelnut", "leather", "metal_nut", "pill", "tile", "transistor", "zipper"]
+  preserved_dev_5: ["screw", "cable", "grid", "capsule", "wood"]
+  excluded_blocked: ["toothbrush (60 train_good < 59 calib + LOSO N2 fit; conformal limitation documented separately)"]
+  restrictions: "No toothbrush execution, VisA, AD2, Gemini, adaptive-gate training, threshold sweeps, or production changes"
+
+frozen_recipe_s0_58:
+  cnn: "timm resnet50 -> resnet50.a1_in1k (out_indices=(1,), s0 112x112, 256-dim, SHA-256 773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb)"
+  vit: "timm vit_small_patch14_dinov2.lvd142m (blocks [6, 11, 9], 384-dim, SHA-256 04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081)"
+  preprocessing: "PairedTransform(profile='test', image_size=448)"
+  bank_sampling: "16,384 paired patches per scale (PCG64(42)), lossless FP32 banks"
+  normalization: "Source-level leave-one-source-out N2 quantile log-tail normalization"
+  image_score: "S1 top-1% mean (k=2008 on 448x448)"
+  calibration_split: "59 held-out training normals (calib_nominal + deterministic sha256(sample_id) slice of train_nominal), preserving val_nominal"
+  calibration_rule: "C1 rank 58 of 59 ascending, strict > tau, locked before test decoding"
+
+evaluation_and_targets:
+  remaining_9:
+    defects: 791
+    normals: 293
+    target: "TP >= 712 and FP <= 14"
+  eligible_14:
+    defects: 1228
+    normals: 455
+    target: "TP >= 1106 and FP <= 22"
+  bootstrap: "2,000 paired product-by-class stratified replicates (PCG64(42)), conditional on fitted banks and calibration samples"
+  localization: "Bounded native Pixel AP and AUPRO@0.05 reported independently of alarm decisions; Q2 fusion metrics not attributed to S0_58"
+
+resource_limits:
+  gpu_budget_min: 90.0
+  wall_budget_min: 180.0
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+

@@ -1,0 +1,155 @@
+{
+  "rule": "C1_rank_58_of_59_strict_gt",
+  "thresholds": {
+    "bottle": {
+      "tau": 4.778005160658483,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "carpet": {
+      "tau": 4.57836032531176,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "hazelnut": {
+      "tau": 5.280211137347962,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "leather": {
+      "tau": 4.714779308473921,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "metal_nut": {
+      "tau": 4.598974703792557,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "pill": {
+      "tau": 5.073152590557873,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "tile": {
+      "tau": 4.570588645944557,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "transistor": {
+      "tau": 4.236743436510344,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    },
+    "zipper": {
+      "tau": 4.59304242067603,
+      "k": 58,
+      "n_calib": 59,
+      "calib_self_fp": 1,
+      "calib_eq_tau": 1
+    }
+  },
+  "bank_logs": [
+    {
+      "category": "bottle",
+      "resumed": true,
+      "bank_sha256": "7aa770f15cc4a7a4ad919b01f115be9d1892b99d5917f8e7092cbc09d852d672"
+    },
+    {
+      "category": "carpet",
+      "elapsed_s": 131.68,
+      "n_fit": 193,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.5,
+      "peak_rss_gib": 3.261,
+      "bank_sha256": "490362a6eb8f54edf2676716c08dbe4fde54a01ab9686447874ffb1160407a6b"
+    },
+    {
+      "category": "hazelnut",
+      "elapsed_s": 173.65,
+      "n_fit": 293,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.5,
+      "peak_rss_gib": 4.094,
+      "bank_sha256": "7485fb3a8c78adeba9cc476a6b8a85be0b3dd0c207921d2abd363757e750bb55"
+    },
+    {
+      "category": "leather",
+      "elapsed_s": 116.86,
+      "n_fit": 162,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.5,
+      "peak_rss_gib": 4.094,
+      "bank_sha256": "6e06e48636c9777fcc0b82db2d06c40fcd54882cce3313be80e13b6adfef6ef7"
+    },
+    {
+      "category": "metal_nut",
+      "elapsed_s": 103.87,
+      "n_fit": 139,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.5,
+      "peak_rss_gib": 4.094,
+      "bank_sha256": "cec9ea768360b7e59643d4c126247722d04d649308053a225184bbdbde8689da"
+    },
+    {
+      "category": "pill",
+      "elapsed_s": 121.98,
+      "n_fit": 181,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.63,
+      "peak_rss_gib": 4.094,
+      "bank_sha256": "6a0fc64d65421ef237ec934758232891f5505f622782e090dee18549f3b8a6db"
+    },
+    {
+      "category": "tile",
+      "elapsed_s": 109.39,
+      "n_fit": 148,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.63,
+      "peak_rss_gib": 4.094,
+      "bank_sha256": "edcdcfb633abc895e18f43563ae361a11242c2a93924cf716dad90de19966e7f"
+    },
+    {
+      "category": "transistor",
+      "elapsed_s": 106.53,
+      "n_fit": 133,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.63,
+      "peak_rss_gib": 4.094,
+      "bank_sha256": "77152b68bfe085a34284bf5c6f0a0871daa23321cbe84f4e95a354cfb168ca1a"
+    },
+    {
+      "category": "zipper",
+      "elapsed_s": 110.62,
+      "n_fit": 157,
+      "n_cal": 59,
+      "replay_max_abs_diff": 0.0,
+      "peak_vram_mb": 191.63,
+      "peak_rss_gib": 4.094,
+      "bank_sha256": "d6f23121633536baf190209aa85271bc669eeb1abf7b3f0d23e9ab514275d8c5"
+    }
+  ]
+}
