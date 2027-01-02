@@ -1,0 +1,65 @@
+{
+  "Q6_T2_minus_Q0_GLOBAL": {
+    "macro_diff_403": 0.036013,
+    "ci95": [
+      0.030456,
+      0.041921
+    ]
+  },
+  "Q6_T2_minus_Q1_FINE": {
+    "macro_diff_403": 0.004879,
+    "ci95": [
+      -0.004986,
+      0.014792
+    ]
+  },
+  "Q6_T2_minus_Q2_EQUAL_STATIC": {
+    "macro_diff_403": -0.020395,
+    "ci95": [
+      -0.024764,
+      -0.016258
+    ]
+  },
+  "Q6_T2_minus_Q3_LEARNED_GLOBAL": {
+    "macro_diff_403": -0.015921,
+    "ci95": [
+      -0.019172,
+      -0.01271
+    ]
+  },
+  "Q6_T2_minus_Q4_LEARNED_PRODUCT": {
+    "macro_diff_403": -0.01492,
+    "ci95": [
+      -0.018934,
+      -0.010918
+    ]
+  },
+  "Q6_T2_minus_Q6_T2_PRODUCT_MEAN": {
+    "macro_diff_403": -0.018759,
+    "ci95": [
+      -0.023612,
+      -0.014035
+    ]
+  },
+  "Q6_T2_minus_Q6_T2_IMAGE_MEAN": {
+    "macro_diff_403": -0.020477,
+    "ci95": [
+      -0.025896,
+      -0.015189
+    ]
+  },
+  "Q6_T2_minus_Q6_T2_SHUFFLED": {
+    "macro_diff_403": -0.003713,
+    "ci95": [
+      -0.009466,
+      0.002
+    ]
+  },
+  "Q6_T2_minus_Q6_T2_SPATIAL_PERM": {
+    "macro_diff_403": -0.008827,
+    "ci95": [
+      -0.013946,
+      -0.003926
+    ]
+  }
+}

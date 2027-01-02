@@ -1,0 +1,36 @@
+phase: "Phase 8Q.2"
+title: "Frozen Real-Defect Localization Evaluation of Q6 (T=2.0) on Previously Exposed MVTec AD1"
+status: "FROZEN_BEFORE_TEST_FINAL_LOAD"
+
+scope:
+  dataset: "MVTec AD1 (5 previously exposed categories: screw, cable, grid, capsule, wood; 599 images: 437 defect, 162 normal)"
+  study_type: "Exploratory evaluation on previously exposed AD1 data (NOT a fresh independent test)"
+  detection_invariance: "A_448 is sole image detector across all arms (403 TP, 34 FN, 17 FP, 145 TN)"
+  checkpoint: "runs/phase8q/checkpoints/phase8q_gates.pt"
+  temperature: 2.0
+  q5_status: "UNAVAILABLE (no frozen dev eligibility rule in Phase 8Q protocol; direct comparison with image-level adaptation missing)"
+
+arms:
+  - "Q0_GLOBAL"
+  - "Q1_FINE"
+  - "Q2_EQUAL_STATIC"
+  - "Q3_LEARNED_GLOBAL"
+  - "Q4_LEARNED_PRODUCT"
+  - "Q6_T2_SPATIAL"
+  - "Q6_T2_PRODUCT_MEAN"
+  - "Q6_T2_IMAGE_MEAN"
+  - "Q6_T2_SHUFFLED"
+  - "Q6_T2_SPATIAL_PERM"
+
+primary_evaluation:
+  population: "403 A-detected defective images"
+  metric: "Product-macro native per-defective-image Pixel AP"
+  bootstrap: "2,000 paired product-stratified source-image replicates (PCG64(42))"
+  advancement_criteria_from_8q:
+    - "Q6_T2 exceeds Q1_FINE by >= 0.010 macro AP"
+    - "Q6_T2 exceeds Q4_LEARNED_PRODUCT by >= 0.005 macro AP"
+    - "Q6_T2 exceeds strongest matched static control"
+    - "Q6_T2 beats Q6_T2_IMAGE_MEAN and Q6_T2_SHUFFLED with positive paired effects (95% CI > 0)"
+    - "Tiny-defect macro AP degradation vs Q1 <= 0.005"
+    - "Leave-screw-out improvement remains positive"
+

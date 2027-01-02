@@ -1,0 +1,10 @@
+{
+  "locked_at": "2027-01-01T17:20:02+0530",
+  "files": {
+    "docs/phase8q2/phase8q2_protocol.yaml": "b000a0f1fa3a134822c9147e2984953a4bb87331478d6508e8749f9162d76a24",
+    "model/stage2/phase8q2_eval.py": "f13cc8d59540d47c1e04f5eafb4ee2ebee46a99ed9011a34b82942df23cec74e",
+    "tests/test_phase8q2_eval.py": "2b88f9293b11a2b6d689ea35850f26f6cad4fe8c67b6722c63c3c5e5c6256365",
+    "runs/phase8q/checkpoints/phase8q_gates.pt": "621bd5a4adc718fa6719c3b140ac399d8cabf100fb820cef963de6972dd3271d",
+    "docs/phase8o/calibration_threshold_lock.json": "05b43b9a27ba32ebb9871bd7b47a57735bb77986e3b2615cf89db0f38f3b3b2e"
+  }
+}

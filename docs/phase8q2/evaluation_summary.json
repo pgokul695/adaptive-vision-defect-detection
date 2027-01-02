@@ -1,0 +1,10 @@
+{
+  "q0_403": 0.729616,
+  "q1_403": 0.760751,
+  "q6_t2_403": 0.76563,
+  "best_static_arm": "Q2_EQUAL_STATIC",
+  "best_static_403": 0.786025,
+  "advancement_screen_passed": false,
+  "gate_latency_ms_per_img": 1977.33,
+  "peak_rss_gib": 3.881
+}
