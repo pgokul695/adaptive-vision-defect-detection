@@ -1,0 +1,278 @@
+{
+  "S0_57_to_S0_58": {
+    "overall": {
+      "tp_both": 394,
+      "b_only_tp": 0,
+      "a_only_tp": 9,
+      "fn_both": 34,
+      "fp_both": 7,
+      "b_only_fp": 0,
+      "a_only_fp": 10,
+      "tn_both": 145
+    },
+    "per_cat": {
+      "screw": {
+        "tp_both": 87,
+        "b_only_tp": 0,
+        "a_only_tp": 8,
+        "fn_both": 24,
+        "fp_both": 2,
+        "b_only_fp": 0,
+        "a_only_fp": 2,
+        "tn_both": 37
+      },
+      "cable": {
+        "tp_both": 87,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 5,
+        "fp_both": 0,
+        "b_only_fp": 0,
+        "a_only_fp": 2,
+        "tn_both": 56
+      },
+      "grid": {
+        "tp_both": 57,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 0,
+        "fp_both": 1,
+        "b_only_fp": 0,
+        "a_only_fp": 2,
+        "tn_both": 18
+      },
+      "capsule": {
+        "tp_both": 103,
+        "b_only_tp": 0,
+        "a_only_tp": 1,
+        "fn_both": 5,
+        "fp_both": 1,
+        "b_only_fp": 0,
+        "a_only_fp": 0,
+        "tn_both": 22
+      },
+      "wood": {
+        "tp_both": 60,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 0,
+        "fp_both": 3,
+        "b_only_fp": 0,
+        "a_only_fp": 4,
+        "tn_both": 12
+      }
+    }
+  },
+  "S3_57_to_S3_58": {
+    "overall": {
+      "tp_both": 403,
+      "b_only_tp": 0,
+      "a_only_tp": 4,
+      "fn_both": 30,
+      "fp_both": 9,
+      "b_only_fp": 0,
+      "a_only_fp": 9,
+      "tn_both": 144
+    },
+    "per_cat": {
+      "screw": {
+        "tp_both": 102,
+        "b_only_tp": 0,
+        "a_only_tp": 2,
+        "fn_both": 15,
+        "fp_both": 3,
+        "b_only_fp": 0,
+        "a_only_fp": 1,
+        "tn_both": 37
+      },
+      "cable": {
+        "tp_both": 82,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 10,
+        "fp_both": 0,
+        "b_only_fp": 0,
+        "a_only_fp": 0,
+        "tn_both": 58
+      },
+      "grid": {
+        "tp_both": 57,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 0,
+        "fp_both": 3,
+        "b_only_fp": 0,
+        "a_only_fp": 0,
+        "tn_both": 18
+      },
+      "capsule": {
+        "tp_both": 102,
+        "b_only_tp": 0,
+        "a_only_tp": 2,
+        "fn_both": 5,
+        "fp_both": 1,
+        "b_only_fp": 0,
+        "a_only_fp": 0,
+        "tn_both": 22
+      },
+      "wood": {
+        "tp_both": 60,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 0,
+        "fp_both": 2,
+        "b_only_fp": 0,
+        "a_only_fp": 8,
+        "tn_both": 9
+      }
+    }
+  },
+  "S3_58_vs_S0_58": {
+    "overall": {
+      "tp_both": 387,
+      "b_only_tp": 16,
+      "a_only_tp": 7,
+      "fn_both": 27,
+      "fp_both": 5,
+      "b_only_fp": 4,
+      "a_only_fp": 2,
+      "tn_both": 151
+    },
+    "tiny_188": {
+      "tp_both": 150,
+      "b_only_tp": 16,
+      "a_only_tp": 2,
+      "fn_both": 20,
+      "fp_both": 0,
+      "b_only_fp": 0,
+      "a_only_fp": 0,
+      "tn_both": 0
+    },
+    "per_cat": {
+      "screw": {
+        "tp_both": 87,
+        "b_only_tp": 15,
+        "a_only_tp": 0,
+        "fn_both": 17,
+        "fp_both": 2,
+        "b_only_fp": 1,
+        "a_only_fp": 0,
+        "tn_both": 38
+      },
+      "cable": {
+        "tp_both": 82,
+        "b_only_tp": 0,
+        "a_only_tp": 5,
+        "fn_both": 5,
+        "fp_both": 0,
+        "b_only_fp": 0,
+        "a_only_fp": 0,
+        "tn_both": 58
+      },
+      "grid": {
+        "tp_both": 57,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 0,
+        "fp_both": 1,
+        "b_only_fp": 2,
+        "a_only_fp": 0,
+        "tn_both": 18
+      },
+      "capsule": {
+        "tp_both": 101,
+        "b_only_tp": 1,
+        "a_only_tp": 2,
+        "fn_both": 5,
+        "fp_both": 0,
+        "b_only_fp": 1,
+        "a_only_fp": 1,
+        "tn_both": 21
+      },
+      "wood": {
+        "tp_both": 60,
+        "b_only_tp": 0,
+        "a_only_tp": 0,
+        "fn_both": 0,
+        "fp_both": 2,
+        "b_only_fp": 0,
+        "a_only_fp": 1,
+        "tn_both": 16
+      }
+    }
+  },
+  "nine_shared_ac_fp_normals": [
+    {
+      "category": "screw",
+      "sample_id": "mvtec_ad1:screw:test/good/023.png",
+      "S0_57": 1,
+      "S0_58": 1,
+      "S3_57": 1,
+      "S3_58": 1
+    },
+    {
+      "category": "grid",
+      "sample_id": "mvtec_ad1:grid:test/good/005.png",
+      "S0_57": 1,
+      "S0_58": 0,
+      "S3_57": 1,
+      "S3_58": 1
+    },
+    {
+      "category": "grid",
+      "sample_id": "mvtec_ad1:grid:test/good/018.png",
+      "S0_57": 1,
+      "S0_58": 1,
+      "S3_57": 1,
+      "S3_58": 1
+    },
+    {
+      "category": "grid",
+      "sample_id": "mvtec_ad1:grid:test/good/020.png",
+      "S0_57": 1,
+      "S0_58": 0,
+      "S3_57": 1,
+      "S3_58": 1
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/007.png",
+      "S0_57": 1,
+      "S0_58": 1,
+      "S3_57": 1,
+      "S3_58": 1
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/008.png",
+      "S0_57": 1,
+      "S0_58": 0,
+      "S3_57": 1,
+      "S3_58": 0
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/009.png",
+      "S0_57": 1,
+      "S0_58": 1,
+      "S3_57": 1,
+      "S3_58": 1
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/010.png",
+      "S0_57": 1,
+      "S0_58": 1,
+      "S3_57": 1,
+      "S3_58": 0
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/012.png",
+      "S0_57": 1,
+      "S0_58": 0,
+      "S3_57": 1,
+      "S3_58": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "locked_at": "2027-01-02T11:44:43+05:30",
+  "files": {
+    "docs/phase8t/phase8t_protocol.yaml": "63e04873cf16ec34ee33b469af0b09714b790ac242b0a76ff2d0424914b59bbf",
+    "model/stage2/phase8t_eval.py": "0e528e1be9df717f0b0692e79dbd144f4b2cd965b1ed2f3b22eb5a0bb543a400",
+    "tests/test_phase8t_eval.py": "cc1560dcc4fe34a145a2afc2c8044588628732f1ce9b8acbe777e81a8320c3bd",
+    "model/data/manifests/v1/p1_one_class_mvtec_ad1.json": "30bedbfbea6f65cee01f5ee09c8e65d591bbb2d88ec6b3fe7019d9543d7045cd",
+    "docs/phase8j/nominal_source_inventory.json": "289a77dbb882819090f73f2496242f609c02e73d9ca1a3988b04b4e998dd8143",
+    "docs/phase8s/calibration_threshold_lock.json": "be04d0be4c12db04ba5595457981a2e66c56a107973f13214a980452c8056546"
+  }
+}

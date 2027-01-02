@@ -1,0 +1,33 @@
+phase: "Phase 8T"
+title: "One-Step Stricter Normal-Only Calibration (Rank 58/59) for Frozen S0 and S3 on AD1"
+status: "FROZEN_BEFORE_NEW_OUTCOMES"
+
+scope:
+  dataset: "MVTec AD1 (5 previously exposed categories: screw, cable, grid, capsule, wood; 599 test images: 437 defect, 162 normal; 59 held-out calibration normals per product)"
+  study_type: "Exploratory CPU-only evaluation on previously exposed products (NOT independent validation)"
+  restrictions: "No new inference, model fitting, gate training, weight changes, VisA, AD2, Gemini, rank 59, product exceptions, or threshold sweeps"
+
+arms:
+  S0_57: "Archived S0 (A_448, k=2008), 57th ascending of 59 normals, strict > (historical control)"
+  S0_58: "Archived S0 (A_448, k=2008), 58th ascending of 59 normals, strict >"
+  S3_57: "Archived S3 (0.5*upsampled_A_896 + 0.5*C_896, k=8029), 57th ascending of 59 normals, strict > (historical control)"
+  S3_58: "Archived S3 (0.5*upsampled_A_896 + 0.5*C_896, k=8029), 58th ascending of 59 normals, strict >"
+
+calibration_rule:
+  rank_57_index: 56
+  rank_58_index: 57
+  comparison: "strict > tau"
+  nominal_conformal_bound_rank_58: "2 / 60 = 3.33% expected FPR under exchangeability (1 - 58/(59+1) + 1/(59+1) = 2/60)"
+  key_level_separation: "Calibration reads ONLY exp_scores_448 and cal_maps_896, and hashes thresholds before test evaluation"
+
+evaluation:
+  primary_question: "Does S3_58 achieve >= 394/437 TP and <= 8/162 FP?"
+  key_control: "Does S0_58 achieve >= 394/437 TP and <= 8/162 FP without the fine branch?"
+  subgroups: ["per-product", "tiny_188", "non_tiny_249", "leave_screw_out", "nine_shared_ac_fp_normals"]
+  bootstrap: "2,000 paired product-by-class stratified source replicates (PCG64(42)), conditional on frozen calibration samples"
+
+resource_limits:
+  mode: "CPU-only"
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+
