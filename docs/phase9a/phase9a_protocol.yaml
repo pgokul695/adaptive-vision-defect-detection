@@ -1,0 +1,36 @@
+phase: "Phase 9A"
+title: "Standalone Inference and Parity Verification for Frozen S0_58 CNN-Transformer Detector"
+status: "FROZEN_BEFORE_REPLAY"
+
+scope:
+  eligible_14_products:
+    dev_5: ["screw", "cable", "grid", "capsule", "wood"]
+    remaining_9: ["bottle", "carpet", "hazelnut", "leather", "metal_nut", "pill", "tile", "transistor", "zipper"]
+  disabled_separate: "toothbrush (S0_TOOTHBRUSH_ALT_29_25 disabled in Phase 9A)"
+  human_eval_status: "NOT CONDUCTED (Phase 8Z skipped; Phase 7C-8Y kits preserved untouched)"
+  restrictions: "No backend/dashboard/router/classifier changes, no bank rebuilds, no recalibration, no VisA/AD2/Gemini"
+
+frozen_s0_58_spec:
+  cnn: "timm resnet50 -> resnet50.a1_in1k (SHA-256 773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb)"
+  vit: "timm vit_small_patch14_dinov2.lvd142m (SHA-256 04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081)"
+  preprocessing: "PairedTransform(profile='test', image_size=448)"
+  scales: ["s0_cnn (112x112, 256)", "s1_b6 (56x56, 384)", "s2_b11 (28x28, 384)", "s3_b9 (14x14, 384)"]
+  bank_dtype: "float32 (16,384 patches per scale)"
+  normalization: "LOSO N2 quantile log-tail"
+  image_score: "S1 top-1% mean (k=2008 on 448x448)"
+  threshold_rule: "C1 rank 58 of 59, strict > tau"
+
+parity_tolerances:
+  calibration_score_max_abs_diff: 1.0e-5
+  calibration_decision_mismatches: 0
+  test_score_max_abs_diff: 1.0e-5
+  test_decision_mismatches: 0
+  on_missing_artifacts_or_calib_fail: "STOP and report blocker; do not rebuild banks or recalibrate"
+
+resource_limits:
+  max_gpu_min: 90.0
+  max_wall_min: 180.0
+  max_vram_gib: 3.5
+  max_rss_gib: 8.0
+  min_disk_free_gib: 15.0
+

@@ -1,0 +1,19 @@
+{
+  "human_evaluation_status": "NOT CONDUCTED (Phase 8Z skipped; Phase 7C-8Y kits preserved untouched)",
+  "live_backend_current": {
+    "endpoint": "POST /v2/predict (backend/app/api/routes/predict_v2.py)",
+    "pipeline": "AD1LivePipeline (model/stage5/ad1_live_pipeline.py)",
+    "stage1_router": "runs/phase2/artifacts/closed_set_router.joblib (MobileNetV3-Small + LogReg, 15 AD1 classes)",
+    "stage2_detector": "P0 (PatchNNDetector ResNet-50 layer2+layer3, 224x224, runs/phase3f1/banks/{cat}_bank.pt, docs/phase4a/p0_per_category_calibration_lock.json)",
+    "stage3_classifier": "runs/phase5b/ad1_demo_defect_classifiers.joblib (14 categories, 1,228 training images; toothbrush typing_available=False)"
+  },
+  "s0_58_artifacts": {
+    "resnet50_a1_in1k_sha256": "773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb",
+    "dinov2_vits14_sha256": "04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081",
+    "dev_5_thresholds": "docs/phase8t/calibration_thresholds.json (S0_58)",
+    "remaining_9_thresholds": "docs/phase8v/calibration_thresholds.json",
+    "remaining_9_banks_and_n2": "runs/phase8v/banks/{cat}/g3_banks_n2_cal.npz (PRESENT for all 9)",
+    "dev_5_banks_and_n2": "ABSENT (Phase 8J/8M saved scalar scores and 448x448 maps only, not FP32 banks or N2 state)"
+  }
+}
+

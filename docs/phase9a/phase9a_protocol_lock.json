@@ -1,0 +1,10 @@
+{
+  "locked_at": "2027-01-02T17:20:41+05:30",
+  "files": {
+    "docs/phase9a/phase9a_protocol.yaml": "8e977cd4489dbe1bf6b0b0167e1aa72c38d03653fa0f30ec60807cf788e57f8e",
+    "model/stage5/s0_58_adapter.py": "7d2005be932572beb7baa2f67d2ffe554341c44331bab6ba6849ca8a28a076ce",
+    "tests/test_phase9a_s0_58_adapter.py": "aa7c1a12e8e86fa45379b11dea1e814cab9bd2bcd3add18743a22e1d1ff0fb70",
+    "docs/phase8t/calibration_thresholds_lock.json": "00599614102ce48cb569c6320ee8d4f7bd88851b466621855de24d04386652f9",
+    "docs/phase8v/calibration_thresholds_lock.json": "b66a48019901624a3342a1e9b4f39e444885df6e0c7bd154673ee86847f37b40"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "screw": {
+    "status": "BLOCKED_MISSING_ARTIFACT",
+    "reason": "Missing FP32 bank/N2 artifact: /home/gokul-p/Project/Main Project/runs/phase8j/banks/screw/g3_banks_n2_cal.npz"
+  },
+  "cable": {
+    "status": "BLOCKED_MISSING_ARTIFACT",
+    "reason": "Missing FP32 bank/N2 artifact: /home/gokul-p/Project/Main Project/runs/phase8j/banks/cable/g3_banks_n2_cal.npz"
+  },
+  "grid": {
+    "status": "BLOCKED_MISSING_ARTIFACT",
+    "reason": "Missing FP32 bank/N2 artifact: /home/gokul-p/Project/Main Project/runs/phase8j/banks/grid/g3_banks_n2_cal.npz"
+  },
+  "capsule": {
+    "status": "BLOCKED_MISSING_ARTIFACT",
+    "reason": "Missing FP32 bank/N2 artifact: /home/gokul-p/Project/Main Project/runs/phase8j/banks/capsule/g3_banks_n2_cal.npz"
+  },
+  "wood": {
+    "status": "BLOCKED_MISSING_ARTIFACT",
+    "reason": "Missing FP32 bank/N2 artifact: /home/gokul-p/Project/Main Project/runs/phase8j/banks/wood/g3_banks_n2_cal.npz"
+  },
+  "bottle": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 2.0088665038109355e-06,
+    "decision_mismatches": 0
+  },
+  "carpet": {
+    "status": "FAIL",
+    "n_calib": 59,
+    "max_abs_score_diff": 7.069443324070335e-07,
+    "decision_mismatches": 1
+  },
+  "hazelnut": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 4.154514980925228e-07,
+    "decision_mismatches": 0
+  },
+  "leather": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 1.0142288360270868e-06,
+    "decision_mismatches": 0
+  },
+  "metal_nut": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 4.032218599014925e-07,
+    "decision_mismatches": 0
+  },
+  "pill": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 1.5055515847350875e-06,
+    "decision_mismatches": 0
+  },
+  "tile": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 1.2803125191140907e-06,
+    "decision_mismatches": 0
+  },
+  "transistor": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 2.859123200416036e-07,
+    "decision_mismatches": 0
+  },
+  "zipper": {
+    "status": "PASS",
+    "n_calib": 59,
+    "max_abs_score_diff": 6.611841133263852e-06,
+    "decision_mismatches": 0
+  }
+}

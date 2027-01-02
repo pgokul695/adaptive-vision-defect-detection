@@ -1,0 +1,12 @@
+{
+  "cold_start_backbone_sec": 1.3944,
+  "first_prediction_bottle_ms": 655.42,
+  "warmed_bottle_p50_ms": 318.41,
+  "warmed_bottle_p95_ms": 352.76,
+  "warmed_backbone_p50_ms": 13.87,
+  "warmed_nn_and_map_p50_ms": 273.86,
+  "product_switch_carpet_ms": 674.73,
+  "product_switch_bank_load_ms": 341.53,
+  "peak_vram_mb": 356.64,
+  "peak_rss_gib": 1.622
+}
