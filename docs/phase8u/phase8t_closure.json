@@ -1,0 +1,129 @@
+{
+  "calibration_thresholds_lock_ok": true,
+  "protocol_lock_file_matches": {
+    "docs/phase8t/phase8t_protocol.yaml": false,
+    "model/stage2/phase8t_eval.py": false,
+    "tests/test_phase8t_eval.py": false,
+    "model/data/manifests/v1/p1_one_class_mvtec_ad1.json": true,
+    "docs/phase8j/nominal_source_inventory.json": true,
+    "docs/phase8s/calibration_threshold_lock.json": true
+  },
+  "metrics_by_arm": {
+    "S0_57": {
+      "tp": 403,
+      "fn": 34,
+      "fp": 17,
+      "tn": 145,
+      "pooled_recall": 0.922197,
+      "pooled_recall_wilson95": [
+        0.893244,
+        0.943791
+      ],
+      "pooled_fpr": 0.104938,
+      "pooled_fpr_wilson95": [
+        0.066556,
+        0.161622
+      ],
+      "macro_recall": 0.93962,
+      "macro_fpr": 0.13736,
+      "precision": 0.959524,
+      "specificity": 0.895062,
+      "f1": 0.94049,
+      "tiny_tp_188": 161,
+      "tiny_recall_188": 0.856383,
+      "nontiny_tp_249": 242,
+      "nontiny_recall_249": 0.971888,
+      "meets_90_5_pooled": false
+    },
+    "S0_58": {
+      "tp": 394,
+      "fn": 43,
+      "fp": 7,
+      "tn": 155,
+      "pooled_recall": 0.901602,
+      "pooled_recall_wilson95": [
+        0.870079,
+        0.926126
+      ],
+      "pooled_fpr": 0.04321,
+      "pooled_fpr_wilson95": [
+        0.021086,
+        0.086495
+      ],
+      "macro_recall": 0.92434,
+      "macro_fpr": 0.059555,
+      "precision": 0.982544,
+      "specificity": 0.95679,
+      "f1": 0.940334,
+      "tiny_tp_188": 152,
+      "tiny_recall_188": 0.808511,
+      "nontiny_tp_249": 242,
+      "nontiny_recall_249": 0.971888,
+      "meets_90_5_pooled": true
+    },
+    "S3_57": {
+      "tp": 407,
+      "fn": 30,
+      "fp": 18,
+      "tn": 144,
+      "pooled_recall": 0.93135,
+      "pooled_recall_wilson95": [
+        0.90369,
+        0.951493
+      ],
+      "pooled_fpr": 0.111111,
+      "pooled_fpr_wilson95": [
+        0.071448,
+        0.16879
+      ],
+      "macro_recall": 0.943876,
+      "macro_fpr": 0.162042,
+      "precision": 0.957647,
+      "specificity": 0.888889,
+      "f1": 0.944316,
+      "tiny_tp_188": 170,
+      "tiny_recall_188": 0.904255,
+      "nontiny_tp_249": 237,
+      "nontiny_recall_249": 0.951807,
+      "meets_90_5_pooled": false
+    },
+    "S3_58": {
+      "tp": 403,
+      "fn": 34,
+      "fp": 9,
+      "tn": 153,
+      "pooled_recall": 0.922197,
+      "pooled_recall_wilson95": [
+        0.893244,
+        0.943791
+      ],
+      "pooled_fpr": 0.055556,
+      "pooled_fpr_wilson95": [
+        0.0295,
+        0.102201
+      ],
+      "macro_recall": 0.936845,
+      "macro_fpr": 0.072954,
+      "precision": 0.978155,
+      "specificity": 0.944444,
+      "f1": 0.949352,
+      "tiny_tp_188": 166,
+      "tiny_recall_188": 0.882979,
+      "nontiny_tp_249": 237,
+      "nontiny_recall_249": 0.951807,
+      "meets_90_5_pooled": false
+    }
+  },
+  "individual_products_meeting_90_5": {
+    "S0_58": [
+      "cable",
+      "grid",
+      "capsule"
+    ],
+    "S3_58": [
+      "capsule"
+    ]
+  },
+  "frozen_detection_reference": "S0_58 (A_448, rank 58/59 strict >)",
+  "frozen_localization_reference": "Q2_EQUAL_STATIC (0.5*A_896 + 0.5*C_896; 8Q.2 403-image AP not attributed to 394-image subset)"
+}

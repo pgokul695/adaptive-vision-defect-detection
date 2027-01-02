@@ -1,0 +1,14 @@
+{
+  "source_profile": "docs/phase8j/rebuilt_bank_metadata.json",
+  "mean_8j_gpu_sec_per_cat": 140.15,
+  "estimated_gpu_min_10_new_cats": 23.4,
+  "estimated_wall_min_10_new_cats": 26.9,
+  "peak_vram_mb": 191.5,
+  "peak_rss_gib": 5.44,
+  "rss_target_gib": 6.0,
+  "rss_hard_stop_gib": 8.0,
+  "estimated_additional_storage_gib": 1.2,
+  "current_free_disk_gib": 46.46,
+  "min_free_disk_gib": 15.0,
+  "resumable_unit": "1 category per batch"
+}

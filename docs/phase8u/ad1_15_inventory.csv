@@ -1,0 +1,16 @@
+category,subset,train_good_unique,calib_nominal,train_nominal,val_nominal,fit_sources_after_59_calib,test_total,test_defects,test_normals,supports_exact_s0_58,blocker,exposure_classification
+bottle,remaining_10,209,21,167,21,129,83,63,20,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+cable,dev_5,224,22,180,22,143,150,92,58,True,,Development-exposed (Phases 3D-8T)
+capsule,dev_5,219,22,175,22,138,132,109,23,True,,Development-exposed (Phases 3D-8T)
+carpet,remaining_10,280,28,224,28,193,117,89,28,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+grid,dev_5,264,26,212,26,179,78,57,21,True,,Development-exposed (Phases 3D-8T)
+hazelnut,remaining_10,391,39,313,39,293,110,70,40,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+leather,remaining_10,245,24,197,24,162,124,92,32,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+metal_nut,remaining_10,220,22,176,22,139,115,93,22,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+pill,remaining_10,267,27,213,27,181,167,141,26,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+screw,dev_5,320,32,256,32,229,160,119,41,True,,Development-exposed (Phases 3D-8T)
+tile,remaining_10,230,23,184,23,148,117,84,33,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+toothbrush,remaining_10,60,6,48,6,-5,42,30,12,False,Only 60 train_good (1 fit if all repurposed; -5 if val_nominal kept),Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+transistor,remaining_10,213,21,171,21,133,100,40,60,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58
+wood,dev_5,247,25,197,25,163,79,60,19,True,,Development-exposed (Phases 3D-8T)
+zipper,remaining_10,240,24,192,24,157,151,119,32,True,,Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58

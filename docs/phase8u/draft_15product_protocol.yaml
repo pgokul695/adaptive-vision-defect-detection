@@ -1,0 +1,54 @@
+phase: "Phase 8V (Draft)"
+title: "Full MVTec AD1 Transfer Evaluation of Frozen S0_58 (14 Eligible Products + Separate Toothbrush Alternative)"
+status: "DRAFT_PENDING_APPROVAL"
+
+frozen_model_specification:
+  detection_reference: "S0_58 (G3 A_448)"
+  backbones:
+    cnn: "ResNet-50 (resnet50-11ad3fa6.pth, frozen)"
+    vit: "DINOv2 ViT-S/14 (vit_small_patch14_dinov2.lvd142m, frozen, blocks [3, 6, 9, 11])"
+  preprocessing: "PairedTransform 448x448"
+  memory_banks: "16,384 paired patches per scale (FP32) from fit normals only"
+  normalization: "Source-level leave-one-out N2 quantile log-tail normalization"
+  image_score: "top-1% mean (k=2008 on 448x448)"
+  calibration: "Rank 58 of 59 held-out calibration normals (strict >), locked before test decoding"
+  localization_reference_note: "Q2_EQUAL_STATIC (0.5*A_896 + 0.5*C_896) remains separate localization reference; Phase 8Q.2 403-image AP is not attributed to S0_58's 394-image subset"
+
+evaluation_populations:
+  dev_5_preserved:
+    categories: ["screw", "cable", "grid", "capsule", "wood"]
+    exposure: "Development-exposed (Phases 3D-8T)"
+    test_defects: 437
+    test_normals: 162
+    integer_90_5_target: "TP >= 394, FP <= 8"
+  remaining_9_s0_58:
+    categories: ["bottle", "carpet", "hazelnut", "leather", "metal_nut", "pill", "tile", "transistor", "zipper"]
+    exposure: "Previously exposed to P0/Stage 1-5B; unexposed to G3/S0_58 (NOT untouched independent validation)"
+    test_defects: 791
+    test_normals: 293
+    integer_90_5_target: "TP >= 712, FP <= 14"
+  eligible_14_s0_58_aggregate:
+    categories: "dev_5 + remaining_9 (14 categories)"
+    test_defects: 1228
+    test_normals: 455
+    integer_90_5_target: "TP >= 1106, FP <= 22"
+  toothbrush_separate_alternative:
+    arm_name: "S0_TOOTHBRUSH_ALT_C1_SMALL (NOT labeled S0_58, NOT pooled into S0_58)"
+    blocker: "Only 60 official train_good images (54 excluding val_nominal < 59; 1 fit source if all repurposed)"
+    proposed_normal_only_recipe: "48 train_nominal fit sources (LOSO N2, 16,384 patches), 12 calibration normals (calib_nominal=6 + val_nominal=6), C1 rank 12/12 strict > (nominal conformal 1/13 = 7.69%)"
+    test_defects: 30
+    test_normals: 12
+    integer_90_5_target: "TP >= 27, FP <= 0"
+
+protocol_guards:
+  - "Normal-only bank fitting and N2 calibration; val_nominal preserved untouched on all 14 S0_58 categories"
+  - "Threshold SHA-256 lock before test image decoding"
+  - "Sealed predictions; report remaining_9 separately before any 14-product aggregate"
+  - "Report pooled & macro recall/FPR, macro AUROC, tiny recall, per-product confusion counts, and Wilson + bootstrap 95% CIs"
+
+resource_limits:
+  mode: "Resumable 1-category-at-a-time GPU/CPU batches"
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+
