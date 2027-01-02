@@ -1,0 +1,76 @@
+{
+  "categories": {
+    "screw": {
+      "n_cases": 160,
+      "validation_failures": 0,
+      "sha256": "ccb8edfac43159cb7538bd00df0f4697884134d4ce5216c1607b90fb7af3799b"
+    },
+    "cable": {
+      "n_cases": 150,
+      "validation_failures": 0,
+      "sha256": "cfb3c25dde68280ec4497b7be5d0a656080686b8b3c42f56e993fdddcc2844fc"
+    },
+    "grid": {
+      "n_cases": 78,
+      "validation_failures": 0,
+      "sha256": "d438fe5dfb9dfb0270af377faf0c1a270ac96935118567d9c288ecfeef052222"
+    },
+    "capsule": {
+      "n_cases": 132,
+      "validation_failures": 0,
+      "sha256": "f7110abf29b765c210c480db55ed992cfbeac94bb193fe81a555a34159b4836a"
+    },
+    "wood": {
+      "n_cases": 79,
+      "validation_failures": 0,
+      "sha256": "11b05e665723e8fe3045d8e1b4d699da8f465751fa06ce835d8bd76048f34fee"
+    },
+    "bottle": {
+      "n_cases": 83,
+      "validation_failures": 0,
+      "sha256": "4b53f33c939bd48fa0c8dde7bb6b7d96ab32ec01b19a8d2ae83b6a1eaf395470"
+    },
+    "carpet": {
+      "n_cases": 117,
+      "validation_failures": 0,
+      "sha256": "bec3c9ef092e3f0f2e339692d5659d8e4fa9277f52b7fd473e2798117f7b4f52"
+    },
+    "hazelnut": {
+      "n_cases": 110,
+      "validation_failures": 0,
+      "sha256": "c31d564bab1512a8cea9df4c627e741b31cb7ebc0787575ebab3e9e2894550d7"
+    },
+    "leather": {
+      "n_cases": 124,
+      "validation_failures": 0,
+      "sha256": "64df7ceeea53fba9d07e68008f7f71a6fdb5176f647ec220611a3aa856e4119a"
+    },
+    "metal_nut": {
+      "n_cases": 115,
+      "validation_failures": 0,
+      "sha256": "8fe0b820c1aea7d1948230f2680aaab25d054363335bc79bf3ea2030ca079d0b"
+    },
+    "pill": {
+      "n_cases": 167,
+      "validation_failures": 0,
+      "sha256": "5f228fbc61443bd837b37dbf99f7c5d073db05413e2e7e15bf3c3b509e8c2da7"
+    },
+    "tile": {
+      "n_cases": 117,
+      "validation_failures": 0,
+      "sha256": "247a25504dfdb04387bb582ebef8b1a826f0d10d7f52c053b3f67342dae1cdac"
+    },
+    "transistor": {
+      "n_cases": 100,
+      "validation_failures": 0,
+      "sha256": "d6cec6bc0130f6d34c0172e0f46b64e8a06b210d1a63622ad3bd8d542cf47698"
+    },
+    "zipper": {
+      "n_cases": 151,
+      "validation_failures": 0,
+      "sha256": "f2dc544964b4d2c20198ffe5eff224189777fcf0740216cd1bb91eae7aeb0076"
+    }
+  },
+  "total_cases": 1683,
+  "total_validation_failures": 0
+}

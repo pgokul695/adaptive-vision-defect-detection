@@ -1,0 +1,424 @@
+{
+  "cases": [
+    {
+      "case": "bottle_rank58_boundary",
+      "uploaded_filename": "upload_01.png",
+      "expected_product": "bottle",
+      "predicted_product": "bottle",
+      "route_correct": true,
+      "score": 4.778005160658483,
+      "ref_score": 4.778005160658483,
+      "abs_diff": 0.0,
+      "threshold": 4.778005160658483,
+      "decision": "normal",
+      "browser_decision_text": "No anomaly detected",
+      "explanation_valid": true,
+      "timings_ms": {
+        "router": 142.35,
+        "bank_load": 340.59,
+        "backbone": 38.42,
+        "nn_and_map": 334.95,
+        "explanation": 14.52
+      },
+      "api_latency_ms": 3161.44,
+      "browser_roundtrip_ms": 3400.96,
+      "credits_remaining": 9
+    },
+    {
+      "case": "bottle_rank59_above",
+      "uploaded_filename": "upload_02.png",
+      "expected_product": "bottle",
+      "predicted_product": "bottle",
+      "route_correct": true,
+      "score": 5.325148028206541,
+      "ref_score": 5.325148028206541,
+      "abs_diff": 0.0,
+      "threshold": 4.778005160658483,
+      "decision": "anomaly",
+      "browser_decision_text": "Anomaly detected",
+      "explanation_valid": true,
+      "timings_ms": {
+        "router": 52.54,
+        "bank_load": 0.0,
+        "backbone": 53.38,
+        "nn_and_map": 262.35,
+        "explanation": 13.99
+      },
+      "api_latency_ms": 450.74,
+      "browser_roundtrip_ms": 861.09,
+      "credits_remaining": 8
+    },
+    {
+      "case": "carpet_rank58_boundary",
+      "uploaded_filename": "upload_03.png",
+      "expected_product": "carpet",
+      "predicted_product": "carpet",
+      "route_correct": true,
+      "score": 4.57836032531176,
+      "ref_score": 4.57836032531176,
+      "abs_diff": 0.0,
+      "threshold": 4.57836032531176,
+      "decision": "normal",
+      "browser_decision_text": "No anomaly detected",
+      "explanation_valid": true,
+      "timings_ms": {
+        "router": 18.17,
+        "bank_load": 357.15,
+        "backbone": 29.66,
+        "nn_and_map": 268.47,
+        "explanation": 17.82
+      },
+      "api_latency_ms": 798.24,
+      "browser_roundtrip_ms": 1457.06,
+      "credits_remaining": 7
+    },
+    {
+      "case": "carpet_rank59_above",
+      "uploaded_filename": "upload_04.png",
+      "expected_product": "carpet",
+      "predicted_product": "carpet",
+      "route_correct": true,
+      "score": 5.5834676711207845,
+      "ref_score": 5.5834676711207845,
+      "abs_diff": 0.0,
+      "threshold": 4.57836032531176,
+      "decision": "anomaly",
+      "browser_decision_text": "Anomaly detected",
+      "explanation_valid": true,
+      "timings_ms": {
+        "router": 16.48,
+        "bank_load": 0.0,
+        "backbone": 45.47,
+        "nn_and_map": 268.74,
+        "explanation": 16.34
+      },
+      "api_latency_ms": 444.27,
+      "browser_roundtrip_ms": 920.03,
+      "credits_remaining": 6
+    }
+  ],
+  "accounting": {
+    "initial_seed": 10,
+    "consumption_events": 4,
+    "net_balance": 6,
+    "usage_logs_success": 4
+  },
+  "sanitized_responses": [
+    {
+      "prediction_id": "29618ad0-848c-4cea-957a-7571547aacb9",
+      "status": "predicted",
+      "abstain_reason": null,
+      "detector_id": "S0_58_A448_G3",
+      "recipe_id": "S0_58",
+      "router_id": "r_closed_mobilenetv3_small_logreg",
+      "router_sha256_prefix": "a33d87203454ad7d",
+      "product_id": "bottle",
+      "product_source": "model_predicted",
+      "routing_confidence": 1.0,
+      "typing_status": "not_run",
+      "score": 4.778005160658483,
+      "threshold": 4.778005160658483,
+      "signed_margin": 0.0,
+      "decision": "normal",
+      "explanation_valid": true,
+      "explanation_validation_errors": [],
+      "inspector_text": "Did not flag an anomaly for bottle: score 4.7780 does not exceed threshold 4.7780 (margin +0). The score averages the highest 2008 locations on the 448x448 anomaly map (scoring support is concentrated across 8 region(s), largest region share 59.8%). The peak response (5.8031) maps to original pixel (y=350, x=742), with high-response display region bbox [719, 323, 753, 365] (visual guide only, not a defect mask).",
+      "technical_evidence": {
+        "detector_id": "S0_58_A448_G3",
+        "orig_hw": [
+          900,
+          900
+        ],
+        "decision_rule": "strict_gt (raw_score > threshold)",
+        "scale_attribution_status": "UNAVAILABLE (archived fused 448x448 maps only; no per-scale pre-fusion maps)",
+        "topk_support": {
+          "k": 2008,
+          "total_pixels": 200704,
+          "kth_cutoff_value": 4.184625625610352,
+          "ties_at_kth_cutoff": 1,
+          "tie_ambiguity_disclosed": false,
+          "additive_score_reconstruction": 4.778005160658483,
+          "reconstruction_abs_diff": 0.0,
+          "n_connected_components": 8,
+          "largest_component_score_share": 0.598376,
+          "concentration_label": "concentrated",
+          "bbox_448_xyxy": [
+            71,
+            131,
+            378,
+            361
+          ]
+        },
+        "peak_and_display_region": {
+          "peak_448_yx": [
+            174,
+            369
+          ],
+          "peak_value": 5.80312442779541,
+          "peak_orig_yx": [
+            350,
+            742
+          ],
+          "display_region_rule": ">= 0.85 * peak_value connected component containing peak (not a defect segmentation mask)",
+          "display_region_bbox_orig_xyxy": [
+            719,
+            323,
+            753,
+            365
+          ]
+        },
+        "artifact_sha256_prefix": "7aa770f15cc4a7a4"
+      },
+      "overlay_mime": "image/jpeg",
+      "display_region_label": "Display region (>=0.85 * peak): visual guide only, distinct from top-2008 scoring support and not a defect segmentation mask.",
+      "timings_ms": {
+        "router": 142.35,
+        "bank_load": 340.59,
+        "backbone": 38.42,
+        "nn_and_map": 334.95,
+        "explanation": 14.52
+      },
+      "credits_consumed": 1,
+      "credits_remaining": 9,
+      "latency_ms": 3161.44,
+      "overlay_present": true
+    },
+    {
+      "prediction_id": "98a3d081-9c21-40f4-944f-0fa116c1adbc",
+      "status": "predicted",
+      "abstain_reason": null,
+      "detector_id": "S0_58_A448_G3",
+      "recipe_id": "S0_58",
+      "router_id": "r_closed_mobilenetv3_small_logreg",
+      "router_sha256_prefix": "a33d87203454ad7d",
+      "product_id": "bottle",
+      "product_source": "model_predicted",
+      "routing_confidence": 1.0,
+      "typing_status": "not_run",
+      "score": 5.325148028206541,
+      "threshold": 4.778005160658483,
+      "signed_margin": 0.5471428675480574,
+      "decision": "anomaly",
+      "explanation_valid": true,
+      "explanation_validation_errors": [],
+      "inspector_text": "Flagged anomaly for bottle: score 5.3251 exceeds threshold 4.7780 (margin +0.547143). The score averages the highest 2008 locations on the 448x448 anomaly map (scoring support is concentrated across 3 region(s), largest region share 93.6%). The peak response (6.0274) maps to original pixel (y=432, x=438), with high-response display region bbox [415, 397, 536, 464] (visual guide only, not a defect mask).",
+      "technical_evidence": {
+        "detector_id": "S0_58_A448_G3",
+        "orig_hw": [
+          900,
+          900
+        ],
+        "decision_rule": "strict_gt (raw_score > threshold)",
+        "scale_attribution_status": "UNAVAILABLE (archived fused 448x448 maps only; no per-scale pre-fusion maps)",
+        "topk_support": {
+          "k": 2008,
+          "total_pixels": 200704,
+          "kth_cutoff_value": 4.799077033996582,
+          "ties_at_kth_cutoff": 1,
+          "tie_ambiguity_disclosed": false,
+          "additive_score_reconstruction": 5.32514802820654,
+          "reconstruction_abs_diff": 8.881784197001252e-16,
+          "n_connected_components": 3,
+          "largest_component_score_share": 0.935783,
+          "concentration_label": "concentrated",
+          "bbox_448_xyxy": [
+            86,
+            89,
+            269,
+            240
+          ]
+        },
+        "peak_and_display_region": {
+          "peak_448_yx": [
+            215,
+            218
+          ],
+          "peak_value": 6.027369022369385,
+          "peak_orig_yx": [
+            432,
+            438
+          ],
+          "display_region_rule": ">= 0.85 * peak_value connected component containing peak (not a defect segmentation mask)",
+          "display_region_bbox_orig_xyxy": [
+            415,
+            397,
+            536,
+            464
+          ]
+        },
+        "artifact_sha256_prefix": "7aa770f15cc4a7a4"
+      },
+      "overlay_mime": "image/jpeg",
+      "display_region_label": "Display region (>=0.85 * peak): visual guide only, distinct from top-2008 scoring support and not a defect segmentation mask.",
+      "timings_ms": {
+        "router": 52.54,
+        "bank_load": 0.0,
+        "backbone": 53.38,
+        "nn_and_map": 262.35,
+        "explanation": 13.99
+      },
+      "credits_consumed": 1,
+      "credits_remaining": 8,
+      "latency_ms": 450.74,
+      "overlay_present": true
+    },
+    {
+      "prediction_id": "cbda90e9-eb9f-4aa0-866e-4a7b9509b681",
+      "status": "predicted",
+      "abstain_reason": null,
+      "detector_id": "S0_58_A448_G3",
+      "recipe_id": "S0_58",
+      "router_id": "r_closed_mobilenetv3_small_logreg",
+      "router_sha256_prefix": "a33d87203454ad7d",
+      "product_id": "carpet",
+      "product_source": "model_predicted",
+      "routing_confidence": 1.0,
+      "typing_status": "not_run",
+      "score": 4.57836032531176,
+      "threshold": 4.57836032531176,
+      "signed_margin": 0.0,
+      "decision": "normal",
+      "explanation_valid": true,
+      "explanation_validation_errors": [],
+      "inspector_text": "Did not flag an anomaly for carpet: score 4.5784 does not exceed threshold 4.5784 (margin +0). The score averages the highest 2008 locations on the 448x448 anomaly map (scoring support is concentrated across 14 region(s), largest region share 81.0%). The peak response (8.0144) maps to original pixel (y=241, x=1020), with high-response display region bbox [996, 208, 1023, 269] (visual guide only, not a defect mask). Note: 2 pixels tie at the 2008th cutoff value, so the exact tied subset is non-unique.",
+      "technical_evidence": {
+        "detector_id": "S0_58_A448_G3",
+        "orig_hw": [
+          1024,
+          1024
+        ],
+        "decision_rule": "strict_gt (raw_score > threshold)",
+        "scale_attribution_status": "UNAVAILABLE (archived fused 448x448 maps only; no per-scale pre-fusion maps)",
+        "topk_support": {
+          "k": 2008,
+          "total_pixels": 200704,
+          "kth_cutoff_value": 3.044905424118042,
+          "ties_at_kth_cutoff": 2,
+          "tie_ambiguity_disclosed": true,
+          "additive_score_reconstruction": 4.57836032531176,
+          "reconstruction_abs_diff": 0.0,
+          "n_connected_components": 14,
+          "largest_component_score_share": 0.810184,
+          "concentration_label": "concentrated",
+          "bbox_448_xyxy": [
+            0,
+            0,
+            447,
+            447
+          ]
+        },
+        "peak_and_display_region": {
+          "peak_448_yx": [
+            105,
+            446
+          ],
+          "peak_value": 8.014354705810547,
+          "peak_orig_yx": [
+            241,
+            1020
+          ],
+          "display_region_rule": ">= 0.85 * peak_value connected component containing peak (not a defect segmentation mask)",
+          "display_region_bbox_orig_xyxy": [
+            996,
+            208,
+            1023,
+            269
+          ]
+        },
+        "artifact_sha256_prefix": "490362a6eb8f54ed"
+      },
+      "overlay_mime": "image/jpeg",
+      "display_region_label": "Display region (>=0.85 * peak): visual guide only, distinct from top-2008 scoring support and not a defect segmentation mask.",
+      "timings_ms": {
+        "router": 18.17,
+        "bank_load": 357.15,
+        "backbone": 29.66,
+        "nn_and_map": 268.47,
+        "explanation": 17.82
+      },
+      "credits_consumed": 1,
+      "credits_remaining": 7,
+      "latency_ms": 798.24,
+      "overlay_present": true
+    },
+    {
+      "prediction_id": "1fc9299a-b18b-47df-abc7-a3767e504542",
+      "status": "predicted",
+      "abstain_reason": null,
+      "detector_id": "S0_58_A448_G3",
+      "recipe_id": "S0_58",
+      "router_id": "r_closed_mobilenetv3_small_logreg",
+      "router_sha256_prefix": "a33d87203454ad7d",
+      "product_id": "carpet",
+      "product_source": "model_predicted",
+      "routing_confidence": 1.0,
+      "typing_status": "not_run",
+      "score": 5.5834676711207845,
+      "threshold": 4.57836032531176,
+      "signed_margin": 1.0051073458090247,
+      "decision": "anomaly",
+      "explanation_valid": true,
+      "explanation_validation_errors": [],
+      "inspector_text": "Flagged anomaly for carpet: score 5.5835 exceeds threshold 4.5784 (margin +1.00511). The score averages the highest 2008 locations on the 448x448 anomaly map (scoring support is concentrated across 7 region(s), largest region share 82.2%). The peak response (6.4734) maps to original pixel (y=174, x=709), with high-response display region bbox [683, 144, 820, 285] (visual guide only, not a defect mask).",
+      "technical_evidence": {
+        "detector_id": "S0_58_A448_G3",
+        "orig_hw": [
+          1024,
+          1024
+        ],
+        "decision_rule": "strict_gt (raw_score > threshold)",
+        "scale_attribution_status": "UNAVAILABLE (archived fused 448x448 maps only; no per-scale pre-fusion maps)",
+        "topk_support": {
+          "k": 2008,
+          "total_pixels": 200704,
+          "kth_cutoff_value": 5.105683326721191,
+          "ties_at_kth_cutoff": 1,
+          "tie_ambiguity_disclosed": false,
+          "additive_score_reconstruction": 5.583467671120784,
+          "reconstruction_abs_diff": 8.881784197001252e-16,
+          "n_connected_components": 7,
+          "largest_component_score_share": 0.821921,
+          "concentration_label": "concentrated",
+          "bbox_448_xyxy": [
+            0,
+            0,
+            378,
+            132
+          ]
+        },
+        "peak_and_display_region": {
+          "peak_448_yx": [
+            76,
+            310
+          ],
+          "peak_value": 6.4733805656433105,
+          "peak_orig_yx": [
+            174,
+            709
+          ],
+          "display_region_rule": ">= 0.85 * peak_value connected component containing peak (not a defect segmentation mask)",
+          "display_region_bbox_orig_xyxy": [
+            683,
+            144,
+            820,
+            285
+          ]
+        },
+        "artifact_sha256_prefix": "490362a6eb8f54ed"
+      },
+      "overlay_mime": "image/jpeg",
+      "display_region_label": "Display region (>=0.85 * peak): visual guide only, distinct from top-2008 scoring support and not a defect segmentation mask.",
+      "timings_ms": {
+        "router": 16.48,
+        "bank_load": 0.0,
+        "backbone": 45.47,
+        "nn_and_map": 268.74,
+        "explanation": 16.34
+      },
+      "credits_consumed": 1,
+      "credits_remaining": 6,
+      "latency_ms": 444.27,
+      "overlay_present": true
+    }
+  ]
+}

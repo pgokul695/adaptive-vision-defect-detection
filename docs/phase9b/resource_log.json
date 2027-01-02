@@ -1,0 +1,10 @@
+{
+  "total_cases": 1683,
+  "total_validation_failures": 0,
+  "explanation_cpu_p50_ms": 15.221,
+  "explanation_cpu_p95_ms": 17.404,
+  "total_output_mb": 3.097,
+  "peak_rss_gib": 1.275,
+  "free_disk_gib": 42.74,
+  "human_evaluation_status": "NOT CONDUCTED"
+}

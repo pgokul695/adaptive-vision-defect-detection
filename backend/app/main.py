@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from starlette.concurrency import run_in_threadpool
 
-from backend.app.api.routes import admin, api_keys, auth, billing, history, inspect, inspections, metrics, predict, predict_v2, users
+from backend.app.api.routes import admin, api_keys, auth, billing, history, inspect, inspections, metrics, predict, predict_v2, predict_v3, users
 from backend.app.core.config import settings
 from backend.app.db.session import engine
 from backend.app.services.inference_service import models
@@ -18,7 +18,8 @@ async def lifespan(app: FastAPI):
     # Pre-load ML models and weights into shared memory once at startup
     await run_in_threadpool(models.load)
     yield
-    # Cleanup DB connection pool on shutdown
+    # Cleanup v3 GPU ownership & DB connection pool on shutdown
+    predict_v3.release_s058_adapter()
     await engine.dispose()
 
 
@@ -58,6 +59,7 @@ app.include_router(api_keys.router)
 app.include_router(billing.router)
 app.include_router(predict.router)
 app.include_router(predict_v2.router)
+app.include_router(predict_v3.router)
 app.include_router(inspections.router)
 app.include_router(inspections.router, prefix="/v1")
 app.include_router(inspect.router)

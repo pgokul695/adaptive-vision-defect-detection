@@ -1,0 +1,18 @@
+{
+  "locks": {
+    "phase": "9F",
+    "protocol_sha256": "8a0c9f3317e7d31c3e371da1304d4511e578f2922d6450a17e71305b05514739",
+    "code_sha256": "53f09c5e86e1aaf97e5c61b6e7cc8e3b48a04e5ee1bedc394b51577cac057b93",
+    "cv_manifest_sha256": "06d7a2f395255c88523e6dfa1550de0ed0e541136d27ab8c819c3c679ce109d3",
+    "oof_4a_sha256": "80aed5a2f3caa91d6367174b889c5a7b2f82337d8ad3876960e2ae06b68e834a",
+    "phase9d_routed_seal_sha256": "5fbff3f64ab12b05eae68a3d64b62a762a77cc3ce4cf7d666cea2d48c6480846"
+  },
+  "features_npz_sha256": "508b83c391c97c1ac777fdf2bebd1828585374644345a3eb58d362c936b18ded",
+  "n_images": 1228,
+  "elapsed_s": 78.88,
+  "peak_vram_mb": 123.84,
+  "peak_rss_gib": 1.565,
+  "mean_crop_area_frac": 0.07507247202828736,
+  "whole_image_crops": 0,
+  "mean_f1_f2_iou": 0.07925393552064723
+}

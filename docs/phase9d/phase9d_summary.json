@@ -1,0 +1,260 @@
+{
+  "A_routing": {
+    "total_sources": 1683,
+    "correct_routes": 1682,
+    "accuracy": 0.9994058229352347,
+    "misrouted_count": 1,
+    "confusion_non_diagonal": {
+      "cable": {
+        "metal_nut": 1
+      }
+    }
+  },
+  "B_alarm": {
+    "known_product": {
+      "TP": 1173,
+      "FN": 55,
+      "FP": 16,
+      "TN": 439,
+      "pooled_recall": 0.9552117263843648,
+      "pooled_fpr": 0.035164835164835165
+    },
+    "routed_conditional_covered": {
+      "TP": 1173,
+      "FN": 55,
+      "FP": 16,
+      "TN": 439,
+      "abstained_defective": 0,
+      "abstained_normal": 0,
+      "coverage": 1.0,
+      "conditional_recall": 0.9552117263843648,
+      "conditional_fpr": 0.035164835164835165,
+      "all_source_recall_lower_bound": 0.9552117263843648,
+      "all_source_recall_upper_bound": 0.9552117263843648,
+      "all_source_fpr_lower_bound": 0.035164835164835165,
+      "all_source_fpr_upper_bound": 0.035164835164835165
+    }
+  },
+  "C_joint": {
+    "defective_total": 1228,
+    "joint_correct_product_and_detection": 1172,
+    "joint_rate": 0.9543973941368078
+  },
+  "transitions": [
+    {
+      "opaque_id": "cable_0124",
+      "sample_id": "mvtec_ad1:cable:test/missing_cable/006.png",
+      "true_category": "cable",
+      "status": "anomalous",
+      "defect_type": "missing_cable",
+      "predicted_product": "metal_nut",
+      "known_score": 8.512984944054805,
+      "known_pred": 1,
+      "routed_score": 9.746666284196404,
+      "routed_pred": 1,
+      "evidence_source": "new_s058_inference"
+    }
+  ],
+  "per_product": {
+    "screw": {
+      "total": 160,
+      "route_correct": 160,
+      "normal": 41,
+      "k_tn": 39,
+      "r_tn": 39,
+      "k_fp": 2,
+      "r_fp": 2,
+      "defective": 119,
+      "k_fn": 32,
+      "r_fn": 32,
+      "k_tp": 87,
+      "r_tp": 87
+    },
+    "cable": {
+      "total": 150,
+      "route_correct": 149,
+      "defective": 92,
+      "k_tp": 87,
+      "r_tp": 87,
+      "k_fn": 5,
+      "r_fn": 5,
+      "normal": 58,
+      "k_tn": 58,
+      "r_tn": 58
+    },
+    "grid": {
+      "total": 78,
+      "route_correct": 78,
+      "defective": 57,
+      "k_tp": 57,
+      "r_tp": 57,
+      "normal": 21,
+      "k_tn": 20,
+      "r_tn": 20,
+      "k_fp": 1,
+      "r_fp": 1
+    },
+    "capsule": {
+      "total": 132,
+      "route_correct": 132,
+      "defective": 109,
+      "k_tp": 103,
+      "r_tp": 103,
+      "k_fn": 6,
+      "r_fn": 6,
+      "normal": 23,
+      "k_tn": 22,
+      "r_tn": 22,
+      "k_fp": 1,
+      "r_fp": 1
+    },
+    "wood": {
+      "total": 79,
+      "route_correct": 79,
+      "defective": 60,
+      "k_tp": 60,
+      "r_tp": 60,
+      "normal": 19,
+      "k_tn": 16,
+      "r_tn": 16,
+      "k_fp": 3,
+      "r_fp": 3
+    },
+    "bottle": {
+      "total": 83,
+      "route_correct": 83,
+      "defective": 63,
+      "k_tp": 63,
+      "r_tp": 63,
+      "normal": 20,
+      "k_tn": 19,
+      "r_tn": 19,
+      "k_fp": 1,
+      "r_fp": 1
+    },
+    "carpet": {
+      "total": 117,
+      "route_correct": 117,
+      "defective": 89,
+      "k_tp": 89,
+      "r_tp": 89,
+      "normal": 28,
+      "k_tn": 26,
+      "r_tn": 26,
+      "k_fp": 2,
+      "r_fp": 2
+    },
+    "hazelnut": {
+      "total": 110,
+      "route_correct": 110,
+      "defective": 70,
+      "k_tp": 69,
+      "r_tp": 69,
+      "k_fn": 1,
+      "r_fn": 1,
+      "normal": 40,
+      "k_tn": 40,
+      "r_tn": 40
+    },
+    "leather": {
+      "total": 124,
+      "route_correct": 124,
+      "defective": 92,
+      "k_tp": 92,
+      "r_tp": 92,
+      "normal": 32,
+      "k_tn": 31,
+      "r_tn": 31,
+      "k_fp": 1,
+      "r_fp": 1
+    },
+    "metal_nut": {
+      "total": 115,
+      "route_correct": 115,
+      "defective": 93,
+      "k_tp": 93,
+      "r_tp": 93,
+      "normal": 22,
+      "k_tn": 22,
+      "r_tn": 22
+    },
+    "pill": {
+      "total": 167,
+      "route_correct": 167,
+      "defective": 141,
+      "k_fn": 9,
+      "r_fn": 9,
+      "k_tp": 132,
+      "r_tp": 132,
+      "normal": 26,
+      "k_tn": 26,
+      "r_tn": 26
+    },
+    "tile": {
+      "total": 117,
+      "route_correct": 117,
+      "defective": 84,
+      "k_tp": 84,
+      "r_tp": 84,
+      "normal": 33,
+      "k_tn": 33,
+      "r_tn": 33
+    },
+    "transistor": {
+      "total": 100,
+      "route_correct": 100,
+      "defective": 40,
+      "k_tp": 39,
+      "r_tp": 39,
+      "k_fn": 1,
+      "r_fn": 1,
+      "normal": 60,
+      "k_tn": 58,
+      "r_tn": 58,
+      "k_fp": 2,
+      "r_fp": 2
+    },
+    "zipper": {
+      "total": 151,
+      "route_correct": 151,
+      "defective": 119,
+      "k_tp": 118,
+      "r_tp": 118,
+      "normal": 32,
+      "k_tn": 29,
+      "r_tn": 29,
+      "k_fp": 3,
+      "r_fp": 3,
+      "k_fn": 1,
+      "r_fn": 1
+    }
+  },
+  "locks": {
+    "phase": "9D",
+    "protocol_path": "docs/phase9d/phase9d_protocol.yaml",
+    "protocol_sha256": "49406be9e1f90fef5c6f40b945c07ff49930e63e121e8a43b2f87869d5a868cc",
+    "code_sha256": "7aa3ba9fd915a823072f6998883477990d17dec994133e67230652be79d1c2f0",
+    "router_sha256": "a33d87203454ad7da782aaef590c19cca9d415d7fd90e4c998748f093c87a6b7",
+    "phase9a2_prediction_seal_sha256": "c8726dcd8fe83527948b9156977182a5be9c89904f088e2e04912eea74c52cff",
+    "phase8t_thresholds_sha256": "3be8bb03e2d9868ddbda0742cb6dfe2bd26ac6da0bc6f4770fd47fbe6819f1da",
+    "phase8v_thresholds_sha256": "25fda51985b9099bda8c676d548bd0ed8b45a8aa454b6b4fab536197d1bab4ed"
+  },
+  "seals": {
+    "router_outputs_sha256": "3982d19a179eca8a359e5ca2803d9703b6d8db15a043893a8c43cf49346561fb",
+    "routed_predictions_sha256": "5fbff3f64ab12b05eae68a3d64b62a762a77cc3ce4cf7d666cea2d48c6480846",
+    "phase5b1_route_matches": 1683,
+    "phase5b1_total": 1683
+  },
+  "workload": {
+    "total_sources": 1683,
+    "reused_phase9a2": 1682,
+    "new_s058_inference": 1,
+    "abstained": 0,
+    "router_elapsed_s": 144.94,
+    "new_infer_latencies_ms": [
+      716.79
+    ],
+    "peak_vram_mb": 243.12,
+    "peak_rss_gib": 1.573
+  }
+}

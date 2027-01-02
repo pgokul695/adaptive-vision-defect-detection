@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "case": "bottle_rank58_boundary",
+      "product": "bottle",
+      "score": 4.778005160658483,
+      "ref_score": 4.77800516,
+      "abs_diff": 6.58483045867797e-10,
+      "threshold": 4.778005160658483,
+      "decision": "normal",
+      "browser_decision_text": "No anomaly detected",
+      "explanation_valid": true,
+      "orig_hw": [
+        900,
+        900
+      ],
+      "latency_ms": 2769.75,
+      "browser_roundtrip_ms": 2860.31,
+      "credits_remaining": 9
+    },
+    {
+      "case": "bottle_rank59_above",
+      "product": "bottle",
+      "score": 5.325148028206541,
+      "ref_score": 5.32514803,
+      "abs_diff": 1.793459603049996e-09,
+      "threshold": 4.778005160658483,
+      "decision": "anomaly",
+      "browser_decision_text": "Anomaly detected",
+      "explanation_valid": true,
+      "orig_hw": [
+        900,
+        900
+      ],
+      "latency_ms": 395.32,
+      "browser_roundtrip_ms": 852.11,
+      "credits_remaining": 8
+    },
+    {
+      "case": "carpet_rank58_boundary",
+      "product": "carpet",
+      "score": 4.57836032531176,
+      "ref_score": 4.57836033,
+      "abs_diff": 4.688240018424494e-09,
+      "threshold": 4.57836032531176,
+      "decision": "normal",
+      "browser_decision_text": "No anomaly detected",
+      "explanation_valid": true,
+      "orig_hw": [
+        1024,
+        1024
+      ],
+      "latency_ms": 732.97,
+      "browser_roundtrip_ms": 833.47,
+      "credits_remaining": 7
+    },
+    {
+      "case": "carpet_rank59_above",
+      "product": "carpet",
+      "score": 5.5834676711207845,
+      "ref_score": 5.58346767,
+      "abs_diff": 1.1207843542138107e-09,
+      "threshold": 4.57836032531176,
+      "decision": "anomaly",
+      "browser_decision_text": "Anomaly detected",
+      "explanation_valid": true,
+      "orig_hw": [
+        1024,
+        1024
+      ],
+      "latency_ms": 428.64,
+      "browser_roundtrip_ms": 843.79,
+      "credits_remaining": 6
+    }
+  ],
+  "accounting": {
+    "initial_seed": 10,
+    "consumption_events": 4,
+    "net_balance": 6,
+    "usage_logs_success": 4
+  }
+}

@@ -27,8 +27,15 @@ import { Badge } from "@/components/ui/badge";
 import {
   predict,
   predictV2,
+  predictV3,
+  predictV3Auto,
   PredictResponse,
   PredictV2Response,
+  PredictV3Response,
+  PredictV3AutoResponse,
+  ENABLE_V3_PREVIEW,
+  ENABLE_V3_AUTO_PREVIEW,
+  S0_58_ELIGIBLE_PRODUCTS,
   ApiError,
   PREDICT_BASE_CREDITS,
   REASONING_ADDITIONAL_CREDITS,
@@ -38,6 +45,7 @@ import {
   InspectionResultData,
 } from "@/components/inspection-result-view";
 import { InspectionV2ResultView } from "@/components/inspection-v2-result-view";
+import { InspectionV3ResultView } from "@/components/inspection-v3-result-view";
 
 const MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024; // 10MB limit
 const ALLOWED_MIME_TYPES = ["image/jpeg", "image/png", "image/webp"];
@@ -82,11 +90,13 @@ export default function InspectPage() {
   const shouldReduceMotion = useReducedMotion();
 
   // State
-  const [pipelineMode, setPipelineMode] = React.useState<"v2" | "v1">("v2");
+  const [pipelineMode, setPipelineMode] = React.useState<"v2" | "v1" | "v3" | "v3_auto">("v2");
   const [selectedFile, setSelectedFile] = React.useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = React.useState<string | null>(null);
   const [includeReasoning, setIncludeReasoning] = React.useState(true);
   const [category, setCategory] = React.useState("bottle");
+  const [v3ProductId, setV3ProductId] = React.useState<string>("");
+  const [changeProductNotice, setChangeProductNotice] = React.useState<string | null>(null);
 
   // Loading & Execution State
   const [isRunning, setIsRunning] = React.useState(false);
@@ -96,6 +106,8 @@ export default function InspectPage() {
   // Result & Error State
   const [result, setResult] = React.useState<PredictResponse | null>(null);
   const [v2Result, setV2Result] = React.useState<PredictV2Response | null>(null);
+  const [v3Result, setV3Result] = React.useState<PredictV3Response | null>(null);
+  const [v3AutoResult, setV3AutoResult] = React.useState<PredictV3AutoResponse | null>(null);
   const [creditsRemaining, setCreditsRemaining] = React.useState<number | null>(null);
   const [errorMessage, setErrorMessage] = React.useState<string | null>(null);
   const [isInsufficientCreditsError, setIsInsufficientCreditsError] = React.useState(false);
@@ -110,7 +122,7 @@ export default function InspectPage() {
 
   // Dynamic credit cost calculation
   const totalCost =
-    pipelineMode === "v2"
+    pipelineMode === "v2" || pipelineMode === "v3" || pipelineMode === "v3_auto"
       ? PREDICT_BASE_CREDITS
       : PREDICT_BASE_CREDITS + (includeReasoning ? REASONING_ADDITIONAL_CREDITS : 0);
 
@@ -173,6 +185,9 @@ export default function InspectPage() {
     // Clear previous inspection result when new file is staged
     setResult(null);
     setV2Result(null);
+    setV3Result(null);
+    setV3AutoResult(null);
+    setChangeProductNotice(null);
   };
 
   // Drag & drop handlers
@@ -224,17 +239,29 @@ export default function InspectPage() {
       setErrorMessage("Please stage an image before executing inspection.");
       return;
     }
+    if (pipelineMode === "v3" && !v3ProductId) {
+      setErrorMessage("Please select an explicit product category before running S0_58 preview.");
+      return;
+    }
 
     const reqSeq = ++requestSeqRef.current;
     abortControllerRef.current?.abort();
     const controller = new AbortController();
     abortControllerRef.current = controller;
+    let didTimeout = false;
+    const timeoutId = setTimeout(() => {
+      didTimeout = true;
+      controller.abort();
+    }, 60000);
 
     setIsRunning(true);
     setErrorMessage(null);
+    setChangeProductNotice(null);
     setIsInsufficientCreditsError(false);
     setResult(null);
     setV2Result(null);
+    setV3Result(null);
+    setV3AutoResult(null);
     setCurrentStep("uploading");
 
     const stepTimer1 = setTimeout(() => setCurrentStep("localization"), 500);
@@ -252,6 +279,18 @@ export default function InspectPage() {
         setV2Result(response);
         setCreditsRemaining(response.credits_remaining);
         setCurrentStep("complete");
+      } else if (pipelineMode === "v3") {
+        const response = await predictV3(selectedFile, v3ProductId, controller.signal);
+        if (reqSeq !== requestSeqRef.current) return;
+        setV3Result(response);
+        setCreditsRemaining(response.credits_remaining);
+        setCurrentStep("complete");
+      } else if (pipelineMode === "v3_auto") {
+        const response = await predictV3Auto(selectedFile, controller.signal);
+        if (reqSeq !== requestSeqRef.current) return;
+        setV3AutoResult(response);
+        setCreditsRemaining(response.credits_remaining);
+        setCurrentStep("complete");
       } else {
         const response = await predict(selectedFile, includeReasoning, category, controller.signal);
         if (reqSeq !== requestSeqRef.current) return;
@@ -261,35 +300,62 @@ export default function InspectPage() {
       }
     } catch (err: unknown) {
       if (reqSeq !== requestSeqRef.current) return;
-      if (err instanceof DOMException && err.name === "AbortError") return;
+      if (err instanceof DOMException && err.name === "AbortError") {
+        if (didTimeout) {
+          setErrorMessage(
+            "Request timed out before a response was received. If the request reached the server, credits may still have been consumed."
+          );
+        }
+        return;
+      }
       console.error("Inspection error:", err);
       setResult(null);
       setV2Result(null);
+      setV3Result(null);
+      setV3AutoResult(null);
       if (err instanceof ApiError) {
         if (err.status === 402) {
           setIsInsufficientCreditsError(true);
           setErrorMessage(
             "Insufficient credits to execute this inspection. Please purchase additional credits to continue."
           );
-        } else if (err.status === 400) {
+        } else if (err.status === 404) {
+          setErrorMessage(
+            err.message || "Selected inspection endpoint is disabled or unavailable (HTTP 404)."
+          );
+        } else if (err.status === 413) {
+          setErrorMessage(
+            err.message || "Uploaded image exceeds the maximum allowed payload size (10 MB)."
+          );
+        } else if (err.status === 400 || err.status === 422) {
           setErrorMessage(
             err.message || "Invalid upload parameters or unsupported product category."
           );
         } else if (err.status === 401 || err.status === 403) {
           setErrorMessage("Authentication required or session expired. Please log in again.");
-        } else if (err.status === 503) {
-          setErrorMessage(err.message || "Inspection model artifacts unavailable.");
+        } else if (err.status === 429 || err.status === 503) {
+          setErrorMessage(
+            err.message || "Inspection service is busy or model artifacts are unavailable."
+          );
+        } else if (err.status >= 500) {
+          setErrorMessage(
+            err.message ||
+              `Server inference error (HTTP ${err.status}). Credits may still have been consumed if deduction occurred before failure.`
+          );
         } else {
           setErrorMessage(
             err.message || `Inspection pipeline returned error code ${err.status}.`
           );
         }
       } else if (err instanceof Error) {
-        setErrorMessage(err.message || "Network communication error during inference.");
+        setErrorMessage(
+          `${err.message || "Network communication error during inference."} (If the request reached the server, credits may still have been consumed.)`
+        );
       } else {
         setErrorMessage("An unexpected error occurred during inspection.");
       }
     } finally {
+      clearTimeout(timeoutId);
       clearTimeout(stepTimer1);
       clearTimeout(stepTimer2);
       clearTimeout(stepTimer3);
@@ -519,21 +585,35 @@ export default function InspectPage() {
 
               {/* Execution Controls & Settings */}
               <div className="space-y-3 pt-2 border-t border-border">
-                {/* Pipeline Version Selector (v2 Multi-Category vs Legacy v1 Bottle) */}
+                {/* Pipeline Version Selector (v2 Multi-Category vs Legacy v1 Bottle vs opt-in v3 S0_58 Previews) */}
                 <div className="space-y-1.5">
                   <div className="text-[11px] font-mono text-muted-foreground">
                     Inspection Pipeline
                   </div>
-                  <div className="grid grid-cols-2 gap-1.5">
+                  <div
+                    className={`grid gap-1.5 ${
+                      ENABLE_V3_PREVIEW && ENABLE_V3_AUTO_PREVIEW
+                        ? "grid-cols-2"
+                        : ENABLE_V3_PREVIEW || ENABLE_V3_AUTO_PREVIEW
+                        ? "grid-cols-3"
+                        : "grid-cols-2"
+                    }`}
+                  >
                     <Button
                       type="button"
                       variant={pipelineMode === "v2" ? "default" : "outline"}
                       size="sm"
                       disabled={isRunning}
                       onClick={() => {
+                        requestSeqRef.current += 1;
+                        abortControllerRef.current?.abort();
                         setPipelineMode("v2");
                         setResult(null);
                         setV2Result(null);
+                        setV3Result(null);
+                        setV3AutoResult(null);
+                        setChangeProductNotice(null);
+                        setErrorMessage(null);
                       }}
                       className="h-8 font-mono text-[11px]"
                     >
@@ -545,16 +625,113 @@ export default function InspectPage() {
                       size="sm"
                       disabled={isRunning}
                       onClick={() => {
+                        requestSeqRef.current += 1;
+                        abortControllerRef.current?.abort();
                         setPipelineMode("v1");
                         setResult(null);
                         setV2Result(null);
+                        setV3Result(null);
+                        setV3AutoResult(null);
+                        setChangeProductNotice(null);
+                        setErrorMessage(null);
                       }}
                       className="h-8 font-mono text-[11px]"
                     >
                       Legacy Bottle (v1)
                     </Button>
+                    {ENABLE_V3_PREVIEW && (
+                      <Button
+                        type="button"
+                        data-testid="pipeline-mode-v3"
+                        variant={pipelineMode === "v3" ? "default" : "outline"}
+                        size="sm"
+                        disabled={isRunning}
+                        onClick={() => {
+                          requestSeqRef.current += 1;
+                          abortControllerRef.current?.abort();
+                          setPipelineMode("v3");
+                          setResult(null);
+                          setV2Result(null);
+                          setV3Result(null);
+                          setV3AutoResult(null);
+                          setChangeProductNotice(null);
+                          setErrorMessage(null);
+                        }}
+                        className="h-8 font-mono text-[11px]"
+                      >
+                        S0_58 Preview (v3)
+                      </Button>
+                    )}
+                    {ENABLE_V3_AUTO_PREVIEW && (
+                      <Button
+                        type="button"
+                        data-testid="pipeline-mode-v3-auto"
+                        variant={pipelineMode === "v3_auto" ? "default" : "outline"}
+                        size="sm"
+                        disabled={isRunning}
+                        onClick={() => {
+                          requestSeqRef.current += 1;
+                          abortControllerRef.current?.abort();
+                          setPipelineMode("v3_auto");
+                          setResult(null);
+                          setV2Result(null);
+                          setV3Result(null);
+                          setV3AutoResult(null);
+                          setChangeProductNotice(null);
+                          setErrorMessage(null);
+                        }}
+                        className="h-8 font-mono text-[11px]"
+                      >
+                        S0_58 Auto (v3)
+                      </Button>
+                    )}
                   </div>
                 </div>
+
+                {/* Explicit User-Supplied Product Selector (v3 S0_58 Manual mode) */}
+                {(ENABLE_V3_PREVIEW || ENABLE_V3_AUTO_PREVIEW) && pipelineMode === "v3" && (
+                  <div className="space-y-1.5 p-3 rounded-lg border border-border bg-secondary/20">
+                    {changeProductNotice && (
+                      <p
+                        data-testid="v3-change-product-notice"
+                        className="text-[11px] font-mono text-accent bg-accent/10 border border-accent/30 rounded p-2"
+                      >
+                        {changeProductNotice}
+                      </p>
+                    )}
+                    <label
+                      htmlFor="v3-product-select"
+                      className="block text-xs font-mono font-medium text-foreground"
+                    >
+                      Product Category (Required, 14 eligible)
+                    </label>
+                    <select
+                      id="v3-product-select"
+                      data-testid="v3-product-select"
+                      value={v3ProductId}
+                      onChange={(e) => {
+                        requestSeqRef.current += 1;
+                        abortControllerRef.current?.abort();
+                        setIsRunning(false);
+                        setV3ProductId(e.target.value);
+                        setV3Result(null);
+                        setV3AutoResult(null);
+                        setErrorMessage(null);
+                      }}
+                      className="w-full h-9 rounded-md border border-border bg-surface px-2.5 text-xs font-mono text-foreground focus:outline-none focus:ring-1 focus:ring-accent"
+                    >
+                      <option value="">Select a product...</option>
+                      {S0_58_ELIGIBLE_PRODUCTS.map((prod) => (
+                        <option key={prod} value={prod}>
+                          {prod}
+                        </option>
+                      ))}
+                    </select>
+                    <p className="text-[11px] text-muted-foreground font-mono">
+                      User-supplied product ID; toothbrush is excluded and no automatic routing is run.
+                    </p>
+                  </div>
+                )}
 
                 {/* AI Reasoning Toggle (v1 only) */}
                 {pipelineMode === "v1" && (
@@ -590,8 +767,9 @@ export default function InspectPage() {
 
                 {/* Run Inspection Action Button */}
                 <Button
+                  data-testid="execute-inspection-btn"
                   onClick={handleExecuteInspection}
-                  disabled={!selectedFile || isRunning}
+                  disabled={!selectedFile || isRunning || (pipelineMode === "v3" && !v3ProductId)}
                   className="w-full h-11 bg-accent text-accent-foreground hover:bg-accent/90 font-mono text-xs uppercase tracking-wider font-bold gap-2 shadow-sm transition-all"
                 >
                   {isRunning ? (
@@ -716,6 +894,41 @@ export default function InspectPage() {
             </motion.div>
           )}
 
+          {!isRunning && pipelineMode === "v3" && v3Result && (
+            <motion.div
+              initial={{ opacity: shouldReduceMotion ? 1 : 0, scale: shouldReduceMotion ? 1 : 0.98 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.3 }}
+            >
+              <InspectionV3ResultView data={v3Result} originalImageUrl={previewUrl} />
+            </motion.div>
+          )}
+
+          {!isRunning && pipelineMode === "v3_auto" && v3AutoResult && (
+            <motion.div
+              initial={{ opacity: shouldReduceMotion ? 1 : 0, scale: shouldReduceMotion ? 1 : 0.98 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.3 }}
+            >
+              <InspectionV3ResultView
+                data={v3AutoResult}
+                originalImageUrl={previewUrl}
+                onChangeProduct={() => {
+                  requestSeqRef.current += 1;
+                  abortControllerRef.current?.abort();
+                  setIsRunning(false);
+                  setV3AutoResult(null);
+                  setV3Result(null);
+                  setV3ProductId("");
+                  setPipelineMode("v3");
+                  setChangeProductNotice(
+                    "Previous automatic result cleared. Select a product and click Execute Run to run manual S0_58 inference (uses 1 credit)."
+                  );
+                }}
+              />
+            </motion.div>
+          )}
+
           {!isRunning && pipelineMode === "v1" && resultViewData && (
             <motion.div
               initial={{ opacity: shouldReduceMotion ? 1 : 0, scale: shouldReduceMotion ? 1 : 0.98 }}
@@ -727,7 +940,14 @@ export default function InspectPage() {
           )}
 
           {/* Empty State / Standby Screen */}
-          {!isRunning && !(pipelineMode === "v2" ? v2Result : resultViewData) && (
+          {!isRunning &&
+            !(pipelineMode === "v2"
+              ? v2Result
+              : pipelineMode === "v3"
+              ? v3Result
+              : pipelineMode === "v3_auto"
+              ? v3AutoResult
+              : resultViewData) && (
             <Card className="border-border bg-surface border-dashed">
               <CardContent className="p-12 flex flex-col items-center justify-center text-center space-y-4">
                 <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-border bg-secondary/40 text-muted-foreground">

@@ -1,0 +1,26 @@
+{
+  "TP": {
+    "n": 1173,
+    "valid": 1173,
+    "ties": 3,
+    "concentrated": 984
+  },
+  "FP": {
+    "n": 16,
+    "valid": 16,
+    "ties": 0,
+    "concentrated": 9
+  },
+  "FN": {
+    "n": 55,
+    "valid": 55,
+    "ties": 1,
+    "concentrated": 32
+  },
+  "TN": {
+    "n": 439,
+    "valid": 439,
+    "ties": 13,
+    "concentrated": 103
+  }
+}

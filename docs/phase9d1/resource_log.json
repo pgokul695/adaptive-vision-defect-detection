@@ -1,0 +1,26 @@
+{
+  "phase": "9D.1",
+  "disposition": "GO_LOCAL_AUTO_PREVIEW_ONLY",
+  "human_evaluation": "NOT CONDUCTED",
+  "flags_restored_off": {
+    "ENABLE_V3_PREDICT": false,
+    "ENABLE_V3_AUTO_ROUTE": false,
+    "NEXT_PUBLIC_ENABLE_V3_PREVIEW": false,
+    "NEXT_PUBLIC_ENABLE_V3_AUTO_PREVIEW": false
+  },
+  "live_auto_smoke": {
+    "uploads": 4,
+    "route_accuracy": 1.0,
+    "max_abs_score_diff": 0.0,
+    "decision_mismatches": 0,
+    "router_ms": [142.35, 52.54, 18.17, 16.48],
+    "api_latency_ms": [3161.44, 450.74, 798.24, 444.27],
+    "browser_roundtrip_ms": [3400.96, 861.09, 1457.06, 920.03],
+    "accounting": {
+      "initial_seed": 10,
+      "consumption_events": 4,
+      "net_balance": 6
+    }
+  }
+}
+

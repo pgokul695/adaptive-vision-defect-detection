@@ -43,6 +43,19 @@ class Settings(BaseSettings):
     PREDICT_CREDIT_COST: int = 1
     REASONING_CREDIT_COST: int = 1
 
+    # Opt-in v3 S0_58 endpoint (disabled by default)
+    ENABLE_V3_PREDICT: bool = False
+    ENABLE_V3_AUTO_ROUTE: bool = False
+    V3_MAX_UPLOAD_BYTES: int = 10 * 1024 * 1024
+    V3_MAX_IMAGE_WIDTH: int = 4096
+    V3_MAX_IMAGE_HEIGHT: int = 4096
+    V3_MAX_IMAGE_PIXELS: int = 4096 * 4096
+    V3_MAX_IMAGE_FRAMES: int = 1
+    V3_MAX_WAITING_JOBS: int = 2
+    V3_RETRY_AFTER_SECONDS: int = 5
+    V3_GPU_LOCK_PATH: Optional[str] = None
+    V3_MAX_RESIDENT_BANKS: int = 4
+
     # Email Service (Resend)
     RESEND_API_KEY: Optional[str] = None
     RESEND_FROM_ADDRESS: str = "Adaptive Vision Defect Detection <noreply@gokulp.online>"

@@ -1,0 +1,8 @@
+{
+  "phase": "9G",
+  "protocol_sha256": "8c4a2b9ea65394855ee9a83dacfb7d3b0fc62cb73bce7393c7a9d77f4d1e1b62",
+  "code_sha256": "40ac3e2422841d508b282ac76539a4d7c2287e374df9b7c1da5af7fa54cbdfed",
+  "phase9f_features_sha256": "508b83c391c97c1ac777fdf2bebd1828585374644345a3eb58d362c936b18ded",
+  "phase9f_oof_sha256": "626ebd2cc07e28eedc2d3c888b1696acbe7a81167e55f0a49658c1cd8aeb918a",
+  "phase9d_routed_sha256": "5fbff3f64ab12b05eae68a3d64b62a762a77cc3ce4cf7d666cea2d48c6480846"
+}

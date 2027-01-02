@@ -1,0 +1,11 @@
+{
+  "n_requests": 28,
+  "max_abs_score_diff": 0.0,
+  "decision_mismatches": 0,
+  "http_p50_ms": 553.91,
+  "http_p95_ms": 755.3,
+  "peak_vram_mb": 532.64,
+  "peak_rss_gib": 1.719,
+  "free_disk_gib": 42.74,
+  "human_evaluation_status": "NOT CONDUCTED"
+}

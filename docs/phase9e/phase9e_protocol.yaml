@@ -1,0 +1,25 @@
+phase: "9E"
+title: "Offline Paired Evaluation of Defect Typing under P0 vs Automatically Routed S0_58"
+study_type: "exposed_data_offline_paired_analysis"
+independent_validation: false
+cpu_only: true
+eligible_products: 14
+eligible_defects: 1228
+eligible_normals: 455
+arms:
+  E0: "perfect_product_and_alarm_diagnostic"
+  E1: "historical_routed_p0_phase5b"
+  E2: "known_product_s0_58_phase9a2"
+  E3: "automatically_routed_s0_58_phase9d_primary"
+typing_evidence: "docs/phase4a/oof_predictions.csv (pred_full_image, 5-fold StratifiedGroupKFold OOF)"
+joint_success_rule: "predicted_product == true_category AND alarm == 1 AND pred_full_image == true_class"
+bootstrap:
+  replicates: 2000
+  seed: 42
+  stratification: "product_and_defect_family"
+constraints:
+  no_new_inference: true
+  no_image_or_mask_reads: true
+  no_demo_in_sample_substitution: true
+  human_evaluation: "NOT CONDUCTED"
+

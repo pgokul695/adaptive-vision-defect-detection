@@ -1,0 +1,109 @@
+{
+  "locks": {
+    "phase": "9E",
+    "protocol_sha256": "fcdaa5e9d4edeabedffec08e3608b253f015e24b980d017fcc018f6cb7e65e2d",
+    "code_sha256": "77baccf4ae4efbdd540fec2fccbc1d55cc4a431baefe8ccf3d8c39b06fcf9a22",
+    "oof_predictions_sha256": "80aed5a2f3caa91d6367174b889c5a7b2f82337d8ad3876960e2ae06b68e834a",
+    "cv_manifest_sha256": "06d7a2f395255c88523e6dfa1550de0ed0e541136d27ab8c819c3c679ce109d3",
+    "phase5b_parity_sha256": "fd4968cae02a269b86143c25a19d372bd0a3d46aba99b736107d504c0be7de23",
+    "phase9a2_seal_sha256": "c8726dcd8fe83527948b9156977182a5be9c89904f088e2e04912eea74c52cff",
+    "phase9d_routed_seal_sha256": "5fbff3f64ab12b05eae68a3d64b62a762a77cc3ce4cf7d666cea2d48c6480846"
+  },
+  "arms": {
+    "E0": {
+      "total_defects": 1228,
+      "partition": {
+        "wrong_or_unsupported_route": 0,
+        "correct_route_missed_alarm": 0,
+        "correct_route_alarm_unavailable_type": 0,
+        "correct_route_alarm_wrong_type": 466,
+        "correct_route_alarm_correct_type": 762
+      },
+      "joint_correct": 762,
+      "joint_acc": 0.6205211726384365,
+      "reached_stage3_routed_and_detected": 1228,
+      "conditional_typing_acc": 0.6205211726384365,
+      "product_macro_joint_acc": 0.6331828694084704,
+      "product_macro_conditional_acc": 0.6331828694084704
+    },
+    "E1": {
+      "total_defects": 1228,
+      "partition": {
+        "wrong_or_unsupported_route": 1,
+        "correct_route_missed_alarm": 342,
+        "correct_route_alarm_unavailable_type": 0,
+        "correct_route_alarm_wrong_type": 291,
+        "correct_route_alarm_correct_type": 594
+      },
+      "joint_correct": 594,
+      "joint_acc": 0.4837133550488599,
+      "reached_stage3_routed_and_detected": 885,
+      "conditional_typing_acc": 0.6711864406779661,
+      "product_macro_joint_acc": 0.4984066013594476,
+      "product_macro_conditional_acc": 0.6225684357495344
+    },
+    "E2": {
+      "total_defects": 1228,
+      "partition": {
+        "wrong_or_unsupported_route": 0,
+        "correct_route_missed_alarm": 55,
+        "correct_route_alarm_unavailable_type": 0,
+        "correct_route_alarm_wrong_type": 436,
+        "correct_route_alarm_correct_type": 737
+      },
+      "joint_correct": 737,
+      "joint_acc": 0.6001628664495114,
+      "reached_stage3_routed_and_detected": 1173,
+      "conditional_typing_acc": 0.6283034953111679,
+      "product_macro_joint_acc": 0.6176523849217768,
+      "product_macro_conditional_acc": 0.6333038174263398
+    },
+    "E3": {
+      "total_defects": 1228,
+      "partition": {
+        "wrong_or_unsupported_route": 1,
+        "correct_route_missed_alarm": 55,
+        "correct_route_alarm_unavailable_type": 0,
+        "correct_route_alarm_wrong_type": 436,
+        "correct_route_alarm_correct_type": 736
+      },
+      "joint_correct": 736,
+      "joint_acc": 0.5993485342019544,
+      "reached_stage3_routed_and_detected": 1172,
+      "conditional_typing_acc": 0.6279863481228669,
+      "product_macro_joint_acc": 0.6168759874062487,
+      "product_macro_conditional_acc": 0.6329696821683873
+    }
+  },
+  "e3_normal_false_alarms": 16,
+  "e3_normal_true_negatives": 439,
+  "e3_vs_e1_transitions": {
+    "newly_detected_by_E3": 298,
+    "newly_detected_and_correctly_typed": 148,
+    "lost_by_E3_vs_E1": 11,
+    "lost_and_previously_correctly_typed": 6,
+    "net_joint_typing_gain": 142,
+    "conditional_typing_acc_E1": 0.6711864406779661,
+    "conditional_typing_acc_E3": 0.6279863481228669
+  },
+  "bootstrap_2000_stratified": {
+    "n_boot": 2000,
+    "seed": 42,
+    "E3_minus_E1_joint_acc": {
+      "mean": 0.11560912052117268,
+      "ci95_low": 0.09934853420195444,
+      "ci95_high": 0.1319421824104234
+    },
+    "E3_minus_E0_joint_acc": {
+      "mean": -0.021061889250814304,
+      "ci95_low": -0.028501628664495127,
+      "ci95_high": -0.014637622149837142
+    },
+    "E2_minus_E1_joint_acc": {
+      "mean": 0.11639942996742675,
+      "ci95_low": 0.09934853420195444,
+      "ci95_high": 0.1327565146579804
+    }
+  },
+  "peak_rss_gib": 0.996
+}

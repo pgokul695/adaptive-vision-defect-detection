@@ -1,0 +1,10 @@
+{
+  "phase": "9D",
+  "protocol_path": "docs/phase9d/phase9d_protocol.yaml",
+  "protocol_sha256": "49406be9e1f90fef5c6f40b945c07ff49930e63e121e8a43b2f87869d5a868cc",
+  "code_sha256": "7aa3ba9fd915a823072f6998883477990d17dec994133e67230652be79d1c2f0",
+  "router_sha256": "a33d87203454ad7da782aaef590c19cca9d415d7fd90e4c998748f093c87a6b7",
+  "phase9a2_prediction_seal_sha256": "c8726dcd8fe83527948b9156977182a5be9c89904f088e2e04912eea74c52cff",
+  "phase8t_thresholds_sha256": "3be8bb03e2d9868ddbda0742cb6dfe2bd26ac6da0bc6f4770fd47fbe6819f1da",
+  "phase8v_thresholds_sha256": "25fda51985b9099bda8c676d548bd0ed8b45a8aa454b6b4fab536197d1bab4ed"
+}

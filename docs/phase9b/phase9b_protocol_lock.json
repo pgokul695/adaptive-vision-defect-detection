@@ -1,0 +1,10 @@
+{
+  "locked_at": "2027-01-02T20:25:48+05:30",
+  "files": {
+    "docs/phase9b/phase9b_protocol.yaml": "902ca6670527c139f30eb8409a82c4b5fffcea1acff9551a7b28cfc28b9f507d",
+    "model/explainability/s0_58_explainer.py": "6f84313de317106651d1f33e04e382c81f5a75f88d541efc69f648d98c2b4555",
+    "model/stage2/phase9b_audit.py": "3294c1c395d1159e5775d705ff7b1c73528d80d6cfc3fbd3d3773fb8830d2a31",
+    "tests/test_phase9b_explainer.py": "eb88029f31a2ab4a8d17d1183e9a90470e61092566ae5310478d7da1bb8809f8",
+    "docs/phase9a2/prediction_seal.json": "c8726dcd8fe83527948b9156977182a5be9c89904f088e2e04912eea74c52cff"
+  }
+}

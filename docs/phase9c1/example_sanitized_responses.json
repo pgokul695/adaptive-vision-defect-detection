@@ -1,0 +1,148 @@
+{
+  "bottle_rank58_boundary": {
+    "prediction_id": "3a64fb74-6b94-4544-a8f7-3d1d991f995c",
+    "detector_id": "S0_58_A448_G3",
+    "recipe_id": "S0_58",
+    "product_id": "bottle",
+    "product_source": "user_supplied",
+    "typing_status": "not_run",
+    "score": 4.778005160658483,
+    "threshold": 4.778005160658483,
+    "signed_margin": 0.0,
+    "decision": "normal",
+    "explanation_valid": true,
+    "explanation_validation_errors": [],
+    "inspector_text": "Did not flag an anomaly for bottle: score 4.7780 does not exceed threshold 4.7780 (margin +0). The score averages the highest 2008 locations on the 448x448 anomaly map (scoring support is concentrated across 8 region(s), largest region share 59.8%). The peak response (5.8031) maps to original pixel (y=350, x=742), with high-response display region bbox [719, 323, 753, 365] (visual guide only, not a defect mask).",
+    "technical_evidence": {
+      "detector_id": "S0_58_A448_G3",
+      "orig_hw": [
+        900,
+        900
+      ],
+      "decision_rule": "strict_gt (raw_score > threshold)",
+      "scale_attribution_status": "UNAVAILABLE (archived fused 448x448 maps only; no per-scale pre-fusion maps)",
+      "topk_support": {
+        "k": 2008,
+        "total_pixels": 200704,
+        "kth_cutoff_value": 4.184625625610352,
+        "ties_at_kth_cutoff": 1,
+        "tie_ambiguity_disclosed": false,
+        "additive_score_reconstruction": 4.778005160658483,
+        "reconstruction_abs_diff": 0.0,
+        "n_connected_components": 8,
+        "largest_component_score_share": 0.598376,
+        "concentration_label": "concentrated",
+        "bbox_448_xyxy": [
+          71,
+          131,
+          378,
+          361
+        ]
+      },
+      "peak_and_display_region": {
+        "peak_448_yx": [
+          174,
+          369
+        ],
+        "peak_value": 5.80312442779541,
+        "peak_orig_yx": [
+          350,
+          742
+        ],
+        "display_region_rule": ">= 0.85 * peak_value connected component containing peak (not a defect segmentation mask)",
+        "display_region_bbox_orig_xyxy": [
+          719,
+          323,
+          753,
+          365
+        ]
+      },
+      "artifact_sha256_prefix": "7aa770f15cc4a7a4"
+    },
+    "overlay_mime": "image/jpeg",
+    "anomaly_map_overlay": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEA...(truncated)",
+    "display_region_label": "Display region (>=0.85 * peak): visual guide only, distinct from top-2008 scoring support and not a defect segmentation mask.",
+    "timings_ms": {
+      "bank_load": 329.15,
+      "backbone": 53.93,
+      "nn_and_map": 265.49,
+      "explanation": 13.95
+    },
+    "credits_consumed": 1,
+    "credits_remaining": 999,
+    "latency_ms": 715.94
+  },
+  "bottle_above_threshold": {
+    "prediction_id": "16679c2d-75bf-446b-baed-479b8a377b5b",
+    "detector_id": "S0_58_A448_G3",
+    "recipe_id": "S0_58",
+    "product_id": "bottle",
+    "product_source": "user_supplied",
+    "typing_status": "not_run",
+    "score": 5.325148028206541,
+    "threshold": 4.778005160658483,
+    "signed_margin": 0.5471428675480574,
+    "decision": "anomaly",
+    "explanation_valid": true,
+    "explanation_validation_errors": [],
+    "inspector_text": "Flagged anomaly for bottle: score 5.3251 exceeds threshold 4.7780 (margin +0.547143). The score averages the highest 2008 locations on the 448x448 anomaly map (scoring support is concentrated across 3 region(s), largest region share 93.6%). The peak response (6.0274) maps to original pixel (y=432, x=438), with high-response display region bbox [415, 397, 536, 464] (visual guide only, not a defect mask).",
+    "technical_evidence": {
+      "detector_id": "S0_58_A448_G3",
+      "orig_hw": [
+        900,
+        900
+      ],
+      "decision_rule": "strict_gt (raw_score > threshold)",
+      "scale_attribution_status": "UNAVAILABLE (archived fused 448x448 maps only; no per-scale pre-fusion maps)",
+      "topk_support": {
+        "k": 2008,
+        "total_pixels": 200704,
+        "kth_cutoff_value": 4.799077033996582,
+        "ties_at_kth_cutoff": 1,
+        "tie_ambiguity_disclosed": false,
+        "additive_score_reconstruction": 5.32514802820654,
+        "reconstruction_abs_diff": 8.881784197001252e-16,
+        "n_connected_components": 3,
+        "largest_component_score_share": 0.935783,
+        "concentration_label": "concentrated",
+        "bbox_448_xyxy": [
+          86,
+          89,
+          269,
+          240
+        ]
+      },
+      "peak_and_display_region": {
+        "peak_448_yx": [
+          215,
+          218
+        ],
+        "peak_value": 6.027369022369385,
+        "peak_orig_yx": [
+          432,
+          438
+        ],
+        "display_region_rule": ">= 0.85 * peak_value connected component containing peak (not a defect segmentation mask)",
+        "display_region_bbox_orig_xyxy": [
+          415,
+          397,
+          536,
+          464
+        ]
+      },
+      "artifact_sha256_prefix": "7aa770f15cc4a7a4"
+    },
+    "overlay_mime": "image/jpeg",
+    "anomaly_map_overlay": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEA...(truncated)",
+    "display_region_label": "Display region (>=0.85 * peak): visual guide only, distinct from top-2008 scoring support and not a defect segmentation mask.",
+    "timings_ms": {
+      "bank_load": 0.0,
+      "backbone": 12.92,
+      "nn_and_map": 268.2,
+      "explanation": 13.56
+    },
+    "credits_consumed": 1,
+    "credits_remaining": 999,
+    "latency_ms": 347.93
+  }
+}

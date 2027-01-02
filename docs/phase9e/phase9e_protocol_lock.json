@@ -1,0 +1,10 @@
+{
+  "phase": "9E",
+  "protocol_sha256": "fcdaa5e9d4edeabedffec08e3608b253f015e24b980d017fcc018f6cb7e65e2d",
+  "code_sha256": "77baccf4ae4efbdd540fec2fccbc1d55cc4a431baefe8ccf3d8c39b06fcf9a22",
+  "oof_predictions_sha256": "80aed5a2f3caa91d6367174b889c5a7b2f82337d8ad3876960e2ae06b68e834a",
+  "cv_manifest_sha256": "06d7a2f395255c88523e6dfa1550de0ed0e541136d27ab8c819c3c679ce109d3",
+  "phase5b_parity_sha256": "fd4968cae02a269b86143c25a19d372bd0a3d46aba99b736107d504c0be7de23",
+  "phase9a2_seal_sha256": "c8726dcd8fe83527948b9156977182a5be9c89904f088e2e04912eea74c52cff",
+  "phase9d_routed_seal_sha256": "5fbff3f64ab12b05eae68a3d64b62a762a77cc3ce4cf7d666cea2d48c6480846"
+}

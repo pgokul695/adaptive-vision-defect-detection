@@ -1,0 +1,492 @@
+[
+  {
+    "category": "screw",
+    "fold": 0,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 5
+  },
+  {
+    "category": "screw",
+    "fold": 1,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 5
+  },
+  {
+    "category": "screw",
+    "fold": 2,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 5
+  },
+  {
+    "category": "screw",
+    "fold": 3,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 5
+  },
+  {
+    "category": "screw",
+    "fold": 4,
+    "n_train": 96,
+    "n_val": 23,
+    "n_classes_train": 5
+  },
+  {
+    "category": "cable",
+    "fold": 0,
+    "n_train": 74,
+    "n_val": 18,
+    "n_classes_train": 8
+  },
+  {
+    "category": "cable",
+    "fold": 1,
+    "n_train": 73,
+    "n_val": 19,
+    "n_classes_train": 8
+  },
+  {
+    "category": "cable",
+    "fold": 2,
+    "n_train": 73,
+    "n_val": 19,
+    "n_classes_train": 8
+  },
+  {
+    "category": "cable",
+    "fold": 3,
+    "n_train": 74,
+    "n_val": 18,
+    "n_classes_train": 8
+  },
+  {
+    "category": "cable",
+    "fold": 4,
+    "n_train": 74,
+    "n_val": 18,
+    "n_classes_train": 8
+  },
+  {
+    "category": "grid",
+    "fold": 0,
+    "n_train": 45,
+    "n_val": 12,
+    "n_classes_train": 5
+  },
+  {
+    "category": "grid",
+    "fold": 1,
+    "n_train": 45,
+    "n_val": 12,
+    "n_classes_train": 5
+  },
+  {
+    "category": "grid",
+    "fold": 2,
+    "n_train": 46,
+    "n_val": 11,
+    "n_classes_train": 5
+  },
+  {
+    "category": "grid",
+    "fold": 3,
+    "n_train": 46,
+    "n_val": 11,
+    "n_classes_train": 5
+  },
+  {
+    "category": "grid",
+    "fold": 4,
+    "n_train": 46,
+    "n_val": 11,
+    "n_classes_train": 5
+  },
+  {
+    "category": "capsule",
+    "fold": 0,
+    "n_train": 87,
+    "n_val": 22,
+    "n_classes_train": 5
+  },
+  {
+    "category": "capsule",
+    "fold": 1,
+    "n_train": 86,
+    "n_val": 23,
+    "n_classes_train": 5
+  },
+  {
+    "category": "capsule",
+    "fold": 2,
+    "n_train": 88,
+    "n_val": 21,
+    "n_classes_train": 5
+  },
+  {
+    "category": "capsule",
+    "fold": 3,
+    "n_train": 87,
+    "n_val": 22,
+    "n_classes_train": 5
+  },
+  {
+    "category": "capsule",
+    "fold": 4,
+    "n_train": 88,
+    "n_val": 21,
+    "n_classes_train": 5
+  },
+  {
+    "category": "wood",
+    "fold": 0,
+    "n_train": 48,
+    "n_val": 12,
+    "n_classes_train": 5
+  },
+  {
+    "category": "wood",
+    "fold": 1,
+    "n_train": 48,
+    "n_val": 12,
+    "n_classes_train": 5
+  },
+  {
+    "category": "wood",
+    "fold": 2,
+    "n_train": 48,
+    "n_val": 12,
+    "n_classes_train": 5
+  },
+  {
+    "category": "wood",
+    "fold": 3,
+    "n_train": 47,
+    "n_val": 13,
+    "n_classes_train": 5
+  },
+  {
+    "category": "wood",
+    "fold": 4,
+    "n_train": 49,
+    "n_val": 11,
+    "n_classes_train": 5
+  },
+  {
+    "category": "bottle",
+    "fold": 0,
+    "n_train": 50,
+    "n_val": 13,
+    "n_classes_train": 3
+  },
+  {
+    "category": "bottle",
+    "fold": 1,
+    "n_train": 50,
+    "n_val": 13,
+    "n_classes_train": 3
+  },
+  {
+    "category": "bottle",
+    "fold": 2,
+    "n_train": 50,
+    "n_val": 13,
+    "n_classes_train": 3
+  },
+  {
+    "category": "bottle",
+    "fold": 3,
+    "n_train": 51,
+    "n_val": 12,
+    "n_classes_train": 3
+  },
+  {
+    "category": "bottle",
+    "fold": 4,
+    "n_train": 51,
+    "n_val": 12,
+    "n_classes_train": 3
+  },
+  {
+    "category": "carpet",
+    "fold": 0,
+    "n_train": 71,
+    "n_val": 18,
+    "n_classes_train": 5
+  },
+  {
+    "category": "carpet",
+    "fold": 1,
+    "n_train": 71,
+    "n_val": 18,
+    "n_classes_train": 5
+  },
+  {
+    "category": "carpet",
+    "fold": 2,
+    "n_train": 71,
+    "n_val": 18,
+    "n_classes_train": 5
+  },
+  {
+    "category": "carpet",
+    "fold": 3,
+    "n_train": 71,
+    "n_val": 18,
+    "n_classes_train": 5
+  },
+  {
+    "category": "carpet",
+    "fold": 4,
+    "n_train": 72,
+    "n_val": 17,
+    "n_classes_train": 5
+  },
+  {
+    "category": "hazelnut",
+    "fold": 0,
+    "n_train": 56,
+    "n_val": 14,
+    "n_classes_train": 4
+  },
+  {
+    "category": "hazelnut",
+    "fold": 1,
+    "n_train": 56,
+    "n_val": 14,
+    "n_classes_train": 4
+  },
+  {
+    "category": "hazelnut",
+    "fold": 2,
+    "n_train": 56,
+    "n_val": 14,
+    "n_classes_train": 4
+  },
+  {
+    "category": "hazelnut",
+    "fold": 3,
+    "n_train": 56,
+    "n_val": 14,
+    "n_classes_train": 4
+  },
+  {
+    "category": "hazelnut",
+    "fold": 4,
+    "n_train": 56,
+    "n_val": 14,
+    "n_classes_train": 4
+  },
+  {
+    "category": "leather",
+    "fold": 0,
+    "n_train": 74,
+    "n_val": 18,
+    "n_classes_train": 5
+  },
+  {
+    "category": "leather",
+    "fold": 1,
+    "n_train": 73,
+    "n_val": 19,
+    "n_classes_train": 5
+  },
+  {
+    "category": "leather",
+    "fold": 2,
+    "n_train": 74,
+    "n_val": 18,
+    "n_classes_train": 5
+  },
+  {
+    "category": "leather",
+    "fold": 3,
+    "n_train": 73,
+    "n_val": 19,
+    "n_classes_train": 5
+  },
+  {
+    "category": "leather",
+    "fold": 4,
+    "n_train": 74,
+    "n_val": 18,
+    "n_classes_train": 5
+  },
+  {
+    "category": "metal_nut",
+    "fold": 0,
+    "n_train": 73,
+    "n_val": 20,
+    "n_classes_train": 4
+  },
+  {
+    "category": "metal_nut",
+    "fold": 1,
+    "n_train": 74,
+    "n_val": 19,
+    "n_classes_train": 4
+  },
+  {
+    "category": "metal_nut",
+    "fold": 2,
+    "n_train": 75,
+    "n_val": 18,
+    "n_classes_train": 4
+  },
+  {
+    "category": "metal_nut",
+    "fold": 3,
+    "n_train": 75,
+    "n_val": 18,
+    "n_classes_train": 4
+  },
+  {
+    "category": "metal_nut",
+    "fold": 4,
+    "n_train": 75,
+    "n_val": 18,
+    "n_classes_train": 4
+  },
+  {
+    "category": "pill",
+    "fold": 0,
+    "n_train": 113,
+    "n_val": 28,
+    "n_classes_train": 7
+  },
+  {
+    "category": "pill",
+    "fold": 1,
+    "n_train": 112,
+    "n_val": 29,
+    "n_classes_train": 7
+  },
+  {
+    "category": "pill",
+    "fold": 2,
+    "n_train": 113,
+    "n_val": 28,
+    "n_classes_train": 7
+  },
+  {
+    "category": "pill",
+    "fold": 3,
+    "n_train": 113,
+    "n_val": 28,
+    "n_classes_train": 7
+  },
+  {
+    "category": "pill",
+    "fold": 4,
+    "n_train": 113,
+    "n_val": 28,
+    "n_classes_train": 7
+  },
+  {
+    "category": "tile",
+    "fold": 0,
+    "n_train": 67,
+    "n_val": 17,
+    "n_classes_train": 5
+  },
+  {
+    "category": "tile",
+    "fold": 1,
+    "n_train": 67,
+    "n_val": 17,
+    "n_classes_train": 5
+  },
+  {
+    "category": "tile",
+    "fold": 2,
+    "n_train": 67,
+    "n_val": 17,
+    "n_classes_train": 5
+  },
+  {
+    "category": "tile",
+    "fold": 3,
+    "n_train": 67,
+    "n_val": 17,
+    "n_classes_train": 5
+  },
+  {
+    "category": "tile",
+    "fold": 4,
+    "n_train": 68,
+    "n_val": 16,
+    "n_classes_train": 5
+  },
+  {
+    "category": "transistor",
+    "fold": 0,
+    "n_train": 32,
+    "n_val": 8,
+    "n_classes_train": 4
+  },
+  {
+    "category": "transistor",
+    "fold": 1,
+    "n_train": 32,
+    "n_val": 8,
+    "n_classes_train": 4
+  },
+  {
+    "category": "transistor",
+    "fold": 2,
+    "n_train": 32,
+    "n_val": 8,
+    "n_classes_train": 4
+  },
+  {
+    "category": "transistor",
+    "fold": 3,
+    "n_train": 32,
+    "n_val": 8,
+    "n_classes_train": 4
+  },
+  {
+    "category": "transistor",
+    "fold": 4,
+    "n_train": 32,
+    "n_val": 8,
+    "n_classes_train": 4
+  },
+  {
+    "category": "zipper",
+    "fold": 0,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 7
+  },
+  {
+    "category": "zipper",
+    "fold": 1,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 7
+  },
+  {
+    "category": "zipper",
+    "fold": 2,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 7
+  },
+  {
+    "category": "zipper",
+    "fold": 3,
+    "n_train": 95,
+    "n_val": 24,
+    "n_classes_train": 7
+  },
+  {
+    "category": "zipper",
+    "fold": 4,
+    "n_train": 96,
+    "n_val": 23,
+    "n_classes_train": 7
+  }
+]

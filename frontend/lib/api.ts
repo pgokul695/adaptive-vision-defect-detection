@@ -9,6 +9,37 @@ export const API_BASE_URL =
 export const V2_PREDICT_ENDPOINT =
   process.env.NEXT_PUBLIC_V2_PREDICT_PATH || "/v2/predict";
 
+export const V3_PREDICT_ENDPOINT =
+  process.env.NEXT_PUBLIC_V3_PREDICT_PATH || "/v3/predict";
+
+export const V3_AUTO_PREDICT_ENDPOINT =
+  process.env.NEXT_PUBLIC_V3_AUTO_PREDICT_PATH || "/v3/predict/auto";
+
+export const ENABLE_V3_PREVIEW =
+  process.env.NEXT_PUBLIC_ENABLE_V3_PREVIEW === "true";
+
+export const ENABLE_V3_AUTO_PREVIEW =
+  process.env.NEXT_PUBLIC_ENABLE_V3_AUTO_PREVIEW === "true";
+
+export const S0_58_ELIGIBLE_PRODUCTS = [
+  "screw",
+  "cable",
+  "grid",
+  "capsule",
+  "wood",
+  "bottle",
+  "carpet",
+  "hazelnut",
+  "leather",
+  "metal_nut",
+  "pill",
+  "tile",
+  "transistor",
+  "zipper",
+] as const;
+
+export type S058ProductId = (typeof S0_58_ELIGIBLE_PRODUCTS)[number];
+
 export interface User {
   id: string;
   email: string;
@@ -93,6 +124,62 @@ export interface PredictV2Response {
   heatmap_semantics: string;
   model_versions: Record<string, string>;
   stage_timings_ms: Record<string, number>;
+  credits_consumed: number;
+  credits_remaining: number;
+  latency_ms: number;
+}
+
+export interface TopKSupportV3 {
+  k: number;
+  total_pixels: number;
+  kth_cutoff_value: number;
+  ties_at_kth_cutoff: number;
+  tie_ambiguity_disclosed: boolean;
+  additive_score_reconstruction: number;
+  reconstruction_abs_diff: number;
+  n_connected_components: number;
+  largest_component_score_share: number;
+  concentration_label: string;
+  bbox_448_xyxy: [number, number, number, number];
+}
+
+export interface PeakAndDisplayRegionV3 {
+  peak_448_yx: [number, number];
+  peak_value: number;
+  peak_orig_yx: [number, number];
+  display_region_rule: string;
+  display_region_bbox_orig_xyxy: [number, number, number, number];
+}
+
+export interface TechnicalEvidenceV3 {
+  detector_id: string;
+  orig_hw: [number, number];
+  decision_rule: string;
+  scale_attribution_status: string;
+  topk_support: TopKSupportV3;
+  peak_and_display_region: PeakAndDisplayRegionV3;
+  artifact_sha256_prefix: string;
+}
+
+export interface PredictV3Response {
+  prediction_id: string;
+  detector_id: string;
+  recipe_id: string;
+  product_id: string;
+  product_source: string;
+  typing_status: string;
+  score: number;
+  threshold: number;
+  signed_margin: number;
+  decision: "anomaly" | "normal" | string;
+  explanation_valid: boolean;
+  explanation_validation_errors: string[];
+  inspector_text: string;
+  technical_evidence: TechnicalEvidenceV3;
+  overlay_mime: string;
+  anomaly_map_overlay: string;
+  display_region_label: string;
+  timings_ms: Record<string, number>;
   credits_consumed: number;
   credits_remaining: number;
   latency_ms: number;
@@ -413,6 +500,75 @@ export async function predictV2(
   formData.append("file", image, fileName);
 
   return apiFetch<PredictV2Response>(V2_PREDICT_ENDPOINT, {
+    method: "POST",
+    body: formData,
+    signal,
+  });
+}
+
+/**
+ * Run opt-in S0_58 single-product inspection via POST /v3/predict.
+ * Requires an explicit user-supplied product_id from S0_58_ELIGIBLE_PRODUCTS.
+ */
+export interface PredictV3AutoResponse {
+  prediction_id: string;
+  status: "predicted" | "abstained" | string;
+  abstain_reason?: string | null;
+  detector_id: string;
+  recipe_id: string;
+  router_id: string;
+  router_sha256_prefix: string;
+  product_id: string | null;
+  product_source: string;
+  routing_confidence?: number | null;
+  typing_status: string;
+  score: number | null;
+  threshold: number | null;
+  signed_margin: number | null;
+  decision: "anomaly" | "normal" | "abstained" | string;
+  explanation_valid: boolean;
+  explanation_validation_errors: string[];
+  inspector_text: string;
+  technical_evidence: TechnicalEvidenceV3 | null;
+  overlay_mime?: string | null;
+  anomaly_map_overlay?: string | null;
+  display_region_label?: string | null;
+  timings_ms: Record<string, number>;
+  credits_consumed: number;
+  credits_remaining: number;
+  latency_ms: number;
+}
+
+export async function predictV3(
+  image: File | Blob,
+  productId: string,
+  signal?: AbortSignal
+): Promise<PredictV3Response> {
+  const formData = new FormData();
+  const fileName = image instanceof File ? image.name : "inspection.png";
+  formData.append("file", image, fileName);
+  formData.append("product_id", productId);
+
+  return apiFetch<PredictV3Response>(V3_PREDICT_ENDPOINT, {
+    method: "POST",
+    body: formData,
+    signal,
+  });
+}
+
+/**
+ * Run opt-in S0_58 automatic product routing + inspection via POST /v3/predict/auto.
+ * Sends ONLY image bytes (never a product_id or ground-truth label).
+ */
+export async function predictV3Auto(
+  image: File | Blob,
+  signal?: AbortSignal
+): Promise<PredictV3AutoResponse> {
+  const formData = new FormData();
+  const fileName = image instanceof File ? image.name : "inspection.png";
+  formData.append("file", image, fileName);
+
+  return apiFetch<PredictV3AutoResponse>(V3_AUTO_PREDICT_ENDPOINT, {
     method: "POST",
     body: formData,
     signal,

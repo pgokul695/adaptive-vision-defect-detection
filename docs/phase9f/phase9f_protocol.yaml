@@ -1,0 +1,49 @@
+phase: "9F"
+title: "S0_58-Guided Crop vs Matched Control Crop vs Full-Image Defect Typing"
+study_type: "supervised_cv_on_exposed_benchmark_defects"
+independent_validation: false
+eligible_products: 14
+eligible_defects: 1228
+folds: "docs/phase4a/phase4a_cv_manifest.json (5-fold StratifiedGroupKFold, seed=42)"
+encoder:
+  model: "timm resnet50 (pretrained=True, num_classes=0, global_pool='avg', 2048-d FP32)"
+  transform: "PairedTransform(profile='test', image_size=224)"
+classifier:
+  family: "LogisticRegression(C=1.0, class_weight='balanced', max_iter=1000, random_state=42)"
+  scaling: "StandardScaler fitted inside each training fold only"
+arms:
+  F0: "Full-image RGB (2048-d), reproducing Phase 4A classifier A"
+  F1: "Full-image RGB + matched-dimension seeded control crop (4096-d)"
+  F2: "Full-image RGB + S0_58-guided crop from archived A_448 map (4096-d)"
+crop_rule:
+  F2_guided:
+    map_source: "runs/phase9a2/predictions/{cat}_replay.npz (maps_448)"
+    resize_interpolation: "INTER_LINEAR to (orig_w, orig_h)"
+    peak_tie_break: "np.argmax row-major first maximum"
+    region_threshold: "0.85 * map_orig.max(), 8-connected component containing peak"
+    padding: "20% of component bbox width/height on each side"
+    min_side: "max(112, round(0.25 * min(orig_w, orig_h))) clamped to image bounds"
+  F1_control:
+    dimensions: "Exact (cw, ch) of F2 crop"
+    placement: "Deterministic uniform random top-left seeded by sha256(opaque_id + '_f1_seed42')"
+primary_endpoint: "joint_correct (predicted_product == true_category AND E3_alarm == 1 AND oof_pred_type == true_class) / 1228"
+primary_comparison: "F2 - F0"
+key_control: "F2 - F1"
+advancement_criteria:
+  f2_minus_f0_min_pp: 3.0
+  f2_minus_f0_min_cases: 37
+  f2_minus_f0_ci95_low_gt_zero: true
+  f2_beats_f1_joint_recall: true
+  leave_screw_out_gain_gt_zero: true
+bootstrap:
+  replicates: 2000
+  seed: 42
+  stratification: "product_and_defect_family"
+resource_budget:
+  max_vram_gib: 3.5
+  max_rss_gib: 8.0
+  min_free_disk_gib: 15.0
+  max_gpu_minutes: 60
+  max_wall_minutes: 120
+human_evaluation: "NOT CONDUCTED"
+
