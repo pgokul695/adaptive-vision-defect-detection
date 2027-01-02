@@ -1,0 +1,16 @@
+claim_id,claim_summary,verified_value,authoritative_source,status
+C1,S0_58 eligible_14 test counts (14 products / 1683 images),"1173 TP / 55 FN / 16 FP / 439 TN",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C2,S0_58 eligible_14 pooled recall and FPR,"95.52% recall / 3.52% FPR",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C3,S0_58 eligible_14 precision specificity F1 accuracy,"98.65% prec / 96.48% spec / 97.06% F1 / 95.78% acc",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C4,S0_58 eligible_14 macro AUROC and pAUROC@0.05,"0.992170 AUROC / 0.974024 pAUROC@0.05",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C5,S0_58 eligible_14 tiny vs non-tiny recall,"86.04% (265/308) tiny / 98.70% (908/920) non-tiny",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C6,S0_58 eligible_14 per-product 90/5 attainment,"10/14 products",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C7,S0_58 dev_5 (599) and additional_9 (1084),"dev_5: 394/437 TP (90.16%), 7/162 FP (4.32%), 0.979267 AUROC; add_9: 779/791 TP (98.48%), 9/293 FP (3.07%), 0.998761 AUROC",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C8,toothbrush separate recipe S0_TOOTHBRUSH_ALT_29_25 (42),"30/30 TP (100%) / 2/12 FP (16.67%)",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C9,VisA sealed external evaluation G3_J3 (2162),"773/1200 TP (64.42%) / 47/962 FP (4.89%) / 0.9286 Macro AUROC",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C10,Q2_EQUAL_STATIC localization (dev_5 only),"0.786025 (403 A-det) / 0.771985 (437 all) / 0.6737 Native AP / 0.8778 AUPRO@0.05",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C11,Stage 1 ResNet-50 routing (Phase 9D),"1682/1683 (99.94%) / 0 alarm flips / 1172/1228 joint",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C12,Defect typing F2 (Phase 9F-9G 5-fold OOF),"871/1228 (70.93%, 74.32% cond, +10.99 pp vs F0); selective 273/317 (86.12%) at 26.66% cov; typing_status=not_run",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C13,Phase 9B XAI & human study status,"1683/1683 valid automated checks; Human evaluation = NOT CONDUCTED",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C14,Warm S0_58 runtime and VRAM (Phase 9A.2),"p50=339.39 ms / p95=376.74 ms / peak VRAM=532.64 MB",docs/phase10a_master_base/VERIFIED_RESULTS.json,VERIFIED
+C15,Production public endpoints (gokulp.tech),"https://defectlens.gokulp.tech (HTTP 200) -> 127.0.0.1:4017; https://defectlens-api.gokulp.tech/health (HTTP 200) -> 127.0.0.1:4018",Live HTTP check,VERIFIED

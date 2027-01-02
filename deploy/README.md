@@ -1,37 +1,30 @@
-# Self-Hosting Deployment: DefectLens (Adaptive Vision Defect Detection)
+# Self-Hosting & Production Deployment (`deploy/`)
 
-This directory contains systemd service definitions and process runners for self-hosting DefectLens behind a Cloudflare Tunnel.
+Production deployment configuration for **DefectLens** on Ubuntu Linux behind Cloudflare Tunnel.
 
-## Architecture & Ports
-- **Backend API**: `127.0.0.1:4018` (Public hostname: `https://defectlens-api.gokulp.online`)
-- **Frontend Dashboard**: `127.0.0.1:4017` (Public hostname: `https://defectlens.gokulp.online`)
-- Both services are bound strictly to `127.0.0.1` so they are accessible only via the local `cloudflared` tunnel ingress.
+## Endpoints & Ports
+- **Frontend:** `https://defectlens.gokulp.tech` → `http://127.0.0.1:4017` (`avdd-frontend.service`)
+- **Backend:** `https://defectlens-api.gokulp.tech` → `http://127.0.0.1:4018` (`avdd-backend.service`, `--workers 1` mandatory)
+- **Cloudflare Tunnel:** `81c27ddd-2b3f-436e-b89e-e7c968c695e6` (`/etc/cloudflared/config.yml`)
 
-## Critical Worker Constraint
-- **MANDATORY**: The backend runs with **EXACTLY 1 worker** (`--workers 1`).
-- The multi-scale fusion vision model (~55M parameters across ResNet50 + Swin-T + Linear SVM subclassifier) is loaded into GPU/shared memory once at startup.
-- All real inference requests are serialized behind an in-process threading lock (`models._lock` in `backend/app/services/inference_service.py`).
-- Spawning multiple workers would cause CUDA out-of-memory (OOM) on 4GB VRAM GPUs and break the in-process lock, creating concurrency conflicts.
+## Environment & Flags
+- **Backend (`.env`):** `ENVIRONMENT=production`, `FRONTEND_BASE_URL=https://defectlens.gokulp.tech`, `FRONTEND_ORIGIN=https://defectlens.gokulp.tech`, `ENABLE_V3_PREDICT=true`, `ENABLE_V3_AUTO_ROUTE=true`.
+- **Frontend (`frontend/.env.production`):** `NEXT_PUBLIC_API_URL=https://defectlens-api.gokulp.tech`, `NEXT_PUBLIC_ENABLE_V3_PREVIEW=true`, `NEXT_PUBLIC_ENABLE_V3_AUTO_PREVIEW=true`.
 
-## Installation into System Systemd
-To install the systemd units system-wide:
+## Build & Service Commands
 ```bash
-sudo cp deploy/systemd/*.service /etc/systemd/system/
-sudo systemctl daemon-reload
-sudo systemctl enable --now avdd-backend avdd-frontend
-```
+# Build Next.js production bundle
+cd frontend && npm run build && cd ..
 
-To manage the services:
-```bash
-sudo systemctl status avdd-backend avdd-frontend
-sudo systemctl restart avdd-backend avdd-frontend
-journalctl -u avdd-backend -f
-journalctl -u avdd-frontend -f
-```
-
-## User Systemd Setup (Non-root)
-Units can also run as user services:
-```bash
-systemctl --user enable --now avdd-backend avdd-frontend
+# Restart user systemd services
+systemctl --user restart avdd-backend avdd-frontend
 systemctl --user status avdd-backend avdd-frontend
+
+# Enable boot startup without login (linger)
+sudo loginctl enable-linger gokul-p
 ```
+
+## Health & Rollback
+- Health check: `curl -s https://defectlens-api.gokulp.tech/health`
+- To roll back `v3` to `v2` (`P0`): set `ENABLE_V3_PREDICT=false`, `ENABLE_V3_AUTO_ROUTE=false` in `.env`, set `NEXT_PUBLIC_ENABLE_V3_PREVIEW=false`, `NEXT_PUBLIC_ENABLE_V3_AUTO_PREVIEW=false` in `frontend/.env.production`, rebuild `frontend/`, and `systemctl --user restart avdd-backend avdd-frontend`.
+- Full deployment & Cloudflare troubleshooting details: [docs/deployment.md](../docs/deployment.md).

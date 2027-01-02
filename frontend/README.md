@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DefectLens Frontend (`frontend/`)
 
-## Getting Started
+Next.js 16 (App Router, React 19, TypeScript, Tailwind CSS v4, `shadcn/ui`) inspection dashboard for **DefectLens**.
 
-First, run the development server:
+## Key Features
+- **Inspection Modes (`app/(app)/inspect/page.tsx`):**
+  - `Auto-Route 15 (v2)`: Default when `v3` feature flags are OFF (`/v2/predict`, `P0`).
+  - `S0_58 Auto (v3)`: Opt-in automatic routing (`/v3/predict/auto`, initial mode when both `NEXT_PUBLIC_ENABLE_V3_PREVIEW=true` and `NEXT_PUBLIC_ENABLE_V3_AUTO_PREVIEW=true`). Lists the 14 supported products and displays closed-set caveats (`typing_status="not_run"`).
+  - `S0_58 Preview (v3)`: Manual product selection across the 14 eligible products (`/v3/predict`, excluding `toothbrush`).
+- **Product Correction & Race Safety:** Clicking **Change product** clears the previous score, explanation, and overlay, preserves the staged upload, and requires explicit resubmission (`1` credit). Uses `AbortController` and request sequence numbers to prevent stale responses from overwriting newer selections.
+- **Aspect-Preserved Overlays (`components/inspection-v3-result-view.tsx`):** Original/overlay toggle, opacity slider, `"Explanation unavailable."` fallback on invalid explanations, and collapsible `Technical Details` (strict `>`, top-`2,008`, cutoff ties, `scale_attribution_status=UNAVAILABLE`).
+- **Error Handling:** Explicit UI states for `401/403` auth, `402` insufficient credits, `404` disabled endpoint, `413` oversized upload, `422` invalid payload, `429/503` busy queue (`Retry-After`), `500`, and timeouts.
 
+## Environment Variables
+Configure in `frontend/.env.production` (or `.env.local`):
+- `NEXT_PUBLIC_API_URL`: Backend origin (e.g., `https://defectlens-api.gokulp.tech` or `http://127.0.0.1:4018`)
+- `NEXT_PUBLIC_ENABLE_V3_PREVIEW`: `"true"` to enable manual `S0_58` preview (`"false"` by default)
+- `NEXT_PUBLIC_ENABLE_V3_AUTO_PREVIEW`: `"true"` to enable automatic `S0_58` preview (`"false"` by default)
+
+## Build, Run & Test
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run build
+npx next start -H 127.0.0.1 -p 4017
+
+# Mocked Playwright regression suites (desktop 1280px & mobile 375px)
+python test_phase9c2_v3_preview.py
+python test_phase9d1_v3_auto.py
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
