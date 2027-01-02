@@ -1,0 +1,46 @@
+phase: "Phase 8S"
+title: "Fixed Multi-Resolution Map Fusion (0.5*A + 0.5*C) as an Image-Level Detector on MVTec AD1"
+status: "FROZEN_BEFORE_NEW_OUTCOMES"
+
+scope:
+  dataset: "MVTec AD1 (5 previously exposed categories: screw, cable, grid, capsule, wood; 599 test images: 437 defect, 162 normal; 59 held-out calibration normals per product)"
+  study_type: "Exploratory CPU-only detection evaluation on archived maps (NOT independent validation)"
+  restrictions: "No VisA, AD2, Gemini, new backbone inference, retraining, weight sweeps, threshold sweeps, or product exceptions"
+
+arms:
+  S0:
+    source: "Archived A_448 (448x448 float32)"
+    aggregation: "top-1% mean (k=2008)"
+    calibration: "C1 (59 normals, k=57, strict >), replayed against docs/phase8o/calibration_threshold_lock.json"
+  S1:
+    source: "A_448 bilinearly upsampled to 896x896 (cv2.INTER_LINEAR, float32)"
+    aggregation: "top-1% mean (k=8029)"
+    calibration: "C1 (59 normals, 57th ascending order statistic, strict >)"
+  S2:
+    source: "Archived C_OVERLAP_896 (896x896 float32)"
+    aggregation: "top-1% mean (k=8029)"
+    calibration: "C1 (59 normals, k=57, strict >), replayed against docs/phase8o/calibration_threshold_lock.json"
+  S3:
+    source: "0.5 * upsampled_A_896 + 0.5 * C_OVERLAP_896 (896x896 float32)"
+    aggregation: "top-1% mean (k=8029)"
+    calibration: "C1 (59 normals, 57th ascending order statistic, strict >)"
+
+calibration_and_separation:
+  key_level_separation: "Calibration reads ONLY exp_scores_448 / cal_maps_896 and freezes thresholds before any test_* array is scored"
+  tie_handling: "Strict > tau where tau = sorted_cal_scores[56]; record exact count of cal_scores == tau and cal_scores > tau"
+  required_replay_counts:
+    S0: "403 TP / 17 FP"
+    S2: "378 TP / 18 FP"
+
+evaluation:
+  primary_comparison: "S3 vs S0 on all 437 defective and 162 normal images"
+  metrics: ["TP", "FN", "FP", "TN", "pooled_recall", "macro_recall", "pooled_fpr", "macro_fpr", "macro_auroc", "macro_pauroc_0_05"]
+  subgroups: ["per-product", "tiny_188", "leave_screw_out", "9_both_ac_fp_normals"]
+  bootstrap: "2,000 paired source-image replicates stratified by product and class (PCG64(42))"
+  custom_utility: "AP if S3 alarms else 0 over all 437 defects (reusing Q2 native AP after proving map parity; kept separate from standard AP)"
+
+resource_limits:
+  mode: "CPU-only, bounded workers (<=4)"
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+

@@ -1,0 +1,168 @@
+{
+  "thresholds": {
+    "S0": {
+      "screw": {
+        "tau": 3.9799916713361245,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "cable": {
+        "tau": 4.1350408761624795,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "grid": {
+        "tau": 3.7666194474554633,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "capsule": {
+        "tau": 4.955400423699641,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "wood": {
+        "tau": 4.440486048441009,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      }
+    },
+    "S1": {
+      "screw": {
+        "tau": 3.9762428492207444,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "cable": {
+        "tau": 4.131988329376048,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "grid": {
+        "tau": 3.760099234089844,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "capsule": {
+        "tau": 4.951045936836759,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "wood": {
+        "tau": 4.435813961624134,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      }
+    },
+    "S2": {
+      "screw": {
+        "tau": 3.6962817234600416,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "cable": {
+        "tau": 3.8040895012755636,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "grid": {
+        "tau": 3.8161305264705647,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "capsule": {
+        "tau": 4.851339875723805,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "wood": {
+        "tau": 4.136852468050407,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      }
+    },
+    "S3": {
+      "screw": {
+        "tau": 3.4939566580292176,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "cable": {
+        "tau": 3.7768662837600186,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "grid": {
+        "tau": 3.5885035037875608,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "capsule": {
+        "tau": 4.5365969719306545,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      },
+      "wood": {
+        "tau": 3.9256066798807483,
+        "k": 57,
+        "n_calib": 59,
+        "calib_self_fp": 2,
+        "calib_eq_tau": 1
+      }
+    }
+  },
+  "replay_max_abs_diff": {
+    "S0": {
+      "screw": 0.0,
+      "cable": 0.0,
+      "grid": 0.0,
+      "capsule": 0.0,
+      "wood": 0.0
+    },
+    "S2": {
+      "screw": 0.0,
+      "cable": 0.0,
+      "grid": 0.0,
+      "capsule": 0.0,
+      "wood": 0.0
+    }
+  }
+}

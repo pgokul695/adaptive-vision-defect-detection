@@ -1,0 +1,131 @@
+{
+  "feasible": true,
+  "prior_equal_blend_as_detector": false,
+  "per_category": {
+    "screw": {
+      "n_calib": 59,
+      "n_test": 160,
+      "n_fit": 229,
+      "a_cal_shape": [
+        59,
+        448,
+        448
+      ],
+      "c_cal_shape": [
+        59,
+        896,
+        896
+      ],
+      "a_test_shape": [
+        160,
+        448,
+        448
+      ],
+      "c_test_shape": [
+        160,
+        896,
+        896
+      ]
+    },
+    "cable": {
+      "n_calib": 59,
+      "n_test": 150,
+      "n_fit": 143,
+      "a_cal_shape": [
+        59,
+        448,
+        448
+      ],
+      "c_cal_shape": [
+        59,
+        896,
+        896
+      ],
+      "a_test_shape": [
+        150,
+        448,
+        448
+      ],
+      "c_test_shape": [
+        150,
+        896,
+        896
+      ]
+    },
+    "grid": {
+      "n_calib": 59,
+      "n_test": 78,
+      "n_fit": 179,
+      "a_cal_shape": [
+        59,
+        448,
+        448
+      ],
+      "c_cal_shape": [
+        59,
+        896,
+        896
+      ],
+      "a_test_shape": [
+        78,
+        448,
+        448
+      ],
+      "c_test_shape": [
+        78,
+        896,
+        896
+      ]
+    },
+    "capsule": {
+      "n_calib": 59,
+      "n_test": 132,
+      "n_fit": 138,
+      "a_cal_shape": [
+        59,
+        448,
+        448
+      ],
+      "c_cal_shape": [
+        59,
+        896,
+        896
+      ],
+      "a_test_shape": [
+        132,
+        448,
+        448
+      ],
+      "c_test_shape": [
+        132,
+        896,
+        896
+      ]
+    },
+    "wood": {
+      "n_calib": 59,
+      "n_test": 79,
+      "n_fit": 163,
+      "a_cal_shape": [
+        59,
+        448,
+        448
+      ],
+      "c_cal_shape": [
+        59,
+        896,
+        896
+      ],
+      "a_test_shape": [
+        79,
+        448,
+        448
+      ],
+      "c_test_shape": [
+        79,
+        896,
+        896
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "s0_tp": 403,
+  "s0_fp": 17,
+  "s2_tp": 378,
+  "s2_fp": 18,
+  "s3_tp": 407,
+  "s3_fp": 18,
+  "s1_vs_s0_decision_changes": 0,
+  "q2_parity_403": 0.7860248007183889,
+  "q2_parity_437": 0.7719852466930237,
+  "meets_90_5": false,
+  "strictly_dominates_s0": false,
+  "cpu_scoring_sec": 1367.73,
+  "total_duration_sec": 1473.26,
+  "peak_rss_gib": 2.107,
+  "free_disk_gib": 46.94
+}

@@ -1,0 +1,9 @@
+{
+  "locked_at": "2027-01-02T10:29:44+05:30",
+  "files": {
+    "docs/phase8s/phase8s_protocol.yaml": "d3db0b8644be0bb7dceeee61d7c74bb5adde6b1ea15b631f5385aba52dfb9f98",
+    "model/stage2/phase8s_eval.py": "af6725dd34c676dda409739f7bf7a4f22b2446eba9d66312f6a301f3d90e785b",
+    "tests/test_phase8s_eval.py": "14a61250c24b62364e014a827fc45d137145dd07cf83460644e0b2ba6c479fd2",
+    "docs/phase8o/calibration_threshold_lock.json": "05b43b9a27ba32ebb9871bd7b47a57735bb77986e3b2615cf89db0f38f3b3b2e"
+  }
+}

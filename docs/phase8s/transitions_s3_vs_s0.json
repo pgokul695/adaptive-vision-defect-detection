@@ -1,0 +1,149 @@
+{
+  "per_category": {
+    "screw": {
+      "tp_both": 95,
+      "s3_recovered_tp": 9,
+      "s3_new_fn": 0,
+      "fn_both": 15,
+      "fp_both": 3,
+      "s3_removed_fp": 1,
+      "s3_new_fp": 1,
+      "tn_both": 36
+    },
+    "cable": {
+      "tp_both": 82,
+      "s3_recovered_tp": 0,
+      "s3_new_fn": 5,
+      "fn_both": 5,
+      "fp_both": 0,
+      "s3_removed_fp": 2,
+      "s3_new_fp": 0,
+      "tn_both": 56
+    },
+    "grid": {
+      "tp_both": 57,
+      "s3_recovered_tp": 0,
+      "s3_new_fn": 0,
+      "fn_both": 0,
+      "fp_both": 3,
+      "s3_removed_fp": 0,
+      "s3_new_fp": 0,
+      "tn_both": 18
+    },
+    "capsule": {
+      "tp_both": 104,
+      "s3_recovered_tp": 0,
+      "s3_new_fn": 0,
+      "fn_both": 5,
+      "fp_both": 0,
+      "s3_removed_fp": 1,
+      "s3_new_fp": 1,
+      "tn_both": 21
+    },
+    "wood": {
+      "tp_both": 60,
+      "s3_recovered_tp": 0,
+      "s3_new_fn": 0,
+      "fn_both": 0,
+      "fp_both": 7,
+      "s3_removed_fp": 0,
+      "s3_new_fp": 3,
+      "tn_both": 9
+    }
+  },
+  "overall": {
+    "tp_both": 398,
+    "s3_recovered_tp": 9,
+    "s3_new_fn": 5,
+    "fn_both": 25,
+    "fp_both": 13,
+    "s3_removed_fp": 4,
+    "s3_new_fp": 5,
+    "tn_both": 140
+  },
+  "tiny_188": {
+    "tp_both": 161,
+    "s3_recovered_tp": 9,
+    "s3_new_fn": 0,
+    "fn_both": 18,
+    "fp_both": 0,
+    "s3_removed_fp": 0,
+    "s3_new_fp": 0,
+    "tn_both": 0
+  },
+  "lso": {
+    "tp_both": 303,
+    "s3_recovered_tp": 0,
+    "s3_new_fn": 5,
+    "fn_both": 10,
+    "fp_both": 10,
+    "s3_removed_fp": 3,
+    "s3_new_fp": 4,
+    "tn_both": 104
+  },
+  "nine_both_ac_fp_normals": [
+    {
+      "category": "screw",
+      "sample_id": "mvtec_ad1:screw:test/good/023.png",
+      "s3_decision": 1,
+      "s3_score": 3.814482,
+      "s3_tau": 3.493957
+    },
+    {
+      "category": "grid",
+      "sample_id": "mvtec_ad1:grid:test/good/005.png",
+      "s3_decision": 1,
+      "s3_score": 3.658983,
+      "s3_tau": 3.588504
+    },
+    {
+      "category": "grid",
+      "sample_id": "mvtec_ad1:grid:test/good/018.png",
+      "s3_decision": 1,
+      "s3_score": 4.034206,
+      "s3_tau": 3.588504
+    },
+    {
+      "category": "grid",
+      "sample_id": "mvtec_ad1:grid:test/good/020.png",
+      "s3_decision": 1,
+      "s3_score": 3.86723,
+      "s3_tau": 3.588504
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/007.png",
+      "s3_decision": 1,
+      "s3_score": 5.693143,
+      "s3_tau": 3.925607
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/008.png",
+      "s3_decision": 1,
+      "s3_score": 4.84595,
+      "s3_tau": 3.925607
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/009.png",
+      "s3_decision": 1,
+      "s3_score": 7.295651,
+      "s3_tau": 3.925607
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/010.png",
+      "s3_decision": 1,
+      "s3_score": 4.709101,
+      "s3_tau": 3.925607
+    },
+    {
+      "category": "wood",
+      "sample_id": "mvtec_ad1:wood:test/good/012.png",
+      "s3_decision": 1,
+      "s3_score": 4.228602,
+      "s3_tau": 3.925607
+    }
+  ]
+}
