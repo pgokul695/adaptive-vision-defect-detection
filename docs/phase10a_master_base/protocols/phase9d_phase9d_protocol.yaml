@@ -1,0 +1,34 @@
+phase: "9D"
+title: "Offline Paired Evaluation of Automatic Product Routing vs Known-Product S0_58"
+study_type: "exposed_data_replay"
+independent_validation: false
+dataset: "MVTec AD1 (1,683 eligible test_final sources; toothbrush excluded)"
+router:
+  artifact: "runs/phase2/artifacts/closed_set_router.joblib"
+  artifact_sha256: "a33d87203454ad7da782aaef590c19cca9d415d7fd90e4c998748f093c87a6b7"
+  backbone_key: "mobilenetv3_small"
+  feature_mode: "final_gap"
+  l2_norm: true
+  rejection_threshold: null
+  class_count: 15
+detector:
+  recipe_id: "S0_58"
+  detector_id: "S0_58_A448_G3"
+  eligible_products: 14
+  max_misrouted_inference_cap: 10
+routing_policy:
+  supported_match: "reuse_phase9a2_sealed_score_and_decision"
+  supported_mismatch: "run_unchanged_S058Adapter_with_predicted_product_only"
+  unsupported_or_toothbrush: "abstain_no_fallback_no_normal_verdict"
+metrics:
+  - "A_product_routing_accuracy_and_confusion"
+  - "B_alarm_performance_with_abstention_coverage_and_bounds"
+  - "C_joint_correct_product_and_detection"
+constraints:
+  preview_flags_off: true
+  no_toothbrush_inference: true
+  no_stage3_typing: true
+  no_q2_fusion: true
+  no_threshold_changes: true
+  human_evaluation: "NOT CONDUCTED"
+

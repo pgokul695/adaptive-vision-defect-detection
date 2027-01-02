@@ -1,0 +1,7 @@
+arm,detector,typing_input,joint_correct,joint_acc,cond_acc,notes
+E0,Perfect oracle,F0 full-image OOF,762,0.6205,0.6205,Diagnostic ceiling
+E1,P0 routed (5B),F0 full-image OOF,594,0.4837,0.6712,885 reached Stage 3
+E3_F0,S0_58 routed (9D),F0 full-image OOF,736,0.5993,0.6280,1172 reached Stage 3
+E3_F1,S0_58 routed (9D),F1 control crop OOF,649,0.5285,0.5538,Matched-dim control
+E3_F2,S0_58 routed (9D),F2 S0_58-crop OOF,871,0.7093,0.7432,Best OOF (+10.99 pp)
+G_F2,S0_58 routed (9D),F2 selective display,273,0.2223,0.8612,317/1189 cov (FAIL 90@50)

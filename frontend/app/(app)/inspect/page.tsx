@@ -89,8 +89,10 @@ type InspectionStep =
 export default function InspectPage() {
   const shouldReduceMotion = useReducedMotion();
 
-  // State
-  const [pipelineMode, setPipelineMode] = React.useState<"v2" | "v1" | "v3" | "v3_auto">("v2");
+  // State (preserve v2 as default when v3 auto preview flag is off)
+  const [pipelineMode, setPipelineMode] = React.useState<"v2" | "v1" | "v3" | "v3_auto">(
+    ENABLE_V3_AUTO_PREVIEW ? "v3_auto" : "v2"
+  );
   const [selectedFile, setSelectedFile] = React.useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = React.useState<string | null>(null);
   const [includeReasoning, setIncludeReasoning] = React.useState(true);
@@ -687,6 +689,24 @@ export default function InspectPage() {
                     )}
                   </div>
                 </div>
+
+                {/* Supported Products & Closed-Set Caveat (v3 S0_58 Auto mode) */}
+                {ENABLE_V3_AUTO_PREVIEW && pipelineMode === "v3_auto" && (
+                  <div
+                    data-testid="v3-auto-supported-products"
+                    className="space-y-1.5 p-3 rounded-lg border border-border bg-secondary/20 text-[11px] font-mono text-muted-foreground"
+                  >
+                    <div className="font-medium text-foreground">
+                      14 Supported Products (S0_58 Auto):
+                    </div>
+                    <div className="leading-relaxed">
+                      {S0_58_ELIGIBLE_PRODUCTS.join(", ")}
+                    </div>
+                    <p className="text-[10px]">
+                      Automatic routing chooses among known products and cannot reliably reject unknown objects. Defect typing is disabled (typing_status=not_run).
+                    </p>
+                  </div>
+                )}
 
                 {/* Explicit User-Supplied Product Selector (v3 S0_58 Manual mode) */}
                 {(ENABLE_V3_PREVIEW || ENABLE_V3_AUTO_PREVIEW) && pipelineMode === "v3" && (

@@ -1,0 +1,77 @@
+phase: "Phase 8K (Protocol v2 - Step A Only, Option B)"
+title: "External Validation on VisA 1cls (G3 + J3 Primary Detector & Matched Controls)"
+status: "STEP_A_APPROVED_STEP_B_CLOSED"
+supersedes: "docs/phase8k/phase8k_visa_protocol_draft.yaml"
+
+dataset:
+  name: "VisA (Visual Anomaly)"
+  repository: "https://github.com/amazon-science/spot-diff"
+  pinned_commit: "2a692ab575001cbde74d402d897a7286086c6199"
+  split_csv: "split_csv/1cls.csv"
+  split_csv_url: "https://raw.githubusercontent.com/amazon-science/spot-diff/2a692ab575001cbde74d402d897a7286086c6199/split_csv/1cls.csv"
+  archive_s3_uri: "s3://amazon-visual-anomaly/VisA_20220922.tar"
+  archive_https_url: "https://amazon-visual-anomaly.s3.us-west-2.amazonaws.com/VisA_20220922.tar"
+  archive_expected_bytes: 1929840640
+  license: "CC BY 4.0"
+  attribution: "Amazon Science (spot-diff / VisA), AWS Open Data Registry"
+  categories: ["pcb1", "pcb2", "pcb3", "pcb4", "capsules", "candle", "macaroni1", "macaroni2", "cashew", "chewinggum", "fryum", "pipe_fryum"]
+  holdout_scope: "Project-level holdout (never downloaded, inspected, or used in prior project experiments or reports; does not prove pretrained ImageNet-1k or LVD-142M backbones never encountered web images)"
+  archive_sha256: "2eb8690c803ab37de0324772964100169ec8ba1fa3f7e94291c9ca673f40f362"
+  split_csv_sha256: "a48557e6033318cb90556f706196bc9d247a776a23ea51aecee5a80dd0332995"
+  train_normals_manifest_sha256: "7fb16a526e2c670c502f610b64e5ffb614ed8955aaee52b1673ff9a25d7e1c6c"
+
+storage_and_isolation:
+  peak_disk_budget_note: "Archive ~1.80 GiB + extracted train normals + Step A banks/caches; preserve >= 15 GiB free disk"
+  min_free_disk_gib: 15.0
+  max_rss_target_gib: 6.0
+  max_rss_hard_stop_gib: 8.0
+  min_mem_available_gib: 6.0
+  acquisition_module: "model/stage2/phase8k_acquire.py"
+  fitting_module: "model/stage2/phase8k_fit_step_a.py"
+  isolation_rule: "Acquisition downloads/hashes archive, parses 1cls.csv, records exact integer 90/5 targets, and extracts ONLY allowlisted train normal images. Fitting receives ONLY train_normals_manifest.json and extracted train normal files, never the archive or 1cls.csv."
+
+primary_detector:
+  name: "G3 + J3"
+  cnn_backbone:
+    model_id: "resnet50.a1_in1k"
+    out_indices: [1]
+    scale: "s0 (112x112, 256-dim)"
+    hf_snapshot: "767268603ca0cb0bfe326fa87277f19c419566ef"
+    safetensors_sha256: "773525d5821de224f8f30c33377b7a795d7863e08522698200d3217d3f2a41bb"
+  vit_backbone:
+    model_id: "vit_small_patch14_dinov2.lvd142m"
+    blocks_primary: [6, 11, 9]
+    blocks_with_s0_control: [3, 6, 11, 9]
+    scale_order: ["s0: CNN 112x112 (256d)", "s1: DINO b6 56x56 (384d)", "s2: DINO b11 28x28 (384d)", "s3: DINO b9 14x14 (384d)"]
+    alignment: "bilinear align_corners=False + L2-normalize"
+    hf_snapshot: "4610ca143709d58a633b6397a74412c2c3842454"
+    safetensors_sha256: "04d27f3400d059fc0cfd7d17dd1909a75bf3ea8fb3eeb48b97cb99e57ee20081"
+  preprocessing: "PairedTransform(profile='test', image_size=448)"
+  bank_budget: 16384
+  bank_seed: 42
+  normalization: "N2 empirical -log(p) scaled by rebuilt_fit training mean (source_img_idx != i)"
+  image_scoring: "S1 (mean of top 2008 pixels on 448x448 anomaly map)"
+  calibration:
+    method: "C1 split-conformal"
+    calib_count_per_category: 59
+    total_calib_count: 708
+    selection_rule: "First 59 distinct train normal sources per category sorted by sha256(sample_id)"
+    order_statistic_k: 57
+    comparison_operator: "strict >"
+    nominal_alpha: 0.05
+
+option_b_controls:
+  arms:
+    - "G3_J3"
+    - "LEARNED_PRODUCT"
+    - "ADAPTIVE_SPATIAL"
+    - "ADAPTIVE_SHUFFLED"
+  s0_branch_pair: "CNN resnet50 s0 (112x112) + DINOv2 b3 (112x112)"
+  gate_architecture: "Scale0SpatialGate(in_channels=6 -> Conv2d(6,16,3,pad=1) + ReLU + Conv2d(16,1,1) + Sigmoid)"
+  training_stream: "rebuilt_fit only, clean + synthetic thin_scar/medium_patch, seed=42, 15 epochs, AdamW"
+  shuffled_seed_rule: "Deterministic per-sample PCG64(int(sha256(sample_id)[:8], 16) ^ 8842), independent of labels, filenames, batch order, and restarts"
+
+execution_gate:
+  step_a: "Approved: acquire, isolate train normals, profile 1 product, fit/calibrate all 12 products for Option B, lock thresholds (NO test image decoding, prediction, or scoring)"
+  step_b: "CLOSED (requires separate explicit approval)"
+

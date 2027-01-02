@@ -1,0 +1,9 @@
+comparison,metric,estimate,ci95_low,ci95_high,method
+S0_58 eligible_14,Pooled Recall,0.955212,0.942155,0.965430,Wilson 95%
+S0_58 eligible_14,Pooled FPR,0.035165,0.021759,0.056354,Wilson 95%
+G3_J3 VisA,Pooled Recall,0.644167,0.6167,0.6708,Wilson 95%
+Q6_T2 - Q2_EQUAL_STATIC,Macro Def-Img AP,-0.020395,-0.024764,-0.016258,2000-rep bootstrap
+E3 - E1 (Phase 9E),Joint Typing Acc,+0.1156,+0.0993,+0.1319,2000-rep stratified bootstrap
+F2 - F0 (Phase 9F),Joint Typing Acc,+0.1097,+0.0855,+0.1344,2000-rep stratified bootstrap
+F2 - F1 (Phase 9F),Joint Typing Acc,+0.1808,+0.1547,+0.2077,2000-rep stratified bootstrap
+F2 selective (Phase 9G),Displayed Precision,0.8622,0.8255,0.8974,2000-rep stratified bootstrap

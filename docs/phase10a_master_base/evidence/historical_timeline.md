@@ -1,0 +1,89 @@
+# Historical Project Timeline (Programmatically Extracted)
+
+- **audit** (`HISTORICAL_BASELINE`): audit — 7 files
+- **figures** (`HISTORICAL_BASELINE`): figures — 8 files
+- **phase1** (`HISTORICAL_BASELINE`): Phase 1 Report — Unified Dataset Infrastructure, Leakage Prevention & Protocols — 17 files
+- **phase2** (`NEGATIVE_RESULT`): Phase 2 Execution Summary — Product Category Identification & Open-Set Recognition — 21 files
+- **phase3** (`HISTORICAL_BASELINE`): phase3 — 38 files
+- **phase3c1** (`HISTORICAL_BASELINE`): Phase 3C.1 — Pilot Verification, Replay Sensitivity & Paired Conditioning Analysis — 14 files
+- **phase3c2** (`NEGATIVE_RESULT`): Phase 3C.2 Execution Report — Full 15-Category Strict One-Class Training — 17 files
+- **phase3d** (`HISTORICAL_BASELINE`): Phase 3D Execution Report — Official Stage 2 Real-Defect Benchmark — 25 files
+- **phase3e** (`NEGATIVE_RESULT`): Phase 3E Audit Report — Real-Defect Localization & False Alarms — 13 files
+- **phase3e1** (`NEGATIVE_RESULT`): Phase 3E.1 Execution Report — Reference AUPRO Verification, False-Alarm Reconciliation & Phase 3F Protocol Freeze — 12 files
+- **phase3f1** (`HISTORICAL_BASELINE`): Phase 3F.1 Report — PatchCore-Inspired ResNet-50 1-NN Baseline (Exploratory AD1) — 16 files
+- **phase3f2a** (`HISTORICAL_BASELINE`): Phase 3F.2A Execution Report — AD1 Closure & Matched MVTec AD2 Preparation — 11 files
+- **phase3f2b** (`NEGATIVE_RESULT`): Phase 3F.2B Completion Addendum — Full 7-Run AD2 Matrix, Calibration & Final Evaluation Lock — 11 files
+- **phase3f2c** (`HISTORICAL_BASELINE`): Phase 3F.2C — Locked MVTec AD2 `test_public` Evaluation Report — 12 files
+- **phase3f2cr** (`NEGATIVE_RESULT`): Phase 3F.2C-R — Memory Failure Diagnosis, Bounded-Memory Recovery, and Evaluation Continuation — 2 files
+- **phase3f2d** (`NEGATIVE_RESULT`): Phase 3F.2D — AD2 Scoring Correction Audit & Stage 2 Benchmark Closure — 5 files
+- **phase4a** (`HISTORICAL_BASELINE`): Phase 4A Execution Report — Exploratory Defect-Type Classification & Calibration Analysis — 13 files
+- **phase4b** (`HISTORICAL_BASELINE`): Phase 4B Execution Report — Separating Crop Mismatch from Localization Errors — 11 files
+- **phase4c** (`NEGATIVE_RESULT`): Phase 4C Execution Report — Anomaly-Guided (`112×112`) vs Full-Image (`A`) vs Center Crop (`F`) — 11 files
+- **phase5a** (`NEGATIVE_RESULT`): Phase 5A — Automatic Product Routing Replay on MVTec AD1 — 8 files
+- **phase5b** (`HISTORICAL_BASELINE`): Phase 5B — Live AD1 Inference Parity & Versioned Local Backend (`POST /v2/predict`) — 6 files
+- **phase5b1** (`HISTORICAL_BASELINE`): phase5b1 — 1 files
+- **phase5c** (`HISTORICAL_BASELINE`): Phase 5C — Dashboard Integration with Local `POST /v2/predict` — 2 files
+- **phase6a** (`HISTORICAL_BASELINE`): Phase 6A — Target Feasibility, Branch Complementarity & Design of Four-Scale Adaptive Normal-Reference Fusion — 4 files
+- **phase6b** (`HISTORICAL_BASELINE`): Phase 6B — Five-Product Pilot of Hierarchical Adaptive CNN–Transformer Normal-Patch Fusion — 11 files
+- **phase6c** (`HISTORICAL_BASELINE`): Phase 6C — Gate Collapse Diagnosis & Controlled Spatial Patch-Gate Repair (Development Data Only) — 8 files
+- **phase6d** (`HISTORICAL_BASELINE`): Phase 6D — Matched 224×224 vs. 448×448 Resolution Study at Fixed 4,096 Bank Size (Dev Only) — 8 files
+- **phase6e** (`HISTORICAL_BASELINE`): Phase 6E — 448×448 Reference Bank Density Study (Development Data Only) — 8 files
+- **phase6f** (`HISTORICAL_BASELINE`): Phase 6F — CPU-Only Synthesis of Phase 6D & 6E (`448×448` Resolution & Bank Density) — 4 files
+- **phase6g** (`NEGATIVE_RESULT`): Phase 6G — Controlled Scale-2 Adaptive Fusion at `448×448` with `B_16384` Paired Banks — 9 files
+- **phase6h** (`EXPERIMENTAL`): Phase 6H Addendum — Baseline Clarification & Correlation Audit — 10 files
+- **phase6i** (`NEGATIVE_RESULT`): Phase 6I — Direct Branch-Reliability Supervision at Scale 2 (`448×448`, `B_16384`) — 13 files
+- **phase6j** (`NEGATIVE_RESULT`): Phase 6J — Size-Balanced CutPaste Training for Scale-2 Adaptive Fusion (`2×2` Objective × Size) — 10 files
+- **phase6k** (`NEGATIVE_RESULT`): Phase 6K — Aligned Cross-Scale Information for Scale-2 Adaptive Fusion (`448×448`, `B_16384`) — 12 files
+- **phase6m** (`NEGATIVE_RESULT`): Phase 6M — Local CNN–Swin Cross-Attention at Scale 2 (`448×448`, `B_16384`) — 8 files
+- **phase7a** (`HISTORICAL_BASELINE`): phase7a — 16 files
+- **phase7b** (`EXPERIMENTAL`): phase7b — 10 files
+- **phase7b1** (`EXPERIMENTAL`): Phase 7B.1 Execution Addendum — Staged Preflight & Atomic Resume — 16 files
+- **phase7b2** (`EXPERIMENTAL`): Phase 7B.2 Stage 1 — Controlled Preflight Report — 21 files
+- **phase7b2a** (`NEGATIVE_RESULT`): Phase 7B.2A — Offline Grounding Validator Audit, Versioned Correction & Proposed Addendum — 2 files
+- **phase7b2b** (`NEGATIVE_RESULT`): Proposed Addendum — Single `gemini-helium` Diagnostic on `case_9b7c55a9` — 4 files
+- **phase7b2c** (`NEGATIVE_RESULT`): Phase 7B.2C — Offline Pilot Closure & Hybrid Explanation Prototype — 2 files
+- **phase7c** (`NEGATIVE_RESULT`): Phase 7C — Quantitative Explainability Faithfulness, Adaptive Fusion Interpretability & Human Evaluation Preparation — 25 files
+- **phase7c1** (`HISTORICAL_BASELINE`): Phase 7C.1 — Offline Results Reconciliation & Human-Review Readiness Report — 7 files
+- **phase8a** (`HISTORICAL_BASELINE`): Phase 8A — Real-Defect Evaluation Planning & Final Human-Review Packaging Report — 8 files
+- **phase8b** (`NEGATIVE_RESULT`): Phase 8B — Frozen Five-Product Real-Defect Evaluation Report (MVTec AD1) — 27 files
+- **phase8b1** (`NEGATIVE_RESULT`): Phase 8B.1 — Independent Numerical Integrity, Experimental Validity & Adaptive Fusion Failure Diagnosis — 14 files
+- **phase8b2** (`NEGATIVE_RESULT`): Phase 8B.2 — Versioned CPU-Only Localization Rescoring Report — 15 files
+- **phase8br** (`EXPERIMENTAL`): Phase 8B-R Implementation-Only Recovery Addendum — 12 files
+- **phase8c** (`NEGATIVE_RESULT`): Phase 8C — Representation Bottleneck Analysis, Literature Review & Next-Generation Adaptive Fusion Design — 16 files
+- **phase8d** (`EXPERIMENTAL`): Phase 8D — Matched Branch Normalization and Image-Score Aggregation Report — 14 files
+- **phase8e** (`EXPERIMENTAL`): Phase 8E — Controlled Scale-2 Representation Experiment Report — 13 files
+- **phase8f** (`EXPERIMENTAL`): Phase 8F — DINOv2–CNN Fusion Headroom, Operating-Point Feasibility & Adaptive Design Audit — 19 files
+- **phase8g** (`EXPERIMENTAL`): Phase 8G — Controlled DINOv2 Multi-Depth & CNN Scale-0 Ablation Report — 13 files
+- **phase8h** (`NEGATIVE_RESULT`): Phase 8H — Spatially Adaptive Scale-0 CNN–DINOv2 Fusion Report — 14 files
+- **phase8i** (`NEGATIVE_RESULT`): Phase 8I — Normal-Only Calibration, Low-FPR Recovery & Adaptive Transfer Diagnosis — 17 files
+- **phase8j** (`EXPERIMENTAL`): Phase 8J — Matched-Bank Normal-Only Calibration Report — 13 files
+- **phase8k** (`FINAL_REFERENCE`): Phase 8K Step A.1 — FP32 Bank Recovery Addendum — 30 files
+- **phase8l** (`NEGATIVE_RESULT`): Phase 8L Report — Post-Hoc VisA Integrity, Adaptive-Fusion Transfer, and Missed-Defect Audit — 7 files
+- **phase8m** (`NEGATIVE_RESULT`): Phase 8M Report — Controlled Small-Defect Image-Score Aggregation Study — 15 files
+- **phase8n** (`NEGATIVE_RESULT`): Phase 8N Report — Higher-Resolution 2×2 Tiled `G3_J3` (`896×896`) vs `448×448` Baseline — 9 files
+- **phase8o** (`NEGATIVE_RESULT`): Phase 8O Report — Controlled Overlapping Tiled Inference & Seam Mitigation (`C_OVERLAP_896`) — 15 files
+- **phase8p** (`EXPERIMENTAL`): Phase 8P Report — Paired Audit of Two-Output Pipeline `P1` (`A_448` Decision + `C_OVERLAP_896` Map) — 11 files
+- **phase8q** (`NEGATIVE_RESULT`): Phase 8Q Report — Controlled Adaptive Multi-Resolution CNN–DINOv2 Fusion (Stopped at Dev Screen) — 6 files
+- **phase8q1** (`EXPERIMENTAL`): Phase 8Q.1 Report — Offline Gate Saturation & Reliability Audit (`T1=1.0` vs `T2=2.0`) — 7 files
+- **phase8q2** (`NEGATIVE_RESULT`): Phase 8Q.2 Report — Frozen Real-Defect Localization Evaluation of `Q6` (`T=2.0`) on AD1 — 10 files
+- **phase8r** (`EXPERIMENTAL`): Phase 8R Report — Image-Specific Resolution Weighting vs Matched Within-Product Reassignment — 10 files
+- **phase8s** (`NEGATIVE_RESULT`): Phase 8S Latency Accounting Addendum — 11 files
+- **phase8t** (`FINAL_REFERENCE`): Phase 8T Report — One-Step Stricter Normal-Only Calibration (Rank 58/59) for `S0` and `S3` — 11 files
+- **phase8u** (`NEGATIVE_RESULT`): Phase 8U Report — Phase 8T Closure & Full MVTec AD1 Transfer-Readiness Audit — 7 files
+- **phase8v** (`FINAL_REFERENCE`): Phase 8V Report — Frozen `S0_58` Transfer to Nine Additional Eligible MVTec AD1 Products — 15 files
+- **phase8w** (`FINAL_REFERENCE`): Phase 8W Report — MVTec AD1 Results Consolidation & `toothbrush` Feasibility — 7 files
+- **phase8x** (`FINAL_REFERENCE`): Phase 8X Report — Separately Reported Small-Sample `toothbrush` Evaluation (`S0_TOOTHBRUSH_ALT_29_25`) — 13 files
+- **phase8y** (`EXPERIMENTAL`): phase8y — 9 files
+- **phase9a** (`NEGATIVE_RESULT`): Phase 9A Report — Standalone `S0_58` Inference & Parity Verification — 8 files
+- **phase9a1** (`HISTORICAL_BASELINE`): Phase 9A.1 Report — Recovery of Five `dev_5` `S0_58` Artifact Sets & `carpet` Calibration Parity — 8 files
+- **phase9a2** (`FINAL_REFERENCE`): Phase 9A.2 Report — Frozen Single-Image `S0_58` Replay Against Historical Benchmark — 11 files
+- **phase9b** (`FINAL_REFERENCE`): Phase 9B Report — Evidence-Backed Deterministic Explanations for Verified `S0_58` — 12 files
+- **phase9c1** (`HISTORICAL_BASELINE`): Phase 9C.1 Report — Opt-In Local FastAPI Integration (`POST /v3/predict`) — 7 files
+- **phase9c2** (`NEGATIVE_RESULT`): Phase 9C.2 Report — Opt-In `S0_58` Dashboard Preview & Readiness Audit — 10 files
+- **phase9c3** (`IMPLEMENTED_PREVIEW`): Phase 9C.3 Report — `/v3/predict` Readiness Fixes & Conditional Local GPU Verification — 9 files
+- **phase9c3a** (`IMPLEMENTED_PREVIEW`): Phase 9C.3A Addendum — Offline Browser Fixture, Threshold & Accounting Audit — 3 files
+- **phase9d** (`FINAL_REFERENCE`): Phase 9D Report — Offline Paired Evaluation of Automatic Product Routing vs. Known-Product `S0_58` — 5 files
+- **phase9d1** (`IMPLEMENTED_PREVIEW`): Phase 9D.1 Report — Opt-In Automatic Product Routing for `S0_58` — 13 files
+- **phase9e** (`EXPERIMENTAL`): phase9e — 6 files
+- **phase9f** (`EXPERIMENTAL`): phase9f — 8 files
+- **phase9g** (`EXPERIMENTAL`): phase9g — 5 files

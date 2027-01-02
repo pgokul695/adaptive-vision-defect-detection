@@ -1,0 +1,15 @@
+bib_key,method_or_dataset,source_in_repo,verification_status,notes
+roth2022towards,PatchCore,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Authors/venue/year in repo; verify full author list & DOI before camera-ready"
+defard2021padim,PaDiM,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+batzner2024efficientad,EfficientAD,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+liu2023simplenet,SimpleNet,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+deng2022anomaly,RD4AD,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+zavrtanik2021draem,DRAEM,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+you2022unified,UniAD,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+jeong2023winclip,WinCLIP,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+zhou2024anomalyclip,AnomalyCLIP,docs/phase8c/literature_comparison.csv,PARTIAL_VERIFY_DOI,"Venue/year in repo; verify full author list & DOI"
+damm2025anomalydino,AnomalyDINO,docs/phase8c/literature_comparison.csv,NEEDS_FULL_AUTHOR_VERIFY,"First author & venue in repo; full co-authors/DOI incomplete"
+guo2025dinomaly,Dinomaly,docs/phase8c/literature_comparison.csv,NEEDS_FULL_AUTHOR_VERIFY,"First author & venue in repo; full co-authors/DOI incomplete"
+bergmann2019mvtec,MVTec AD,docs/phase8w/phase8w_report.md,PARTIAL_VERIFY_DOI,"Standard dataset citation; verify DOI"
+zou2022spot,VisA,docs/phase8k/phase8k_report.md,PARTIAL_VERIFY_DOI,"Standard VisA dataset citation; verify DOI"
+

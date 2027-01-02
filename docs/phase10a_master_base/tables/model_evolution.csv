@@ -1,0 +1,9 @@
+stage,model_name,backbones,input_res,norm_and_pool,calibration,status
+1,P0,ResNet-34 / PatchNN,224x224,Raw L2 / max,Global/per-cat 95th,HISTORICAL_BASELINE
+2,D_RELIABILITY_BALANCED,ResNet-50 + Swin-T,448x448,Scalar / max,59-normal C0/C1,NEGATIVE_RESULT
+3,N2_G0_S1,ResNet-50 + Swin-T,448x448,N2 / top-2008,59-normal,EXPERIMENTAL
+4,G3_J3,ResNet-50 + DINOv2 ViT-S/14 [6 11 9],448x448,N2 / top-2008,Rank 57/59 strict >,HISTORICAL_BASELINE (VisA ref)
+5,Q2_EQUAL_STATIC,ResNet-50 + DINOv2 ViT-S/14,448+896 overlap,N2 / 0.5*(A+C),N/A (localization),FINAL_REFERENCE (dev_5 loc)
+6,S0_58,ResNet-50 + DINOv2 ViT-S/14 [6 11 9],448x448,N2 / top-2008,Rank 58/59 strict >,FINAL_REFERENCE (eligible_14 det)
+7,S0_TOOTHBRUSH_ALT_29_25,ResNet-50 + DINOv2 ViT-S/14,448x448,N2 / top-2008,Rank 29/29 (25 fit),SEPARATE_RECIPE
+

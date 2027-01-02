@@ -1,0 +1,7 @@
+gap_id,research_gap,existing_limitation,our_approach,verified_outcome,remaining_gap
+G1,Synthetic-to-real adaptive gate transfer,Learned gates rarely tested against matched static/shuffled controls,Matched static/product-mean/shuffled gate ablations (6H-6M 8H 8Q.2),Static fusion beat learned spatial gates (Q6 trailed Q2 by -0.0204 AP),Real-defect adaptive gating remains open
+G2,Representation bottleneck on tiny defects,ImageNet-1k supervised ResNet+Swin missed 25.4% of dev_5 defects,Paired ResNet-50 (112x112) + DINOv2 ViT-S/14 blocks [6 11 9] + N2 + top-1%,95.52% recall at 3.52% FPR on eligible_14 (0.9922 AUROC),Tiny screw (73.11% recall) & VisA transfer (64.42% recall)
+G3,Normal-only operating-point calibration,AUROC reported without strict <=5% FPR normal-only rank calibration,Rank-58-of-59 strict > calibration on held-out calibration normals,10/14 products individually meet 90/5; 439/455 TN on eligible_14,Small-sample categories (toothbrush n_cal=29) need alternate recipe
+G4,Faithful non-hallucinating XAI,VLM narratives truncate/hallucinate probabilities and rules,Deterministic additive top-2008 explainer + schema/grounding validator,1683/1683 (100%) numerical validity in Phase 9B,Human evaluation NOT CONDUCTED
+G5,End-to-end routed + selective typing,Stage 3 evaluated in isolation with GT crops or full images,Paired E0-E3 evaluation + F2 guided-crop + nested-CV margin abstention,F2 raised joint typing +10.99 pp (70.93%) but selective display hit 86.12% < 90%,Stage 3 kept disabled (typing_status=not_run)
+

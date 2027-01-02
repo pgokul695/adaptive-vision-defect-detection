@@ -1,0 +1,27 @@
+phase: "9G"
+title: "Selective Defect-Name Display Evaluation for F2 vs F0 under Routed S0_58 Alarms"
+study_type: "nested_group_disjoint_cv_on_exposed_mvtec_ad1"
+independent_validation: false
+alarm_population:
+  total_alarms: 1189
+  correctly_routed_defects: 1172
+  misrouted_defects: 1
+  normal_false_alarms: 16
+arms:
+  F0: "Full-image RGB (2048-d)"
+  F2: "Full-image RGB + S0_58-guided crop (4096-d)"
+abstention_rule:
+  score_definition: "top1 - top2 of raw LogisticRegression.decision_function (2*abs(s) if binary); not calibrated probabilities"
+  inner_cv_selection: "Inside each outer training fold (4 inner folds), select smallest margin cutoff achieving inner OOF precision >= 0.90 (displayed >= 1), else +inf (abstain all)"
+  display_condition: "margin >= cutoff"
+  incorrect_display_rules:
+    - "Any defect name displayed on a normal false alarm counts as incorrect"
+    - "Any defect name displayed on a misrouted defect (missing_cable/006.png -> metal_nut) counts as incorrect"
+exploratory_screen:
+  min_precision_among_displayed: 0.90
+  min_alarm_coverage: 0.50
+bootstrap:
+  replicates: 2000
+  seed: 42
+human_evaluation: "NOT CONDUCTED"
+

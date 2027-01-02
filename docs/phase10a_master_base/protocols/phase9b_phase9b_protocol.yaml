@@ -1,0 +1,25 @@
+phase: "Phase 9B"
+title: "Evidence-Backed Deterministic Explanations for Verified S0_58 Detector"
+status: "FROZEN_BEFORE_AUDIT"
+
+scope:
+  input_source: "Sealed Phase 9A.2 predictions (runs/phase9a2/predictions/{cat}_replay.npz, 1,683 AD1 test sources)"
+  human_evaluation: "NOT CONDUCTED"
+  restrictions: "No new backbone inference, training, threshold changes, automatic routing, Stage 3 typing, Q2 fusion, toothbrush, VisA, AD2, Gemini, reviewer contact, or backend/dashboard/production changes"
+
+evidence_contract:
+  detector_id: "S0_58_A448_G3"
+  score_rule: "S1 top-k mean (k=2008 of 200,704 pixels on 448x448 float32 map, computed in float64)"
+  decision_rule: "strict > tau (rank 58 of 59)"
+  additive_reconstruction_tolerance: 1.0e-5
+  tie_disclosure: "Detect ties at kth cutoff value; disclose non-uniqueness when ties cross the kth boundary"
+  scale_attribution: "UNAVAILABLE (Phase 9A.2 archives fused 448x448 maps only; no per-scale pre-fusion maps)"
+  display_region_rule: ">= 0.85 * peak_value connected component containing peak (distinct from top-2008 scoring support; neither is a defect segmentation mask)"
+  coordinate_mapping: "PairedTransform(448x448) inverse linear scaling to (orig_height, orig_width)"
+  forbidden_in_inspector_text: ["ground truth", "mask area", "defect names", "file paths", "TP/FP/TN/FN", "confidence", "defect probability", "defect-free", "percentage of the image damaged"]
+
+resource_limits:
+  mode: "CPU-only streaming one category at a time"
+  max_rss_gib: 8.0
+  min_disk_free_gib: 15.0
+

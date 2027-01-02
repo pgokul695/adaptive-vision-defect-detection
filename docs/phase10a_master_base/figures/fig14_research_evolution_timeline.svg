@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="220" viewBox="0 0 740 220">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="370" y="28" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#111827">Research Evolution Timeline (Phases 1 to 10A)</text>
+<rect x="25" y="65" width="150" height="110" rx="8" fill="#f0f7ff" stroke="#0072B2" stroke-width="2"/>
+<text x="100" y="107" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Phases 1-5B</text>
+<text x="100" y="131" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Router & P0 Baseline</text>
+<line x1="175" y1="120" x2="194" y2="120" stroke="#334155" stroke-width="2"/>
+<polygon points="200,120 192,116 192,124" fill="#334155"/>
+<rect x="200" y="65" width="150" height="110" rx="8" fill="#f0f7ff" stroke="#0072B2" stroke-width="2"/>
+<text x="275" y="107" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Phases 6G-8B.2</text>
+<text x="275" y="131" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Adaptive Gate Audit</text>
+<line x1="350" y1="120" x2="369" y2="120" stroke="#334155" stroke-width="2"/>
+<polygon points="375,120 367,116 367,124" fill="#334155"/>
+<rect x="375" y="65" width="150" height="110" rx="8" fill="#f0f7ff" stroke="#0072B2" stroke-width="2"/>
+<text x="450" y="107" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Phases 8C-8X</text>
+<text x="450" y="131" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">DINOv2 + S0_58</text>
+<line x1="525" y1="120" x2="544" y2="120" stroke="#334155" stroke-width="2"/>
+<polygon points="550,120 542,116 542,124" fill="#334155"/>
+<rect x="550" y="65" width="150" height="110" rx="8" fill="#f0f7ff" stroke="#0072B2" stroke-width="2"/>
+<text x="625" y="107" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0f172a">Phases 9A-9G</text>
+<text x="625" y="131" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">XAI, v3, Routing, Typing</text>
+</svg>

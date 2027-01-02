@@ -1,0 +1,16 @@
+phase,arm,population,key_change,metric_1_name,metric_1_val,metric_2_name,metric_2_val,decision
+8B.2,FIXED_0010_NN,dev_5 (599),Fixed 0.0010 CNN-Swin blend,Macro Img AUROC,0.8517,Macro Native AP,0.3642,Baseline
+8B.2,D_MEAN_S2,dev_5 (599),Equal mean scale-2 CNN-Swin,Macro Img AUROC,0.8492,Macro Per-Img AP,0.5295,Baseline
+8B.2,D_RELIABILITY_BALANCED,dev_5 (599),Synthetic reliability gate,Macro Per-Img AP,0.5158,Diff vs D_MEAN_S2,-0.01366,NEGATIVE_RESULT
+8D,N2_G0_S1,dev_5 (599),N2 tail-rank + top-2008 pooling,Macro Img AUROC,0.9204,TP / FP,323/437 / 15/162,Advance
+8H,G3,dev_5 (599),ResNet-50 + DINOv2 ViT-S/14 [6 11 9],TP / FP,399/437 / 19/162,Oracle TP (<=8 FP),407/437,Advance
+8H,G2,dev_5 (599),Learned spatial CNN-DINOv2 gate,TP / FP,397/437 / 23/162,Oracle TP (<=8 FP),406/437,NEGATIVE_RESULT
+8J,G3_J3,dev_5 (599),59-normal calibration rank 57/59,TP / FP,403/437 / 17/162,Macro Img AUROC,0.980307,Baseline
+8Q.2,Q2_EQUAL_STATIC,dev_5 (403 det),0.5*A_448 + 0.5*C_896 equal blend,Def-Img AP (403),0.786025,Def-Img AP (437),0.771985,FINAL_LOCALIZATION_REF
+8Q.2,Q6_T2,dev_5 (403 det),Multi-res adaptive gate T=2.0,Def-Img AP (403),0.765630,Diff vs Q2,-0.020395,NEGATIVE_RESULT
+8T/8V/8W,S0_58,eligible_14 (1683),G3 + N2 + S1 + rank 58/59 strict >,Pooled Recall,0.955212,Pooled FPR,0.035165,FINAL_DETECTION_REF
+8X,S0_TOOTHBRUSH_ALT_29_25,toothbrush (42),25 fit / 29 cal rank 29/29,TP / FP,30/30 / 2/12,Pooled FPR,0.166667,SEPARATE_RECIPE
+8K,G3_J3,VisA (2162),Sealed external rank 57/59,Pooled Recall,0.644167,Pooled FPR,0.048857,EXTERNAL_VALIDATION
+9F,F0 / F1 / F2,eligible_14 (1228 def),Full vs Control-Crop vs S0_58-Crop,Joint Typing (F2),0.709283,F2-F0 Diff,+0.1099,Advance (OOF)
+9G,F2_selective,E3 alarms (1189),Nested-CV margin abstention,Precision (Disp),0.861199,Alarm Coverage,0.266611,FAIL_SCREEN
+

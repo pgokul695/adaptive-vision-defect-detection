@@ -1,0 +1,6 @@
+population,products,defects,normals,total,recipe,exposure
+dev_5,5,437,162,599,S0_58,Exposed AD1
+additional_9,9,791,293,1084,S0_58,Exposed AD1
+eligible_14,14,1228,455,1683,S0_58,Exposed AD1
+toothbrush,1,30,12,42,S0_TOOTHBRUSH_ALT_29_25,Exposed AD1
+VisA,12,1200,962,2162,G3_J3,Project-level holdout

@@ -1,0 +1,15 @@
+{
+  "all_passed": true,
+  "checks": {
+    "confusion_matrix_eligible_14": true,
+    "confusion_matrix_additional_9_plus_dev_5": true,
+    "metric_arithmetic_eligible_14": true,
+    "visa_counts": true,
+    "routing_counts": true,
+    "typing_counts": true,
+    "all_24_figures_cataloged": true,
+    "no_absolute_paths_or_secrets_in_master_kb": true,
+    "zip_integrity": true
+  },
+  "zip_size_bytes": 2011999
+}

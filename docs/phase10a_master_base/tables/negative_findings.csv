@@ -1,0 +1,9 @@
+finding_id,phase,hypothesis_tested,negative_outcome,evidence_ref
+NF1,6H-6M / 8B.2,Synthetic reliability gate improves real-defect AP over mean fusion,D_RELIABILITY_BALANCED trailed D_MEAN_S2 by -0.013660 AP [-0.019807 -0.007775],docs/phase8b2/
+NF2,8H,Learned spatial CNN-DINOv2 gate G2 beats fixed G3,G2 (397 TP / 23 FP) trailed G3 (399 TP / 19 FP),docs/phase8h/
+NF3,8Q.1 / 8Q.2,Multi-res adaptive gate Q6 T=2 beats equal blend Q2,Q6 T=2 trailed Q2_EQUAL_STATIC by -0.020395 AP [-0.024764 -0.016258],docs/phase8q2/paired_bootstrap.json
+NF4,8N / 8O,Non-overlapping or overlapping 896x896 improves image detection over A_448,B_TILED_896 (391/22) and C_OVERLAP_896 (378/18) trailed A_448 (403/17),docs/phase8p/
+NF5,7B.1 / 7B.2,Gemini Flash-Lite / Helium generate grounded XAI JSON reliably,7B.1: 0/16 valid (MAX_TOKENS/errors); 7B.2: Flash-Lite grounding fail & Helium 503,docs/phase7b2c/
+NF6,9G,F2 selective margin display meets >=90% precision at >=50% coverage,F2 achieved 86.12% precision at 26.66% coverage (only 2/14 products passed),docs/phase9g/phase9g_summary.json
+NF7,8K,G3_J3 meets >=90% recall at <=5% FPR on external VisA,G3_J3 achieved 64.42% recall (773/1200) at 4.89% FPR (47/962),docs/phase8k/step_b_report.md
+

@@ -1,0 +1,7 @@
+{
+  "phase": "9D.1",
+  "api_contract_sha256": "e72670cfd498f8d2a6c712347b57589ff65e81195edfa150b52bc829fafff90a",
+  "router_sha256": "a33d87203454ad7da782aaef590c19cca9d415d7fd90e4c998748f093c87a6b7",
+  "phase9d_protocol_lock_sha256": "b540056ad1e4c815bee509bfa43d637fd30f2047e5bc939b9db752d76fb28fc5",
+  "phase9a2_prediction_seal_sha256": "c8726dcd8fe83527948b9156977182a5be9c89904f088e2e04912eea74c52cff"
+}
