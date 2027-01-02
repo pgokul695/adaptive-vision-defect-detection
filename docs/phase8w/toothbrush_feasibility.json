@@ -1,0 +1,52 @@
+{
+  "official_train_good_unique": 60,
+  "proposed_split": {
+    "val_nominal_preserved": 6,
+    "calib_reserved": 29,
+    "fit_sources": 25
+  },
+  "calibration_rule": "strict > max(29 normals) [rank 29/29]",
+  "nominal_conformal_exceedance": "1/30 (3.33%)",
+  "reproduces_rank_58_of_59": false,
+  "bank_sampler_behavior": "np.random.Generator.choice(total_p, size=min(16384, total_p), replace=False) \u2014 never duplicates, silently shrinks below 16,384",
+  "scales": {
+    "s0_cnn": {
+      "grid": "112x112",
+      "patches_per_image": 12544,
+      "unique_before_exclusion": 313600,
+      "unique_after_1_query_exclusion": 301056,
+      "sampler_actual_size_min_16384": 16384,
+      "meets_16384_unique_without_duplication": true
+    },
+    "s1_b6": {
+      "grid": "56x56",
+      "patches_per_image": 3136,
+      "unique_before_exclusion": 78400,
+      "unique_after_1_query_exclusion": 75264,
+      "sampler_actual_size_min_16384": 16384,
+      "meets_16384_unique_without_duplication": true
+    },
+    "s2_b11": {
+      "grid": "28x28",
+      "patches_per_image": 784,
+      "unique_before_exclusion": 19600,
+      "unique_after_1_query_exclusion": 18816,
+      "sampler_actual_size_min_16384": 16384,
+      "meets_16384_unique_without_duplication": true
+    },
+    "s3_b9": {
+      "grid": "14x14",
+      "patches_per_image": 196,
+      "unique_before_exclusion": 4900,
+      "unique_after_1_query_exclusion": 4704,
+      "sampler_actual_size_min_16384": 4900,
+      "meets_16384_unique_without_duplication": false
+    }
+  },
+  "blocked_scales": [
+    "s3_b9"
+  ],
+  "exact_s0_58_feasible": false,
+  "min_fit_sources_needed_for_16384_at_14x14": 84,
+  "smallest_necessary_recipe_change": "If evaluated separately as S0_TOOTHBRUSH_ALT_29_25 (never labeled S0_58), explicitly predeclare s3_b9 bank_size=4900 (all 25x196 patches, 4704 per LOSO query) and 29-normal strict > max calibration (1/30=3.33%)."
+}

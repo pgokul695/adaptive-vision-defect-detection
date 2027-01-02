@@ -1,0 +1,15 @@
+subset,category,tp,fn,fp,tn,recall,fpr,auroc,pauroc_0_05,meets_90_5
+additional_9,bottle,63,0,1,19,1.0,0.05,1.0,1.0,True
+additional_9,carpet,89,0,2,26,1.0,0.071429,1.0,1.0,False
+additional_9,hazelnut,69,1,0,40,0.985714,0.0,1.0,1.0,True
+additional_9,leather,92,0,1,31,1.0,0.03125,1.0,1.0,True
+additional_9,metal_nut,93,0,0,22,1.0,0.0,1.0,1.0,True
+additional_9,pill,132,9,0,26,0.93617,0.0,0.995908,0.973422,True
+additional_9,tile,84,0,0,33,1.0,0.0,1.0,1.0,True
+additional_9,transistor,39,1,2,58,0.975,0.033333,0.995833,0.957265,True
+additional_9,zipper,118,1,3,29,0.991597,0.09375,0.997111,0.991381,False
+dev_5,screw,87,32,2,39,0.731092,0.04878,0.918836,0.810281,False
+dev_5,cable,87,5,0,58,0.945652,0.0,0.993066,0.972129,True
+dev_5,grid,57,0,1,20,1.0,0.047619,1.0,1.0,True
+dev_5,capsule,103,6,1,22,0.944954,0.043478,0.994017,0.966044,True
+dev_5,wood,60,0,3,16,1.0,0.157895,0.995614,0.965812,False
