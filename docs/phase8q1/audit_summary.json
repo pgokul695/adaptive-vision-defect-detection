@@ -1,0 +1,46 @@
+{
+  "n_nonempty_syn": 160,
+  "n_empty_syn_224": 7,
+  "t1_repro": {
+    "gate_mean": 0.5520387291908264,
+    "within_img_std": 0.4105449914932251,
+    "sat_frac": 0.5942023001191494,
+    "bal_acc": 0.9381739673615507
+  },
+  "t2_gate_mean": 0.537199,
+  "t2_within_img_std": 0.329703,
+  "t2_sat_frac": 0.179972,
+  "t2_branch_acc_interior": 0.949803,
+  "paired_bootstrap": {
+    "T2_minus_Q6_T1_SPATIAL": {
+      "macro_diff": -0.000527,
+      "ci95": [
+        -0.004587,
+        0.003126
+      ]
+    },
+    "T2_minus_Q4_LEARNED_PRODUCT": {
+      "macro_diff": 0.036795,
+      "ci95": [
+        0.015291,
+        0.06036
+      ]
+    },
+    "T2_minus_Q6_T2_IMAGE_MEAN": {
+      "macro_diff": 0.037535,
+      "ci95": [
+        0.02212,
+        0.054245
+      ]
+    },
+    "T2_minus_Q6_T2_SHUFFLED": {
+      "macro_diff": 0.072123,
+      "ci95": [
+        0.044779,
+        0.100638
+      ]
+    }
+  },
+  "t2_screen_passed": true,
+  "peak_rss_gib": 4.657
+}

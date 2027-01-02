@@ -1,0 +1,26 @@
+phase: "Phase 8Q.1"
+title: "Offline Gate Saturation and Reliability Audit (T1=1.0 vs T2=2.0 on dev_val)"
+status: "FROZEN_BEFORE_T2_OUTCOMES"
+
+scope:
+  dataset: "MVTec AD1 dev_val only (167 source-disjoint rebuilt_fit images: 167 clean + 167 synthetic)"
+  study_type: "Exploratory offline analysis of saved Phase 8Q checkpoint (dev_val already inspected; NOT independent replication)"
+  restrictions: "Zero --eval-test, zero test_final access, zero VisA/AD2/Gemini, zero retraining, zero temperature sweeps"
+
+arms:
+  T1: "Original Phase 8Q ResolutionSpatialGate checkpoint (temperature=1.0)"
+  T2: "Identical checkpoint with pre-sigmoid clamped logits divided by 2.0 (temperature=2.0)"
+
+decision_rule_for_t2:
+  original_8q_dev_screen:
+    - "0.10 <= dev_gate_mean <= 0.90"
+    - "dev_within_img_std >= 0.03"
+    - "dev_saturation_frac <= 0.50"
+    - "T2 dev AP > Q6_SHUFFLED(T2) and > Q6_IMAGE_MEAN(T2)"
+  additional_safeguards:
+    - "T2 - T1 macro synthetic AP >= -0.005"
+    - "T2 - T1 tiny/thin AP >= -0.005"
+    - "T2 dev AP > Q4_LEARNED_PRODUCT"
+  on_fail: "Retain P1 (A_448 decision + C_OVERLAP_896 map) as two-output reference; do not try T3 or retrain"
+  on_pass: "Recommend whether to request a separately approved frozen AD1 real-defect evaluation (do not execute)"
+
