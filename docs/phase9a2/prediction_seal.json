@@ -1,0 +1,61 @@
+{
+  "categories": {
+    "screw": {
+      "n_test": 160,
+      "sha256": "cfbe9ff5d46c64ce190da84e81bc56bac1c71da4db92be8768e54fb0f87dbb96"
+    },
+    "cable": {
+      "n_test": 150,
+      "sha256": "f7213b0ff54866e9fcd919e1fbe73c7152cefc7542a42e0f02248616b6f452ca"
+    },
+    "grid": {
+      "n_test": 78,
+      "sha256": "8b77ffccfc32f724a661b6593a8e6d4c237a5542119e122b4a3abe861d8aab14"
+    },
+    "capsule": {
+      "n_test": 132,
+      "sha256": "5c3269cde94b42f1bd1b9e4938e9949818950199773ef60bb97ff4c23ed9e70a"
+    },
+    "wood": {
+      "n_test": 79,
+      "sha256": "5c7314f0a750e0c1fb096e408ac2d605399b4efeaa6e67b8d3e155f233c07a03"
+    },
+    "bottle": {
+      "n_test": 83,
+      "sha256": "a207fc66409918c02a78cfd998fd79fd517b13264f2224345d9a0371a661c42e"
+    },
+    "carpet": {
+      "n_test": 117,
+      "sha256": "e6dc3f43c76397c49299ea85da977d23c4eb5c1a95fbd882cc192a1e32497eeb"
+    },
+    "hazelnut": {
+      "n_test": 110,
+      "sha256": "5583b173436ae50e6855bacbc740bd3c7bcd78f13488d0448684ca8304765abe"
+    },
+    "leather": {
+      "n_test": 124,
+      "sha256": "2a532d5cf54d85cfc2f13e4e85d8adc9d2671ad2397fe9ed05063f68185db0d1"
+    },
+    "metal_nut": {
+      "n_test": 115,
+      "sha256": "1c6dc6c3873cd62923ed57d45775be1087792b0435557a53610d4fe306ec12b9"
+    },
+    "pill": {
+      "n_test": 167,
+      "sha256": "360802efa99428e6f4e1513ba29e9e3f37e93253b494a7fa0f94bda98a1b2d8a"
+    },
+    "tile": {
+      "n_test": 117,
+      "sha256": "a07e305c4a604eeff034ade11c422780c933ac805f59ea014e805f9556486033"
+    },
+    "transistor": {
+      "n_test": 100,
+      "sha256": "7056a53ead21fe5476db27a9534a01acb8a4cb5bef5d76627379d384bcfa4f00"
+    },
+    "zipper": {
+      "n_test": 151,
+      "sha256": "c1750601cb01b431c2ee959bff16220b11e072257d7e8b8d159077856c6355f5"
+    }
+  },
+  "total_predicted": 1683
+}

@@ -1,0 +1,68 @@
+{
+  "dev_5": {
+    "screw": {
+      "n_test": 160,
+      "score_ref": "runs/phase8j/cache/screw/rebuilt_scores.npz",
+      "map_ref": "runs/phase8m/maps/screw/g3_j3_maps.npz"
+    },
+    "cable": {
+      "n_test": 150,
+      "score_ref": "runs/phase8j/cache/cable/rebuilt_scores.npz",
+      "map_ref": "runs/phase8m/maps/cable/g3_j3_maps.npz"
+    },
+    "grid": {
+      "n_test": 78,
+      "score_ref": "runs/phase8j/cache/grid/rebuilt_scores.npz",
+      "map_ref": "runs/phase8m/maps/grid/g3_j3_maps.npz"
+    },
+    "capsule": {
+      "n_test": 132,
+      "score_ref": "runs/phase8j/cache/capsule/rebuilt_scores.npz",
+      "map_ref": "runs/phase8m/maps/capsule/g3_j3_maps.npz"
+    },
+    "wood": {
+      "n_test": 79,
+      "score_ref": "runs/phase8j/cache/wood/rebuilt_scores.npz",
+      "map_ref": "runs/phase8m/maps/wood/g3_j3_maps.npz"
+    }
+  },
+  "additional_9": {
+    "bottle": {
+      "n_test": 83,
+      "score_and_map_ref": "runs/phase8v/predictions/bottle_test_preds.npz"
+    },
+    "carpet": {
+      "n_test": 117,
+      "score_and_map_ref": "runs/phase8v/predictions/carpet_test_preds.npz"
+    },
+    "hazelnut": {
+      "n_test": 110,
+      "score_and_map_ref": "runs/phase8v/predictions/hazelnut_test_preds.npz"
+    },
+    "leather": {
+      "n_test": 124,
+      "score_and_map_ref": "runs/phase8v/predictions/leather_test_preds.npz"
+    },
+    "metal_nut": {
+      "n_test": 115,
+      "score_and_map_ref": "runs/phase8v/predictions/metal_nut_test_preds.npz"
+    },
+    "pill": {
+      "n_test": 167,
+      "score_and_map_ref": "runs/phase8v/predictions/pill_test_preds.npz"
+    },
+    "tile": {
+      "n_test": 117,
+      "score_and_map_ref": "runs/phase8v/predictions/tile_test_preds.npz"
+    },
+    "transistor": {
+      "n_test": 100,
+      "score_and_map_ref": "runs/phase8v/predictions/transistor_test_preds.npz"
+    },
+    "zipper": {
+      "n_test": 151,
+      "score_and_map_ref": "runs/phase8v/predictions/zipper_test_preds.npz"
+    }
+  },
+  "total_test_sources": 1683
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "dev_5": {
+    "tp": 394,
+    "fn": 43,
+    "fp": 7,
+    "tn": 155,
+    "decision_mismatches": 0
+  },
+  "additional_9": {
+    "tp": 779,
+    "fn": 12,
+    "fp": 9,
+    "tn": 284,
+    "decision_mismatches": 0
+  },
+  "eligible_14": {
+    "tp": 1173,
+    "fn": 55,
+    "fp": 16,
+    "tn": 439,
+    "decision_mismatches": 0
+  },
+  "pooled_recall_14": 0.955212,
+  "pooled_fpr_14": 0.035165,
+  "discrepancies": []
+}

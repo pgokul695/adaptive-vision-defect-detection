@@ -1,0 +1,16 @@
+{
+  "locked_at": "2027-01-02T18:57:04+05:30",
+  "env": {
+    "python": "3.11.5",
+    "torch": "2.13.0+cu130",
+    "timm": "1.0.28"
+  },
+  "files": {
+    "docs/phase9a2/phase9a2_protocol.yaml": "f0c16fe05bcf2b28b83c689569f0ed1fc201aeee5387a8c3a12228c575b482cd",
+    "docs/phase9a2/reconciliation_9a1.json": "5d88aa547a2a973159739fb1b5076772b336e5e77dc6138d62fc54566bb7340c",
+    "docs/phase9a2/reference_inventory.json": "dde36c0c9adf946e3ed556dacc70055b6442fa49e14397aaf596270b1a95e4c8",
+    "model/stage2/phase9a2_replay.py": "54c51baaa03e0463c7e9e48d21f336a5599e1114617827ddbb2ea1d09c41dce6",
+    "model/stage5/s0_58_adapter.py": "d03a87eb8cca007021854a5845f3a5818f455bfa72bc0d78cfd69e1f6cc21e28",
+    "tests/test_phase9a2_replay.py": "8ad6938265a4f8ec766495c8b0a41ae2cf54fa3cb08fde484f80932724a6e36d"
+  }
+}

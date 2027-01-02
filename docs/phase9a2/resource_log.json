@@ -1,0 +1,10 @@
+{
+  "cold_start_sec": 1.2724,
+  "total_replay_sec": 589.19,
+  "warmed_single_image_p50_ms": 339.39,
+  "warmed_single_image_p95_ms": 376.74,
+  "product_switch_mean_ms": 738.46,
+  "peak_vram_mb": 532.64,
+  "peak_rss_gib": 1.859,
+  "free_disk_gib": 42.19
+}

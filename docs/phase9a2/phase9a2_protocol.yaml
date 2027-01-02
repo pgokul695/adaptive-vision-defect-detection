@@ -1,0 +1,27 @@
+phase: "Phase 9A.2"
+title: "Frozen Single-Image Inference Replay Against Historical S0_58 Benchmark (1,683 AD1 Test Sources)"
+status: "FROZEN_BEFORE_TEST_REPLAY"
+
+scope:
+  population: "1,683 eligible MVTec AD1 test sources across 14 products (dev_5=599, additional_9=1,084)"
+  study_type: "Reproducibility verification of S058Adapter (NOT new validation)"
+  restrictions: "No new bank fitting, recalibration, toothbrush, automatic routing, Stage 3 typing, Q2 fusion, VisA, AD2, Gemini, human review, or backend/dashboard/production edits"
+
+tolerances:
+  score_max_abs_diff: 1.0e-5
+  decision_mismatches: 0
+  map_448_max_abs_diff: 1.0e-4
+  map_tolerance_justification: "FP16 query round-trip (.contiguous().half().float()) + FP32 1-NN and bilinear resize; expected 0.0 against 8M/8V and <=1e-5 against 8J"
+
+expected_confusion_counts:
+  dev_5: "394 TP / 43 FN / 7 FP / 155 TN"
+  additional_9: "779 TP / 12 FN / 9 FP / 284 TN"
+  eligible_14: "1,173 TP / 55 FN / 16 FP / 439 TN (95.52% pooled recall, 3.52% pooled FPR)"
+
+resource_limits:
+  max_gpu_min: 90.0
+  max_wall_min: 180.0
+  max_vram_gib: 3.5
+  max_rss_gib: 8.0
+  min_disk_free_gib: 15.0
+

@@ -1,0 +1,82 @@
+{
+  "screw": {
+    "origin": "reconstructed_phase9a1",
+    "max_diff_vs_8m_map": 0.0,
+    "max_diff_vs_8j_sc": 6.552948894622546e-07,
+    "ties_eq_tau": 1,
+    "original_8j_8m_bank_bytes_available": false
+  },
+  "cable": {
+    "origin": "reconstructed_phase9a1",
+    "max_diff_vs_8m_map": 0.0,
+    "max_diff_vs_8j_sc": 3.91110956066143e-07,
+    "ties_eq_tau": 1,
+    "original_8j_8m_bank_bytes_available": false
+  },
+  "grid": {
+    "origin": "reconstructed_phase9a1",
+    "max_diff_vs_8m_map": 0.0,
+    "max_diff_vs_8j_sc": 2.379436416788394e-07,
+    "ties_eq_tau": 1,
+    "original_8j_8m_bank_bytes_available": false
+  },
+  "capsule": {
+    "origin": "reconstructed_phase9a1",
+    "max_diff_vs_8m_map": 0.0,
+    "max_diff_vs_8j_sc": 5.15663291622559e-07,
+    "ties_eq_tau": 1,
+    "original_8j_8m_bank_bytes_available": false
+  },
+  "wood": {
+    "origin": "reconstructed_phase9a1",
+    "max_diff_vs_8m_map": 0.0,
+    "max_diff_vs_8j_sc": 3.2105768799084444e-07,
+    "ties_eq_tau": 1,
+    "original_8j_8m_bank_bytes_available": false
+  },
+  "bottle": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "carpet": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "hazelnut": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "leather": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "metal_nut": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "pill": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "tile": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "transistor": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  },
+  "zipper": {
+    "origin": "historical_phase8v",
+    "ties_eq_tau": 1,
+    "original_bank_bytes_available": true
+  }
+}
