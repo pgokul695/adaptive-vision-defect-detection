@@ -1,0 +1,56 @@
+[
+  {
+    "category": "screw",
+    "resumed": true,
+    "artifact_origin": "reconstructed_phase9a1",
+    "bank_sha256": "50e04267dd7a42eeed45748800984bd6393fd0d38e672c185ea200c730e0850f"
+  },
+  {
+    "category": "cable",
+    "elapsed_s": 98.28,
+    "n_fit": 143,
+    "n_cal": 59,
+    "replay_max_abs_diff": 0.0,
+    "peak_vram_mb": 191.02,
+    "peak_rss_gib": 2.843,
+    "bank_sha256": "de14df877d283e2509707e039eeae65272362c617d567f662a2ea2f471a9cba3",
+    "artifact_origin": "reconstructed_phase9a1",
+    "max_abs_diff_vs_8j_exp_sc": 3.91110956066143e-07
+  },
+  {
+    "category": "grid",
+    "elapsed_s": 105.87,
+    "n_fit": 179,
+    "n_cal": 59,
+    "replay_max_abs_diff": 0.0,
+    "peak_vram_mb": 191.02,
+    "peak_rss_gib": 3.149,
+    "bank_sha256": "ed69f5d50da7ccd051aa3948f933bd88e77534feadf7a77f628ff81871753bd7",
+    "artifact_origin": "reconstructed_phase9a1",
+    "max_abs_diff_vs_8j_exp_sc": 2.379436416788394e-07
+  },
+  {
+    "category": "capsule",
+    "elapsed_s": 95.09,
+    "n_fit": 138,
+    "n_cal": 59,
+    "replay_max_abs_diff": 0.0,
+    "peak_vram_mb": 191.24,
+    "peak_rss_gib": 3.149,
+    "bank_sha256": "fc796bc4ceb3a4afee67d37c2dfea13708725aab5dae4e2b251bac25ff8e9923",
+    "artifact_origin": "reconstructed_phase9a1",
+    "max_abs_diff_vs_8j_exp_sc": 5.15663291622559e-07
+  },
+  {
+    "category": "wood",
+    "elapsed_s": 105.05,
+    "n_fit": 163,
+    "n_cal": 59,
+    "replay_max_abs_diff": 0.0,
+    "peak_vram_mb": 191.45,
+    "peak_rss_gib": 3.149,
+    "bank_sha256": "66e4e22e8e028c024d8ffd1cc0cfa19e4741bd4137d6ed602f5523d16c361e76",
+    "artifact_origin": "reconstructed_phase9a1",
+    "max_abs_diff_vs_8j_exp_sc": 3.2105768799084444e-07
+  }
+]

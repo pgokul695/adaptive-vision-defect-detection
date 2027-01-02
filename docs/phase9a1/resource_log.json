@@ -1,0 +1,9 @@
+{
+  "verify_826_duration_sec": 294.2,
+  "total_sources_verified": 826,
+  "total_decision_mismatches": 0,
+  "max_abs_score_diff_all_14": 0.0,
+  "repeat_after_eviction_exact_match": true,
+  "peak_rss_gib": 1.631,
+  "free_disk_gib": 43.44
+}

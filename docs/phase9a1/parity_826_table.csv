@@ -1,0 +1,15 @@
+category,origin,n_calib,exact_zero_diff_count,max_abs_score_diff,boundary_ties_eq_tau,decision_mismatches
+screw,reconstructed_phase9a1,59,59,0.0,1,0
+cable,reconstructed_phase9a1,59,59,0.0,1,0
+grid,reconstructed_phase9a1,59,59,0.0,1,0
+capsule,reconstructed_phase9a1,59,59,0.0,1,0
+wood,reconstructed_phase9a1,59,59,0.0,1,0
+bottle,historical_phase8v,59,59,0.0,1,0
+carpet,historical_phase8v,59,59,0.0,1,0
+hazelnut,historical_phase8v,59,59,0.0,1,0
+leather,historical_phase8v,59,59,0.0,1,0
+metal_nut,historical_phase8v,59,59,0.0,1,0
+pill,historical_phase8v,59,59,0.0,1,0
+tile,historical_phase8v,59,59,0.0,1,0
+transistor,historical_phase8v,59,59,0.0,1,0
+zipper,historical_phase8v,59,59,0.0,1,0

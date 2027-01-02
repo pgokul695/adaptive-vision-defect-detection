@@ -1,0 +1,10 @@
+{
+  "locked_at": "2027-01-02T17:41:52+05:30",
+  "files": {
+    "docs/phase9a1/phase9a1_protocol.yaml": "8f13c7786cfd49c46edade8532add39d85c3117ed3e386d393246c6cf3d6d76b",
+    "model/stage2/phase9a1_recover.py": "0b52712b7f2a29c807233964eedcf02f073f875a05c8feb76230eb4d17b5a9d3",
+    "model/stage5/s0_58_adapter.py": "d03a87eb8cca007021854a5845f3a5818f455bfa72bc0d78cfd69e1f6cc21e28",
+    "tests/test_phase9a1_recovery.py": "41c227c85f7ab7e7b835a50d55598885b2e3c38c74da398e3d619547ff8e99c6",
+    "docs/phase8j/nominal_source_inventory.json": "289a77dbb882819090f73f2496242f609c02e73d9ca1a3988b04b4e998dd8143"
+  }
+}

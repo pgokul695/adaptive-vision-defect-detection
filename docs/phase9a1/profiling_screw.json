@@ -1,0 +1,14 @@
+{
+  "category": "screw",
+  "elapsed_s": 130.04,
+  "n_fit": 229,
+  "n_cal": 59,
+  "replay_max_abs_diff": 0.0,
+  "peak_vram_mb": 191.5,
+  "peak_rss_gib": 3.565,
+  "bank_sha256": "50e04267dd7a42eeed45748800984bd6393fd0d38e672c185ea200c730e0850f",
+  "artifact_origin": "reconstructed_phase9a1",
+  "max_abs_diff_vs_8j_exp_sc": 6.552948894622546e-07,
+  "projected_5cat_gpu_min": 10.84,
+  "free_disk_gib": 44.01
+}

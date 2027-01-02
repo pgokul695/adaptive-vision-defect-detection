@@ -1,0 +1,33 @@
+phase: "Phase 9A.1"
+title: "Recover Five Missing dev_5 S0_58 Artifact Sets and Resolve Carpet Calibration Parity"
+status: "FROZEN_BEFORE_RECOVERY"
+
+scope:
+  authorized_data: "Training-normal (rebuilt_fit) and calibration-normal (59 per product) sources ONLY"
+  restrictions: "No AD1 test replay, test maps/labels, VisA, AD2, Gemini, human review, production changes, or dashboard edits; preserve Phase 9A failed run"
+
+diagnosis_first:
+  target: "carpet (59 calibration normals, rank-58 boundary source vs non-boundary control)"
+  requirement: "Identify exact first differing stage; resolve via documented historical behavior for all products (no category-specific exceptions or epsilons)"
+
+recovery_dev5:
+  products: ["screw", "cable", "grid", "capsule", "wood"]
+  source_manifest: "docs/phase8j/nominal_source_inventory.json (rebuilt_fit_ids, expanded_calib_ids, val_nominal preserved)"
+  recipe: "Exact Phase 8J/8M G3_J3 (ResNet-50 s0 + DINOv2 blocks [6,11,9], 448x448, 16,384 FP32 banks PCG64(42), LOSO N2, S1 k=2008)"
+  output_dir: "runs/phase9a1/banks/{cat}/g3_banks_n2_cal.npz (labeled reconstructed_phase9a1)"
+
+single_image_parity_gate:
+  population: "826 calibration normals (14 x 59) decoded from image bytes"
+  tolerances:
+    max_abs_score_diff: 1.0e-5
+    decision_mismatches: 0
+    threshold_rule: "strict > tau (rank 58 of 59)"
+
+resource_limits:
+  profile_first: "screw"
+  max_gpu_min: 60.0
+  max_wall_min: 120.0
+  max_vram_gib: 3.5
+  max_rss_gib: 8.0
+  min_disk_free_gib: 15.0
+
