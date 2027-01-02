@@ -1,0 +1,23 @@
+file_path,existing_purpose,current_accuracy,outdated_claims,required_action
+README.md,Root GitHub landing page,Outdated,"Swin-T final detector, learned fusion winner, stub descriptions, Gemini XAI, old scaffold",REWRITE
+frontend/README.md,Frontend documentation,Outdated,"Default create-next-app boilerplate",REWRITE
+backend/README.md,Backend API documentation,Missing,"No backend README exists",CREATE
+model/README.md,ML research & inference docs,Missing,"No model README exists",CREATE
+deploy/README.md,Self-hosting & systemd guide,Outdated,"Lists gokulp.online and old ResNet50+Swin-T P0 model only",REWRITE
+sdk/python/README.md,Python SDK documentation,Partially outdated,"Does not clarify v1-only scope vs v2/v3 endpoints",UPDATE
+scripts/README.md,Utility scripts index,Missing,"Documents local_s058_auto_demo_server.py",CREATE
+docs/README.md,Documentation hub index,Missing,"No central docs/ navigation page",CREATE
+docs/getting-started.md,Developer quickstart,Missing,"No unified quickstart guide",CREATE
+docs/architecture.md,System architecture spec,Outdated,"Describes Stage 1 as stub and Swin+FPN learned gate as final",UPDATE
+docs/model_architecture.md,Detailed S0_58 & experimental models,Missing,"No standalone S0_58 model architecture doc",CREATE
+docs/dataset.md,Dataset & split specification,Outdated,"Early AD1/AD2 draft without VisA or toothbrush separation",UPDATE
+docs/benchmarks.md,Authoritative benchmark results,Missing,"No unified benchmark page outside 10A",CREATE
+docs/api.md,HTTP API contract (/v1 /v2 /v3),Missing,"No unified API reference",CREATE
+docs/deployment.md,Production deployment guide,Missing,"No consolidated deployment guide for gokulp.tech",CREATE
+docs/reproducibility.md,Reproducibility commands,Missing,"No central reproduction guide",CREATE
+docs/experimental_results.md,Early experimental results,Outdated,"Pre-Phase 8 results only",UPDATE
+docs/implementation_roadmap.md,Early roadmap,Outdated,"Lists completed phases as pending",UPDATE
+docs/limitations.md,Known limitations & scope,Missing,"No standalone limitations reference",CREATE
+docs/design-system.md,UI design system tokens,Current,"Accurate UI token spec",PRESERVE
+docs/phase10a_master_base/,Master academic knowledge base,Current,"Authoritative consolidation (Phases 1-10A)",PRESERVE
+docs/phase1..phase9g/,Locked phase evidence & reports,Historical/Sealed,"Must remain unmodified",PRESERVE
