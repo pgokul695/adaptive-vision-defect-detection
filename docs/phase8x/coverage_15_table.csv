@@ -1,0 +1,16 @@
+category,subset,recipe,tp,fn,fp,tn,recall,fpr,auroc,meets_90_5
+bottle,additional_9,S0_58,63,0,1,19,1.0,0.05,1.0,True
+carpet,additional_9,S0_58,89,0,2,26,1.0,0.071429,1.0,False
+hazelnut,additional_9,S0_58,69,1,0,40,0.985714,0.0,1.0,True
+leather,additional_9,S0_58,92,0,1,31,1.0,0.03125,1.0,True
+metal_nut,additional_9,S0_58,93,0,0,22,1.0,0.0,1.0,True
+pill,additional_9,S0_58,132,9,0,26,0.93617,0.0,0.995908,True
+tile,additional_9,S0_58,84,0,0,33,1.0,0.0,1.0,True
+transistor,additional_9,S0_58,39,1,2,58,0.975,0.033333,0.995833,True
+zipper,additional_9,S0_58,118,1,3,29,0.991597,0.09375,0.997111,False
+screw,dev_5,S0_58,87,32,2,39,0.731092,0.04878,0.918836,False
+cable,dev_5,S0_58,87,5,0,58,0.945652,0.0,0.993066,True
+grid,dev_5,S0_58,57,0,1,20,1.0,0.047619,1.0,True
+capsule,dev_5,S0_58,103,6,1,22,0.944954,0.043478,0.994017,True
+wood,dev_5,S0_58,60,0,3,16,1.0,0.157895,0.995614,False
+toothbrush,small_sample_separate,S0_TOOTHBRUSH_ALT_29_25,30,0,2,10,1.0,0.166667,1.0,False

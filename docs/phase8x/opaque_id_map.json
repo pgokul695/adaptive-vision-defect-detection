@@ -1,0 +1,170 @@
+[
+  {
+    "opaque_id": "toothbrush_0000",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/000.png"
+  },
+  {
+    "opaque_id": "toothbrush_0001",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/001.png"
+  },
+  {
+    "opaque_id": "toothbrush_0002",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/002.png"
+  },
+  {
+    "opaque_id": "toothbrush_0003",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/003.png"
+  },
+  {
+    "opaque_id": "toothbrush_0004",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/004.png"
+  },
+  {
+    "opaque_id": "toothbrush_0005",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/005.png"
+  },
+  {
+    "opaque_id": "toothbrush_0006",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/006.png"
+  },
+  {
+    "opaque_id": "toothbrush_0007",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/007.png"
+  },
+  {
+    "opaque_id": "toothbrush_0008",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/008.png"
+  },
+  {
+    "opaque_id": "toothbrush_0009",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/009.png"
+  },
+  {
+    "opaque_id": "toothbrush_0010",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/010.png"
+  },
+  {
+    "opaque_id": "toothbrush_0011",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/011.png"
+  },
+  {
+    "opaque_id": "toothbrush_0012",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/012.png"
+  },
+  {
+    "opaque_id": "toothbrush_0013",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/013.png"
+  },
+  {
+    "opaque_id": "toothbrush_0014",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/014.png"
+  },
+  {
+    "opaque_id": "toothbrush_0015",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/015.png"
+  },
+  {
+    "opaque_id": "toothbrush_0016",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/016.png"
+  },
+  {
+    "opaque_id": "toothbrush_0017",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/017.png"
+  },
+  {
+    "opaque_id": "toothbrush_0018",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/018.png"
+  },
+  {
+    "opaque_id": "toothbrush_0019",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/019.png"
+  },
+  {
+    "opaque_id": "toothbrush_0020",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/020.png"
+  },
+  {
+    "opaque_id": "toothbrush_0021",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/021.png"
+  },
+  {
+    "opaque_id": "toothbrush_0022",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/022.png"
+  },
+  {
+    "opaque_id": "toothbrush_0023",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/023.png"
+  },
+  {
+    "opaque_id": "toothbrush_0024",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/024.png"
+  },
+  {
+    "opaque_id": "toothbrush_0025",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/025.png"
+  },
+  {
+    "opaque_id": "toothbrush_0026",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/026.png"
+  },
+  {
+    "opaque_id": "toothbrush_0027",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/027.png"
+  },
+  {
+    "opaque_id": "toothbrush_0028",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/028.png"
+  },
+  {
+    "opaque_id": "toothbrush_0029",
+    "sample_id": "mvtec_ad1:toothbrush:test/defective/029.png"
+  },
+  {
+    "opaque_id": "toothbrush_0030",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/000.png"
+  },
+  {
+    "opaque_id": "toothbrush_0031",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/001.png"
+  },
+  {
+    "opaque_id": "toothbrush_0032",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/002.png"
+  },
+  {
+    "opaque_id": "toothbrush_0033",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/003.png"
+  },
+  {
+    "opaque_id": "toothbrush_0034",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/004.png"
+  },
+  {
+    "opaque_id": "toothbrush_0035",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/005.png"
+  },
+  {
+    "opaque_id": "toothbrush_0036",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/006.png"
+  },
+  {
+    "opaque_id": "toothbrush_0037",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/007.png"
+  },
+  {
+    "opaque_id": "toothbrush_0038",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/008.png"
+  },
+  {
+    "opaque_id": "toothbrush_0039",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/009.png"
+  },
+  {
+    "opaque_id": "toothbrush_0040",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/010.png"
+  },
+  {
+    "opaque_id": "toothbrush_0041",
+    "sample_id": "mvtec_ad1:toothbrush:test/good/011.png"
+  }
+]

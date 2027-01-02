@@ -1,0 +1,37 @@
+{
+  "tp": 30,
+  "fn": 0,
+  "fp": 2,
+  "tn": 10,
+  "n_defects": 30,
+  "n_normals": 12,
+  "n_total": 42,
+  "pooled_recall": 1.0,
+  "pooled_recall_wilson95": [
+    0.886487,
+    1.0
+  ],
+  "pooled_fpr": 0.166667,
+  "pooled_fpr_wilson95": [
+    0.046965,
+    0.448031
+  ],
+  "pooled_precision": 0.9375,
+  "pooled_specificity": 0.833333,
+  "pooled_f1": 0.967742,
+  "pooled_accuracy": 0.952381,
+  "category": "toothbrush",
+  "recipe": "S0_TOOTHBRUSH_ALT_29_25",
+  "auroc": 1.0,
+  "pauroc_0_05": 1.0,
+  "tiny_tp": 9,
+  "tiny_n": 9,
+  "tiny_recall": 1.0,
+  "nontiny_tp": 21,
+  "nontiny_n": 21,
+  "nontiny_recall": 1.0,
+  "native_pixel_ap": 0.576108,
+  "def_img_ap": 0.577397,
+  "aupro_05": 0.788756,
+  "meets_27_of_30_and_0_of_12": false
+}

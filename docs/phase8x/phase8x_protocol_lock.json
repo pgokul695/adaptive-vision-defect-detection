@@ -1,0 +1,15 @@
+{
+  "locked_at": "2027-01-02T17:02:04+05:30",
+  "env": {
+    "python": "3.11.5",
+    "torch": "2.13.0+cu130",
+    "timm": "1.0.28"
+  },
+  "files": {
+    "docs/phase8x/phase8x_protocol.yaml": "608a96ff1b1a82377fdadf6773c6c4c94585b45bee01457aee9de7dd1812afcf",
+    "docs/phase8x/source_manifest.json": "ba006baf4f0e9b1e48ad923b501d20fd3b3ac0583038f030538e878f9abbcf79",
+    "model/stage2/phase8x_run.py": "aa9c6e360dd83b9ec4186ee8db7edeea3b438bed13471b156a8955bb968cba3d",
+    "tests/test_phase8x_run.py": "5360c56799679b791edd076cc1bf2923b01b16bb0baede5af884c8041ebffd6b",
+    "model/data/manifests/v1/p1_one_class_mvtec_ad1.json": "30bedbfbea6f65cee01f5ee09c8e65d591bbb2d88ec6b3fe7019d9543d7045cd"
+  }
+}
