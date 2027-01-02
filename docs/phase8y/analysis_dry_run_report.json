@@ -1,0 +1,7 @@
+{
+  "dry_run_fixture_location": "tempfile.TemporaryDirectory (deleted after check; zero real response dirs touched)",
+  "round_trip_72_ratings_ok": true,
+  "x0_omitted_fields_distinguished": true,
+  "inter_rater_agreement_blocked": true,
+  "reviewer_mismatch_caught": true
+}

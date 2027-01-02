@@ -1,0 +1,35 @@
+{
+  "additional_9_s0_58": {
+    "tp": 779,
+    "fn": 12,
+    "fp": 9,
+    "tn": 284,
+    "n_def": 791,
+    "n_nom": 293
+  },
+  "dev_5_s0_58": {
+    "tp": 394,
+    "fn": 43,
+    "fp": 7,
+    "tn": 155,
+    "n_def": 437,
+    "n_nom": 162
+  },
+  "eligible_14_s0_58": {
+    "tp": 1173,
+    "fn": 55,
+    "fp": 16,
+    "tn": 439,
+    "n_def": 1228,
+    "n_nom": 455
+  },
+  "toothbrush_s0_alt_29_25": {
+    "tp": 30,
+    "fn": 0,
+    "fp": 2,
+    "tn": 10,
+    "n_def": 30,
+    "n_nom": 12
+  },
+  "q2_dev5_detected_population_vs_s0_58": "403 A_448-detected (Phase 8Q.2) vs 394 S0_58-detected (Phase 8T)"
+}

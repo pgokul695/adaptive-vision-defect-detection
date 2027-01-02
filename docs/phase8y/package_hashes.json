@@ -1,0 +1,30 @@
+{
+  "n_distinct_sources": 24,
+  "n_reviewers": 3,
+  "presentations_per_arm_per_reviewer": 8,
+  "ratings_per_case_arm_pair": 1,
+  "packages": {
+    "R1": {
+      "html_path": "runs/phase8a/reviewer_packages/R1/review_interface_R1.html",
+      "html_sha256": "5f73911a15189db9dedaebd90d7f31ae3db8e4e0acdb3d958ac20ee992044081",
+      "export_filename": "phase8a_responses_R1.json",
+      "n_images": 24,
+      "answer_key_absent": true
+    },
+    "R2": {
+      "html_path": "runs/phase8a/reviewer_packages/R2/review_interface_R2.html",
+      "html_sha256": "7e527a06f123e45aefb8fc91b5df62ec4d4d617d76cbd6a6269772b847309ee9",
+      "export_filename": "phase8a_responses_R2.json",
+      "n_images": 24,
+      "answer_key_absent": true
+    },
+    "R3": {
+      "html_path": "runs/phase8a/reviewer_packages/R3/review_interface_R3.html",
+      "html_sha256": "056fee2525aef6da256f595c667650a9e6ca2d2cdcbee4540ef50590473cf2ee",
+      "export_filename": "phase8a_responses_R3.json",
+      "n_images": 24,
+      "answer_key_absent": true
+    }
+  },
+  "format_blinding_caveat": "Arm IDs are hidden, but X0 (terse key-value), X1 (structured template), and X2 (hybrid prose) have distinct surface styles across 24 trials."
+}
