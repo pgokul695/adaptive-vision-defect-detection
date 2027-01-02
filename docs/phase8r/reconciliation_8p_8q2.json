@@ -1,0 +1,65 @@
+{
+  "q0_8p_reported_unrounded": 0.7294063457930545,
+  "q0_8q2_reported": 0.729616,
+  "q0_reproduced_1step_448_to_native": 0.7294063457930546,
+  "q0_reproduced_2step_448_to_896_to_native": 0.7296164481820853,
+  "q0_bilinear_resampling_diff": 0.00021010238903063083,
+  "q1_8p_reported_unrounded": 0.7607506822361937,
+  "q1_8q2_reported": 0.760751,
+  "q1_reproduced_1step_896_to_native": 0.7607506822361937,
+  "q1_abs_diff": 0.0,
+  "per_category": {
+    "screw": {
+      "n_a_detected": 95,
+      "q0_1step": 0.5566181569667865,
+      "q0_2step": 0.5569619354023883,
+      "q0_diff": 0.00034377843560173815,
+      "q1_1step": 0.6152053880028759
+    },
+    "cable": {
+      "n_a_detected": 87,
+      "q0_1step": 0.7987065380896157,
+      "q0_2step": 0.7988043216071332,
+      "q0_diff": 9.778351751754677e-05,
+      "q1_1step": 0.7094390106716156
+    },
+    "grid": {
+      "n_a_detected": 57,
+      "q0_1step": 0.7364292371411243,
+      "q0_2step": 0.7367929418874523,
+      "q0_diff": 0.0003637047463279641,
+      "q1_1step": 0.806170466466189
+    },
+    "capsule": {
+      "n_a_detected": 104,
+      "q0_1step": 0.7217898986573517,
+      "q0_2step": 0.721945204497126,
+      "q0_diff": 0.00015530583977430013,
+      "q1_1step": 0.790220695805319
+    },
+    "wood": {
+      "n_a_detected": 60,
+      "q0_1step": 0.8334878981103949,
+      "q0_2step": 0.8335778375163266,
+      "q0_diff": 8.993940593171601e-05,
+      "q1_1step": 0.882717850234969
+    }
+  },
+  "q2_lock_specified_parity_tolerance": false,
+  "q2_lock_files": [
+    "docs/phase8q2/phase8q2_protocol.yaml",
+    "model/stage2/phase8q2_eval.py",
+    "tests/test_phase8q2_eval.py",
+    "runs/phase8q/checkpoints/phase8q_gates.pt",
+    "docs/phase8o/calibration_threshold_lock.json"
+  ],
+  "inventory": {
+    "a_maps_saved": true,
+    "c_maps_saved": true,
+    "checkpoint_saved": true,
+    "train_streams_saved": true,
+    "q6_per_image_gate_means_saved_on_disk": false,
+    "q6_shuffle_assignments_saved_on_disk": false,
+    "q6_reproducible_deterministically_on_cpu": true
+  }
+}

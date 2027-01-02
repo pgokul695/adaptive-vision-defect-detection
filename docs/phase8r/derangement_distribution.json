@@ -1,0 +1,11 @@
+{
+  "n_derangements": 100,
+  "reassigned_macro_403_mean": 0.7852122205276302,
+  "reassigned_macro_403_sd": 0.0004394334452138329,
+  "reassigned_macro_403_min": 0.7840665039933871,
+  "reassigned_macro_403_max": 0.7865986791551741,
+  "img_mean_minus_reassigned_mean": 0.0008940985022041181,
+  "img_mean_minus_reassigned_sd_across_perms": 0.00043943344521383296,
+  "img_mean_minus_reassigned_min": -0.0004923601253398191,
+  "img_mean_minus_reassigned_max": 0.0020398150364472345
+}

@@ -1,0 +1,48 @@
+phase: "Phase 8R"
+title: "Image-Specific Resolution Weighting vs Matched Within-Product Scalar Reassignment on AD1"
+status: "FROZEN_BEFORE_OUTCOMES"
+
+scope:
+  dataset: "MVTec AD1 (5 previously exposed categories: screw, cable, grid, capsule, wood; 599 test images: 437 defect, 162 normal)"
+  study_type: "Post-hoc CPU-only exploratory audit of archived AD1 maps and Phase 8Q checkpoint (NOT independent validation)"
+  detection_invariance: "A_448 is sole image detector across all pipelines (403 TP, 34 FN, 17 FP, 145 TN)"
+  restrictions: "No GPU inference, retraining, Q5 test evaluation, threshold changes, VisA/AD2 access, Gemini calls, or new advancement threshold"
+
+inputs:
+  a_maps: "runs/phase8m/maps/{cat}/g3_j3_maps.npz"
+  c_maps: "runs/phase8o/maps/{cat}/c_overlap_896_maps.npz"
+  checkpoint: "runs/phase8q/checkpoints/phase8q_gates.pt"
+  train_streams: "runs/phase8q/streams/{cat}/train_streams.npz"
+  thresholds: "docs/phase8o/calibration_threshold_lock.json"
+  manifest: "model/data/manifests/v1/p1_one_class_mvtec_ad1.json"
+
+arms:
+  - "Q2_EQUAL_STATIC"          # 0.5 * A + 0.5 * C
+  - "Q3_LEARNED_GLOBAL"        # (1 - q3_alpha) * A + q3_alpha * C
+  - "Q4_LEARNED_PRODUCT"       # (1 - q4_alphas[cat]) * A + q4_alphas[cat] * C
+  - "Q6_T2_PRODUCT_MEAN"       # (1 - prod_mean_t2[cat]) * A + prod_mean_t2[cat] * C
+  - "Q6_T2_IMAGE_MEAN"         # (1 - w_i) * A + w_i * C, w_i = mean(alpha_q6_t2(i))
+  - "Q6_T2_IMAGE_MEAN_REASSIGNED" # (1 - w_pi(i)) * A + w_pi(i) * C averaged over 100 seeded within-product derangements
+
+primary_evaluation:
+  population: "403 A-detected defective images"
+  metric: "Product-macro native per-defective-image Pixel AP (1-step 896->native bilinear)"
+  primary_comparison: "Q6_T2_IMAGE_MEAN minus Q6_T2_IMAGE_MEAN_REASSIGNED (mean over 100 derangements)"
+  reassignment_control:
+    n_derangements: 100
+    seed_rule: "PCG64(80000 + d * 100 + cat_index) for d in 0..99"
+    universe: "All test_sids within each product (599 total: 160 screw, 150 cable, 78 grid, 132 capsule, 79 wood); label-free, mask-free, size-free"
+    constraint: "Strict derangement (pi(i) != i for all i)"
+  bootstrap: "2,000 paired product-stratified source-image replicates (PCG64(42)), keeping permutations as fixed control average and reporting derangement-to-derangement SD/range separately"
+  subgroups:
+    - "A-detected all (403)"
+    - "A-detected tiny (161)"
+    - "A-detected cable (87)"
+    - "Each product (screw, cable, grid, capsule, wood)"
+    - "Leave-screw-out (308)"
+
+resource_limits:
+  mode: "CPU-only, bounded ProcessPoolExecutor (max 4 workers)"
+  max_rss_hard_stop_gib: 8.0
+  min_disk_free_gib: 15.0
+

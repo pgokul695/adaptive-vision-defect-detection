@@ -1,0 +1,13 @@
+{
+  "duration_sec": 4642.57,
+  "max_workers": 4,
+  "peak_rss_self_gib": 1.689,
+  "peak_rss_children_gib": 1.297,
+  "free_disk_gib": 46.95,
+  "detection_confusion_matrix": {
+    "tp": 403,
+    "fn": 34,
+    "fp": 17,
+    "tn": 145
+  }
+}
